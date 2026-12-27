@@ -291,7 +291,7 @@
   function makeSeed() {
     const users = [
       {
-        id: "f1", code: "ASA-A-01", tutorCode: "ASA-T-2601", name: "創始人（Andy）",
+        id: "f1", code: "ASA-A-01", tutorCode: "ASA-T-2600", name: "創始人（Andy）",
         roles: ["admin", "teacher"], passwordHash: DEFAULT_DEMO_HASH, passwordChangedAt: "",
         subjects: ["數學", "M1"], moi: ["CMI", "EMI"], spoken: "粵語 / 普通話 / 英語",
         scrc: true, hourlyRate: 233.33, defaultFee15h: 350, share: 0.70,
@@ -416,6 +416,33 @@
           ],
           practiceQs: 8, msIncluded: true, paperSentAt: localTodayISO(-2) + " 20:00",
         },
+        {
+          id: "R-107", lid: "L-107", sid: "ASA-S-26001", tid: "t1", submittedAt: localTodayISO(-6) + " 21:20",
+          summary: "掌握兩根之和與積基本公式；展開對稱式 α² + β² 時需留意負號與係數比。",
+          topics: [
+            { zh: "兩根之和與積", en: "Sum & Product of Roots", score: 4 },
+            { zh: "對稱式代數變形", en: "Symmetric Expressions of Roots", score: 3 },
+          ],
+          practiceQs: 6, msIncluded: true, paperSentAt: localTodayISO(-5) + " 10:00",
+        },
+        {
+          id: "R-108", lid: "L-108", sid: "ASA-S-26001", tid: "t1", submittedAt: localTodayISO(-10) + " 21:05",
+          summary: "能正確化簡 i 的乘冪；複數除法分子分母同乘共軛式時建議分步驗算實部與虛部。",
+          topics: [
+            { zh: "虛數單位乘冪化簡", en: "Powers of i & Simplification", score: 4 },
+            { zh: "共軛複數除法", en: "Division via Complex Conjugate", score: 3 },
+          ],
+          practiceQs: 8, msIncluded: true, paperSentAt: localTodayISO(-9) + " 10:00",
+        },
+        {
+          id: "R-109", lid: "L-109", sid: "ASA-S-26001", tid: "t1", submittedAt: localTodayISO(-14) + " 21:30",
+          summary: "配方法轉換頂點式已基本熟練；判斷拋物線開口與平移方向時可配合草圖核對。",
+          topics: [
+            { zh: "配方法與頂點式", en: "Completing the Square & Vertex Form", score: 4 },
+            { zh: "拋物線平移變換", en: "Transformations of Parabola", score: 3 },
+          ],
+          practiceQs: 8, msIncluded: true, paperSentAt: localTodayISO(-13) + " 10:00",
+        },
       ],
     };
   }
@@ -458,6 +485,15 @@
         if (u.share === undefined) { u.share = 0.70; dirty = true; }
       }
     });
+
+    const f1User = db.users.find((u) => u && u.id === "f1");
+    if (f1User && f1User.tutorCode === "ASA-T-2601") {
+      const hasDup = db.users.some((u) => u && u.id !== "f1" && (u.code === "ASA-T-2601" || u.tutorCode === "ASA-T-2601"));
+      if (hasDup) {
+        f1User.tutorCode = "ASA-T-2600";
+        dirty = true;
+      }
+    }
 
     const usedSet = new Set(Array.isArray(db.usedCodes) ? db.usedCodes : []);
     collectUsedCodes(db.users).forEach((c) => usedSet.add(c));
