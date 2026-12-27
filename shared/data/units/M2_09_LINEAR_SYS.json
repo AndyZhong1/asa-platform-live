@@ -1,0 +1,3954 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "M2_09_LINEAR_SYS",
+  "track": "M2",
+  "domain_zh": "代數",
+  "domain_en": "Algebra",
+  "title_zh": "線性方程組（克拉默法則與高斯消元法）",
+  "title_en": "Systems of Linear Equations (Cramer's Rule & Gaussian Elimination)",
+  "grade_range": [
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "status": "ready",
+  "question_count": 78,
+  "stats": {
+    "question_count": 78,
+    "cmi_count": 78,
+    "emi_count": 78,
+    "bilingual_count": 78,
+    "mc_count": 30,
+    "short_count": 31,
+    "long_count": 15,
+    "structured_count": 2,
+    "steps_cmi_count": 78,
+    "steps_emi_count": 78,
+    "trap_cmi_count": 30,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 27,
+      "challenge": 3,
+      "integrated": 14,
+      "standard": 34
+    }
+  },
+  "questions": [
+    {
+      "id": "M2S1.1-1",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.1",
+      "tags": [
+        "M2S1.1"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知方程組 x + y + z = 6、2x - y + z = 3、x + 2y - z = 2。求其係數矩陣的行列式 Δ。",
+        "options": {
+          "A": "Δ = 7",
+          "B": "Δ = -7",
+          "C": "Δ = 5",
+          "D": "Δ = 9"
+        },
+        "answer": "A",
+        "steps": [
+          "沿第一行展開：Δ = 1[(-1)(-1)-(1)(2)] - 1[(2)(-1)-(1)(1)] + 1[(2)(2)-(-1)(1)] = -1 + 3 + 5 = 7。[1M]",
+          "故 Δ = 7，選 A。[1A]"
+        ],
+        "common_trap": "B：展開時第二項符號取反，整體變號；C：只取首尾兩項 1 與 4 相加得 5，漏掉中間項；D：首項誤算為 +1 而非 -1，得 1 + 3 + 5 = 9",
+        "distractor_notes": {
+          "B": "展開時第二項符號取反，整體變號",
+          "C": "只取首尾兩項 1 與 4 相加得 5，漏掉中間項",
+          "D": "首項誤算為 +1 而非 -1，得 1 + 3 + 5 = 9"
+        }
+      },
+      "emi": {
+        "stem": "For the system of equations x + y + z = 6, 2x - y + z = 3 and x + 2y - z = 2, find the determinant Δ of its coefficient matrix.",
+        "options": {
+          "A": "Δ = 7",
+          "B": "Δ = -7",
+          "C": "Δ = 5",
+          "D": "Δ = 9"
+        },
+        "answer": "A",
+        "steps": [
+          "Expanding along the first row: Δ = 1[(-1)(-1)-(1)(2)] - 1[(2)(-1)-(1)(1)] + 1[(2)(2)-(-1)(1)] = -1 + 3 + 5 = 7. [1M]",
+          "Hence Δ = 7, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.1-2",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.1",
+      "tags": [
+        "M2S1.1"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮方程組 2x + y + z = 7、x + 2y + z = 8、x + y + 2z = 9。用克拉默法則求 z。",
+        "options": {
+          "A": "z = 1",
+          "B": "z = 2",
+          "C": "z = 3",
+          "D": "z = 4"
+        },
+        "answer": "C",
+        "steps": [
+          "計算 Δ = 2(4-1) - 1(2-1) + 1(1-2) = 6 - 1 - 1 = 4；以常數列替換第三列得 Δ[[sub:z]] = 2(18-8) - 1(9-8) + 7(1-2) = 20 - 1 - 7 = 12。[1M]",
+          "故 z = [[f:Δ[[sub:z]]¦Δ]] = [[f:12¦4]] = 3，選 C。[1A]"
+        ],
+        "common_trap": "A：誤取 x = 1 為 z；B：誤取 y = 2 為 z；D：把 Δ = 4 誤當成 z，未除以 Δ",
+        "distractor_notes": {
+          "A": "誤取 x = 1 為 z",
+          "B": "誤取 y = 2 為 z",
+          "D": "把 Δ = 4 誤當成 z，未除以 Δ"
+        }
+      },
+      "emi": {
+        "stem": "Consider the system 2x + y + z = 7, x + 2y + z = 8 and x + y + 2z = 9. Use Cramer's rule to find z.",
+        "options": {
+          "A": "z = 1",
+          "B": "z = 2",
+          "C": "z = 3",
+          "D": "z = 4"
+        },
+        "answer": "C",
+        "steps": [
+          "Compute Δ = 2(4-1) - 1(2-1) + 1(1-2) = 6 - 1 - 1 = 4; replacing the third column by the constants gives Δ[[sub:z]] = 2(18-8) - 1(9-8) + 7(1-2) = 20 - 1 - 7 = 12. [1M]",
+          "Hence z = [[f:Δ[[sub:z]]¦Δ]] = [[f:12¦4]] = 3, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.1-3",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.1",
+      "tags": [
+        "M2S1.1"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "用克拉默法則解方程組 x + y + z = 6、x - y + 2z = 5、2x + y - z = 1。",
+        "options": null,
+        "answer": "x = 1, y = 2, z = 3",
+        "steps": [
+          "計算 Δ = 1(1-2) - 1(-1-4) + 1(1+2) = -1 + 5 + 3 = 7。[1M]",
+          "計算得 Δ[[sub:x]] = 7、Δ[[sub:y]] = 14、Δ[[sub:z]] = 21，故 x = 1、y = 2、z = 3。[1M]",
+          "解為 (1, 2, 3)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using Cramer's rule, find the solution (x, y, z) of the system x + y + z = 6, x - y + 2z = 5 and 2x + y - z = 1.",
+        "options": null,
+        "answer": "x = 1, y = 2, z = 3",
+        "steps": [
+          "Compute Δ = 1(1-2) - 1(-1-4) + 1(1+2) = -1 + 5 + 3 = 7. [1M]",
+          "Obtain Δ[[sub:x]] = 7, Δ[[sub:y]] = 14 and Δ[[sub:z]] = 21, giving x = 1, y = 2, z = 3. [1M]",
+          "The solution is (1, 2, 3). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2S1.1-4",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.1",
+      "tags": [
+        "M2S1.1"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "用克拉默法則解方程組 x + y + z = 6、2x + y - z = 5、x + 2y + z = 7 中的 x。",
+        "options": {
+          "A": "x = 1",
+          "B": "x = 3",
+          "C": "x = 6",
+          "D": "x = 9"
+        },
+        "answer": "B",
+        "steps": [
+          "計算 Δ = 1(1+2) - 1(2+1) + 1(4-1) = 3 - 3 + 3 = 3；Δ[[sub:x]] = 6(1+2) - 1(5+7) + 1(10-7) = 18 - 12 + 3 = 9。[1M]",
+          "故 x = [[f:Δ[[sub:x]]¦Δ]] = [[f:9¦3]] = 3，選 B。[1A]"
+        ],
+        "common_trap": "A：誤取 y = 1 為 x；C：誤取 Δ[[sub:z]] = 6 為 x；D：未除以 Δ，直接取 Δ[[sub:x]] = 9 為 x",
+        "distractor_notes": {
+          "A": "誤取 y = 1 為 x",
+          "C": "誤取 Δ[[sub:z]] = 6 為 x",
+          "D": "未除以 Δ，直接取 Δ[[sub:x]] = 9 為 x"
+        }
+      },
+      "emi": {
+        "stem": "Solve for x in the system x + y + z = 6, 2x + y - z = 5 and x + 2y + z = 7 by means of Cramer's rule.",
+        "options": {
+          "A": "x = 1",
+          "B": "x = 3",
+          "C": "x = 6",
+          "D": "x = 9"
+        },
+        "answer": "B",
+        "steps": [
+          "Compute Δ = 1(1+2) - 1(2+1) + 1(4-1) = 3 - 3 + 3 = 3; and Δ[[sub:x]] = 6(1+2) - 1(5+7) + 1(10-7) = 18 - 12 + 3 = 9. [1M]",
+          "Hence x = [[f:Δ[[sub:x]]¦Δ]] = [[f:9¦3]] = 3, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.1-5",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.1",
+      "tags": [
+        "M2S1.1"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "用克拉默法則解方程組 x + 2y + 3z = 14、2x + y - z = 1、x + y + 2z = 9。",
+        "options": null,
+        "answer": "x = 1, y = 2, z = 3",
+        "steps": [
+          "計算 Δ = 1(2+1) - 2(4+1) + 3(2-1) = 3 - 10 + 3 = -4。[1M]",
+          "依次計算得 Δ[[sub:x]] = -4、Δ[[sub:y]] = -8、Δ[[sub:z]] = -12。[1M]",
+          "故 x = [[f:-4¦-4]] = 1、y = [[f:-8¦-4]] = 2、z = [[f:-12¦-4]] = 3。[1M]",
+          "解為 (1, 2, 3)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "By Cramer's rule, determine the values of x, y and z for the system x + 2y + 3z = 14, 2x + y - z = 1 and x + y + 2z = 9.",
+        "options": null,
+        "answer": "x = 1, y = 2, z = 3",
+        "steps": [
+          "Compute Δ = 1(2+1) - 2(4+1) + 3(2-1) = 3 - 10 + 3 = -4. [1M]",
+          "Obtain Δ[[sub:x]] = -4, Δ[[sub:y]] = -8 and Δ[[sub:z]] = -12. [1M]",
+          "Hence x = [[f:-4¦-4]] = 1, y = [[f:-8¦-4]] = 2 and z = [[f:-12¦-4]] = 3. [1M]",
+          "The solution is (1, 2, 3). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2S1.1-6",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.1",
+      "tags": [
+        "M2S1.1"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "用逆矩陣法解方程組 2x + y + 3z = 14、x - y + z = 4、x + 2y - z = 1。",
+        "options": null,
+        "answer": "x = 2, y = 1, z = 3",
+        "steps": [
+          "設係數矩陣為 A，則 Δ = 2(1-2) - 1(-1-1) + 3(2+1) = -2 + 2 + 9 = 9 ≠ 0，故 A[[sup:-1]] 存在。[1M]",
+          "計算餘因子矩陣 C = [[mat:-1 & 2 & 3 ;; 7 & -5 & -3 ;; 4 & 1 & -3]]，故伴隨矩陣 adj(A) = C[[sup:T]] = [[mat:-1 & 7 & 4 ;; 2 & -5 & 1 ;; 3 & -3 & -3]]。[2M]",
+          "由 X = A[[sup:-1]]B = [[f:1¦9]] adj(A)[[mat:14 ;; 4 ;; 1]] = [[f:1¦9]][[mat:18 ;; 9 ;; 27]]。[1M]",
+          "故 x = 2、y = 1、z = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using the inverse matrix method, solve the system 2x + y + 3z = 14, x - y + z = 4 and x + 2y - z = 1.",
+        "options": null,
+        "answer": "x = 2, y = 1, z = 3",
+        "steps": [
+          "Let A be the coefficient matrix. Then Δ = 2(1-2) - 1(-1-1) + 3(2+1) = -2 + 2 + 9 = 9 ≠ 0, so A[[sup:-1]] exists. [1M]",
+          "The cofactor matrix is C = [[mat:-1 & 2 & 3 ;; 7 & -5 & -3 ;; 4 & 1 & -3]], hence the adjugate is adj(A) = C[[sup:T]] = [[mat:-1 & 7 & 4 ;; 2 & -5 & 1 ;; 3 & -3 & -3]]. [2M]",
+          "Since X = A[[sup:-1]]B = [[f:1¦9]] adj(A)[[mat:14 ;; 4 ;; 1]] = [[f:1¦9]][[mat:18 ;; 9 ;; 27]]. [1M]",
+          "Therefore x = 2, y = 1 and z = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.1-7",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.1",
+      "tags": [
+        "M2S1.1"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某店售賣三款禮盒 A、B、C。已知 1 盒 A、1 盒 B、1 盒 C 共值 90 元；2 盒 A、1 盒 B、3 盒 C 共值 190 元；1 盒 A、2 盒 B、2 盒 C 共值 160 元。用克拉默法則求 A、B、C 各款禮盒每盒的售價。",
+        "options": null,
+        "answer": "A = 20, B = 30, C = 40",
+        "steps": [
+          "設 A、B、C 每盒售價分別為 a、b、c 元，依題意得方程組 a + b + c = 90、2a + b + 3c = 190、a + 2b + 2c = 160。[1M]",
+          "計算 Δ = 1(2-6) - 1(4-3) + 1(4-1) = -4 - 1 + 3 = -2。[1M]",
+          "以常數列替換第一列得 Δ[[sub:a]] = 90(2-6) - 1(380-480) + 1(380-160) = -360 + 100 + 220 = -40。[1M]",
+          "以常數列替換第二列得 Δ[[sub:b]] = 1(380-480) - 90(4-3) + 1(320-190) = -100 - 90 + 130 = -60。[1M]",
+          "以常數列替換第三列得 Δ[[sub:c]] = 1(160-380) - 1(320-190) + 90(4-1) = -220 - 130 + 270 = -80。[1M]",
+          "故 a = [[f:-40¦-2]] = 20、b = [[f:-60¦-2]] = 30、c = [[f:-80¦-2]] = 40，即 A、B、C 每盒分別售 20 元、30 元、40 元。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A shop sells three gift baskets A, B and C. One basket of each type costs 90 dollars altogether; two of A, one of B and three of C cost 190 dollars; one of A, two of B and two of C cost 160 dollars. Using Cramer's rule, find the price of each type of basket.",
+        "options": null,
+        "answer": "A = 20, B = 30, C = 40",
+        "steps": [
+          "Let the price of one basket of A, B and C be a, b and c dollars respectively. From the given information, a + b + c = 90, 2a + b + 3c = 190 and a + 2b + 2c = 160. [1M]",
+          "Compute Δ = 1(2-6) - 1(4-3) + 1(4-1) = -4 - 1 + 3 = -2. [1M]",
+          "Replacing the first column by the constants gives Δ[[sub:a]] = 90(2-6) - 1(380-480) + 1(380-160) = -360 + 100 + 220 = -40. [1M]",
+          "Replacing the second column gives Δ[[sub:b]] = 1(380-480) - 90(4-3) + 1(320-190) = -100 - 90 + 130 = -60. [1M]",
+          "Replacing the third column gives Δ[[sub:c]] = 1(160-380) - 1(320-190) + 90(4-1) = -220 - 130 + 270 = -80. [1M]",
+          "Hence a = [[f:-40¦-2]] = 20, b = [[f:-60¦-2]] = 30 and c = [[f:-80¦-2]] = 40; that is, baskets A, B and C cost 20, 30 and 40 dollars respectively. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.2-1",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.2",
+      "tags": [
+        "M2S1.2"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮聯立方程 x + ky = 1 及 kx + y = 2，其中 k 為實常數。把係數行列式 Δ(k) 因式分解後，下列何者為該方程組有唯一解的充要條件？",
+        "options": {
+          "A": "k ≠ 1 且 k ≠ -1",
+          "B": "k ≠ 1",
+          "C": "k ≠ -1",
+          "D": "k ≠ 0"
+        },
+        "answer": "A",
+        "steps": [
+          "係數行列式 Δ(k) = [[det:1 & k ;; k & 1]] = 1 - k[[sup:2]] = (1 - k)(1 + k)。[1M]",
+          "唯一解的充要條件為 Δ(k) ≠ 0，即 k ≠ 1 且 k ≠ -1，故選 A。[1A]"
+        ],
+        "common_trap": "B：只扣除 k = 1，遺漏 k = -1 亦使 Δ = 0；C：只扣除 k = -1，遺漏 k = 1 亦使 Δ = 0；D：誤以為常數項為零時無唯一解，與 Δ 之根無關",
+        "distractor_notes": {
+          "B": "只扣除 k = 1，遺漏 k = -1 亦使 Δ = 0",
+          "C": "只扣除 k = -1，遺漏 k = 1 亦使 Δ = 0",
+          "D": "誤以為常數項為零時無唯一解，與 Δ 之根無關"
+        }
+      },
+      "emi": {
+        "stem": "Consider the simultaneous equations x + ky = 1 and kx + y = 2, where k is a real constant. After factorising the coefficient determinant Δ(k), which of the following is the necessary and sufficient condition for the system to have a unique solution?",
+        "options": {
+          "A": "k ≠ 1 and k ≠ -1",
+          "B": "k ≠ 1",
+          "C": "k ≠ -1",
+          "D": "k ≠ 0"
+        },
+        "answer": "A",
+        "steps": [
+          "The coefficient determinant is Δ(k) = [[det:1 & k ;; k & 1]] = 1 - k[[sup:2]] = (1 - k)(1 + k). [1M]",
+          "A unique solution requires Δ(k) ≠ 0, that is k ≠ 1 and k ≠ -1, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.2-2",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.2",
+      "tags": [
+        "M2S1.2"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "聯立方程 2x + 3y = 5 及 kx + 6y = 8 中，k 為實常數。因式分解 Δ(k) 後，該方程組有唯一解的條件為何？",
+        "options": {
+          "A": "k ≠ 12",
+          "B": "k ≠ -4",
+          "C": "k ≠ 4",
+          "D": "k ≠ 4 且 k ≠ -4"
+        },
+        "answer": "C",
+        "steps": [
+          "Δ(k) = [[det:2 & 3 ;; k & 6]] = 12 - 3k = 3(4 - k)。[1M]",
+          "故 Δ(k) ≠ 0 ⇔ k ≠ 4，選 C。[1A]"
+        ],
+        "common_trap": "A：誤把 Δ = 12 - 3k 直接令 ＄12 ≠ 3k 後取倒數計算錯誤；B：符號寫反，誤認根為 k = -4；D：誤將 Δ 因式作 3(4-k)(4+k) 多乘一項",
+        "distractor_notes": {
+          "A": "誤把 Δ = 12 - 3k 直接令 ＄12 ≠ 3k 後取倒數計算錯誤",
+          "B": "符號寫反，誤認根為 k = -4",
+          "D": "誤將 Δ 因式作 3(4-k)(4+k) 多乘一項"
+        }
+      },
+      "emi": {
+        "stem": "For the simultaneous equations 2x + 3y = 5 and kx + 6y = 8, where k is a real constant, after factorising Δ(k) what is the condition for the system to have a unique solution?",
+        "options": {
+          "A": "k ≠ 12",
+          "B": "k ≠ -4",
+          "C": "k ≠ 4",
+          "D": "k ≠ 4 and k ≠ -4"
+        },
+        "answer": "C",
+        "steps": [
+          "Δ(k) = [[det:2 & 3 ;; k & 6]] = 12 - 3k = 3(4 - k). [1M]",
+          "Hence Δ(k) ≠ 0 ⇔ k ≠ 4, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.2-3",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.2",
+      "tags": [
+        "M2S1.2"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "聯立方程 (k - 1)x + y = 0 及 x + (k - 1)y = 0 中，k 為實常數。把 Δ(k) 因式分解後，下列何者為該方程組有唯一解的充要條件？",
+        "options": {
+          "A": "k ≠ 1",
+          "B": "k ≠ 0 且 k ≠ 2",
+          "C": "k ≠ 0",
+          "D": "k ≠ 2"
+        },
+        "answer": "B",
+        "steps": [
+          "Δ(k) = (k - 1)[[sup:2]] - 1 = k[[sup:2]] - 2k = k(k - 2)。[1M]",
+          "故 Δ(k) ≠ 0 ⇔ k ≠ 0 且 k ≠ 2，選 B。[1A]"
+        ],
+        "common_trap": "A：誤認對角元 k - 1 為零即無解，與行列式展開無關；C：只扣除 k = 0，遺漏 k = 2 亦使 Δ = 0；D：只扣除 k = 2，遺漏 k = 0 亦使 Δ = 0",
+        "distractor_notes": {
+          "A": "誤認對角元 k - 1 為零即無解，與行列式展開無關",
+          "C": "只扣除 k = 0，遺漏 k = 2 亦使 Δ = 0",
+          "D": "只扣除 k = 2，遺漏 k = 0 亦使 Δ = 0"
+        }
+      },
+      "emi": {
+        "stem": "For the simultaneous equations (k - 1)x + y = 0 and x + (k - 1)y = 0, where k is a real constant, after factorising Δ(k) which of the following gives the necessary and sufficient condition for a unique solution?",
+        "options": {
+          "A": "k ≠ 1",
+          "B": "k ≠ 0 and k ≠ 2",
+          "C": "k ≠ 0",
+          "D": "k ≠ 2"
+        },
+        "answer": "B",
+        "steps": [
+          "Δ(k) = (k - 1)[[sup:2]] - 1 = k[[sup:2]] - 2k = k(k - 2). [1M]",
+          "Hence Δ(k) ≠ 0 ⇔ k ≠ 0 and k ≠ 2, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.2-4",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.2",
+      "tags": [
+        "M2S1.2"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮聯立方程 x + ky = 2 及 kx + 4y = 6，其中 k 為實常數。\n(a) 求係數行列式 Δ(k) 並以因式分解表示。\n(b) 由此寫出該方程組有唯一解的充要條件。",
+        "options": null,
+        "answer": "(a) Δ(k) = (2 - k)(2 + k); (b) k ≠ 2 and k ≠ -2",
+        "steps": [
+          "Δ(k) = [[det:1 & k ;; k & 4]] = 4 - k[[sup:2]]。[1M]",
+          "因式分解得 Δ(k) = (2 - k)(2 + k)。[1M]",
+          "唯一解充要條件為 Δ(k) ≠ 0，即 k ≠ 2 且 k ≠ -2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the simultaneous equations x + ky = 2 and kx + 4y = 6, where k is a real constant.\n(a) Find the coefficient determinant Δ(k) and express it in factorised form.\n(b) Hence state the necessary and sufficient condition for the system to have a unique solution.",
+        "options": null,
+        "answer": "(a) Δ(k) = (2 - k)(2 + k); (b) k ≠ 2 and k ≠ -2",
+        "steps": [
+          "Δ(k) = [[det:1 & k ;; k & 4]] = 4 - k[[sup:2]]. [1M]",
+          "Factorising gives Δ(k) = (2 - k)(2 + k). [1M]",
+          "The necessary and sufficient condition for a unique solution is Δ(k) ≠ 0, i.e. k ≠ 2 and k ≠ -2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.2-5",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.2",
+      "tags": [
+        "M2S1.2"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮含參數 k 的三元聯立方程：\nx + y + z = 1\nx + 2y + kz = 3\nx + ky + 2z = 4\n(a) 計算係數行列式 Δ(k)。\n(b) 將 Δ(k) 因式分解。\n(c) 由此確定該方程組有唯一解的所有 k 值條件。",
+        "options": null,
+        "answer": "(a) Δ(k) = -k[[sup:2]] + 2k; (b) Δ(k) = -k(k - 2); (c) k ≠ 0 and k ≠ 2",
+        "steps": [
+          "沿第一行展開：Δ(k) = 1 (2 · 2 - k · k) - 1 (1 · 2 - k · 1) + 1 (1 · k - 2 · 1) = (4 - k[[sup:2]]) - (2 - k) + (k - 2) = -k[[sup:2]] + 2k。[1M]",
+          "因式分解得 Δ(k) = -k(k - 2)。[1M]",
+          "令 Δ(k) ≠ 0，即 -k(k - 2) ≠ 0。[1M]",
+          "故唯一解充要條件為 k ≠ 0 且 k ≠ 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the system of three linear equations in three unknowns with parameter k:\nx + y + z = 1\nx + 2y + kz = 3\nx + ky + 2z = 4\n(a) Compute the coefficient determinant Δ(k).\n(b) Factorise Δ(k).\n(c) Hence determine the condition on k for the system to have a unique solution.",
+        "options": null,
+        "answer": "(a) Δ(k) = -k[[sup:2]] + 2k; (b) Δ(k) = -k(k - 2); (c) k ≠ 0 and k ≠ 2",
+        "steps": [
+          "Expanding along the first row: Δ(k) = 1 (2 · 2 - k · k) - 1 (1 · 2 - k · 1) + 1 (1 · k - 2 · 1) = (4 - k[[sup:2]]) - (2 - k) + (k - 2) = -k[[sup:2]] + 2k. [1M]",
+          "Factorising gives Δ(k) = -k(k - 2). [1M]",
+          "Set Δ(k) ≠ 0, i.e. -k(k - 2) ≠ 0. [1M]",
+          "Hence the necessary and sufficient condition is k ≠ 0 and k ≠ 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.2-6",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.2",
+      "tags": [
+        "M2S1.2"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮含參數 k 的三元聯立方程：\nkx + y + z = 1\nx + ky + z = 2\nx + y + kz = 3\n(a) 寫出係數矩陣的行列式 Δ(k) 並展開。\n(b) 將 Δ(k) 因式分解。\n(c) 由此給出該方程組有唯一解的充要條件。",
+        "options": null,
+        "answer": "(a) Δ(k) = k[[sup:3]] - 3k + 2; (b) Δ(k) = (k - 1)[[sup:2]](k + 2); (c) k ≠ 1 and k ≠ -2",
+        "steps": [
+          "係數行列式 Δ(k) = [[det:k & 1 & 1 ;; 1 & k & 1 ;; 1 & 1 & k]]。[1M]",
+          "沿第一行展開：Δ(k) = k(k[[sup:2]] - 1) - 1(k - 1) + 1(1 - k) = k[[sup:3]] - k - k + 1 + 1 - k = k[[sup:3]] - 3k + 2。[2M]",
+          "因式分解：k[[sup:3]] - 3k + 2 = (k - 1)(k[[sup:2]] + k - 2) = (k - 1)[[sup:2]](k + 2)。[1M]",
+          "故唯一解充要條件為 Δ(k) ≠ 0，即 k ≠ 1 且 k ≠ -2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the system of three linear equations in three unknowns with parameter k:\nkx + y + z = 1\nx + ky + z = 2\nx + y + kz = 3\n(a) Write down the determinant Δ(k) of the coefficient matrix and expand it.\n(b) Factorise Δ(k).\n(c) Hence give the necessary and sufficient condition for the system to have a unique solution.",
+        "options": null,
+        "answer": "(a) Δ(k) = k[[sup:3]] - 3k + 2; (b) Δ(k) = (k - 1)[[sup:2]](k + 2); (c) k ≠ 1 and k ≠ -2",
+        "steps": [
+          "The coefficient determinant is Δ(k) = [[det:k & 1 & 1 ;; 1 & k & 1 ;; 1 & 1 & k]]. [1M]",
+          "Expanding along the first row: Δ(k) = k(k[[sup:2]] - 1) - 1(k - 1) + 1(1 - k) = k[[sup:3]] - k - k + 1 + 1 - k = k[[sup:3]] - 3k + 2. [2M]",
+          "Factorising: k[[sup:3]] - 3k + 2 = (k - 1)(k[[sup:2]] + k - 2) = (k - 1)[[sup:2]](k + 2). [1M]",
+          "Hence the necessary and sufficient condition for a unique solution is Δ(k) ≠ 0, i.e. k ≠ 1 and k ≠ -2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.2-7",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.2",
+      "tags": [
+        "M2S1.2"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮含參數 k 的三元聯立方程：\n2x + y + kz = 4\nx + 2y + z = 8\nkx + y + 2z = 8\n(a) 計算係數行列式 Δ(k) 並因式分解。\n(b) 由此確定該方程組有唯一解的充要條件。\n(c) 當 k = 0 時，解此方程組。",
+        "options": null,
+        "answer": "(a) Δ(k) = -2(k - 2)(k + 1); (b) k ≠ 2 and k ≠ -1; (c) x = 1, y = 2, z = 3",
+        "steps": [
+          "Δ(k) = [[det:2 & 1 & k ;; 1 & 2 & 1 ;; k & 1 & 2]] = 2(4 - 1) - 1(2 - k) + k(1 - 2k) = 6 - 2 + k + k - 2k[[sup:2]] = -2k[[sup:2]] + 2k + 4。[1M]",
+          "因式分解：Δ(k) = -2(k[[sup:2]] - k - 2) = -2(k - 2)(k + 1)。[1M]",
+          "故唯一解充要條件為 Δ(k) ≠ 0，即 k ≠ 2 且 k ≠ -1。[1A]",
+          "當 k = 0 時，方程組化為 2x + y = 4、x + 2y + z = 8、y + 2z = 8，且 Δ(0) = 4 ≠ 0 故有唯一解。[1M]",
+          "由 y = 4 - 2x 及 z = [[f:8 - y¦2]] = 2 + x 代入第二式：x + 2(4 - 2x) + (2 + x) = 8，得 -2x + 10 = 8，故 x = 1。[1M]",
+          "回代得 y = 2、z = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the system of three linear equations in three unknowns with parameter k:\n2x + y + kz = 4\nx + 2y + z = 8\nkx + y + 2z = 8\n(a) Compute the coefficient determinant Δ(k) and factorise it.\n(b) Hence determine the necessary and sufficient condition for the system to have a unique solution.\n(c) Solve the system when k = 0.",
+        "options": null,
+        "answer": "(a) Δ(k) = -2(k - 2)(k + 1); (b) k ≠ 2 and k ≠ -1; (c) x = 1, y = 2, z = 3",
+        "steps": [
+          "Δ(k) = [[det:2 & 1 & k ;; 1 & 2 & 1 ;; k & 1 & 2]] = 2(4 - 1) - 1(2 - k) + k(1 - 2k) = 6 - 2 + k + k - 2k[[sup:2]] = -2k[[sup:2]] + 2k + 4. [1M]",
+          "Factorising: Δ(k) = -2(k[[sup:2]] - k - 2) = -2(k - 2)(k + 1). [1M]",
+          "Hence the necessary and sufficient condition for a unique solution is Δ(k) ≠ 0, i.e. k ≠ 2 and k ≠ -1. [1A]",
+          "When k = 0, the system becomes 2x + y = 4, x + 2y + z = 8 and y + 2z = 8, with Δ(0) = 4 ≠ 0 so a unique solution exists. [1M]",
+          "From y = 4 - 2x and z = [[f:8 - y¦2]] = 2 + x, substituting into the second equation gives x + 2(4 - 2x) + (2 + x) = 8, so -2x + 10 = 8 and x = 1. [1M]",
+          "Back-substituting gives y = 2 and z = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.3-1",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.3",
+      "tags": [
+        "M2S1.3"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知方程組 [[cases:3x + 2y = 7 ;; x - y = -1]] 的解為 x = 1, y = 2。求方程組 [[cases:3x + 2y = 14 ;; x - y = -2]] 的解。",
+        "options": {
+          "A": "x = 2, y = 4",
+          "B": "x = 1, y = 2",
+          "C": "x = 2, y = 2",
+          "D": "x = 4, y = 2"
+        },
+        "answer": "A",
+        "steps": [
+          "原方程組解為 x = 1, y = 2；新方程組的常數向量為原來的 2 倍。 [1M]",
+          "故解亦為原來的 2 倍：x = 2, y = 4，選 A。 [1A]"
+        ],
+        "common_trap": "B：未察覺常數向量已縮放，誤以為解不變；C：只縮放 x 分量而忽略 y 分量；D：縮放分量對調，誤把 y 視為 2 倍",
+        "distractor_notes": {
+          "B": "未察覺常數向量已縮放，誤以為解不變",
+          "C": "只縮放 x 分量而忽略 y 分量",
+          "D": "縮放分量對調，誤把 y 視為 2 倍"
+        }
+      },
+      "emi": {
+        "stem": "Given that the system [[cases:3x + 2y = 7 ;; x - y = -1]] has solution x = 1, y = 2, find the solution of [[cases:3x + 2y = 14 ;; x - y = -2]].",
+        "options": {
+          "A": "x = 2, y = 4",
+          "B": "x = 1, y = 2",
+          "C": "x = 2, y = 2",
+          "D": "x = 4, y = 2"
+        },
+        "answer": "A",
+        "steps": [
+          "The original system has solution x = 1, y = 2; the new constant vector is twice the original. [1M]",
+          "Hence the solution is also doubled: x = 2, y = 4, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.3-2",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.3",
+      "tags": [
+        "M2S1.3"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知方程組 [[cases:x + 2y = 5 ;; 2x - y = 0]] 的解為 x = 1, y = 2。令 u = x + 1, v = y - 1，對應的方程組化為 [[cases:u + 2v = 4 ;; 2u - v = 3]]。求其解。",
+        "options": {
+          "A": "u = 1, v = 2",
+          "B": "u = 0, v = 2",
+          "C": "u = 2, v = 1",
+          "D": "u = 2, v = 0"
+        },
+        "answer": "C",
+        "steps": [
+          "由 u = x + 1, v = y - 1 得 x = u - 1, y = v + 1；原解 x = 1, y = 2 對應 u = 2, v = 1。 [1M]",
+          "驗證：2 + 2(1) = 4 且 2(2) - 1 = 3，故 u = 2, v = 1，選 C。 [1A]"
+        ],
+        "common_trap": "A：把 u, v 與原 x, y 的解對調；B：誤以為平移後解歸零並調整分量；D：忽略變量代換所引入的常數修正",
+        "distractor_notes": {
+          "A": "把 u, v 與原 x, y 的解對調",
+          "B": "誤以為平移後解歸零並調整分量",
+          "D": "忽略變量代換所引入的常數修正"
+        }
+      },
+      "emi": {
+        "stem": "Given that the system [[cases:x + 2y = 5 ;; 2x - y = 0]] has solution x = 1, y = 2. Let u = x + 1, v = y - 1, so the system becomes [[cases:u + 2v = 4 ;; 2u - v = 3]]. Find its solution.",
+        "options": {
+          "A": "u = 1, v = 2",
+          "B": "u = 0, v = 2",
+          "C": "u = 2, v = 1",
+          "D": "u = 2, v = 0"
+        },
+        "answer": "C",
+        "steps": [
+          "From u = x + 1, v = y - 1 we get x = u - 1, y = v + 1; the original solution x = 1, y = 2 corresponds to u = 2, v = 1. [1M]",
+          "Checking: 2 + 2(1) = 4 and 2(2) - 1 = 3, so u = 2, v = 1, and C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.3-3",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.3",
+      "tags": [
+        "M2S1.3"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知矩陣 A = [[mat:2 & 5 ;; 1 & 3]]，其逆矩陣 A[[sup:-1]] = [[mat:3 & -5 ;; -1 & 2]]。\n(a) 求 A[[b:x]] = [[mat:12 ;; 7]] 的解。\n(b) 由此，求 A[[b:x]] = [[mat:24 ;; 14]] 的解。",
+        "options": null,
+        "answer": "(a) x = 1, y = 2; (b) x = 2, y = 4",
+        "steps": [
+          "(a) [[b:x]] = A[[sup:-1]][[mat:12 ;; 7]] = [[mat:3 & -5 ;; -1 & 2]][[mat:12 ;; 7]] = [[mat:36 - 35 ;; -12 + 14]] = [[mat:1 ;; 2]]。 [1M]",
+          "(a) 故 x = 1, y = 2。 [1A]",
+          "(b) [[mat:24 ;; 14]] = 2[[mat:12 ;; 7]]，故 [[b:x]] = 2[[mat:1 ;; 2]] = [[mat:2 ;; 4]]。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A = [[mat:2 & 5 ;; 1 & 3]] with A[[sup:-1]] = [[mat:3 & -5 ;; -1 & 2]].\n(a) Solve A[[b:x]] = [[mat:12 ;; 7]].\n(b) Hence solve A[[b:x]] = [[mat:24 ;; 14]].",
+        "options": null,
+        "answer": "(a) x = 1, y = 2; (b) x = 2, y = 4",
+        "steps": [
+          "(a) [[b:x]] = A[[sup:-1]][[mat:12 ;; 7]] = [[mat:3 & -5 ;; -1 & 2]][[mat:12 ;; 7]] = [[mat:36 - 35 ;; -12 + 14]] = [[mat:1 ;; 2]]. [1M]",
+          "(a) Hence x = 1, y = 2. [1A]",
+          "(b) Since [[mat:24 ;; 14]] = 2[[mat:12 ;; 7]], we have [[b:x]] = 2[[mat:1 ;; 2]] = [[mat:2 ;; 4]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.3-4",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.3",
+      "tags": [
+        "M2S1.3"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A = [[mat:2 & 5 ;; 1 & 3]]，A[[sup:-1]] = [[mat:3 & -5 ;; -1 & 2]]，且 A[[b:x]] = [[mat:12 ;; 7]] 的解為 [[b:x]] = [[mat:1 ;; 2]]。利用 (A[[sup:T]])[[sup:-1]] = (A[[sup:-1]])[[sup:T]]，求 A[[sup:T]][[b:y]] = [[mat:5 ;; 14]] 的解。",
+        "options": {
+          "A": "[[mat:3 ;; 1]]",
+          "B": "[[mat:1 ;; 2]]",
+          "C": "[[mat:2 ;; 1]]",
+          "D": "[[mat:1 ;; 3]]"
+        },
+        "answer": "D",
+        "steps": [
+          "(A[[sup:T]])[[sup:-1]] = (A[[sup:-1]])[[sup:T]] = [[mat:3 & -1 ;; -5 & 2]]。 [1M]",
+          "[[b:y]] = [[mat:3 & -1 ;; -5 & 2]][[mat:5 ;; 14]] = [[mat:15 - 14 ;; -25 + 28]] = [[mat:1 ;; 3]]，選 D。 [1A]"
+        ],
+        "common_trap": "A：將 [[b:y]] 的兩個分量對調；B：誤以為 A[[sup:T]][[b:y]] = [[b:c]] 的解與 A[[b:x]] = [[b:b]] 相同；C：錯取 A[[sup:-1]] 的第一列作為 [[b:y]]",
+        "distractor_notes": {
+          "A": "將 [[b:y]] 的兩個分量對調",
+          "B": "誤以為 A[[sup:T]][[b:y]] = [[b:c]] 的解與 A[[b:x]] = [[b:b]] 相同",
+          "C": "錯取 A[[sup:-1]] 的第一列作為 [[b:y]]"
+        }
+      },
+      "emi": {
+        "stem": "Given A = [[mat:2 & 5 ;; 1 & 3]], A[[sup:-1]] = [[mat:3 & -5 ;; -1 & 2]], and that A[[b:x]] = [[mat:12 ;; 7]] has solution [[b:x]] = [[mat:1 ;; 2]]. Using (A[[sup:T]])[[sup:-1]] = (A[[sup:-1]])[[sup:T]], solve A[[sup:T]][[b:y]] = [[mat:5 ;; 14]].",
+        "options": {
+          "A": "[[mat:3 ;; 1]]",
+          "B": "[[mat:1 ;; 2]]",
+          "C": "[[mat:2 ;; 1]]",
+          "D": "[[mat:1 ;; 3]]"
+        },
+        "answer": "D",
+        "steps": [
+          "(A[[sup:T]])[[sup:-1]] = (A[[sup:-1]])[[sup:T]] = [[mat:3 & -1 ;; -5 & 2]]. [1M]",
+          "[[b:y]] = [[mat:3 & -1 ;; -5 & 2]][[mat:5 ;; 14]] = [[mat:15 - 14 ;; -25 + 28]] = [[mat:1 ;; 3]], so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.3-5",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.3",
+      "tags": [
+        "M2S1.3"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A = [[mat:2 & 5 ;; 1 & 3]]，A[[sup:-1]] = [[mat:3 & -5 ;; -1 & 2]]。利用此結果，求下列各方程組的解：\n(a) A[[b:x]] = [[mat:2 ;; 1]]；\n(b) A[[b:x]] = [[mat:6 ;; 3]]；\n(c) A[[sup:T]][[b:y]] = [[mat:1 ;; 3]]。",
+        "options": null,
+        "answer": "(a) x = 1, y = 0; (b) x = 3, y = 0; (c) y1 = 0, y2 = 1",
+        "steps": [
+          "(a) [[b:x]] = A[[sup:-1]][[mat:2 ;; 1]] = [[mat:3 & -5 ;; -1 & 2]][[mat:2 ;; 1]] = [[mat:6 - 5 ;; -2 + 2]] = [[mat:1 ;; 0]]。 [1M]",
+          "(a) 故 x = 1, y = 0。 [1A]",
+          "(b) [[mat:6 ;; 3]] = 3[[mat:2 ;; 1]]，故 [[b:x]] = 3[[mat:1 ;; 0]] = [[mat:3 ;; 0]]。 [1A]",
+          "(c) (A[[sup:T]])[[sup:-1]] = (A[[sup:-1]])[[sup:T]] = [[mat:3 & -1 ;; -5 & 2]]，[[b:y]] = [[mat:3 & -1 ;; -5 & 2]][[mat:1 ;; 3]] = [[mat:3 - 3 ;; -5 + 6]] = [[mat:0 ;; 1]]。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A = [[mat:2 & 5 ;; 1 & 3]] with A[[sup:-1]] = [[mat:3 & -5 ;; -1 & 2]]. Using this result, solve each of the following:\n(a) A[[b:x]] = [[mat:2 ;; 1]];\n(b) A[[b:x]] = [[mat:6 ;; 3]];\n(c) A[[sup:T]][[b:y]] = [[mat:1 ;; 3]].",
+        "options": null,
+        "answer": "(a) x = 1, y = 0; (b) x = 3, y = 0; (c) y1 = 0, y2 = 1",
+        "steps": [
+          "(a) [[b:x]] = A[[sup:-1]][[mat:2 ;; 1]] = [[mat:3 & -5 ;; -1 & 2]][[mat:2 ;; 1]] = [[mat:6 - 5 ;; -2 + 2]] = [[mat:1 ;; 0]]. [1M]",
+          "(a) Hence x = 1, y = 0. [1A]",
+          "(b) Since [[mat:6 ;; 3]] = 3[[mat:2 ;; 1]], we have [[b:x]] = 3[[mat:1 ;; 0]] = [[mat:3 ;; 0]]. [1A]",
+          "(c) (A[[sup:T]])[[sup:-1]] = (A[[sup:-1]])[[sup:T]] = [[mat:3 & -1 ;; -5 & 2]], so [[b:y]] = [[mat:3 & -1 ;; -5 & 2]][[mat:1 ;; 3]] = [[mat:3 - 3 ;; -5 + 6]] = [[mat:0 ;; 1]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.3-6",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.3",
+      "tags": [
+        "M2S1.3"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A = [[mat:2 & 5 ;; 1 & 3]]，A[[sup:-1]] = [[mat:3 & -5 ;; -1 & 2]]。考慮方程組 [[cases:2(u+1) + 5(v-2) = 9 ;; (u+1) + 3(v-2) = 5]]。\n(a) 證明此方程組可寫成 A[[b:w]] = [[mat:9 ;; 5]]，其中 [[b:w]] = [[mat:u+1 ;; v-2]]。\n(b) 利用 A[[sup:-1]] 求 [[b:w]]。\n(c) 由此求 u 與 v。",
+        "options": null,
+        "answer": "(b) w = (2, 1); (c) u = 1, v = 3",
+        "steps": [
+          "(a) 令 p = u + 1, q = v - 2，則方程組化為 [[mat:2 & 5 ;; 1 & 3]][[mat:p ;; q]] = [[mat:9 ;; 5]]，即 A[[b:w]] = [[mat:9 ;; 5]]。 [1M]",
+          "(a) 此處 [[b:w]] = [[mat:p ;; q]] = [[mat:u + 1 ;; v - 2]]，得證。 [1A]",
+          "(b) [[b:w]] = A[[sup:-1]][[mat:9 ;; 5]] = [[mat:3 & -5 ;; -1 & 2]][[mat:9 ;; 5]] = [[mat:27 - 25 ;; -9 + 10]] = [[mat:2 ;; 1]]。 [1M]",
+          "(b) 故 p = 2, q = 1。 [1A]",
+          "(c) u = p - 1 = 1, v = q + 2 = 3。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A = [[mat:2 & 5 ;; 1 & 3]] with A[[sup:-1]] = [[mat:3 & -5 ;; -1 & 2]]. Consider the system [[cases:2(u+1) + 5(v-2) = 9 ;; (u+1) + 3(v-2) = 5]].\n(a) Show that this system can be written as A[[b:w]] = [[mat:9 ;; 5]], where [[b:w]] = [[mat:u+1 ;; v-2]].\n(b) Using A[[sup:-1]], find [[b:w]].\n(c) Hence find u and v.",
+        "options": null,
+        "answer": "(b) w = (2, 1); (c) u = 1, v = 3",
+        "steps": [
+          "(a) Let p = u + 1, q = v - 2; the system becomes [[mat:2 & 5 ;; 1 & 3]][[mat:p ;; q]] = [[mat:9 ;; 5]], i.e. A[[b:w]] = [[mat:9 ;; 5]]. [1M]",
+          "(a) Here [[b:w]] = [[mat:p ;; q]] = [[mat:u + 1 ;; v - 2]], as required. [1A]",
+          "(b) [[b:w]] = A[[sup:-1]][[mat:9 ;; 5]] = [[mat:3 & -5 ;; -1 & 2]][[mat:9 ;; 5]] = [[mat:27 - 25 ;; -9 + 10]] = [[mat:2 ;; 1]]. [1M]",
+          "(b) Hence p = 2, q = 1. [1A]",
+          "(c) u = p - 1 = 1, v = q + 2 = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S1.3-7",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S1.3",
+      "tags": [
+        "M2S1.3"
+      ],
+      "l3_tab_id": "M2SYS-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A = [[mat:2 & 5 ;; 1 & 3]]，A[[sup:-1]] = [[mat:3 & -5 ;; -1 & 2]]。\n(a) 求 A[[b:x]] = [[mat:12 ;; 7]] 的解。\n(b) 由此求 A[[b:x]] = [[mat:-24 ;; -14]] 的解。\n(c) 利用 (A[[sup:T]])[[sup:-1]] = (A[[sup:-1]])[[sup:T]]，求 A[[sup:T]][[b:y]] = [[mat:7 ;; 19]] 的解。\n(d) 若 (c) 中 [[b:y]] = [[mat:s + 1 ;; t - 1]]，求 s 與 t。",
+        "options": null,
+        "answer": "(a) x = 1, y = 2; (b) x = -2, y = -4; (c) y1 = 2, y2 = 3; (d) s = 1, t = 4",
+        "steps": [
+          "(a) [[b:x]] = A[[sup:-1]][[mat:12 ;; 7]] = [[mat:3 & -5 ;; -1 & 2]][[mat:12 ;; 7]] = [[mat:36 - 35 ;; -12 + 14]] = [[mat:1 ;; 2]]。 [1M]",
+          "(a) 故 x = 1, y = 2。 [1A]",
+          "(b) [[mat:-24 ;; -14]] = -2[[mat:12 ;; 7]]，故 [[b:x]] = -2[[mat:1 ;; 2]] = [[mat:-2 ;; -4]]。 [1A]",
+          "(c) (A[[sup:T]])[[sup:-1]] = (A[[sup:-1]])[[sup:T]] = [[mat:3 & -1 ;; -5 & 2]]，[[b:y]] = [[mat:3 & -1 ;; -5 & 2]][[mat:7 ;; 19]] = [[mat:21 - 19 ;; -35 + 38]] = [[mat:2 ;; 3]]。 [1M]",
+          "(c) 故 y[[sub:1]] = 2, y[[sub:2]] = 3。 [1A]",
+          "(d) s + 1 = 2 故 s = 1；t - 1 = 3 故 t = 4。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A = [[mat:2 & 5 ;; 1 & 3]] with A[[sup:-1]] = [[mat:3 & -5 ;; -1 & 2]].\n(a) Solve A[[b:x]] = [[mat:12 ;; 7]].\n(b) Hence solve A[[b:x]] = [[mat:-24 ;; -14]].\n(c) Using (A[[sup:T]])[[sup:-1]] = (A[[sup:-1]])[[sup:T]], solve A[[sup:T]][[b:y]] = [[mat:7 ;; 19]].\n(d) If in (c) [[b:y]] = [[mat:s + 1 ;; t - 1]], find s and t.",
+        "options": null,
+        "answer": "(a) x = 1, y = 2; (b) x = -2, y = -4; (c) y1 = 2, y2 = 3; (d) s = 1, t = 4",
+        "steps": [
+          "(a) [[b:x]] = A[[sup:-1]][[mat:12 ;; 7]] = [[mat:3 & -5 ;; -1 & 2]][[mat:12 ;; 7]] = [[mat:36 - 35 ;; -12 + 14]] = [[mat:1 ;; 2]]. [1M]",
+          "(a) Hence x = 1, y = 2. [1A]",
+          "(b) Since [[mat:-24 ;; -14]] = -2[[mat:12 ;; 7]], we have [[b:x]] = -2[[mat:1 ;; 2]] = [[mat:-2 ;; -4]]. [1A]",
+          "(c) (A[[sup:T]])[[sup:-1]] = (A[[sup:-1]])[[sup:T]] = [[mat:3 & -1 ;; -5 & 2]], so [[b:y]] = [[mat:3 & -1 ;; -5 & 2]][[mat:7 ;; 19]] = [[mat:21 - 19 ;; -35 + 38]] = [[mat:2 ;; 3]]. [1M]",
+          "(c) Hence y[[sub:1]] = 2, y[[sub:2]] = 3. [1A]",
+          "(d) s + 1 = 2 gives s = 1; t - 1 = 3 gives t = 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.1-1",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.1",
+      "tags": [
+        "M2S2.1"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "方程組 [[cases:x + 2y = 3 ;; y = 2]] 經高斯消元後已得行階梯形 [[[aug:2¦1 & 2 & 3 ;; 0 & 1 & 2]]]。求 x 與 y。",
+        "options": {
+          "A": "x = -1，y = 2",
+          "B": "x = 1，y = 2",
+          "C": "x = -1，y = -2",
+          "D": "x = 5，y = 2"
+        },
+        "answer": "A",
+        "steps": [
+          "由第二行直接讀出 y = 2。[1M]",
+          "代入第一行：x + 2(2) = 3，故 x = -1，選 A。[1A]"
+        ],
+        "common_trap": "B：回代時計 x + 4 = 3 誤為 x = 1，符號出錯。；C：把 y 連同正負號一起反轉。；D：誤作 x = 3 + 2 = 5，加減方向倒置。",
+        "distractor_notes": {
+          "B": "回代時計 x + 4 = 3 誤為 x = 1，符號出錯。",
+          "C": "把 y 連同正負號一起反轉。",
+          "D": "誤作 x = 3 + 2 = 5，加減方向倒置。"
+        }
+      },
+      "emi": {
+        "stem": "A system has been reduced to the row echelon form [[[aug:2¦1 & 2 & 3 ;; 0 & 1 & 2]]]. Find x and y.",
+        "options": {
+          "A": "x = -1, y = 2",
+          "B": "x = 1, y = 2",
+          "C": "x = -1, y = -2",
+          "D": "x = 5, y = 2"
+        },
+        "answer": "A",
+        "steps": [
+          "From the second row, read off y = 2. [1M]",
+          "Substitute into the first row: x + 2(2) = 3, so x = -1; choose A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.1-2",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.1",
+      "tags": [
+        "M2S2.1"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某三個未知數的線性方程組經消元後得行階梯形 [[[aug:3¦1 & 2 & -1 & 0 ;; 0 & 1 & 3 & 4 ;; 0 & 0 & 0 & 5]]]。下列何者正確？",
+        "options": {
+          "A": "方程組有唯一解",
+          "B": "方程組無解",
+          "C": "方程組有無窮多解（一個自由參數）",
+          "D": "方程組有無窮多解（兩個自由參數）"
+        },
+        "answer": "B",
+        "steps": [
+          "行階梯形的第三行對應方程 0x + 0y + 0z = 5，即 0 = 5，為矛盾式。[1M]",
+          "故方程組無解，選 B。[1A]"
+        ],
+        "common_trap": "A：未察覺最後一行為矛盾式，誤以為三個首項元已齊備。；C：把全零行錯判為自由參數來源，忽略右側非零常數。；D：高估自由參數數目，且未見右側矛盾。",
+        "distractor_notes": {
+          "A": "未察覺最後一行為矛盾式，誤以為三個首項元已齊備。",
+          "C": "把全零行錯判為自由參數來源，忽略右側非零常數。",
+          "D": "高估自由參數數目，且未見右側矛盾。"
+        }
+      },
+      "emi": {
+        "stem": "A system of three unknowns reduces to [[[aug:3¦1 & 2 & -1 & 0 ;; 0 & 1 & 3 & 4 ;; 0 & 0 & 0 & 5]]]. Which statement is correct?",
+        "options": {
+          "A": "The system has a unique solution",
+          "B": "The system has no solution",
+          "C": "The system has infinitely many solutions (one free parameter)",
+          "D": "The system has infinitely many solutions (two free parameters)"
+        },
+        "answer": "B",
+        "steps": [
+          "The third row corresponds to 0x + 0y + 0z = 5, i.e. 0 = 5, a contradiction. [1M]",
+          "Hence the system is inconsistent; choose B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2S2.1-3",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.1",
+      "tags": [
+        "M2S2.1"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "方程組 [[cases:x - y = -2 ;; 2x + 3y = 1]] 寫成增廣矩陣後，作 R[[sub:2]] → R[[sub:2]] - 2R[[sub:1]]。求 y。",
+        "options": {
+          "A": "y = -1",
+          "B": "y = 0",
+          "C": "y = 1",
+          "D": "y = 5"
+        },
+        "answer": "C",
+        "steps": [
+          "增廣矩陣為 [[[aug:2¦1 & -1 & -2 ;; 2 & 3 & 1]]]，作 R[[sub:2]] → R[[sub:2]] - 2R[[sub:1]] 得 [[[aug:2¦1 & -1 & -2 ;; 0 & 5 & 5]]]，即 5y = 5。[1M]",
+          "故 y = 1，選 C。[1A]"
+        ],
+        "common_trap": "A：消元時常數項未同步減去 2(-2)，誤得 5y = -5。；B：誤以為 R[[sub:2]] 係數已化為零，跳過回代。；D：把右側 5 直接當作 y 值，未除以係數 5。",
+        "distractor_notes": {
+          "A": "消元時常數項未同步減去 2(-2)，誤得 5y = -5。",
+          "B": "誤以為 R[[sub:2]] 係數已化為零，跳過回代。",
+          "D": "把右側 5 直接當作 y 值，未除以係數 5。"
+        }
+      },
+      "emi": {
+        "stem": "For the system [[cases:x - y = -2 ;; 2x + 3y = 1]], form the augmented matrix and apply R[[sub:2]] → R[[sub:2]] - 2R[[sub:1]]. Find y.",
+        "options": {
+          "A": "y = -1",
+          "B": "y = 0",
+          "C": "y = 1",
+          "D": "y = 5"
+        },
+        "answer": "C",
+        "steps": [
+          "The augmented matrix is [[[aug:2¦1 & -1 & -2 ;; 2 & 3 & 1]]]; applying R[[sub:2]] → R[[sub:2]] - 2R[[sub:1]] gives [[[aug:2¦1 & -1 & -2 ;; 0 & 5 & 5]]], so 5y = 5. [1M]",
+          "Hence y = 1; choose C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.1-4",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.1",
+      "tags": [
+        "M2S2.1"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以高斯消元法解 [[cases:x + y + z = 6 ;; 2x - y + z = 3 ;; x + 2y - z = 2]]，須清晰標註每次初等行變換。",
+        "options": null,
+        "answer": "(x, y, z) = (1, 2, 3)",
+        "steps": [
+          "寫出增廣矩陣並作 R[[sub:2]] → R[[sub:2]] - 2R[[sub:1]]、R[[sub:3]] → R[[sub:3]] - R[[sub:1]]，得 [[[aug:3¦1 & 1 & 1 & 6 ;; 0 & -3 & -1 & -9 ;; 0 & 1 & -2 & -4]]]。[1M]",
+          "作 R[[sub:3]] → R[[sub:3]] + [[f:1¦3]]R[[sub:2]]，第三行化為 [[[aug:3¦0 & 0 & -[[f:7¦3]] & -7]]]，故 z = 3。[1M]",
+          "回代第二行：-3y - 3 = -9，得 y = 2。[1M]",
+          "回代第一行：x + 2 + 3 = 6，得 x = 1。解為 (x, y, z) = (1, 2, 3)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using Gaussian elimination, solve [[cases:x + y + z = 6 ;; 2x - y + z = 3 ;; x + 2y - z = 2]]. Each elementary row operation must be clearly annotated.",
+        "options": null,
+        "answer": "(x, y, z) = (1, 2, 3)",
+        "steps": [
+          "Form the augmented matrix and apply R[[sub:2]] → R[[sub:2]] - 2R[[sub:1]], R[[sub:3]] → R[[sub:3]] - R[[sub:1]], obtaining [[[aug:3¦1 & 1 & 1 & 6 ;; 0 & -3 & -1 & -9 ;; 0 & 1 & -2 & -4]]]. [1M]",
+          "Apply R[[sub:3]] → R[[sub:3]] + [[f:1¦3]]R[[sub:2]]; the third row becomes [[[aug:3¦0 & 0 & -[[f:7¦3]] & -7]]], so z = 3. [1M]",
+          "Back-substitute into row 2: -3y - 3 = -9, giving y = 2. [1M]",
+          "Back-substitute into row 1: x + 2 + 3 = 6, giving x = 1. The solution is (x, y, z) = (1, 2, 3). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.1-5",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.1",
+      "tags": [
+        "M2S2.1"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以高斯消元法解 [[cases:x + y - z = 4 ;; 2x + 3y + z = 11 ;; 3x + 4y = 15]]，並以參數表示無窮解（如適用），須標註初等行變換。",
+        "options": null,
+        "answer": "(x, y, z) = (1 + 4t, 3 - 3t, t), t 為任意實數",
+        "steps": [
+          "作 R[[sub:2]] → R[[sub:2]] - 2R[[sub:1]]、R[[sub:3]] → R[[sub:3]] - 3R[[sub:1]]，得 [[[aug:3¦1 & 1 & -1 & 4 ;; 0 & 1 & 3 & 3 ;; 0 & 1 & 3 & 3]]]。[1M]",
+          "作 R[[sub:3]] → R[[sub:3]] - R[[sub:2]] 得全零行，方程組相容且有一個自由參數，設 z = t。[1M]",
+          "由第二行 y + 3t = 3 得 y = 3 - 3t。[1M]",
+          "代入第一行 x + (3 - 3t) - t = 4 得 x = 1 + 4t。解為 (x, y, z) = (1 + 4t, 3 - 3t, t)，t 為任意實數。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using Gaussian elimination, solve [[cases:x + y - z = 4 ;; 2x + 3y + z = 11 ;; 3x + 4y = 15]], expressing any infinite family in parametric form. Annotate each row operation.",
+        "options": null,
+        "answer": "(x, y, z) = (1 + 4t, 3 - 3t, t), t 為任意實數",
+        "steps": [
+          "Apply R[[sub:2]] → R[[sub:2]] - 2R[[sub:1]] and R[[sub:3]] → R[[sub:3]] - 3R[[sub:1]], giving [[[aug:3¦1 & 1 & -1 & 4 ;; 0 & 1 & 3 & 3 ;; 0 & 1 & 3 & 3]]]. [1M]",
+          "Apply R[[sub:3]] → R[[sub:3]] - R[[sub:2]] to obtain a zero row; the system is consistent with one free parameter. Let z = t. [1M]",
+          "From row 2, y + 3t = 3, so y = 3 - 3t. [1M]",
+          "Substitute into row 1: x + (3 - 3t) - t = 4, giving x = 1 + 4t. The solution is (x, y, z) = (1 + 4t, 3 - 3t, t), where t is any real number. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.1-6",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.1",
+      "tags": [
+        "M2S2.1"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以高斯消元法解 [[cases:x + 2y + z = 8 ;; 2x - y + 3z = 9 ;; 3x + y - z = 2]]，須寫出增廣矩陣並清晰標註所有初等行變換，最後以回代求出唯一解。",
+        "options": null,
+        "answer": "(x, y, z) = (1, 2, 3)",
+        "steps": [
+          "增廣矩陣為 [[[aug:3¦1 & 2 & 1 & 8 ;; 2 & -1 & 3 & 9 ;; 3 & 1 & -1 & 2]]]。[1M]",
+          "作 R[[sub:2]] → R[[sub:2]] - 2R[[sub:1]] 得 [[[aug:3¦0 & -5 & 1 & -7]]]；作 R[[sub:3]] → R[[sub:3]] - 3R[[sub:1]] 得 [[[aug:3¦0 & -5 & -4 & -22]]]。[1M]",
+          "作 R[[sub:3]] → R[[sub:3]] - R[[sub:2]] 得 [[[aug:3¦0 & 0 & -5 & -15]]]，故 z = 3。[1M]",
+          "回代第二行：-5y + 3 = -7，得 y = 2。[1M]",
+          "回代第一行：x + 2(2) + 3 = 8，得 x = 1。[1M]",
+          "唯一解為 (x, y, z) = (1, 2, 3)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using Gaussian elimination, solve [[cases:x + 2y + z = 8 ;; 2x - y + 3z = 9 ;; 3x + y - z = 2]]. Write down the augmented matrix, annotate every elementary row operation, and obtain the unique solution by back-substitution.",
+        "options": null,
+        "answer": "(x, y, z) = (1, 2, 3)",
+        "steps": [
+          "The augmented matrix is [[[aug:3¦1 & 2 & 1 & 8 ;; 2 & -1 & 3 & 9 ;; 3 & 1 & -1 & 2]]]. [1M]",
+          "Apply R[[sub:2]] → R[[sub:2]] - 2R[[sub:1]] to get [[[aug:3¦0 & -5 & 1 & -7]]]; apply R[[sub:3]] → R[[sub:3]] - 3R[[sub:1]] to get [[[aug:3¦0 & -5 & -4 & -22]]]. [1M]",
+          "Apply R[[sub:3]] → R[[sub:3]] - R[[sub:2]] to get [[[aug:3¦0 & 0 & -5 & -15]]], so z = 3. [1M]",
+          "Back-substitute into row 2: -5y + 3 = -7, giving y = 2. [1M]",
+          "Back-substitute into row 1: x + 2(2) + 3 = 8, giving x = 1. [1M]",
+          "The unique solution is (x, y, z) = (1, 2, 3). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.1-7",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.1",
+      "tags": [
+        "M2S2.1"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 a 為實常數。考慮方程組 [[cases:x + y + 2z = 4 ;; 2x + y + z = 5 ;; 3x + 2y + az = 9]]。以高斯消元法化增廣矩陣為行階梯形，並按 a 的取值討論方程組的解（唯一解或參數化無窮解），須標註初等行變換。",
+        "options": null,
+        "answer": "a 不等於 3 時唯一解 (1, 3, 0)；a = 3 時 (1 + t, 3 - 3t, t)",
+        "steps": [
+          "作 R[[sub:2]] → R[[sub:2]] - 2R[[sub:1]]、R[[sub:3]] → R[[sub:3]] - 3R[[sub:1]]，得 [[[aug:3¦1 & 1 & 2 & 4 ;; 0 & -1 & -3 & -3 ;; 0 & -1 & a-6 & -3]]]。[1M]",
+          "作 R[[sub:3]] → R[[sub:3]] - R[[sub:2]]，得 [[[aug:3¦0 & 0 & a-3 & 0]]]。[1M]",
+          "當 a ≠ 3 時，z = 0；回代 -y = -3 得 y = 3，再 x + 3 = 4 得 x = 1，唯一解為 (1, 3, 0)。[2A]",
+          "當 a = 3 時，第三行為全零行，方程組相容且有一個自由參數，設 z = t。[1M]",
+          "由 -y - 3t = -3 得 y = 3 - 3t，代入 x + (3 - 3t) + 2t = 4 得 x = 1 + t，故無窮解為 (x, y, z) = (1 + t, 3 - 3t, t)。[1M]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let a be a real constant. Consider the system [[cases:x + y + 2z = 4 ;; 2x + y + z = 5 ;; 3x + 2y + az = 9]]. Reduce the augmented matrix to row echelon form by Gaussian elimination and, according to the value of a, discuss the solution (unique or parametric infinite). Annotate each row operation.",
+        "options": null,
+        "answer": "a 不等於 3 時唯一解 (1, 3, 0)；a = 3 時 (1 + t, 3 - 3t, t)",
+        "steps": [
+          "Apply R[[sub:2]] → R[[sub:2]] - 2R[[sub:1]] and R[[sub:3]] → R[[sub:3]] - 3R[[sub:1]], giving [[[aug:3¦1 & 1 & 2 & 4 ;; 0 & -1 & -3 & -3 ;; 0 & -1 & a-6 & -3]]]. [1M]",
+          "Apply R[[sub:3]] → R[[sub:3]] - R[[sub:2]], giving [[[aug:3¦0 & 0 & a-3 & 0]]]. [1M]",
+          "When a ≠ 3, z = 0; back-substitution gives -y = -3 so y = 3, and x + 3 = 4 so x = 1. The unique solution is (1, 3, 0). [2A]",
+          "When a = 3, the third row is a zero row; the system is consistent with one free parameter. Let z = t. [1M]",
+          "From -y - 3t = -3 we get y = 3 - 3t; substituting into x + (3 - 3t) + 2t = 4 gives x = 1 + t. The infinite family is (x, y, z) = (1 + t, 3 - 3t, t). [1M]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.2-1",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.2",
+      "tags": [
+        "M2S2.2"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮方程組 x + y + z = 2、2x + 3y + z = 3、3x + 4y + kz = 6，其係數行列式 Δ = k - 2。當 k = 2 時，下列何者正確？",
+        "options": {
+          "A": "＄方程組無解",
+          "B": "＄方程組有無窮多解",
+          "C": "＄方程組有唯一解",
+          "D": "＄方程組有無窮多解，含兩個自由變量"
+        },
+        "answer": "A",
+        "steps": [
+          "代 k = 2 入增廣矩陣，R[[sub:3]] - 3R[[sub:1]] - (R[[sub:2]] - 2R[[sub:1]]) = (0,0,0,1)，最末項不為零，故增廣矩陣秩大於係數矩陣秩。[1M]",
+          "故方程組無解，選 A。[1A]"
+        ],
+        "common_trap": "B：見係數矩陣列相依即判相容，忽略右端不一致；C：未留意 Δ = 0 表示係數矩陣奇異；D：自由變量數目應為 3 - 2 = 1，非 2",
+        "distractor_notes": {
+          "B": "見係數矩陣列相依即判相容，忽略右端不一致",
+          "C": "未留意 Δ = 0 表示係數矩陣奇異",
+          "D": "自由變量數目應為 3 - 2 = 1，非 2"
+        }
+      },
+      "emi": {
+        "stem": "Consider the system x + y + z = 2, 2x + 3y + z = 3, 3x + 4y + kz = 6, whose coefficient determinant is Δ = k - 2. When k = 2, which of the following is correct?",
+        "options": {
+          "A": "The system has no solution.",
+          "B": "The system has infinitely many solutions.",
+          "C": "The system has a unique solution.",
+          "D": "The system has infinitely many solutions with two free variables."
+        },
+        "answer": "A",
+        "steps": [
+          "Substituting k = 2 into the augmented matrix, R[[sub:3]] - 3R[[sub:1]] - (R[[sub:2]] - 2R[[sub:1]]) = (0,0,0,1), whose last entry is non-zero, so the augmented rank exceeds the coefficient rank. [1M]",
+          "Hence the system has no solution, and A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.2-2",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.2",
+      "tags": [
+        "M2S2.2"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮方程組 x + 2y + z = 1、2x + 5y + 3z = 2、3x + 7y + mz = 3，其係數行列式 Δ = m - 4。當 m = 4 時，下列何者正確？",
+        "options": {
+          "A": "＄方程組無解",
+          "B": "＄方程組有無窮多解",
+          "C": "＄方程組有唯一解",
+          "D": "＄方程組有無窮多解，含兩個自由變量"
+        },
+        "answer": "B",
+        "steps": [
+          "代 m = 4 入增廣矩陣，R[[sub:3]] - R[[sub:1]] - R[[sub:2]] = (0,0,0,0)，最末項為零，故增廣矩陣秩等於係數矩陣秩 2。[1M]",
+          "故方程組有無窮多解，選 B。[1A]"
+        ],
+        "common_trap": "A：未檢驗增廣矩陣即判無解；C：忽略 Δ = 0，誤判唯一解；D：自由變量數目應為 3 - 2 = 1，非 2",
+        "distractor_notes": {
+          "A": "未檢驗增廣矩陣即判無解",
+          "C": "忽略 Δ = 0，誤判唯一解",
+          "D": "自由變量數目應為 3 - 2 = 1，非 2"
+        }
+      },
+      "emi": {
+        "stem": "Consider the system x + 2y + z = 1, 2x + 5y + 3z = 2, 3x + 7y + mz = 3, whose coefficient determinant is Δ = m - 4. When m = 4, which of the following is correct?",
+        "options": {
+          "A": "The system has no solution.",
+          "B": "The system has infinitely many solutions.",
+          "C": "The system has a unique solution.",
+          "D": "The system has infinitely many solutions with two free variables."
+        },
+        "answer": "B",
+        "steps": [
+          "Substituting m = 4 into the augmented matrix, R[[sub:3]] - R[[sub:1]] - R[[sub:2]] = (0,0,0,0), whose last entry is zero, so the augmented rank equals the coefficient rank 2. [1M]",
+          "Hence the system has infinitely many solutions, and B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.2-3",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.2",
+      "tags": [
+        "M2S2.2"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知方程組 x + y - z = 1、2x + 3y + z = 4、3x + 5y + tz = 7 的係數行列式 Δ = t - 3。試判斷當 t = 3 時方程組有無窮多解還是無解，並列出計算。",
+        "options": null,
+        "answer": "t = 3: infinitely many solutions",
+        "steps": [
+          "代 t = 3 入增廣矩陣，得 (1,1,-1,1)、(2,3,1,4)、(3,5,3,7)。[1M]",
+          "計算 R[[sub:3]] - 3R[[sub:1]] = (0,2,6,4) = 2(R[[sub:2]] - 2R[[sub:1]])，故增廣矩陣秩與係數矩陣秩同為 2，少於 3。[1M]",
+          "故 t = 3 時方程組有無窮多解。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The system x + y - z = 1, 2x + 3y + z = 4, 3x + 5y + tz = 7 has coefficient determinant Δ = t - 3. Determine whether the system has infinitely many solutions or no solution when t = 3, showing your working.",
+        "options": null,
+        "answer": "t = 3: infinitely many solutions",
+        "steps": [
+          "Substituting t = 3 into the augmented matrix gives (1,1,-1,1), (2,3,1,4), (3,5,3,7). [1M]",
+          "Computing R[[sub:3]] - 3R[[sub:1]] = (0,2,6,4) = 2(R[[sub:2]] - 2R[[sub:1]]), so the augmented rank and the coefficient rank both equal 2, which is less than 3. [1M]",
+          "Hence for t = 3 the system has infinitely many solutions. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.2-4",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.2",
+      "tags": [
+        "M2S2.2"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮方程組 2x + y + 3z = 7、x - y + z = 1、x + 2y + (k-1)z = 5，其係數行列式 Δ = -3(k - 3)。下列何者正確描述此方程組的解？",
+        "options": {
+          "A": "對所有實數 k，方程組恆有唯一解",
+          "B": "當 k = 3 時無解，其餘 k 值有唯一解",
+          "C": "當 k = 3 時有無窮多解，其餘 k 值有唯一解",
+          "D": "對所有實數 k，方程組恆無解"
+        },
+        "answer": "B",
+        "steps": [
+          "Δ = -3(k-3)，故 Δ = 0 僅當 k = 3；代入增廣矩陣得 R[[sub:1]] - R[[sub:2]] - R[[sub:3]] = (0,0,0,1)，最末項不為零，故增廣矩陣秩大於係數矩陣秩，即 k = 3 時無解。[1M]",
+          "當 k ≠ 3 時 Δ ≠ 0，方程組有唯一解；故選 B。[1A]"
+        ],
+        "common_trap": "A：未檢驗 Δ = 0 的情況，誤以為行列式恆非零；C：見 Δ = 0 即判相容，未檢驗增廣矩陣右端的一致性；D：未留意 Δ ≠ 0 時方程組有唯一解",
+        "distractor_notes": {
+          "A": "未檢驗 Δ = 0 的情況，誤以為行列式恆非零",
+          "C": "見 Δ = 0 即判相容，未檢驗增廣矩陣右端的一致性",
+          "D": "未留意 Δ ≠ 0 時方程組有唯一解"
+        }
+      },
+      "emi": {
+        "stem": "Consider the system 2x + y + 3z = 7, x - y + z = 1, x + 2y + (k-1)z = 5, whose coefficient determinant is Δ = -3(k - 3). Which of the following correctly describes the solutions of the system as k varies?",
+        "options": {
+          "A": "For all real k, the system always has a unique solution.",
+          "B": "When k = 3 the system has no solution; for all other k it has a unique solution.",
+          "C": "When k = 3 the system has infinitely many solutions; for all other k it has a unique solution.",
+          "D": "For all real k, the system always has no solution."
+        },
+        "answer": "B",
+        "steps": [
+          "Δ = -3(k-3), so Δ = 0 only when k = 3; substituting into the augmented matrix gives R[[sub:1]] - R[[sub:2]] - R[[sub:3]] = (0,0,0,1), whose last entry is non-zero, so the augmented rank exceeds the coefficient rank and the system has no solution when k = 3. [1M]",
+          "For k ≠ 3, Δ ≠ 0, so the system has a unique solution. Hence B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.2-5",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.2",
+      "tags": [
+        "M2S2.2"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮方程組 x + 2y + z = 4、2x + 3y - z = 3、3x + 5y + kz = 7，其係數行列式 Δ = -k。求使方程組 (a) 有唯一解、(b) 有無窮多解、(c) 無解的 k 值。",
+        "options": null,
+        "answer": "(a) k ≠ 0: unique; (b) k = 0: infinitely many; (c) no value of k gives no solution",
+        "steps": [
+          "Δ = -k，故 Δ = 0 僅當 k = 0。[1M]",
+          "當 k ≠ 0 時 Δ ≠ 0，方程組有唯一解。[1M]",
+          "當 k = 0 時，係數矩陣第三列 = 第一列 + 第二列，且增廣矩陣中 7 = 4 + 3，兩秩同為 2，少於 3。[1M]",
+          "故 k = 0 時有無窮多解；又 k = 0 時相容，故沒有任何 k 值使方程組無解。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the system x + 2y + z = 4, 2x + 3y - z = 3, 3x + 5y + kz = 7, whose coefficient determinant is Δ = -k. Find the values of k for which the system has (a) a unique solution, (b) infinitely many solutions, (c) no solution.",
+        "options": null,
+        "answer": "(a) k ≠ 0: unique; (b) k = 0: infinitely many; (c) no value of k gives no solution",
+        "steps": [
+          "Δ = -k, so Δ = 0 only when k = 0. [1M]",
+          "For k ≠ 0, Δ ≠ 0, so the system has a unique solution. [1M]",
+          "For k = 0, the third row of the coefficient matrix equals the sum of the first two rows, and in the augmented matrix 7 = 4 + 3, so both ranks equal 2, which is less than 3. [1M]",
+          "Hence k = 0 gives infinitely many solutions; since the system is consistent at k = 0, no value of k yields no solution. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.2-6",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.2",
+      "tags": [
+        "M2S2.2"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮方程組 2x + ky + z = 1、kx + 2y + z = 2、x + y + 2z = 3。已知其係數行列式 Δ = -2(k - 2)(k + 1)。求使方程組 (a) 有唯一解、(b) 無解、(c) 有無窮多解的 k 值。",
+        "options": null,
+        "answer": "(a) k ≠ 2 and k ≠ -1: unique; (b) k = 2: no solution; (c) k = -1: infinitely many solutions",
+        "steps": [
+          "Δ = -2(k - 2)(k + 1)，故臨界值為 k = 2 及 k = -1。[1M]",
+          "當 k ≠ 2 且 k ≠ -1 時 Δ ≠ 0，方程組有唯一解。[1M]",
+          "當 k = 2 時，第一、二列同為 (2,2,1) 但右端 ＄1 ≠ 2，增廣矩陣秩大於係數矩陣秩，故無解。[1M]",
+          "當 k = -1 時，第三列 = 第一列 + 第二列，且右端 3 = 1 + 2，兩秩同為 2。[1M]",
+          "故 k = 2 時無解，k = -1 時有無窮多解。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the system 2x + ky + z = 1, kx + 2y + z = 2, x + y + 2z = 3. The coefficient determinant is Δ = -2(k - 2)(k + 1). Find the values of k for which the system has (a) a unique solution, (b) no solution, (c) infinitely many solutions.",
+        "options": null,
+        "answer": "(a) k ≠ 2 and k ≠ -1: unique; (b) k = 2: no solution; (c) k = -1: infinitely many solutions",
+        "steps": [
+          "Δ = -2(k - 2)(k + 1), giving critical values k = 2 and k = -1. [1M]",
+          "For k ≠ 2 and k ≠ -1, Δ ≠ 0, so the system has a unique solution. [1M]",
+          "For k = 2, the first two rows are both (2,2,1) but the right-hand sides ＄1 ≠ 2, so the augmented rank exceeds the coefficient rank; hence no solution. [1M]",
+          "For k = -1, the third row equals the sum of the first two and 3 = 1 + 2, so both ranks equal 2. [1M]",
+          "Hence k = 2 gives no solution and k = -1 gives infinitely many solutions. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.2-7",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.2",
+      "tags": [
+        "M2S2.2"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮含雙參數的方程組 x + y + z = 1、2x + 3y + z = a、3x + 5y + z = b。(a) 證明其係數行列式 Δ = 0；(b) 求 b 與 a 之間使方程組相容的關係；(c) 據此指出方程組有無窮多解及無解的條件。",
+        "options": null,
+        "answer": "(a) Δ = 0; (b) b = 2a - 1; (c) b = 2a - 1: infinitely many; b ≠ 2a - 1: no solution",
+        "steps": [
+          "Δ = 1(3 · 1 - 1 · 5) - 1(2 · 1 - 1 · 3) + 1(2 · 5 - 3 · 3) = -2 + 1 + 1 = 0，故係數矩陣恆奇異。[1M]",
+          "觀察係數矩陣第三列 = 2 × 第二列 - 第一列，即 (3,5,1) = 2(2,3,1) - (1,1,1)。[1M]",
+          "故係數矩陣的秩為 2，少於未知數個數 3。[1M]",
+          "增廣矩陣相容須滿足同一關係：b = 2a - 1。[1M]",
+          "當 b = 2a - 1 時，增廣矩陣秩 = 係數矩陣秩 = 2 < 3，故有無窮多解。[1A]",
+          "當 b ≠ 2a - 1 時，增廣矩陣秩 > 係數矩陣秩，故無解。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the two-parameter system x + y + z = 1, 2x + 3y + z = a, 3x + 5y + z = b. (a) Show that the coefficient determinant Δ = 0. (b) Find the relation between b and a for the system to be consistent. (c) State the conditions for the system to have infinitely many solutions and to have no solution.",
+        "options": null,
+        "answer": "(a) Δ = 0; (b) b = 2a - 1; (c) b = 2a - 1: infinitely many; b ≠ 2a - 1: no solution",
+        "steps": [
+          "Δ = 1(3 · 1 - 1 · 5) - 1(2 · 1 - 1 · 3) + 1(2 · 5 - 3 · 3) = -2 + 1 + 1 = 0, so the coefficient matrix is always singular. [1M]",
+          "Observe that the third row equals twice the second row minus the first: (3,5,1) = 2(2,3,1) - (1,1,1). [1M]",
+          "Hence the coefficient matrix has rank 2, which is less than the number of unknowns 3. [1M]",
+          "For the augmented matrix to be consistent, the same relation must hold: b = 2a - 1. [1M]",
+          "When b = 2a - 1, the augmented rank equals the coefficient rank 2 < 3, giving infinitely many solutions. [1A]",
+          "When b ≠ 2a - 1, the augmented rank exceeds the coefficient rank, so there is no solution. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.3-1",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.3",
+      "tags": [
+        "M2S2.3"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知某線性方程組的通解為 x = t，y = 2t - 1，z = -t + 3（t ∈ ℝ）。求滿足 x + y + z = 5 的實數 t。",
+        "options": {
+          "A": "t = [[f:3¦2]]",
+          "B": "t = 1",
+          "C": "t = 2",
+          "D": "t = -[[f:3¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "代入通解：x + y + z = t + (2t - 1) + (-t + 3) = 2t + 2。[1M]",
+          "令 2t + 2 = 5，解得 t = [[f:3¦2]]，故選 A。[1A]"
+        ],
+        "common_trap": "B：將常數項錯算為 -1 + 3 = 1，得 2t + 1 = 5 即 t = 2 後再誤寫為 1；C：把 2t 視作 t，得 t + 2 = 5 故 t = 3 後再誤取為 2；D：移項時符號相反，得 2t + 2 = 5 ⇒ 2t = -3",
+        "distractor_notes": {
+          "B": "將常數項錯算為 -1 + 3 = 1，得 2t + 1 = 5 即 t = 2 後再誤寫為 1",
+          "C": "把 2t 視作 t，得 t + 2 = 5 故 t = 3 後再誤取為 2",
+          "D": "移項時符號相反，得 2t + 2 = 5 ⇒ 2t = -3"
+        }
+      },
+      "emi": {
+        "stem": "The general solution of a linear system is x = t, y = 2t - 1, z = -t + 3 (t ∈ ℝ). Find the real value of t satisfying x + y + z = 5.",
+        "options": {
+          "A": "t = [[f:3¦2]]",
+          "B": "t = 1",
+          "C": "t = 2",
+          "D": "t = -[[f:3¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Substituting the general solution: x + y + z = t + (2t - 1) + (-t + 3) = 2t + 2. [1M]",
+          "Setting 2t + 2 = 5 gives t = [[f:3¦2]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.3-2",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.3",
+      "tags": [
+        "M2S2.3"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某線性方程組的通解為 x = t + 1，y = 3 - t，z = 2t（t ∈ ℝ）。若 x = y，求 t。",
+        "options": {
+          "A": "t = 2",
+          "B": "t = 1",
+          "C": "t = 0",
+          "D": "t = -1"
+        },
+        "answer": "B",
+        "steps": [
+          "由 x = y 得 t + 1 = 3 - t，即 2t = 2。[1M]",
+          "解得 t = 1，故選 B。[1A]"
+        ],
+        "common_trap": "A：把 t + 1 = 3 - t 誤寫成 t + 1 = 3 + t 後隨意取 t = 2；C：誤認 t + 1 = 3 - t 直接令兩邊常數相等，取 t = 0；D：移項時把 -t 變成 +t 又誤除以負數，得 t = -1",
+        "distractor_notes": {
+          "A": "把 t + 1 = 3 - t 誤寫成 t + 1 = 3 + t 後隨意取 t = 2",
+          "C": "誤認 t + 1 = 3 - t 直接令兩邊常數相等，取 t = 0",
+          "D": "移項時把 -t 變成 +t 又誤除以負數，得 t = -1"
+        }
+      },
+      "emi": {
+        "stem": "The general solution of a linear system is x = t + 1, y = 3 - t, z = 2t (t ∈ ℝ). If x = y, find t.",
+        "options": {
+          "A": "t = 2",
+          "B": "t = 1",
+          "C": "t = 0",
+          "D": "t = -1"
+        },
+        "answer": "B",
+        "steps": [
+          "From x = y we have t + 1 = 3 - t, so 2t = 2. [1M]",
+          "Hence t = 1, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.3-3",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.3",
+      "tags": [
+        "M2S2.3"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某線性方程組的通解為 x = 2t，y = t + 1，z = t - 1（t ∈ ℝ）。若 x : y = 4 : 3，求實數 t 及此時的 (x, y, z)。",
+        "options": null,
+        "answer": "t = 2, (x, y, z) = (4, 3, 1)",
+        "steps": [
+          "由 x : y = 4 : 3 得 3x = 4y，即 3(2t) = 4(t + 1)。[1M]",
+          "化簡得 6t = 4t + 4，即 2t = 4，故 t = 2。[1M]",
+          "代回得 (x, y, z) = (4, 3, 1)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The general solution of a linear system is x = 2t, y = t + 1, z = t - 1 (t ∈ ℝ). If x : y = 4 : 3, find the real value of t and the corresponding (x, y, z).",
+        "options": null,
+        "answer": "t = 2, (x, y, z) = (4, 3, 1)",
+        "steps": [
+          "From x : y = 4 : 3 we have 3x = 4y, i.e. 3(2t) = 4(t + 1). [1M]",
+          "Simplifying gives 6t = 4t + 4, so 2t = 4 and t = 2. [1M]",
+          "Substituting back yields (x, y, z) = (4, 3, 1). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.3-4",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.3",
+      "tags": [
+        "M2S2.3"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某線性方程組的通解為 x = t，y = t + 1，z = 1 - t（t ∈ ℝ）。求滿足 x[[sup:2]] + y[[sup:2]] + z[[sup:2]] = 14 的所有實數 t。",
+        "options": {
+          "A": "t = 2",
+          "B": "t = -2",
+          "C": "t = 2 或 t = -2",
+          "D": "t = 1 或 t = -1"
+        },
+        "answer": "C",
+        "steps": [
+          "代入展開：t[[sup:2]] + (t + 1)[[sup:2]] + (1 - t)[[sup:2]] = t[[sup:2]] + (t[[sup:2]] + 2t + 1) + (t[[sup:2]] - 2t + 1) = 3t[[sup:2]] + 2。[1M]",
+          "令 3t[[sup:2]] + 2 = 14，得 3t[[sup:2]] = 12，即 t[[sup:2]] = 4，故 t = 2 或 t = -2，選 C。[1A]"
+        ],
+        "common_trap": "A：開方後只取正根，遺漏 t = -2；B：開方後只取負根，遺漏 t = 2；D：誤將方程視為 t[[sup:2]] = 1，未正確化簡 3t[[sup:2]] + 2 = 14",
+        "distractor_notes": {
+          "A": "開方後只取正根，遺漏 t = -2",
+          "B": "開方後只取負根，遺漏 t = 2",
+          "D": "誤將方程視為 t[[sup:2]] = 1，未正確化簡 3t[[sup:2]] + 2 = 14"
+        }
+      },
+      "emi": {
+        "stem": "The general solution of a linear system is x = t, y = t + 1, z = 1 - t (t ∈ ℝ). Find all real values of t satisfying x[[sup:2]] + y[[sup:2]] + z[[sup:2]] = 14.",
+        "options": {
+          "A": "t = 2",
+          "B": "t = -2",
+          "C": "t = 2 or t = -2",
+          "D": "t = 1 or t = -1"
+        },
+        "answer": "C",
+        "steps": [
+          "Substituting and expanding: t[[sup:2]] + (t + 1)[[sup:2]] + (1 - t)[[sup:2]] = t[[sup:2]] + (t[[sup:2]] + 2t + 1) + (t[[sup:2]] - 2t + 1) = 3t[[sup:2]] + 2. [1M]",
+          "Setting 3t[[sup:2]] + 2 = 14 gives 3t[[sup:2]] = 12, so t[[sup:2]] = 4 and t = 2 or t = -2; C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.3-5",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.3",
+      "tags": [
+        "M2S2.3"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某線性方程組的通解為 x = t，y = 2t，z = -t + 3（t ∈ ℝ）。求滿足 x[[sup:2]] + y[[sup:2]] = 20 的所有實數 t，並寫出對應的 (x, y, z)。",
+        "options": null,
+        "answer": "t = 2, (x,y,z) = (2, 4, 1) or t = -2, (x,y,z) = (-2, -4, 5)",
+        "steps": [
+          "代入：x[[sup:2]] + y[[sup:2]] = t[[sup:2]] + (2t)[[sup:2]] = t[[sup:2]] + 4t[[sup:2]] = 5t[[sup:2]]。[1M]",
+          "令 5t[[sup:2]] = 20，得 t[[sup:2]] = 4。[1M]",
+          "故 t = 2 或 t = -2。[1M]",
+          "對應 (x, y, z) = (2, 4, 1) 或 (-2, -4, 5)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The general solution of a linear system is x = t, y = 2t, z = -t + 3 (t ∈ ℝ). Find all real values of t satisfying x[[sup:2]] + y[[sup:2]] = 20 and state the corresponding (x, y, z).",
+        "options": null,
+        "answer": "t = 2, (x,y,z) = (2, 4, 1) or t = -2, (x,y,z) = (-2, -4, 5)",
+        "steps": [
+          "Substituting: x[[sup:2]] + y[[sup:2]] = t[[sup:2]] + (2t)[[sup:2]] = t[[sup:2]] + 4t[[sup:2]] = 5t[[sup:2]]. [1M]",
+          "Setting 5t[[sup:2]] = 20 gives t[[sup:2]] = 4. [1M]",
+          "Hence t = 2 or t = -2. [1M]",
+          "The corresponding triples are (x, y, z) = (2, 4, 1) or (-2, -4, 5). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.3-6",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.3",
+      "tags": [
+        "M2S2.3"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮線性方程組\n[[cases:x + y + z = 6 ;; x - y + z = 4]]\n此方程組的通解可表為 x = t，y = 1，z = 5 - t（t ∈ ℝ）。\n（a）驗證上述通解滿足方程組。\n（b）求滿足 x[[sup:2]] + y[[sup:2]] + z[[sup:2]] = 26 的所有實數 t，並寫出對應的 (x, y, z)。",
+        "options": null,
+        "answer": "(a) Verified. (b) t = 0 or t = 5; (x,y,z) = (0,1,5) or (5,1,0)",
+        "steps": [
+          "（a）代入第一式：t + 1 + (5 - t) = 6 成立；代入第二式：t - 1 + (5 - t) = 4 成立，故通解滿足方程組。[1M]",
+          "（b）代入附加條件：x[[sup:2]] + y[[sup:2]] + z[[sup:2]] = t[[sup:2]] + 1 + (5 - t)[[sup:2]] = t[[sup:2]] + 1 + t[[sup:2]] - 10t + 25 = 2t[[sup:2]] - 10t + 26。[1M]",
+          "令 2t[[sup:2]] - 10t + 26 = 26，化簡得 2t[[sup:2]] - 10t = 0，即 2t(t - 5) = 0。[1M]",
+          "故 t = 0 或 t = 5。[1M]",
+          "對應 (x, y, z) = (0, 1, 5) 或 (5, 1, 0)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the linear system\n[[cases:x + y + z = 6 ;; x - y + z = 4]]\nIts general solution can be written as x = t, y = 1, z = 5 - t (t ∈ ℝ).\n(a) Verify that this general solution satisfies the system.\n(b) Find all real values of t satisfying x[[sup:2]] + y[[sup:2]] + z[[sup:2]] = 26 and state the corresponding (x, y, z).",
+        "options": null,
+        "answer": "(a) Verified. (b) t = 0 or t = 5; (x,y,z) = (0,1,5) or (5,1,0)",
+        "steps": [
+          "(a) Substituting into the first equation: t + 1 + (5 - t) = 6 holds; into the second: t - 1 + (5 - t) = 4 holds, so the general solution satisfies the system. [1M]",
+          "(b) Substituting into the constraint: x[[sup:2]] + y[[sup:2]] + z[[sup:2]] = t[[sup:2]] + 1 + (5 - t)[[sup:2]] = t[[sup:2]] + 1 + t[[sup:2]] - 10t + 25 = 2t[[sup:2]] - 10t + 26. [1M]",
+          "Setting 2t[[sup:2]] - 10t + 26 = 26 gives 2t[[sup:2]] - 10t = 0, i.e. 2t(t - 5) = 0. [1M]",
+          "Hence t = 0 or t = 5. [1M]",
+          "The corresponding triples are (x, y, z) = (0, 1, 5) or (5, 1, 0). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S2.3-7",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S2.3",
+      "tags": [
+        "M2S2.3"
+      ],
+      "l3_tab_id": "M2SYS-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮線性方程組\n[[cases:x + y - z = 0 ;; 2x - y + z = 3]]\n（a）以參數 t ∈ ℝ 表示通解 (x, y, z)。\n（b）求滿足 x[[sup:2]] + y[[sup:2]] + z[[sup:2]] = 2 的所有實數 t，並寫出對應的 (x, y, z)。\n（c）判斷是否存在實數 t 使 x[[sup:2]] + y[[sup:2]] + z[[sup:2]] = 1，並簡述理由。",
+        "options": null,
+        "answer": "(a) x = 1, y = t, z = t + 1. (b) t = 0 or t = -1; (x,y,z) = (1,0,1) or (1,-1,0). (c) No such real t exists.",
+        "steps": [
+          "（a）兩式相加：3x = 3，故 x = 1。[1M]",
+          "代入第一式：1 + y - z = 0，即 z = y + 1。令 y = t，則 z = t + 1，通解為 (x, y, z) = (1, t, t + 1)。[1M]",
+          "（b）代入：x[[sup:2]] + y[[sup:2]] + z[[sup:2]] = 1 + t[[sup:2]] + (t + 1)[[sup:2]] = 1 + t[[sup:2]] + t[[sup:2]] + 2t + 1 = 2t[[sup:2]] + 2t + 2。[1M]",
+          "令 2t[[sup:2]] + 2t + 2 = 2，化簡得 2t[[sup:2]] + 2t = 0，即 2t(t + 1) = 0，故 t = 0 或 t = -1。[1M]",
+          "對應 (x, y, z) = (1, 0, 1) 或 (1, -1, 0)。[1A]",
+          "（c）令 2t[[sup:2]] + 2t + 2 = 1，得 2t[[sup:2]] + 2t + 1 = 0，判別式 Δ = 4 - 8 = -4 < 0，故無實數 t 滿足條件。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the linear system\n[[cases:x + y - z = 0 ;; 2x - y + z = 3]]\n(a) Express the general solution (x, y, z) in terms of a parameter t ∈ ℝ.\n(b) Find all real values of t satisfying x[[sup:2]] + y[[sup:2]] + z[[sup:2]] = 2 and state the corresponding (x, y, z).\n(c) Determine whether there exists a real value of t such that x[[sup:2]] + y[[sup:2]] + z[[sup:2]] = 1, with brief justification.",
+        "options": null,
+        "answer": "(a) x = 1, y = t, z = t + 1. (b) t = 0 or t = -1; (x,y,z) = (1,0,1) or (1,-1,0). (c) No such real t exists.",
+        "steps": [
+          "(a) Adding the two equations: 3x = 3, so x = 1. [1M]",
+          "Substituting into the first equation: 1 + y - z = 0, i.e. z = y + 1. Let y = t, then z = t + 1, giving the general solution (x, y, z) = (1, t, t + 1). [1M]",
+          "(b) Substituting: x[[sup:2]] + y[[sup:2]] + z[[sup:2]] = 1 + t[[sup:2]] + (t + 1)[[sup:2]] = 1 + t[[sup:2]] + t[[sup:2]] + 2t + 1 = 2t[[sup:2]] + 2t + 2. [1M]",
+          "Setting 2t[[sup:2]] + 2t + 2 = 2 gives 2t[[sup:2]] + 2t = 0, i.e. 2t(t + 1) = 0, so t = 0 or t = -1. [1M]",
+          "The corresponding triples are (x, y, z) = (1, 0, 1) or (1, -1, 0). [1A]",
+          "(c) Setting 2t[[sup:2]] + 2t + 2 = 1 gives 2t[[sup:2]] + 2t + 1 = 0, whose discriminant is Δ = 4 - 8 = -4 < 0, so no real value of t satisfies the condition. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.1-1",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.1",
+      "tags": [
+        "M2S3.1"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設齊次線性方程組 [[cases:x + y + z = 0 ;; 2x - y + 3z = 0 ;; x + (k-1)y + 2z = 0]] 有非平凡解。求 k 的值。",
+        "options": {
+          "A": "k = -1",
+          "B": "k = 1",
+          "C": "k = 0",
+          "D": "k = 2"
+        },
+        "answer": "A",
+        "steps": [
+          "沿第一列展開行列式 det(A) = 1·(-2-3(k-1)) - 1·(2-3) + 1·(2(k-1)+1) = -k-1。[1M]",
+          "由 det(A)=0 得 k = -1，選 A。[1A]"
+        ],
+        "common_trap": "B：行列式展開時正負號顛倒，誤得 k = 1；C：誤設 k = 0 為齊次系統之預設值；D：計算時遺漏常數項，誤得 k = 2",
+        "distractor_notes": {
+          "B": "行列式展開時正負號顛倒，誤得 k = 1",
+          "C": "誤設 k = 0 為齊次系統之預設值",
+          "D": "計算時遺漏常數項，誤得 k = 2"
+        }
+      },
+      "emi": {
+        "stem": "The homogeneous linear system [[cases:x + y + z = 0 ;; 2x - y + 3z = 0 ;; x + (k-1)y + 2z = 0]] admits non-trivial solutions. Find the value of k.",
+        "options": {
+          "A": "k = -1",
+          "B": "k = 1",
+          "C": "k = 0",
+          "D": "k = 2"
+        },
+        "answer": "A",
+        "steps": [
+          "Expanding along the first row gives det(A) = 1·(-2-3(k-1)) - 1·(2-3) + 1·(2(k-1)+1) = -k-1. [1M]",
+          "Setting det(A)=0 yields k = -1, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.1-2",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.1",
+      "tags": [
+        "M2S3.1"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知齊次線性方程組 [[cases:x + y + z = 0 ;; 2x - y + 3z = 0 ;; x - 2y + 2z = 0]] 的通解可寫成 (x, y, z) = (α t, β t, γ t)，其中 t 為自由參數。下列何者正確？",
+        "options": {
+          "A": "(4t, t, 3t)",
+          "B": "(-4t, t, 3t)",
+          "C": "(-4t, -t, 3t)",
+          "D": "(-4t, t, -3t)"
+        },
+        "answer": "B",
+        "steps": [
+          "以高斯消元法：R[[sub:2]] - 2R[[sub:1]] 與 R[[sub:3]] - R[[sub:1]] 後得 -3y + z = 0，即 z = 3y。[1M]",
+          "代入首式得 x = -4y；令 y = t，通解為 (-4t, t, 3t)，選 B。[1A]"
+        ],
+        "common_trap": "A：x 的符號取反；C：y 的符號取反；D：z 的符號取反",
+        "distractor_notes": {
+          "A": "x 的符號取反",
+          "C": "y 的符號取反",
+          "D": "z 的符號取反"
+        }
+      },
+      "emi": {
+        "stem": "The general solution of the homogeneous system [[cases:x + y + z = 0 ;; 2x - y + 3z = 0 ;; x - 2y + 2z = 0]] can be written as (x, y, z) = (α t, β t, γ t), where t is a free parameter. Which of the following is correct?",
+        "options": {
+          "A": "(4t, t, 3t)",
+          "B": "(-4t, t, 3t)",
+          "C": "(-4t, -t, 3t)",
+          "D": "(-4t, t, -3t)"
+        },
+        "answer": "B",
+        "steps": [
+          "By Gaussian elimination, R[[sub:2]] - 2R[[sub:1]] and R[[sub:3]] - R[[sub:1]] yield -3y + z = 0, i.e. z = 3y. [1M]",
+          "Substituting into the first equation gives x = -4y; taking y = t gives the general solution (-4t, t, 3t), so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2S3.1-3",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.1",
+      "tags": [
+        "M2S3.1"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "下列何者為齊次線性方程組 [[cases:x + y + 2z = 0 ;; 2x - y + z = 0]] 的一個非平凡解？",
+        "options": {
+          "A": "(1, 1, 1)",
+          "B": "(1, -1, 1)",
+          "C": "(1, 1, -1)",
+          "D": "(-1, 1, -1)"
+        },
+        "answer": "C",
+        "steps": [
+          "二式相加得 3x + 3z = 0，故 x = -z；代入首式 x+y+2z=0 得 y = -z。令 z = -1 得 (1, 1, -1)。[1M]",
+          "驗證：1+1-2=0 及 2-1-1=0 均成立，選 C。[1A]"
+        ],
+        "common_trap": "A：z 符號錯誤，代入後 x+y+2z = 4 ≠ 0；B：代入後 2x - y + z = 4 ≠ 0；D：代入後 x + y + 2z = -2 ≠ 0",
+        "distractor_notes": {
+          "A": "z 符號錯誤，代入後 x+y+2z = 4 ≠ 0",
+          "B": "代入後 2x - y + z = 4 ≠ 0",
+          "D": "代入後 x + y + 2z = -2 ≠ 0"
+        }
+      },
+      "emi": {
+        "stem": "Which of the following is a non-trivial solution of the homogeneous system [[cases:x + y + 2z = 0 ;; 2x - y + z = 0]]?",
+        "options": {
+          "A": "(1, 1, 1)",
+          "B": "(1, -1, 1)",
+          "C": "(1, 1, -1)",
+          "D": "(-1, 1, -1)"
+        },
+        "answer": "C",
+        "steps": [
+          "Adding the two equations gives 3x + 3z = 0, so x = -z; substituting into the first x+y+2z=0 gives y = -z. Taking z = -1 yields (1, 1, -1). [1M]",
+          "Check: 1+1-2=0 and 2-1-1=0 both hold, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2S3.1-4",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.1",
+      "tags": [
+        "M2S3.1"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設齊次線性方程組 [[cases:x + y + z = 0 ;; x + 2y + 3z = 0 ;; 2x + 3y + kz = 0]] 有非平凡解。\n(a) 求 k 的值。\n(b) 由此以自由參數 t 寫出方程組的通解。",
+        "options": null,
+        "answer": "k = 4; (x, y, z) = (t, -2t, t)",
+        "steps": [
+          "展開 det(A) = (2k-9)-(k-6)+(3-4) = k-4。[1M]",
+          "由 det(A)=0 得 k = 4。[1M]",
+          "代入後 R[[sub:2]] - R[[sub:1]]、R[[sub:3]] - 2R[[sub:1]] 得 y + 2z = 0，即 y = -2z。[1M]",
+          "由 x = -y - z = z，令 z = t 得通解 (x, y, z) = (t, -2t, t)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The homogeneous system [[cases:x + y + z = 0 ;; x + 2y + 3z = 0 ;; 2x + 3y + kz = 0]] admits non-trivial solutions.\n(a) Find the value of k.\n(b) Hence write down the general solution in terms of a free parameter t.",
+        "options": null,
+        "answer": "k = 4; (x, y, z) = (t, -2t, t)",
+        "steps": [
+          "Expanding gives det(A) = (2k-9)-(k-6)+(3-4) = k-4. [1M]",
+          "Setting det(A)=0 yields k = 4. [1M]",
+          "Substituting and using R[[sub:2]] - R[[sub:1]], R[[sub:3]] - 2R[[sub:1]] gives y + 2z = 0, i.e. y = -2z. [1M]",
+          "Since x = -y - z = z, taking z = t yields the general solution (x, y, z) = (t, -2t, t). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.1-5",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.1",
+      "tags": [
+        "M2S3.1"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知齊次線性方程組 [[cases:2x + y - z = 0 ;; x - y + 2z = 0 ;; 3x + ky + z = 0]] 有非平凡解。\n(a) 求 k 的值。\n(b) 以自由參數 t 寫出通解。",
+        "options": null,
+        "answer": "k = 0; (x, y, z) = (-t, 5t, 3t)",
+        "steps": [
+          "展開 det(A) = 2(-1-2k)-(1-6)-(k+3) = -5k。[1M]",
+          "由 det(A)=0 得 k = 0。[1M]",
+          "代入後將首兩列交換並消元：R[[sub:2]] - 2R[[sub:1]]、R[[sub:3]] - 3R[[sub:1]] 得 3y - 5z = 0，即 y = [[f:5z¦3]]。[1M]",
+          "由 x = y - 2z = -[[f:z¦3]]，令 z = 3t 得通解 (x, y, z) = (-t, 5t, 3t)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The homogeneous system [[cases:2x + y - z = 0 ;; x - y + 2z = 0 ;; 3x + ky + z = 0]] admits non-trivial solutions.\n(a) Find the value of k.\n(b) Write down the general solution in terms of a free parameter t.",
+        "options": null,
+        "answer": "k = 0; (x, y, z) = (-t, 5t, 3t)",
+        "steps": [
+          "Expanding gives det(A) = 2(-1-2k)-(1-6)-(k+3) = -5k. [1M]",
+          "Setting det(A)=0 yields k = 0. [1M]",
+          "Substituting, swapping the first two rows, and using R[[sub:2]] - 2R[[sub:1]], R[[sub:3]] - 3R[[sub:1]] gives 3y - 5z = 0, i.e. y = [[f:5z¦3]]. [1M]",
+          "Since x = y - 2z = -[[f:z¦3]], taking z = 3t yields the general solution (x, y, z) = (-t, 5t, 3t). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.1-6",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.1",
+      "tags": [
+        "M2S3.1"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮齊次線性方程組 [[cases:x + 2y + 3z = 0 ;; 2x + 3y + z = 0 ;; kx + 5y + 4z = 0]]。\n(a) 求 k 使方程組有非平凡解。\n(b) 求對應的通解，以自由參數 t 表示。",
+        "options": null,
+        "answer": "k = 3; (x, y, z) = (7t, -5t, t)",
+        "steps": [
+          "展開 det(A) = (12-5)-2(8-k)+3(10-3k) = 21-7k = 7(3-k)。[1M]",
+          "由 det(A)=0 得 k = 3。[1M]",
+          "代入後 R[[sub:2]] - 2R[[sub:1]]、R[[sub:3]] - 3R[[sub:1]] 得 -y - 5z = 0，即 y = -5z。[1M]",
+          "由 x = -2y - 3z = 7z，令 z = t 得通解 (x, y, z) = (7t, -5t, t)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the homogeneous system [[cases:x + 2y + 3z = 0 ;; 2x + 3y + z = 0 ;; kx + 5y + 4z = 0]].\n(a) Find the value of k for which the system admits non-trivial solutions.\n(b) Find the corresponding general solution in terms of a free parameter t.",
+        "options": null,
+        "answer": "k = 3; (x, y, z) = (7t, -5t, t)",
+        "steps": [
+          "Expanding gives det(A) = (12-5)-2(8-k)+3(10-3k) = 21-7k = 7(3-k). [1M]",
+          "Setting det(A)=0 yields k = 3. [1M]",
+          "Substituting and using R[[sub:2]] - 2R[[sub:1]], R[[sub:3]] - 3R[[sub:1]] gives -y - 5z = 0, i.e. y = -5z. [1M]",
+          "Since x = -2y - 3z = 7z, taking z = t yields the general solution (x, y, z) = (7t, -5t, t). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.1-7",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.1",
+      "tags": [
+        "M2S3.1"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮齊次線性方程組 [[cases:x + y + z = 0 ;; x + ky + 2z = 0 ;; kx + y + 2z = 0]]，其中 k 為實參數。\n(a) 證明當 k = 1 或 k = 3 時，方程組有非平凡解。\n(b) 對 (a) 中每個 k 的值，分別以自由參數 t 寫出通解。",
+        "options": null,
+        "answer": "k = 1: (t, -t, 0); k = 3: (t, t, -2t)",
+        "steps": [
+          "展開 det(A) = (2k-2)-(2-2k)+(1-k[[sup:2]]) = -k[[sup:2]]+4k-3 = -(k-1)(k-3)。[1M]",
+          "由 det(A)=0 得 (k-1)(k-3)=0，故 k = 1 或 k = 3。[1M]",
+          "當 k=1 時：R[[sub:2]] - R[[sub:1]]、R[[sub:3]] - R[[sub:1]] 得 z = 0。[1M]",
+          "故 x + y = 0，令 x = t 得通解 (t, -t, 0)。[1A]",
+          "當 k=3 時：R[[sub:2]] - R[[sub:1]]、R[[sub:3]] - 3R[[sub:1]] 得 2y + z = 0，即 z = -2y。[1M]",
+          "由 x + y - 2y = 0 得 x = y，令 y = t 得通解 (t, t, -2t)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the homogeneous system [[cases:x + y + z = 0 ;; x + ky + 2z = 0 ;; kx + y + 2z = 0]], where k is a real parameter.\n(a) Show that the system admits non-trivial solutions when k = 1 or k = 3.\n(b) For each value of k found in (a), write down the general solution in terms of a free parameter t.",
+        "options": null,
+        "answer": "k = 1: (t, -t, 0); k = 3: (t, t, -2t)",
+        "steps": [
+          "Expanding gives det(A) = (2k-2)-(2-2k)+(1-k[[sup:2]]) = -k[[sup:2]]+4k-3 = -(k-1)(k-3). [1M]",
+          "Setting det(A)=0 gives (k-1)(k-3)=0, so k = 1 or k = 3. [1M]",
+          "For k=1: R[[sub:2]] - R[[sub:1]] and R[[sub:3]] - R[[sub:1]] yield z = 0. [1M]",
+          "Hence x + y = 0; taking x = t gives the general solution (t, -t, 0). [1A]",
+          "For k=3: R[[sub:2]] - R[[sub:1]] and R[[sub:3]] - 3R[[sub:1]] yield 2y + z = 0, i.e. z = -2y. [1M]",
+          "Since x + y - 2y = 0 gives x = y; taking y = t yields the general solution (t, t, -2t). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.2-1",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.2",
+      "tags": [
+        "M2S3.2"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 x + 2y + 3z = 0 與 x + y + 2z = 0 有非零解，求 x : y : z。",
+        "options": {
+          "A": "1 : 1 : -1",
+          "B": "1 : -1 : -1",
+          "C": "1 : -1 : 1",
+          "D": "1 : 1 : 1"
+        },
+        "answer": "A",
+        "steps": [
+          "兩式相減：(x + 2y + 3z) - (x + y + 2z) = 0，得 y + z = 0，即 y = -z。[1M]",
+          "代回首式：x + 2(-z) + 3z = 0，得 x = -z，故 x : y : z = 1 : 1 : -1，選 A。[1A]"
+        ],
+        "common_trap": "B：誤將 y = -z 寫成 y = z，使 y 與 z 同號；C：誤將 x = -z 寫成 x = z，使 x 與 z 同號；D：同時翻轉 x、y 的符號，等同視三變量相等",
+        "distractor_notes": {
+          "B": "誤將 y = -z 寫成 y = z，使 y 與 z 同號",
+          "C": "誤將 x = -z 寫成 x = z，使 x 與 z 同號",
+          "D": "同時翻轉 x、y 的符號，等同視三變量相等"
+        }
+      },
+      "emi": {
+        "stem": "Given that x + 2y + 3z = 0 and x + y + 2z = 0 admit a non-trivial solution, find x : y : z.",
+        "options": {
+          "A": "1 : 1 : -1",
+          "B": "1 : -1 : -1",
+          "C": "1 : -1 : 1",
+          "D": "1 : 1 : 1"
+        },
+        "answer": "A",
+        "steps": [
+          "Subtracting the two equations gives (x + 2y + 3z) - (x + y + 2z) = 0, so y + z = 0, i.e. y = -z. [1M]",
+          "Substituting back: x + 2(-z) + 3z = 0, so x = -z. Hence x : y : z = 1 : 1 : -1, and A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.2-2",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.2",
+      "tags": [
+        "M2S3.2"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "聯立方程 2x - y + z = 0 與 x + y - 2z = 0 有非零解，求 x : y : z。",
+        "options": {
+          "A": "1 : 3 : 5",
+          "B": "1 : 5 : 3",
+          "C": "1 : -5 : 3",
+          "D": "5 : 1 : 3"
+        },
+        "answer": "B",
+        "steps": [
+          "兩式相加：(2x - y + z) + (x + y - 2z) = 0，得 3x - z = 0，即 z = 3x。[1M]",
+          "代回 x + y - 2z = 0：x + y - 6x = 0，得 y = 5x，故 x : y : z = 1 : 5 : 3，選 B。[1A]"
+        ],
+        "common_trap": "A：把 y 與 z 的數值互調；C：計算 y 時漏掉負號，誤得 y = -5x；D：誤將比例首項當作 y，次序顛倒",
+        "distractor_notes": {
+          "A": "把 y 與 z 的數值互調",
+          "C": "計算 y 時漏掉負號，誤得 y = -5x",
+          "D": "誤將比例首項當作 y，次序顛倒"
+        }
+      },
+      "emi": {
+        "stem": "The simultaneous equations 2x - y + z = 0 and x + y - 2z = 0 have a non-zero solution. Determine the ratio x : y : z.",
+        "options": {
+          "A": "1 : 3 : 5",
+          "B": "1 : 5 : 3",
+          "C": "1 : -5 : 3",
+          "D": "5 : 1 : 3"
+        },
+        "answer": "B",
+        "steps": [
+          "Adding the two equations gives (2x - y + z) + (x + y - 2z) = 0, so 3x - z = 0, i.e. z = 3x. [1M]",
+          "Substituting into x + y - 2z = 0: x + y - 6x = 0, so y = 5x. Hence x : y : z = 1 : 5 : 3, and B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.2-3",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.2",
+      "tags": [
+        "M2S3.2"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求齊次方程組 x + y + z = 0、2x - y + 3z = 0 的非零解比例 x : y : z。",
+        "options": {
+          "A": "4 : 1 : 3",
+          "B": "-4 : 1 : -3",
+          "C": "4 : -1 : 3",
+          "D": "-4 : 1 : 3"
+        },
+        "answer": "D",
+        "steps": [
+          "兩式相加：(x + y + z) + (2x - y + 3z) = 0，得 3x + 4z = 0，即 x = -[[f:4z¦3]]。[1M]",
+          "代回首式：-[[f:4z¦3]] + y + z = 0，得 y = [[f:z¦3]]，故 x : y : z = -4 : 1 : 3，選 D。[1A]"
+        ],
+        "common_trap": "A：把 x = -[[f:4z¦3]] 誤算為 x = [[f:4z¦3]]，漏掉負號；B：誤將 z 的符號翻轉，得 z = -[[f:3y¦5]] 之類錯解；C：同時翻轉 x 與 y 的符號，比例首尾失配",
+        "distractor_notes": {
+          "A": "把 x = -[[f:4z¦3]] 誤算為 x = [[f:4z¦3]]，漏掉負號",
+          "B": "誤將 z 的符號翻轉，得 z = -[[f:3y¦5]] 之類錯解",
+          "C": "同時翻轉 x 與 y 的符號，比例首尾失配"
+        }
+      },
+      "emi": {
+        "stem": "Find the ratio x : y : z for the homogeneous system x + y + z = 0 and 2x - y + 3z = 0.",
+        "options": {
+          "A": "4 : 1 : 3",
+          "B": "-4 : 1 : -3",
+          "C": "4 : -1 : 3",
+          "D": "-4 : 1 : 3"
+        },
+        "answer": "D",
+        "steps": [
+          "Adding the two equations gives (x + y + z) + (2x - y + 3z) = 0, so 3x + 4z = 0, i.e. x = -[[f:4z¦3]]. [1M]",
+          "Substituting back: -[[f:4z¦3]] + y + z = 0, so y = [[f:z¦3]]. Hence x : y : z = -4 : 1 : 3, and D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.2-4",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.2",
+      "tags": [
+        "M2S3.2"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 x + 2y + 3z = 0 與 2x + y - z = 0 有非零解。若再添條件 x + y + z = 6，求 x、y、z 的值。",
+        "options": null,
+        "answer": "x = 30, y = -42, z = 18",
+        "steps": [
+          "由 2 × (2x + y - z) - (x + 2y + 3z) = 0 得 3x - 5z = 0，即 x = [[f:5z¦3]]；代回首式得 y = -[[f:7z¦3]]，故 x : y : z = 5 : -7 : 3。[1M]",
+          "設 x = 5k、y = -7k、z = 3k，代入 x + y + z = 6 得 5k - 7k + 3k = k = 6。[1M]",
+          "故 x = 30、y = -42、z = 18。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The homogeneous equations x + 2y + 3z = 0 and 2x + y - z = 0 have a non-trivial solution. Given further that x + y + z = 6, find the values of x, y and z.",
+        "options": null,
+        "answer": "x = 30, y = -42, z = 18",
+        "steps": [
+          "From 2 × (2x + y - z) - (x + 2y + 3z) = 0 we get 3x - 5z = 0, i.e. x = [[f:5z¦3]]; substituting back gives y = -[[f:7z¦3]], so x : y : z = 5 : -7 : 3. [1M]",
+          "Let x = 5k, y = -7k, z = 3k. Substituting into x + y + z = 6 gives 5k - 7k + 3k = k = 6. [1M]",
+          "Hence x = 30, y = -42, z = 18. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.2-5",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.2",
+      "tags": [
+        "M2S3.2"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 x - 2z = 0、3x - 2y = 0 及 2x + y - z = 12，求 x、y、z。",
+        "options": null,
+        "answer": "x = 4, y = 6, z = 2",
+        "steps": [
+          "由 x - 2z = 0 得 x = 2z；代入 3x - 2y = 0 得 6z - 2y = 0，即 y = 3z。[1M]",
+          "故 x : y : z = 2 : 3 : 1，設 x = 2k、y = 3k、z = k。[1M]",
+          "代入 2x + y - z = 12：4k + 3k - k = 6k = 12，得 k = 2。[1M]",
+          "故 x = 4、y = 6、z = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve for x, y and z given that x - 2z = 0, 3x - 2y = 0 and 2x + y - z = 12.",
+        "options": null,
+        "answer": "x = 4, y = 6, z = 2",
+        "steps": [
+          "From x - 2z = 0 we have x = 2z; substituting into 3x - 2y = 0 gives 6z - 2y = 0, i.e. y = 3z. [1M]",
+          "Thus x : y : z = 2 : 3 : 1. Let x = 2k, y = 3k, z = k. [1M]",
+          "Substituting into 2x + y - z = 12: 4k + 3k - k = 6k = 12, so k = 2. [1M]",
+          "Hence x = 4, y = 6, z = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.2-6",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.2",
+      "tags": [
+        "M2S3.2"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "對方程組 2x + 3y + z = 0 及 x - y - 2z = 0，若再添條件 x + y + z = 6，求 x、y、z。",
+        "options": null,
+        "answer": "x = 6, y = -6, z = 6",
+        "steps": [
+          "由 x - y - 2z = 0 得 x = y + 2z，代入首式：2(y + 2z) + 3y + z = 0，即 5y + 5z = 0，故 y = -z。[1M]",
+          "代回得 x = z，因此 x : y : z = 1 : -1 : 1，設 x = k、y = -k、z = k。[1M]",
+          "代入 x + y + z = 6：k - k + k = k = 6。[1M]",
+          "故 x = 6、y = -6、z = 6。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For the system 2x + 3y + z = 0 and x - y - 2z = 0 together with the additional condition x + y + z = 6, determine x, y and z.",
+        "options": null,
+        "answer": "x = 6, y = -6, z = 6",
+        "steps": [
+          "From x - y - 2z = 0 we have x = y + 2z. Substituting into the first equation: 2(y + 2z) + 3y + z = 0, i.e. 5y + 5z = 0, so y = -z. [1M]",
+          "Substituting back gives x = z, hence x : y : z = 1 : -1 : 1. Let x = k, y = -k, z = k. [1M]",
+          "Substituting into x + y + z = 6: k - k + k = k = 6. [1M]",
+          "Hence x = 6, y = -6, z = 6. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.2-7",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.2",
+      "tags": [
+        "M2S3.2"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設齊次方程組\nx + 2y + z = 0 ⋯ (1)\n2x - y + 3z = 0 ⋯ (2)\n(a) 求 x : y : z。\n(b) 若再添條件 3x + y - z = -25，求唯一的 x、y、z。",
+        "options": null,
+        "answer": "(a) x:y:z = -7:1:5; (b) x = -7, y = 1, z = 5",
+        "steps": [
+          "(a) 由 2 × (1) - (2) 得 5y - z = 0，即 z = 5y；代回 (2) 得 2x - y + 15y = 0，即 x = -7y。[1M]",
+          "故 x : y : z = -7 : 1 : 5。[1A]",
+          "(b) 設 x = -7k、y = k、z = 5k，代入 3x + y - z = -25。[1M]",
+          "得 -21k + k - 5k = -25k = -25，故 k = 1。[1M]",
+          "所以 x = -7、y = 1、z = 5。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the homogeneous system\nx + 2y + z = 0 ⋯ (1)\n2x - y + 3z = 0 ⋯ (2)\n(a) Find x : y : z.\n(b) Given further that 3x + y - z = -25, determine the unique solution (x, y, z).",
+        "options": null,
+        "answer": "(a) x:y:z = -7:1:5; (b) x = -7, y = 1, z = 5",
+        "steps": [
+          "(a) From 2 × (1) - (2) we get 5y - z = 0, i.e. z = 5y; substituting into (2) gives 2x - y + 15y = 0, i.e. x = -7y. [1M]",
+          "Hence x : y : z = -7 : 1 : 5. [1A]",
+          "(b) Let x = -7k, y = k, z = 5k. Substituting into 3x + y - z = -25. [1M]",
+          "This gives -21k + k - 5k = -25k = -25, so k = 1. [1M]",
+          "Therefore x = -7, y = 1, z = 5. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.3-1",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.3",
+      "tags": [
+        "M2S3.3"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知聯立方程 x + 2y = 3 與 2x + ky = 6 有無窮多解，求 k 的值。",
+        "options": {
+          "A": "k = 4",
+          "B": "k = 2",
+          "C": "k = 6",
+          "D": "k = 8"
+        },
+        "answer": "A",
+        "steps": [
+          "無窮多解條件為係數比相等：[[f:1¦2]] = [[f:2¦k]] = [[f:3¦6]]。[1M]",
+          "由 [[f:1¦2]] = [[f:2¦k]] 得 k = 4，選 A。[1A]"
+        ],
+        "common_trap": "B：誤取 y 係數 2 為 k 值；C：直接取常數項 6 為 k 值；D：誤將 2 × 4 = 8 作答",
+        "distractor_notes": {
+          "B": "誤取 y 係數 2 為 k 值",
+          "C": "直接取常數項 6 為 k 值",
+          "D": "誤將 2 × 4 = 8 作答"
+        }
+      },
+      "emi": {
+        "stem": "The system of equations x + 2y = 3 and 2x + ky = 6 has infinitely many solutions. Find the value of k.",
+        "options": {
+          "A": "k = 4",
+          "B": "k = 2",
+          "C": "k = 6",
+          "D": "k = 8"
+        },
+        "answer": "A",
+        "steps": [
+          "For infinitely many solutions the coefficient ratios must be equal: [[f:1¦2]] = [[f:2¦k]] = [[f:3¦6]]. [1M]",
+          "From [[f:1¦2]] = [[f:2¦k]] we obtain k = 4, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.3-2",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.3",
+      "tags": [
+        "M2S3.3"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求方程 x[[sup:2]] - mx + 4 = 0 有實根時 m 的取值範圍。",
+        "options": {
+          "A": "-4 ≤ m ≤ 4",
+          "B": "m ≥ 4",
+          "C": "m ≤ -4 或 m ≥ 4",
+          "D": "m ≤ -4"
+        },
+        "answer": "C",
+        "steps": [
+          "判別式 Δ = (-m)[[sup:2]] - 4(1)(4) = m[[sup:2]] - 16 ≥ 0。[1M]",
+          "故 m ≤ -4 或 m ≥ 4，選 C。[1A]"
+        ],
+        "common_trap": "A：誤取 Δ ≤ 0 的範圍；B：只取 m ≥ 4，遺漏 m ≤ -4；D：只取 m ≤ -4，遺漏 m ≥ 4",
+        "distractor_notes": {
+          "A": "誤取 Δ ≤ 0 的範圍",
+          "B": "只取 m ≥ 4，遺漏 m ≤ -4",
+          "D": "只取 m ≤ -4，遺漏 m ≥ 4"
+        }
+      },
+      "emi": {
+        "stem": "Find the range of values of m for which the equation x[[sup:2]] - mx + 4 = 0 has real roots.",
+        "options": {
+          "A": "-4 ≤ m ≤ 4",
+          "B": "m ≥ 4",
+          "C": "m ≤ -4 or m ≥ 4",
+          "D": "m ≤ -4"
+        },
+        "answer": "C",
+        "steps": [
+          "The discriminant Δ = (-m)[[sup:2]] - 4(1)(4) = m[[sup:2]] - 16 ≥ 0. [1M]",
+          "Hence m ≤ -4 or m ≥ 4, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.3-3",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.3",
+      "tags": [
+        "M2S3.3"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知聯立方程 x - y = 1 與 2x - 2y = 2 有無窮多解，以參數 t 表達其通解。",
+        "options": null,
+        "answer": "(x, y) = (1 + t, t), t ∈ ℝ",
+        "steps": [
+          "第二式為第一式的 2 倍，兩式相同，故有無窮多解。[1M]",
+          "設 y = t，代入 x - y = 1 得 x = 1 + t。[1M]",
+          "故通解為 (x, y) = (1 + t, t)，其中 t 為任意實數。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The system x - y = 1 and 2x - 2y = 2 has infinitely many solutions. Express the general solution using a parameter t.",
+        "options": null,
+        "answer": "(x, y) = (1 + t, t), t ∈ ℝ",
+        "steps": [
+          "The second equation is twice the first, so the two equations are identical and the system has infinitely many solutions. [1M]",
+          "Let y = t; substituting into x - y = 1 gives x = 1 + t. [1M]",
+          "Hence the general solution is (x, y) = (1 + t, t), where t is any real number. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.3-4",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.3",
+      "tags": [
+        "M2S3.3"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知聯立方程 3x + py = 6 與 x + 2y = 2 有無窮多解，求 p 的值。",
+        "options": {
+          "A": "p = 3",
+          "B": "p = 6",
+          "C": "p = 9",
+          "D": "p = 12"
+        },
+        "answer": "B",
+        "steps": [
+          "行列式 3 × 2 - p × 1 = 6 - p = 0。[1M]",
+          "故 p = 6，選 B。[1A]"
+        ],
+        "common_trap": "A：誤取 x 係數 3 為 p 值；C：誤將 [[f:6¦2]] × 3 = 9；D：誤將常數項 6 × 2 = 12",
+        "distractor_notes": {
+          "A": "誤取 x 係數 3 為 p 值",
+          "C": "誤將 [[f:6¦2]] × 3 = 9",
+          "D": "誤將常數項 6 × 2 = 12"
+        }
+      },
+      "emi": {
+        "stem": "The system 3x + py = 6 and x + 2y = 2 has infinitely many solutions. Determine the value of p.",
+        "options": {
+          "A": "p = 3",
+          "B": "p = 6",
+          "C": "p = 9",
+          "D": "p = 12"
+        },
+        "answer": "B",
+        "steps": [
+          "The determinant 3 × 2 - p × 1 = 6 - p = 0. [1M]",
+          "Hence p = 6, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.3-5",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.3",
+      "tags": [
+        "M2S3.3"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設聯立方程 x + 2y = 3 與 2x + my = 6 有無窮多解。\n（a）求 m 的值並以參數 t 寫出通解。\n（b）判別方程 t[[sup:2]] + mt + 4 = 0 是否有實根。",
+        "options": null,
+        "answer": "m = 4; (x, y) = (3 - 2t, t); Δ = 0, real repeated root t = -2",
+        "steps": [
+          "由無窮多解條件 [[f:1¦2]] = [[f:2¦m]] = [[f:3¦6]]，得 m = 4。[1M]",
+          "通解為 (x, y) = (3 - 2t, t)。[1M]",
+          "判別式 Δ = m[[sup:2]] - 16 = 16 - 16 = 0。[1M]",
+          "故有實根（重根），t = -2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The system x + 2y = 3 and 2x + my = 6 has infinitely many solutions.\n(a) Find m and write the general solution in parametric form using t.\n(b) Determine whether the equation t[[sup:2]] + mt + 4 = 0 has real roots.",
+        "options": null,
+        "answer": "m = 4; (x, y) = (3 - 2t, t); Δ = 0, real repeated root t = -2",
+        "steps": [
+          "From the condition for infinitely many solutions [[f:1¦2]] = [[f:2¦m]] = [[f:3¦6]], we get m = 4. [1M]",
+          "The general solution is (x, y) = (3 - 2t, t). [1M]",
+          "The discriminant Δ = m[[sup:2]] - 16 = 16 - 16 = 0. [1M]",
+          "Hence a real repeated root exists: t = -2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.3-6",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.3",
+      "tags": [
+        "M2S3.3"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮聯立方程 x + ky = 3 與 3x + 6y = 9。\n（a）求使方程組有無窮多解的 k 值，並寫出通解。\n（b）利用判別式判斷方程 t[[sup:2]] + kt - 3 = 0 是否有實根，若有則求之。",
+        "options": null,
+        "answer": "k = 2; (x, y) = (3 - 2t, t); t = 1 or t = -3",
+        "steps": [
+          "行列式 1 × 6 - k × 3 = 6 - 3k = 0，故 k = 2。[1M]",
+          "代入 k = 2，方程化為 x + 2y = 3，通解為 (x, y) = (3 - 2t, t)。[1M]",
+          "判別式 Δ = k[[sup:2]] + 12 = 4 + 12 = 16 > 0。[1M]",
+          "故方程有兩相異實根，t = [[f:-2 ± 4¦2]] = 1 或 t = -3。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the system x + ky = 3 and 3x + 6y = 9.\n(a) Find the value of k for which the system has infinitely many solutions and write the general solution.\n(b) Use the discriminant to determine whether t[[sup:2]] + kt - 3 = 0 has real roots, and find them if they exist.",
+        "options": null,
+        "answer": "k = 2; (x, y) = (3 - 2t, t); t = 1 or t = -3",
+        "steps": [
+          "The determinant 1 × 6 - k × 3 = 6 - 3k = 0, so k = 2. [1M]",
+          "Substituting k = 2, the equation becomes x + 2y = 3 with general solution (x, y) = (3 - 2t, t). [1M]",
+          "The discriminant Δ = k[[sup:2]] + 12 = 4 + 12 = 16 > 0. [1M]",
+          "Hence the equation has two distinct real roots: t = [[f:-2 ± 4¦2]] = 1 or t = -3. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2S3.3-7",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2S3.3",
+      "tags": [
+        "M2S3.3"
+      ],
+      "l3_tab_id": "M2SYS-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮聯立方程 (k+2)x + 4y = 2k+4 與 3x + (k+1)y = 6。\n（a）求所有使方程組有無窮多解的 k 值。\n（b）對每個 k 值，以參數 t 寫出通解。\n（c）對每個 k 值，判別方程 x[[sup:2]] + (k+1)x + k = 0 是否有實根，若有則求之。",
+        "options": null,
+        "answer": "k = 2 or k = -5; for k = 2: roots -1, -2; for k = -5: roots 5, -1",
+        "steps": [
+          "行列式 (k+2)(k+1) - 12 = k[[sup:2]] + 3k - 10 = (k+5)(k-2) = 0，故 k = 2 或 k = -5。[2M]",
+          "當 k = 2 時，方程化為 x + y = 2，通解 (x, y) = (2 - t, t)；當 k = -5 時，方程化為 -3x + 4y = -6，通解 (x, y) = (2 + [[f:4¦3]]t, t)。[2M]",
+          "對 k = 2：Δ = 9 - 8 = 1 > 0；對 k = -5：Δ = 16 + 20 = 36 > 0。[1M]",
+          "兩者皆有實根。k = 2 時 x = -1 或 x = -2；k = -5 時 x = 5 或 x = -1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the system (k+2)x + 4y = 2k+4 and 3x + (k+1)y = 6.\n(a) Find all values of k for which the system has infinitely many solutions.\n(b) For each such k, write the general solution using a parameter t.\n(c) For each such k, determine whether x[[sup:2]] + (k+1)x + k = 0 has real roots, and find them if they exist.",
+        "options": null,
+        "answer": "k = 2 or k = -5; for k = 2: roots -1, -2; for k = -5: roots 5, -1",
+        "steps": [
+          "The determinant (k+2)(k+1) - 12 = k[[sup:2]] + 3k - 10 = (k+5)(k-2) = 0, so k = 2 or k = -5. [2M]",
+          "For k = 2, the equation reduces to x + y = 2 with general solution (x, y) = (2 - t, t); for k = -5, the equation reduces to -3x + 4y = -6 with general solution (x, y) = (2 + [[f:4¦3]]t, t). [2M]",
+          "For k = 2: Δ = 9 - 8 = 1 > 0; for k = -5: Δ = 16 + 20 = 36 > 0. [1M]",
+          "Both cases yield real roots. For k = 2, x = -1 or x = -2; for k = -5, x = 5 or x = -1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2SYS-INT-1",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2SYS-T1",
+      "tags": [
+        "M2SYS-T1",
+        "M2SYS-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解二元一次聯立方程組 [[cases:2x + y = 7 ;; x - y = 2]]。",
+        "options": {
+          "A": "x = 3, y = 1",
+          "B": "x = 1, y = 3",
+          "C": "x = 3, y = -1",
+          "D": "x = -3, y = 1"
+        },
+        "answer": "A",
+        "steps": [
+          "兩式相加得 3x = 9，故 x = 3。[1M]",
+          "代回 x - y = 2 得 y = 1，故解為 x = 3, y = 1，選 A。[1A]"
+        ],
+        "common_trap": "B：將 x 與 y 的值互換；C：代回時 y 的符號取反；D：相加時誤為 3x = -9",
+        "distractor_notes": {
+          "B": "將 x 與 y 的值互換",
+          "C": "代回時 y 的符號取反",
+          "D": "相加時誤為 3x = -9"
+        }
+      },
+      "emi": {
+        "stem": "Solve the simultaneous linear equations [[cases:2x + y = 7 ;; x - y = 2]].",
+        "options": {
+          "A": "x = 3, y = 1",
+          "B": "x = 1, y = 3",
+          "C": "x = 3, y = -1",
+          "D": "x = -3, y = 1"
+        },
+        "answer": "A",
+        "steps": [
+          "Adding the two equations gives 3x = 9, so x = 3. [1M]",
+          "Substituting back into x - y = 2 gives y = 1, hence the solution is x = 3, y = 1, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2SYS-INT-2",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2SYS-T2",
+      "tags": [
+        "M2SYS-T2",
+        "M2SYS-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 1 ;; 1 & 1]]，且 A[[mat:x ;; y]] = [[mat:5 ;; 3]]。求 x + y。",
+        "options": {
+          "A": "2",
+          "B": "3",
+          "C": "4",
+          "D": "5"
+        },
+        "answer": "B",
+        "steps": [
+          "det A = (2)(1) - (1)(1) = 1，故 A[[sup:-1]] = [[mat:1 & -1 ;; -1 & 2]]。[1M]",
+          "[[mat:x ;; y]] = A[[sup:-1]][[mat:5 ;; 3]] = [[mat:5 - 3 ;; -5 + 6]] = [[mat:2 ;; 1]]，故 x + y = 3，選 B。[1A]"
+        ],
+        "common_trap": "A：僅取 x = 2 而漏加 y；C：誤將 det A 視為 2 後計算錯亂；D：直接以右側常數和 5 + 3 除以 2",
+        "distractor_notes": {
+          "A": "僅取 x = 2 而漏加 y",
+          "C": "誤將 det A 視為 2 後計算錯亂",
+          "D": "直接以右側常數和 5 + 3 除以 2"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 1 ;; 1 & 1]], and A[[mat:x ;; y]] = [[mat:5 ;; 3]]. Find x + y.",
+        "options": {
+          "A": "2",
+          "B": "3",
+          "C": "4",
+          "D": "5"
+        },
+        "answer": "B",
+        "steps": [
+          "det A = (2)(1) - (1)(1) = 1, so A[[sup:-1]] = [[mat:1 & -1 ;; -1 & 2]]. [1M]",
+          "[[mat:x ;; y]] = A[[sup:-1]][[mat:5 ;; 3]] = [[mat:5 - 3 ;; -5 + 6]] = [[mat:2 ;; 1]], hence x + y = 3, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2SYS-INT-3",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2SYS-T2",
+      "tags": [
+        "M2SYS-T2",
+        "M2SYS-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知二元一次聯立方程組 [[cases:x + 2y = 5 ;; 2x + 4y = k]]，其中 k 為實常數。\n(a) 求 k 的值使方程組有無窮多解。\n(b) 承 (a)，以參數 t ∈ ℝ 表示方程組的所有解。",
+        "options": null,
+        "answer": "(a) k = 10; (b) (x, y) = (5 - 2t, t), t ∈ ℝ",
+        "steps": [
+          "(a) 係數行列式 Δ = (1)(4) - (2)(2) = 0，故方程組可能無解或有無窮多解；要無窮多解須常數項同比例：[[f:5¦k]] = [[f:1¦2]]。[1M]",
+          "解得 k = 10。[1A]",
+          "(b) 此時 x + 2y = 5，令 y = t，則 x = 5 - 2t。[1M]",
+          "故所有解為 (x, y) = (5 - 2t, t)，t ∈ ℝ。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the simultaneous linear equations [[cases:x + 2y = 5 ;; 2x + 4y = k]], where k is a real constant.\n(a) Find the value of k for which the system has infinitely many solutions.\n(b) Using the result of (a), express all solutions of the system in terms of a parameter t ∈ ℝ.",
+        "options": null,
+        "answer": "(a) k = 10; (b) (x, y) = (5 - 2t, t), t ∈ ℝ",
+        "steps": [
+          "(a) The determinant of coefficients Δ = (1)(4) - (2)(2) = 0, so the system may have no solution or infinitely many solutions; for infinitely many solutions the constant terms must be proportional: [[f:5¦k]] = [[f:1¦2]]. [1M]",
+          "Solving gives k = 10. [1A]",
+          "(b) Then x + 2y = 5; let y = t, so x = 5 - 2t. [1M]",
+          "Hence all solutions are (x, y) = (5 - 2t, t), t ∈ ℝ. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2SYS-INT-4",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT",
+      "tags": [
+        "M2MAT",
+        "M2SYS-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:3 & 2 ;; 5 & 3]]。利用 A[[sup:-1]] 解 A[[mat:x ;; y]] = [[mat:1 ;; 1]]。",
+        "options": null,
+        "answer": "x = -1, y = 2",
+        "steps": [
+          "det A = (3)(3) - (2)(5) = -1。[1M]",
+          "A[[sup:-1]] = [[f:1¦-1]][[mat:3 & -2 ;; -5 & 3]] = [[mat:-3 & 2 ;; 5 & -3]]。[1M]",
+          "[[mat:x ;; y]] = A[[sup:-1]][[mat:1 ;; 1]] = [[mat:-3 + 2 ;; 5 - 3]] = [[mat:-1 ;; 2]]。[1M]",
+          "故 x = -1, y = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:3 & 2 ;; 5 & 3]]. Using A[[sup:-1]], solve A[[mat:x ;; y]] = [[mat:1 ;; 1]].",
+        "options": null,
+        "answer": "x = -1, y = 2",
+        "steps": [
+          "det A = (3)(3) - (2)(5) = -1. [1M]",
+          "A[[sup:-1]] = [[f:1¦-1]][[mat:3 & -2 ;; -5 & 3]] = [[mat:-3 & 2 ;; 5 & -3]]. [1M]",
+          "[[mat:x ;; y]] = A[[sup:-1]][[mat:1 ;; 1]] = [[mat:-3 + 2 ;; 5 - 3]] = [[mat:-1 ;; 2]]. [1M]",
+          "Hence x = -1, y = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2SYS-INT-5",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2SYS-T1",
+      "tags": [
+        "M2SYS-T1",
+        "M2SYS-T2",
+        "M2SYS-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知聯立方程組 [[cases:2x + y = 1 ;; 4x + 2y = k ;; 3x - y = 4]]，其中 k 為實常數。求 k 的值使方程組相容，並求此時的解。",
+        "options": null,
+        "answer": "k = 2; x = 1, y = -1",
+        "steps": [
+          "由第一式與第三式 [[cases:2x + y = 1 ;; 3x - y = 4]]，相加得 5x = 5，故 x = 1。[1M]",
+          "代回第一式：2(1) + y = 1，故 y = -1。[1M]",
+          "得 x = 1, y = -1。[1A]",
+          "代入第二式：4(1) + 2(-1) = 2，故 k = 2。[1M]",
+          "此時三式一致，方程組相容，唯一解為 x = 1, y = -1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the simultaneous equations [[cases:2x + y = 1 ;; 4x + 2y = k ;; 3x - y = 4]], where k is a real constant. Find the value of k for which the system is consistent, and find the corresponding solution.",
+        "options": null,
+        "answer": "k = 2; x = 1, y = -1",
+        "steps": [
+          "From the first and third equations [[cases:2x + y = 1 ;; 3x - y = 4]], adding gives 5x = 5, so x = 1. [1M]",
+          "Substituting into the first equation: 2(1) + y = 1, so y = -1. [1M]",
+          "Thus x = 1, y = -1. [1A]",
+          "Substituting into the second equation: 4(1) + 2(-1) = 2, so k = 2. [1M]",
+          "The three equations are then consistent, and the unique solution is x = 1, y = -1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2SYS-INT-6",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2SYS-T1",
+      "tags": [
+        "M2SYS-T1",
+        "M2SYS-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": "S6-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解三元一次聯立方程組 [[cases:x + y + z = 6 ;; 2x - y + z = 3 ;; x + 2y - z = 2]]。",
+        "options": null,
+        "answer": "x = 1, y = 2, z = 3",
+        "steps": [
+          "先檢驗係數行列式 Δ = 1(1 - 2) - 1(-2 - 1) + 1(4 + 1) = -1 + 3 + 5 = 7 ≠ 0，故方程組有唯一解。[1M]",
+          "由 (1) − (2) 得 -x + 2y = 3，即 x = 2y - 3。[1M]",
+          "由 (1) + (3) 得 2x + 3y = 8。[1M]",
+          "代入：2(2y - 3) + 3y = 8，化簡得 7y = 14，故 y = 2。[1M]",
+          "故 x = 2(2) - 3 = 1，且 z = 6 - 1 - 2 = 3。[1A]",
+          "故解為 x = 1, y = 2, z = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the simultaneous linear equations in three unknowns [[cases:x + y + z = 6 ;; 2x - y + z = 3 ;; x + 2y - z = 2]].",
+        "options": null,
+        "answer": "x = 1, y = 2, z = 3",
+        "steps": [
+          "First check the determinant of coefficients Δ = 1(1 - 2) - 1(-2 - 1) + 1(4 + 1) = -1 + 3 + 5 = 7 ≠ 0, so the system has a unique solution. [1M]",
+          "From (1) − (2): -x + 2y = 3, i.e. x = 2y - 3. [1M]",
+          "From (1) + (3): 2x + 3y = 8. [1M]",
+          "Substituting: 2(2y - 3) + 3y = 8, which simplifies to 7y = 14, so y = 2. [1M]",
+          "Hence x = 2(2) - 3 = 1, and z = 6 - 1 - 2 = 3. [1A]",
+          "Therefore the solution is x = 1, y = 2, z = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2SYS-INT-7",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT",
+      "tags": [
+        "M2MAT",
+        "M2SYS-T1",
+        "M2SYS-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "structured",
+      "difficulty": "integrated",
+      "marks": 7,
+      "est_minutes": 8,
+      "grade_hint": "S6-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 1 ;; 1 & 3]]。\n(a) 求 A[[sup:-1]]。\n(b) 利用 A[[sup:-1]] 解 A[[mat:x ;; y]] = [[mat:5 ;; 5]]。\n(c) 考慮方程組 [[cases:2x + y = k ;; x + 3y = k + 2]]，其中 k 為實常數。求 k 須滿足的條件使方程組有唯一解，並以 k 表示 x + y。",
+        "options": null,
+        "answer": "(a) A[[sup:-1]] = (1/5)[[mat:3 & -1 ;; -1 & 2]]; (b) x = 2, y = 1; (c) 對所有實數 k 均有唯一解，x + y = (3k + 2)/5",
+        "steps": [
+          "(a) det A = (2)(3) - (1)(1) = 5。[1M]",
+          "A[[sup:-1]] = [[f:1¦5]][[mat:3 & -1 ;; -1 & 2]] = [[mat:[[f:3¦5]] & -[[f:1¦5]] ;; -[[f:1¦5]] & [[f:2¦5]]]]。[1A]",
+          "(b) [[mat:x ;; y]] = A[[sup:-1]][[mat:5 ;; 5]] = [[f:1¦5]][[mat:3(5) - 1(5) ;; -1(5) + 2(5)]] = [[mat:2 ;; 1]]。[1M]",
+          "故 x = 2, y = 1。[1A]",
+          "(c) 因 det A = 5 ≠ 0，對所有實數 k 方程組均有唯一解。[1M]",
+          "[[mat:x ;; y]] = A[[sup:-1]][[mat:k ;; k + 2]] = [[f:1¦5]][[mat:3k - (k + 2) ;; -k + 2(k + 2)]] = [[mat:[[f:2k - 2¦5]] ;; [[f:k + 4¦5]]]]。[1M]",
+          "故 x + y = [[f:(2k - 2) + (k + 4)¦5]] = [[f:3k + 2¦5]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 1 ;; 1 & 3]].\n(a) Find A[[sup:-1]].\n(b) Using A[[sup:-1]], solve A[[mat:x ;; y]] = [[mat:5 ;; 5]].\n(c) Consider the system [[cases:2x + y = k ;; x + 3y = k + 2]], where k is a real constant. Find the condition on k for the system to have a unique solution, and express x + y in terms of k.",
+        "options": null,
+        "answer": "(a) A[[sup:-1]] = (1/5)[[mat:3 & -1 ;; -1 & 2]]; (b) x = 2, y = 1; (c) 對所有實數 k 均有唯一解，x + y = (3k + 2)/5",
+        "steps": [
+          "(a) det A = (2)(3) - (1)(1) = 5. [1M]",
+          "A[[sup:-1]] = [[f:1¦5]][[mat:3 & -1 ;; -1 & 2]] = [[mat:[[f:3¦5]] & -[[f:1¦5]] ;; -[[f:1¦5]] & [[f:2¦5]]]]. [1A]",
+          "(b) [[mat:x ;; y]] = A[[sup:-1]][[mat:5 ;; 5]] = [[f:1¦5]][[mat:3(5) - 1(5) ;; -1(5) + 2(5)]] = [[mat:2 ;; 1]]. [1M]",
+          "Hence x = 2, y = 1. [1A]",
+          "(c) Since det A = 5 ≠ 0, the system has a unique solution for every real number k. [1M]",
+          "[[mat:x ;; y]] = A[[sup:-1]][[mat:k ;; k + 2]] = [[f:1¦5]][[mat:3k - (k + 2) ;; -k + 2(k + 2)]] = [[mat:[[f:2k - 2¦5]] ;; [[f:k + 4¦5]]]]. [1M]",
+          "Therefore x + y = [[f:(2k - 2) + (k + 4)¦5]] = [[f:3k + 2¦5]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2SYS-INT-8",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2SYS-T2",
+      "tags": [
+        "M2SYS-T2",
+        "M2SYS-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "structured",
+      "difficulty": "challenge",
+      "marks": 8,
+      "est_minutes": 10,
+      "grade_hint": "S6-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 k 為實常數，考慮聯立方程組\n(k - 1)x + 2y = 3 ⋯ (1)\n2x + (k - 1)y = 3 ⋯ (2)\n(a) 求 k 的所有值使方程組有無窮多解，並以參數 t ∈ ℝ 表示此時的所有解。\n(b) 求 k 的所有值使方程組無解。\n(c) 當 k = 0 時，求方程組的解。",
+        "options": null,
+        "answer": "(a) k = 3; (x, y) = (3/2 - t, t), t ∈ ℝ; (b) k = -1; (c) x = 3, y = 3",
+        "steps": [
+          "(a) 令係數行列式 Δ = (k - 1)[[sup:2]] - 4 = 0，則 (k - 1)[[sup:2]] = 4，k - 1 = ± 2，故 k = 3 或 k = -1。[1M]",
+          "檢驗 k = 3：兩式皆為 2x + 2y = 3，即 x + y = [[f:3¦2]]，為相依方程，故有無窮多解。[1M]",
+          "令 y = t，則 x = [[f:3¦2]] - t，故所有解為 (x, y) = ([[f:3¦2]] - t, t)，t ∈ ℝ。[1A]",
+          "(b) 檢驗 k = -1：方程 (1) 為 -2x + 2y = 3，即 x - y = -[[f:3¦2]]；方程 (2) 為 2x - 2y = 3，即 x - y = [[f:3¦2]]。[1M]",
+          "兩式左側相同而右側矛盾，故方程組無解，此時 k = -1。[1A]",
+          "(c) 當 k = 0，方程組為 [[cases:-x + 2y = 3 ;; 2x - y = 3]]。由第一式 x = 2y - 3。[1M]",
+          "代入第二式：2(2y - 3) - y = 3，化簡得 3y = 9，故 y = 3，且 x = 3。[1M]",
+          "故解為 x = 3, y = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let k be a real constant. Consider the simultaneous equations\n(k - 1)x + 2y = 3 ⋯ (1)\n2x + (k - 1)y = 3 ⋯ (2)\n(a) Find all values of k for which the system has infinitely many solutions, and express all solutions in terms of a parameter t ∈ ℝ.\n(b) Find all values of k for which the system has no solution.\n(c) When k = 0, solve the system.",
+        "options": null,
+        "answer": "(a) k = 3; (x, y) = (3/2 - t, t), t ∈ ℝ; (b) k = -1; (c) x = 3, y = 3",
+        "steps": [
+          "(a) Setting the determinant of coefficients Δ = (k - 1)[[sup:2]] - 4 = 0 gives (k - 1)[[sup:2]] = 4, so k - 1 = ± 2, hence k = 3 or k = -1. [1M]",
+          "Checking k = 3: both equations reduce to 2x + 2y = 3, i.e. x + y = [[f:3¦2]], which are dependent, so there are infinitely many solutions. [1M]",
+          "Let y = t, then x = [[f:3¦2]] - t; hence all solutions are (x, y) = ([[f:3¦2]] - t, t), t ∈ ℝ. [1A]",
+          "(b) Checking k = -1: equation (1) becomes -2x + 2y = 3, i.e. x - y = -[[f:3¦2]]; equation (2) becomes 2x - 2y = 3, i.e. x - y = [[f:3¦2]]. [1M]",
+          "The left-hand sides are identical while the right-hand sides contradict, so the system has no solution, with k = -1. [1A]",
+          "(c) When k = 0, the system is [[cases:-x + 2y = 3 ;; 2x - y = 3]]. From the first equation, x = 2y - 3. [1M]",
+          "Substituting into the second equation: 2(2y - 3) - y = 3, which simplifies to 3y = 9, so y = 3 and x = 3. [1M]",
+          "Therefore the solution is x = 3, y = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2SYS-INT-9",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2SYS-T1-DET2",
+      "tags": [
+        "M2SYS-T1-DET2",
+        "M2SYS-T1-DET3"
+      ],
+      "l3_tab_id": "M2SYS",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A 為 2 × 2 矩陣且 det(A) = -3。求 det(2A) - det(A) 的值。",
+        "options": {
+          "A": "-9",
+          "B": "-3",
+          "C": "-15",
+          "D": "-12"
+        },
+        "answer": "A",
+        "steps": [
+          "對二階矩陣，det(2A) = 2[[sup:2]] det(A) = 4 × (-3) = -12。[1M]",
+          "det(2A) - det(A) = -12 - (-3) = -9，選 A。[1A]"
+        ],
+        "common_trap": "B：誤以為 det(2A) = 2 det(A)，得 -6 - (-3) = -3；C：計算 det(2A) - det(A) 時將 det(A) 視為 +3，得 -12 - 3 = -15；D：只計算 det(2A) = -12，未減去 det(A)",
+        "distractor_notes": {
+          "B": "誤以為 det(2A) = 2 det(A)，得 -6 - (-3) = -3",
+          "C": "計算 det(2A) - det(A) 時將 det(A) 視為 +3，得 -12 - 3 = -15",
+          "D": "只計算 det(2A) = -12，未減去 det(A)"
+        }
+      },
+      "emi": {
+        "stem": "Let A be a 2 × 2 matrix with det(A) = -3. Find the value of det(2A) - det(A).",
+        "options": {
+          "A": "-9",
+          "B": "-3",
+          "C": "-15",
+          "D": "-12"
+        },
+        "answer": "A",
+        "steps": [
+          "For a 2 × 2 matrix, det(2A) = 2[[sup:2]] det(A) = 4 × (-3) = -12. [1M]",
+          "det(2A) - det(A) = -12 - (-3) = -9, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2SYS-INT-10",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2SYS-T2-CRAMER",
+      "tags": [
+        "M2SYS-T2-CRAMER",
+        "M2SYS-T2-SOLVE"
+      ],
+      "l3_tab_id": "M2SYS",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以克萊默法則解聯立方程 [[cases:3x + 2y = 7 ;; x - 2y = 5]]。",
+        "options": null,
+        "answer": "x = 3, y = -1",
+        "steps": [
+          "係數行列式 D = [[det:3 & 2 ;; 1 & -2]] = -6 - 2 = -8。[1M]",
+          "D[[sub:x]] = [[det:7 & 2 ;; 5 & -2]] = -14 - 10 = -24，D[[sub:y]] = [[det:3 & 7 ;; 1 & 5]] = 15 - 7 = 8。[1M]",
+          "x = [[f:D[[sub:x]]¦D]] = [[f:-24¦-8]] = 3，y = [[f:D[[sub:y]]¦D]] = [[f:8¦-8]] = -1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Use Cramer's rule to solve the system [[cases:3x + 2y = 7 ;; x - 2y = 5]].",
+        "options": null,
+        "answer": "x = 3, y = -1",
+        "steps": [
+          "The determinant of coefficients is D = [[det:3 & 2 ;; 1 & -2]] = -6 - 2 = -8. [1M]",
+          "D[[sub:x]] = [[det:7 & 2 ;; 5 & -2]] = -14 - 10 = -24 and D[[sub:y]] = [[det:3 & 7 ;; 1 & 5]] = 15 - 7 = 8. [1M]",
+          "x = [[f:D[[sub:x]]¦D]] = [[f:-24¦-8]] = 3 and y = [[f:D[[sub:y]]¦D]] = [[f:8¦-8]] = -1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2SYS-INT-11",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2SYS-T1-DET3",
+      "tags": [
+        "M2SYS-T1-DET3",
+        "M2SYS-T3-INVERSE"
+      ],
+      "l3_tab_id": "M2SYS",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求行列式 [[det:1 & 2 & 3 ;; 2 & -1 & 1 ;; 3 & 0 & -2]] 的值，並由此判斷對應矩陣是否可逆。",
+        "options": null,
+        "answer": "D = 25; matrix invertible",
+        "steps": [
+          "沿第一行展開：D = 1 [[det:-1 & 1 ;; 0 & -2]] - 2 [[det:2 & 1 ;; 3 & -2]] + 3 [[det:2 & -1 ;; 3 & 0]]。[1M]",
+          "各二階子式依次為 [[det:-1 & 1 ;; 0 & -2]] = 2、[[det:2 & 1 ;; 3 & -2]] = -7、[[det:2 & -1 ;; 3 & 0]] = 3。[1M]",
+          "D = 1 × 2 - 2 × (-7) + 3 × 3 = 2 + 14 + 9 = 25。[1M]",
+          "因 D = 25 ≠ 0，故矩陣可逆。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Evaluate the determinant [[det:1 & 2 & 3 ;; 2 & -1 & 1 ;; 3 & 0 & -2]], and hence determine whether the corresponding matrix is invertible.",
+        "options": null,
+        "answer": "D = 25; matrix invertible",
+        "steps": [
+          "Expanding along the first row: D = 1 [[det:-1 & 1 ;; 0 & -2]] - 2 [[det:2 & 1 ;; 3 & -2]] + 3 [[det:2 & -1 ;; 3 & 0]]. [1M]",
+          "The three 2 × 2 minors are [[det:-1 & 1 ;; 0 & -2]] = 2, [[det:2 & 1 ;; 3 & -2]] = -7 and [[det:2 & -1 ;; 3 & 0]] = 3. [1M]",
+          "D = 1 × 2 - 2 × (-7) + 3 × 3 = 2 + 14 + 9 = 25. [1M]",
+          "Since D = 25 ≠ 0, the matrix is invertible. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2SYS-INT-12",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2SYS-T1-DET3",
+      "tags": [
+        "M2SYS-T1-DET3",
+        "M2SYS-T2-CRAMER",
+        "M2SYS-T2-SOLVE"
+      ],
+      "l3_tab_id": "M2SYS",
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮聯立方程 [[cases:x + y + z = 6 ;; 2x - y + z = 3 ;; x + 2y - z = 2]]。 (a) 求係數矩陣的行列式 D。 (b) 以克萊默法則求 x、y、z。",
+        "options": null,
+        "answer": "(a) D = 7; (b) x = 1, y = 2, z = 3",
+        "steps": [
+          "D = [[det:1 & 1 & 1 ;; 2 & -1 & 1 ;; 1 & 2 & -1]]；沿第一行展開得 D = 1(-1+2) - 1(-2-1) + 1(4+1) = 1 + 3 + 5 = 7。[1M]",
+          "D[[sub:x]] = [[det:6 & 1 & 1 ;; 3 & -1 & 1 ;; 2 & 2 & -1]] = 6(1-2) - 1(-3-2) + 1(6+2) = -6 + 5 + 8 = 7。[1M]",
+          "D[[sub:y]] = [[det:1 & 6 & 1 ;; 2 & 3 & 1 ;; 1 & 2 & -1]] = 1(-3-2) - 6(-2-1) + 1(4-3) = -5 + 18 + 1 = 14。[1M]",
+          "D[[sub:z]] = [[det:1 & 1 & 6 ;; 2 & -1 & 3 ;; 1 & 2 & 2]] = 1(-2-6) - 1(4-3) + 6(4+1) = -8 - 1 + 30 = 21。[1M]",
+          "x = [[f:7¦7]] = 1，y = [[f:14¦7]] = 2，z = [[f:21¦7]] = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the system [[cases:x + y + z = 6 ;; 2x - y + z = 3 ;; x + 2y - z = 2]]. (a) Find the determinant D of the coefficient matrix. (b) Use Cramer's rule to find x, y and z.",
+        "options": null,
+        "answer": "(a) D = 7; (b) x = 1, y = 2, z = 3",
+        "steps": [
+          "D = [[det:1 & 1 & 1 ;; 2 & -1 & 1 ;; 1 & 2 & -1]]; expanding along the first row gives D = 1(-1+2) - 1(-2-1) + 1(4+1) = 1 + 3 + 5 = 7. [1M]",
+          "D[[sub:x]] = [[det:6 & 1 & 1 ;; 3 & -1 & 1 ;; 2 & 2 & -1]] = 6(1-2) - 1(-3-2) + 1(6+2) = -6 + 5 + 8 = 7. [1M]",
+          "D[[sub:y]] = [[det:1 & 6 & 1 ;; 2 & 3 & 1 ;; 1 & 2 & -1]] = 1(-3-2) - 6(-2-1) + 1(4-3) = -5 + 18 + 1 = 14. [1M]",
+          "D[[sub:z]] = [[det:1 & 1 & 6 ;; 2 & -1 & 3 ;; 1 & 2 & 2]] = 1(-2-6) - 1(4-3) + 6(4+1) = -8 - 1 + 30 = 21. [1M]",
+          "x = [[f:7¦7]] = 1, y = [[f:14¦7]] = 2 and z = [[f:21¦7]] = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2SYS-INT-13",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2SYS-T2-SOLVE",
+      "tags": [
+        "M2SYS-T2-SOLVE",
+        "M2SYS-T3-INVERSE",
+        "M2SYS-T3-MATEQ"
+      ],
+      "l3_tab_id": "M2SYS",
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 2 ;; 3 & 4]]，B = [[mat:5 ;; 6]]。 (a) 求 A[[sup:-1]]。 (b) 利用 A[[sup:-1]] 解矩陣方程 AX = B。",
+        "options": null,
+        "answer": "(a) A[[sup:-1]] = [[mat:-2 & 1 ;; 3/2 & -1/2]]; (b) x = -4, y = 9/2",
+        "steps": [
+          "det(A) = 1 × 4 - 2 × 3 = -2 ≠ 0，故 A 可逆。[1M]",
+          "A[[sup:-1]] = [[f:1¦-2]][[mat:4 & -2 ;; -3 & 1]] = [[mat:-2 & 1 ;; [[f:3¦2]] & -[[f:1¦2]]]]。[1M]",
+          "由 AX = B 得 X = A[[sup:-1]]B。[1M]",
+          "X = [[mat:-2 & 1 ;; [[f:3¦2]] & -[[f:1¦2]]]][[mat:5 ;; 6]] = [[mat:-10 + 6 ;; [[f:15¦2]] - 3]] = [[mat:-4 ;; [[f:9¦2]]]]。[1M]",
+          "故 x = -4，y = [[f:9¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 2 ;; 3 & 4]] and B = [[mat:5 ;; 6]]. (a) Find A[[sup:-1]]. (b) Using A[[sup:-1]], solve the matrix equation AX = B.",
+        "options": null,
+        "answer": "(a) A[[sup:-1]] = [[mat:-2 & 1 ;; 3/2 & -1/2]]; (b) x = -4, y = 9/2",
+        "steps": [
+          "det(A) = 1 × 4 - 2 × 3 = -2 ≠ 0, so A is invertible. [1M]",
+          "A[[sup:-1]] = [[f:1¦-2]][[mat:4 & -2 ;; -3 & 1]] = [[mat:-2 & 1 ;; [[f:3¦2]] & -[[f:1¦2]]]]. [1M]",
+          "From AX = B we have X = A[[sup:-1]]B. [1M]",
+          "X = [[mat:-2 & 1 ;; [[f:3¦2]] & -[[f:1¦2]]]][[mat:5 ;; 6]] = [[mat:-10 + 6 ;; [[f:15¦2]] - 3]] = [[mat:-4 ;; [[f:9¦2]]]]. [1M]",
+          "Hence x = -4 and y = [[f:9¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2SYS-INT-14",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-MUL",
+      "tags": [
+        "M2MAT-MUL",
+        "M2SYS-T3-INVERSE",
+        "M2SYS-T3-MATEQ"
+      ],
+      "l3_tab_id": "M2SYS",
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": "S6-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 1 ;; 2 & 3]]，I 為二階單位矩陣。 (a) 求 (A + I)[[sup:-1]]。 (b) 解矩陣方程 AX + X = [[mat:4 ;; 10]]。",
+        "options": null,
+        "answer": "(a) (A+I)[[sup:-1]] = [[mat:2/3 & -1/6 ;; -1/3 & 1/3]]; (b) X = [[mat:1 ;; 2]]",
+        "steps": [
+          "A + I = [[mat:2 & 1 ;; 2 & 4]]。[1M]",
+          "det(A + I) = 8 - 2 = 6 ≠ 0，故 A + I 可逆。[1M]",
+          "(A + I)[[sup:-1]] = [[f:1¦6]][[mat:4 & -1 ;; -2 & 2]] = [[mat:[[f:2¦3]] & -[[f:1¦6]] ;; -[[f:1¦3]] & [[f:1¦3]]]]。[1M]",
+          "由 AX + X = (A + I)X，原方程化為 (A + I)X = [[mat:4 ;; 10]]。[1M]",
+          "X = (A + I)[[sup:-1]][[mat:4 ;; 10]] = [[f:1¦6]][[mat:16 - 10 ;; -8 + 20]] = [[f:1¦6]][[mat:6 ;; 12]]。[1M]",
+          "X = [[mat:1 ;; 2]]，即 x = 1，y = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 1 ;; 2 & 3]] and let I be the 2 × 2 identity matrix. (a) Find (A + I)[[sup:-1]]. (b) Solve the matrix equation AX + X = [[mat:4 ;; 10]].",
+        "options": null,
+        "answer": "(a) (A+I)[[sup:-1]] = [[mat:2/3 & -1/6 ;; -1/3 & 1/3]]; (b) X = [[mat:1 ;; 2]]",
+        "steps": [
+          "A + I = [[mat:2 & 1 ;; 2 & 4]]. [1M]",
+          "det(A + I) = 8 - 2 = 6 ≠ 0, so A + I is invertible. [1M]",
+          "(A + I)[[sup:-1]] = [[f:1¦6]][[mat:4 & -1 ;; -2 & 2]] = [[mat:[[f:2¦3]] & -[[f:1¦6]] ;; -[[f:1¦3]] & [[f:1¦3]]]]. [1M]",
+          "Since AX + X = (A + I)X, the equation becomes (A + I)X = [[mat:4 ;; 10]]. [1M]",
+          "X = (A + I)[[sup:-1]][[mat:4 ;; 10]] = [[f:1¦6]][[mat:16 - 10 ;; -8 + 20]] = [[f:1¦6]][[mat:6 ;; 12]]. [1M]",
+          "X = [[mat:1 ;; 2]], i.e. x = 1 and y = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2SYS-INT-15",
+      "unit_code": "M2_09_LINEAR_SYS",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2SYS-T1-DET3",
+      "tags": [
+        "M2SYS-T1-DET3",
+        "M2SYS-T2-CRAMER",
+        "M2SYS-T2-SOLVE"
+      ],
+      "l3_tab_id": "M2SYS",
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 9,
+      "grade_hint": "S6-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮聯立方程 [[cases:x + 2y - z = 4 ;; 2x + my + z = 7 ;; 3x + y + mz = 7]]，其中 m 為實常數。 (a) 求係數矩陣的行列式 D（以 m 表示），並證明對所有實數 m，方程組均有唯一解。 (b) 當 m = 2 時，以克萊默法則求 x。",
+        "options": null,
+        "answer": "(a) D = m[[sup:2]] - m + 3, unique solution for all real m; (b) x = 1",
+        "steps": [
+          "D = [[det:1 & 2 & -1 ;; 2 & m & 1 ;; 3 & 1 & m]]；沿第一行展開：D = 1(m[[sup:2]] - 1) - 2(2m - 3) + (-1)(2 - 3m) = m[[sup:2]] - 1 - 4m + 6 - 2 + 3m = m[[sup:2]] - m + 3。[1M]",
+          "判別式 Δ = (-1)[[sup:2]] - 4(1)(3) = 1 - 12 = -11 < 0。[1M]",
+          "因 m[[sup:2]] - m + 3 首項係數為正且判別式為負，故 D > 0 對所有實數 m 成立，方程組均有唯一解。[1A]",
+          "當 m = 2 時，D = 4 - 2 + 3 = 5。[1M]",
+          "D[[sub:x]] = [[det:4 & 2 & -1 ;; 7 & 2 & 1 ;; 7 & 1 & 2]] = 4(4-1) - 2(14-7) + (-1)(7-14) = 12 - 14 + 7 = 5。[1M]",
+          "x = [[f:D[[sub:x]]¦D]] = [[f:5¦5]] = 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the system [[cases:x + 2y - z = 4 ;; 2x + my + z = 7 ;; 3x + y + mz = 7]], where m is a real constant. (a) Find the determinant D of the coefficient matrix in terms of m, and prove that the system has a unique solution for all real m. (b) When m = 2, use Cramer's rule to find x.",
+        "options": null,
+        "answer": "(a) D = m[[sup:2]] - m + 3, unique solution for all real m; (b) x = 1",
+        "steps": [
+          "D = [[det:1 & 2 & -1 ;; 2 & m & 1 ;; 3 & 1 & m]]; expanding along the first row: D = 1(m[[sup:2]] - 1) - 2(2m - 3) + (-1)(2 - 3m) = m[[sup:2]] - 1 - 4m + 6 - 2 + 3m = m[[sup:2]] - m + 3. [1M]",
+          "The discriminant is Δ = (-1)[[sup:2]] - 4(1)(3) = 1 - 12 = -11 < 0. [1M]",
+          "Since the leading coefficient of m[[sup:2]] - m + 3 is positive and the discriminant is negative, D > 0 for all real m, so the system always has a unique solution. [1A]",
+          "When m = 2, D = 4 - 2 + 3 = 5. [1M]",
+          "D[[sub:x]] = [[det:4 & 2 & -1 ;; 7 & 2 & 1 ;; 7 & 1 & 2]] = 4(4-1) - 2(14-7) + (-1)(7-14) = 12 - 14 + 7 = 5. [1M]",
+          "x = [[f:D[[sub:x]]¦D]] = [[f:5¦5]] = 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    }
+  ]
+}

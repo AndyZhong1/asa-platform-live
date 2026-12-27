@@ -1,0 +1,4949 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "M2_02_TRIG_IDENTITIES",
+  "track": "M2",
+  "domain_zh": "基礎知識",
+  "domain_en": "Foundation Knowledge",
+  "title_zh": "三角函數、弧度制與三角恆等式",
+  "title_en": "Trigonometric Functions, Radians and Identities",
+  "grade_range": [
+    "S4",
+    "S5"
+  ],
+  "status": "ready",
+  "question_count": 98,
+  "stats": {
+    "question_count": 98,
+    "cmi_count": 98,
+    "emi_count": 98,
+    "bilingual_count": 98,
+    "mc_count": 39,
+    "short_count": 40,
+    "long_count": 19,
+    "structured_count": 0,
+    "steps_cmi_count": 98,
+    "steps_emi_count": 98,
+    "trap_cmi_count": 39,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 36,
+      "challenge": 3,
+      "integrated": 17,
+      "standard": 42
+    }
+  },
+  "questions": [
+    {
+      "id": "M2T1.1-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.1",
+      "tags": [
+        "M2T1.1"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "把 150° 化為弧度。",
+        "options": {
+          "A": "[[f:5π¦6]]",
+          "B": "[[f:2π¦3]]",
+          "C": "[[f:5π¦12]]",
+          "D": "[[f:7π¦6]]"
+        },
+        "answer": "A",
+        "steps": [
+          "150° = 150 × [[f:π¦180]] = [[f:5π¦6]]。[1M]",
+          "故答案為 [[f:5π¦6]]，選 A。[1A]"
+        ],
+        "common_trap": "B：把 150° 誤當 120° 計算；C：將角度除以 2 而非乘以 [[f:π¦180]]；D：多加 [[f:π¦3]]，得到 210° 所對應的弧度",
+        "distractor_notes": {
+          "B": "把 150° 誤當 120° 計算",
+          "C": "將角度除以 2 而非乘以 [[f:π¦180]]",
+          "D": "多加 [[f:π¦3]]，得到 210° 所對應的弧度"
+        }
+      },
+      "emi": {
+        "stem": "Express 150° in radians.",
+        "options": {
+          "A": "[[f:5π¦6]]",
+          "B": "[[f:2π¦3]]",
+          "C": "[[f:5π¦12]]",
+          "D": "[[f:7π¦6]]"
+        },
+        "answer": "A",
+        "steps": [
+          "150° = 150 × [[f:π¦180]] = [[f:5π¦6]]. [1M]",
+          "The answer is [[f:5π¦6]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T1.1-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.1",
+      "tags": [
+        "M2T1.1"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "把 [[f:3π¦4]] 弧度化為度數。",
+        "options": {
+          "A": "120°",
+          "B": "135°",
+          "C": "150°",
+          "D": "210°"
+        },
+        "answer": "B",
+        "steps": [
+          "[[f:3π¦4]] × [[f:180¦π]] = 135°。[1M]",
+          "故答案為 135°，選 B。[1A]"
+        ],
+        "common_trap": "A：把 [[f:3π¦4]] 誤當 [[f:2π¦3]]，即 120°；C：把 [[f:3π¦4]] 誤當 [[f:5π¦6]]，即 150°；D：誤加 [[f:5π¦12]]，得到 [[f:7π¦6]] 的度數",
+        "distractor_notes": {
+          "A": "把 [[f:3π¦4]] 誤當 [[f:2π¦3]]，即 120°",
+          "C": "把 [[f:3π¦4]] 誤當 [[f:5π¦6]]，即 150°",
+          "D": "誤加 [[f:5π¦12]]，得到 [[f:7π¦6]] 的度數"
+        }
+      },
+      "emi": {
+        "stem": "Convert [[f:3π¦4]] radians to degrees.",
+        "options": {
+          "A": "120°",
+          "B": "135°",
+          "C": "150°",
+          "D": "210°"
+        },
+        "answer": "B",
+        "steps": [
+          "[[f:3π¦4]] × [[f:180¦π]] = 135°. [1M]",
+          "The answer is 135°, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T1.1-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.1",
+      "tags": [
+        "M2T1.1"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓的半徑為 8 cm，圓心角為 [[f:5π¦6]]。求弧長，答案以 π 表示。",
+        "options": null,
+        "answer": "[[f:20π¦3]] cm",
+        "steps": [
+          "弧長公式為 l = rθ。[1M]",
+          "代入：l = 8 × [[f:5π¦6]] = [[f:40π¦6]]。[1M]",
+          "化簡得 l = [[f:20π¦3]] cm。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle has radius 8 cm and central angle [[f:5π¦6]]. Find the arc length in terms of π.",
+        "options": null,
+        "answer": "[[f:20π¦3]] cm",
+        "steps": [
+          "The arc length formula is l = rθ. [1M]",
+          "Substituting: l = 8 × [[f:5π¦6]] = [[f:40π¦6]]. [1M]",
+          "Simplifying gives l = [[f:20π¦3]] cm. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T1.1-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.1",
+      "tags": [
+        "M2T1.1"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 cos[[f:7π¦6]] 的精確值。",
+        "options": {
+          "A": "[[f:[[r:3]]¦2]]",
+          "B": "[[f:1¦2]]",
+          "C": "-[[f:1¦2]]",
+          "D": "-[[f:[[r:3]]¦2]]"
+        },
+        "answer": "D",
+        "steps": [
+          "[[f:7π¦6]] 位於第三象限，參考角為 [[f:π¦6]]，餘弦值為負。[1M]",
+          "故 cos[[f:7π¦6]] = -[[f:[[r:3]]¦2]]，選 D。[1A]"
+        ],
+        "common_trap": "A：忽略第三象限的負號；B：把角度誤當 [[f:π¦3]]，並漏掉符號；C：把角度誤當 [[f:2π¦3]]，得到 -[[f:1¦2]]",
+        "distractor_notes": {
+          "A": "忽略第三象限的負號",
+          "B": "把角度誤當 [[f:π¦3]]，並漏掉符號",
+          "C": "把角度誤當 [[f:2π¦3]]，得到 -[[f:1¦2]]"
+        }
+      },
+      "emi": {
+        "stem": "Find the exact value of cos[[f:7π¦6]].",
+        "options": {
+          "A": "[[f:[[r:3]]¦2]]",
+          "B": "[[f:1¦2]]",
+          "C": "-[[f:1¦2]]",
+          "D": "-[[f:[[r:3]]¦2]]"
+        },
+        "answer": "D",
+        "steps": [
+          "[[f:7π¦6]] lies in the third quadrant with reference angle [[f:π¦6]], so cosine is negative. [1M]",
+          "Hence cos[[f:7π¦6]] = -[[f:[[r:3]]¦2]], so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T1.1-5",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.1",
+      "tags": [
+        "M2T1.1"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一扇形的半徑為 6 cm，弧長為 4π cm。求該扇形的面積，答案以 π 表示。",
+        "options": null,
+        "answer": "12π cm[[sup:2]]",
+        "steps": [
+          "由 l = rθ 得 θ = [[f:l¦r]] = [[f:4π¦6]] = [[f:2π¦3]]。[1M]",
+          "扇形面積公式為 A = [[f:1¦2]]r[[sup:2]]θ。[1M]",
+          "代入：A = [[f:1¦2]] × 6[[sup:2]] × [[f:2π¦3]] = [[f:1¦2]] × 36 × [[f:2π¦3]]。[1M]",
+          "化簡得 A = 12π cm[[sup:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A sector has radius 6 cm and arc length 4π cm. Find the area of the sector in terms of π.",
+        "options": null,
+        "answer": "12π cm[[sup:2]]",
+        "steps": [
+          "From l = rθ, we get θ = [[f:l¦r]] = [[f:4π¦6]] = [[f:2π¦3]]. [1M]",
+          "The sector area formula is A = [[f:1¦2]]r[[sup:2]]θ. [1M]",
+          "Substituting: A = [[f:1¦2]] × 6[[sup:2]] × [[f:2π¦3]] = [[f:1¦2]] × 36 × [[f:2π¦3]]. [1M]",
+          "Simplifying gives A = 12π cm[[sup:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T1.1-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.1",
+      "tags": [
+        "M2T1.1"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一扇形的半徑為 5 cm，圓心角為 [[f:3π¦4]]。求 (a) 該扇形的周界；(b) 該扇形的面積。答案以 π 表示。",
+        "options": null,
+        "answer": "(a) (10 + [[f:15π¦4]]) cm；(b) [[f:75π¦8]] cm[[sup:2]]",
+        "steps": [
+          "(a) 弧長 l = rθ = 5 × [[f:3π¦4]] = [[f:15π¦4]]。[1M]",
+          "周界 = 2r + l = 10 + [[f:15π¦4]] cm。[1A]",
+          "(b) 面積 A = [[f:1¦2]]r[[sup:2]]θ = [[f:1¦2]] × 25 × [[f:3π¦4]]。[1M]",
+          "化簡得 A = [[f:75π¦8]]。[1M]",
+          "故 A = [[f:75π¦8]] cm[[sup:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A sector has radius 5 cm and central angle [[f:3π¦4]]. Find (a) the perimeter of the sector; (b) the area of the sector. Give answers in terms of π.",
+        "options": null,
+        "answer": "(a) (10 + [[f:15π¦4]]) cm；(b) [[f:75π¦8]] cm[[sup:2]]",
+        "steps": [
+          "(a) Arc length l = rθ = 5 × [[f:3π¦4]] = [[f:15π¦4]]. [1M]",
+          "Perimeter = 2r + l = 10 + [[f:15π¦4]] cm. [1A]",
+          "(b) Area A = [[f:1¦2]]r[[sup:2]]θ = [[f:1¦2]] × 25 × [[f:3π¦4]]. [1M]",
+          "Simplifying gives A = [[f:75π¦8]]. [1M]",
+          "Hence A = [[f:75π¦8]] cm[[sup:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T1.1-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.1",
+      "tags": [
+        "M2T1.1"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓的圓心為 O，A、B 為圓上兩點，且 OA = OB = 10 cm。劣弧 [[arc:AB]] 所對的圓心角為 [[f:2π¦3]]。求 (a) 弧 [[arc:AB]] 的長度；(b) 扇形 OAB 的面積；(c) 弓形（即扇形 OAB 減去三角形 OAB）的面積。答案以 π 及根式表示。",
+        "options": null,
+        "answer": "(a) [[f:20π¦3]] cm；(b) [[f:100π¦3]] cm[[sup:2]]；(c) ([[f:100π¦3]] - 25[[r:3]]) cm[[sup:2]]",
+        "steps": [
+          "(a) 弧長 l = rθ = 10 × [[f:2π¦3]] = [[f:20π¦3]] cm。[1M]",
+          "故 l = [[f:20π¦3]] cm。[1A]",
+          "(b) 扇形面積 A = [[f:1¦2]]r[[sup:2]]θ = [[f:1¦2]] × 100 × [[f:2π¦3]] = [[f:100π¦3]] cm[[sup:2]]。[1M]",
+          "故 A = [[f:100π¦3]] cm[[sup:2]]。[1A]",
+          "(c) 三角形 OAB 面積 = [[f:1¦2]] × 10 × 10 × sin[[f:2π¦3]] = 50 × [[f:[[r:3]]¦2]] = 25[[r:3]] cm[[sup:2]]。[1M]",
+          "弓形面積 = [[f:100π¦3]] - 25[[r:3]] cm[[sup:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle has centre O. Points A and B lie on the circle with OA = OB = 10 cm. The minor arc AB subtends an angle [[f:2π¦3]] at O. Find (a) the length of arc AB; (b) the area of sector OAB; (c) the area of the segment (sector OAB minus triangle OAB). Give exact answers in terms of π and surds.",
+        "options": null,
+        "answer": "(a) [[f:20π¦3]] cm；(b) [[f:100π¦3]] cm[[sup:2]]；(c) ([[f:100π¦3]] - 25[[r:3]]) cm[[sup:2]]",
+        "steps": [
+          "(a) Arc length l = rθ = 10 × [[f:2π¦3]] = [[f:20π¦3]] cm. [1M]",
+          "Hence l = [[f:20π¦3]] cm. [1A]",
+          "(b) Sector area A = [[f:1¦2]]r[[sup:2]]θ = [[f:1¦2]] × 100 × [[f:2π¦3]] = [[f:100π¦3]] cm[[sup:2]]. [1M]",
+          "Hence A = [[f:100π¦3]] cm[[sup:2]]. [1A]",
+          "(c) Triangle OAB area = [[f:1¦2]] × 10 × 10 × sin[[f:2π¦3]] = 50 × [[f:[[r:3]]¦2]] = 25[[r:3]] cm[[sup:2]]. [1M]",
+          "Segment area = [[f:100π¦3]] - 25[[r:3]] cm[[sup:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T1.2-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.2",
+      "tags": [
+        "M2T1.2"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sin θ = [[f:3¦5]]，其中 θ 在第二象限。求 cos θ 的精確值。",
+        "options": {
+          "A": "-[[f:4¦5]]",
+          "B": "[[f:4¦5]]",
+          "C": "-[[f:3¦5]]",
+          "D": "[[f:5¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由畢氏恆等式 sin[[sup:2]] θ + cos[[sup:2]] θ = 1，得 cos[[sup:2]] θ = 1 - ([[f:3¦5]])[[sup:2]] = [[f:16¦25]]，故 cos θ = ± [[f:4¦5]]。[1M]",
+          "第二象限中 cos θ < 0，故 cos θ = -[[f:4¦5]]，選 A。[1A]"
+        ],
+        "common_trap": "B：忽略第二象限餘弦為負，漏加負號；C：誤將 sin θ 的值當作 cos θ 並加負號；D：取倒數 [[f:1¦sin θ]] 而非求 cos θ",
+        "distractor_notes": {
+          "B": "忽略第二象限餘弦為負，漏加負號",
+          "C": "誤將 sin θ 的值當作 cos θ 並加負號",
+          "D": "取倒數 [[f:1¦sin θ]] 而非求 cos θ"
+        }
+      },
+      "emi": {
+        "stem": "Given that sin θ = [[f:3¦5]] and θ lies in the second quadrant, find the exact value of cos θ.",
+        "options": {
+          "A": "-[[f:4¦5]]",
+          "B": "[[f:4¦5]]",
+          "C": "-[[f:3¦5]]",
+          "D": "[[f:5¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "By the Pythagorean identity sin[[sup:2]] θ + cos[[sup:2]] θ = 1, we have cos[[sup:2]] θ = 1 - ([[f:3¦5]])[[sup:2]] = [[f:16¦25]], so cos θ = ± [[f:4¦5]]. [1M]",
+          "In the second quadrant cos θ < 0, hence cos θ = -[[f:4¦5]] and A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T1.2-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.2",
+      "tags": [
+        "M2T1.2"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 cos θ = -[[f:5¦13]]，且 θ 在第三象限。求 tan θ 的精確值。",
+        "options": {
+          "A": "-[[f:12¦5]]",
+          "B": "[[f:12¦5]]",
+          "C": "[[f:5¦12]]",
+          "D": "-[[f:5¦12]]"
+        },
+        "answer": "B",
+        "steps": [
+          "由 sin[[sup:2]] θ + cos[[sup:2]] θ = 1，得 sin[[sup:2]] θ = 1 - (-[[f:5¦13]])[[sup:2]] = [[f:144¦169]]；第三象限中 sin θ < 0，故 sin θ = -[[f:12¦13]]。[1M]",
+          "tan θ = [[f:sin θ¦cos θ]] = [[f:-[[f:12¦13]]¦-[[f:5¦13]]]] = [[f:12¦5]]，選 B。[1A]"
+        ],
+        "common_trap": "A：誤判第三象限 tan θ 為負，忽略兩負相除得正；C：取倒數 [[f:1¦tan θ]] 即 cot θ；D：取倒數並誤加負號",
+        "distractor_notes": {
+          "A": "誤判第三象限 tan θ 為負，忽略兩負相除得正",
+          "C": "取倒數 [[f:1¦tan θ]] 即 cot θ",
+          "D": "取倒數並誤加負號"
+        }
+      },
+      "emi": {
+        "stem": "Given that cos θ = -[[f:5¦13]] and θ lies in the third quadrant, determine the exact value of tan θ.",
+        "options": {
+          "A": "-[[f:12¦5]]",
+          "B": "[[f:12¦5]]",
+          "C": "[[f:5¦12]]",
+          "D": "-[[f:5¦12]]"
+        },
+        "answer": "B",
+        "steps": [
+          "From sin[[sup:2]] θ + cos[[sup:2]] θ = 1, we get sin[[sup:2]] θ = 1 - (-[[f:5¦13]])[[sup:2]] = [[f:144¦169]]; in the third quadrant sin θ < 0, so sin θ = -[[f:12¦13]]. [1M]",
+          "tan θ = [[f:sin θ¦cos θ]] = [[f:-[[f:12¦13]]¦-[[f:5¦13]]]] = [[f:12¦5]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T1.2-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.2",
+      "tags": [
+        "M2T1.2"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若 tan θ = 2，求 sec[[sup:2]] θ 的值。",
+        "options": {
+          "A": "3",
+          "B": "[[r:5]]",
+          "C": "5",
+          "D": "-5"
+        },
+        "answer": "C",
+        "steps": [
+          "由畢氏恆等式 1 + tan[[sup:2]] θ = sec[[sup:2]] θ，代入 tan θ = 2 得 sec[[sup:2]] θ = 1 + 4 = 5。[1M]",
+          "故答案為 5，選 C。[1A]"
+        ],
+        "common_trap": "A：誤用 sec[[sup:2]] θ = tan[[sup:2]] θ - 1，得 3；B：誤求 sec θ（開方後）而非 sec[[sup:2]] θ；D：誤加負號或誤用 sec[[sup:2]] θ = -1 - tan[[sup:2]] θ",
+        "distractor_notes": {
+          "A": "誤用 sec[[sup:2]] θ = tan[[sup:2]] θ - 1，得 3",
+          "B": "誤求 sec θ（開方後）而非 sec[[sup:2]] θ",
+          "D": "誤加負號或誤用 sec[[sup:2]] θ = -1 - tan[[sup:2]] θ"
+        }
+      },
+      "emi": {
+        "stem": "If tan θ = 2, find the value of sec[[sup:2]] θ.",
+        "options": {
+          "A": "3",
+          "B": "[[r:5]]",
+          "C": "5",
+          "D": "-5"
+        },
+        "answer": "C",
+        "steps": [
+          "Using the identity 1 + tan[[sup:2]] θ = sec[[sup:2]] θ and substituting tan θ = 2, we obtain sec[[sup:2]] θ = 1 + 4 = 5. [1M]",
+          "Hence the answer is 5, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T1.2-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.2",
+      "tags": [
+        "M2T1.2"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若 tan θ = [[f:3¦4]] 且 θ 在第一象限，求 [[f:sec θ cot θ¦csc θ]] 的精確值。",
+        "options": null,
+        "answer": "1",
+        "steps": [
+          "由 tan θ = [[f:3¦4]]（第一象限），設對邊 =3、鄰邊 =4，斜邊 = [[r:3[[sup:2]]+4[[sup:2]]]]=5，故 sin θ = [[f:3¦5]]、cos θ = [[f:4¦5]]。[1M]",
+          "倒數關係：cot θ = [[f:4¦3]]、sec θ = [[f:5¦4]]、csc θ = [[f:5¦3]]。[1M]",
+          "[[f:sec θ cot θ¦csc θ]] = [[f:[[f:5¦4]]·[[f:4¦3]]¦[[f:5¦3]]]] = [[f:[[f:5¦3]]¦[[f:5¦3]]]] = 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "If tan θ = [[f:3¦4]] and θ lies in the first quadrant, find the exact value of [[f:sec θ cot θ¦csc θ]].",
+        "options": null,
+        "answer": "1",
+        "steps": [
+          "From tan θ = [[f:3¦4]] (first quadrant), take opposite =3, adjacent =4, hypotenuse = [[r:3[[sup:2]]+4[[sup:2]]]]=5; hence sin θ = [[f:3¦5]] and cos θ = [[f:4¦5]]. [1M]",
+          "By reciprocals: cot θ = [[f:4¦3]], sec θ = [[f:5¦4]] and csc θ = [[f:5¦3]]. [1M]",
+          "[[f:sec θ cot θ¦csc θ]] = [[f:[[f:5¦4]]·[[f:4¦3]]¦[[f:5¦3]]]] = [[f:[[f:5¦3]]¦[[f:5¦3]]]] = 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T1.2-5",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.2",
+      "tags": [
+        "M2T1.2"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 tan θ = -[[f:3¦4]]，且 θ 在第二象限。求 sin θ、cos θ、sec θ、csc θ 及 cot θ 的精確值。",
+        "options": null,
+        "answer": "sin θ = 3/5, cos θ = -4/5, sec θ = -5/4, csc θ = 5/3, cot θ = -4/3",
+        "steps": [
+          "設對邊與鄰邊的大小為 3 與 4，則斜邊 = [[r:3[[sup:2]] + 4[[sup:2]]]] = 5；第二象限中 sin θ > 0、cos θ < 0，故 sin θ = [[f:3¦5]]、cos θ = -[[f:4¦5]]。[1M]",
+          "cot θ = [[f:1¦tan θ]] = -[[f:4¦3]]。[1M]",
+          "sec θ = [[f:1¦cos θ]] = -[[f:5¦4]]。[1M]",
+          "csc θ = [[f:1¦sin θ]] = [[f:5¦3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given that tan θ = -[[f:3¦4]] and θ is in the second quadrant, find the exact values of sin θ, cos θ, sec θ, csc θ and cot θ.",
+        "options": null,
+        "answer": "sin θ = 3/5, cos θ = -4/5, sec θ = -5/4, csc θ = 5/3, cot θ = -4/3",
+        "steps": [
+          "Taking the opposite and adjacent sides as 3 and 4 in magnitude, the hypotenuse is [[r:3[[sup:2]] + 4[[sup:2]]]] = 5; in the second quadrant sin θ > 0 and cos θ < 0, so sin θ = [[f:3¦5]] and cos θ = -[[f:4¦5]]. [1M]",
+          "cot θ = [[f:1¦tan θ]] = -[[f:4¦3]]. [1M]",
+          "sec θ = [[f:1¦cos θ]] = -[[f:5¦4]]. [1M]",
+          "csc θ = [[f:1¦sin θ]] = [[f:5¦3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T1.2-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.2",
+      "tags": [
+        "M2T1.2"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "證明下列恆等式：(tan θ + cot θ)(tan θ - cot θ) = sec[[sup:2]] θ - csc[[sup:2]] θ。",
+        "options": null,
+        "answer": "LHS = tan²θ − cot²θ = (sec²θ − 1) − (csc²θ − 1) = sec²θ − csc²θ = RHS",
+        "steps": [
+          "左方 = (tan θ + cot θ)(tan θ - cot θ) = tan[[sup:2]] θ - cot[[sup:2]] θ（平方差）。[1M]",
+          "由畢氏恆等式 tan[[sup:2]] θ = sec[[sup:2]] θ - 1 及 cot[[sup:2]] θ = csc[[sup:2]] θ - 1。[1M]",
+          "代入：左方 = (sec[[sup:2]] θ - 1) - (csc[[sup:2]] θ - 1) = sec[[sup:2]] θ - csc[[sup:2]] θ。[1M]",
+          "左方 = 右方，恆等式成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove the identity (tan θ + cot θ)(tan θ - cot θ) = sec[[sup:2]] θ - csc[[sup:2]] θ.",
+        "options": null,
+        "answer": "LHS = tan²θ − cot²θ = (sec²θ − 1) − (csc²θ − 1) = sec²θ − csc²θ = RHS",
+        "steps": [
+          "LHS = (tan θ + cot θ)(tan θ - cot θ) = tan[[sup:2]] θ - cot[[sup:2]] θ (difference of two squares). [1M]",
+          "Using the Pythagorean identities tan[[sup:2]] θ = sec[[sup:2]] θ - 1 and cot[[sup:2]] θ = csc[[sup:2]] θ - 1. [1M]",
+          "Substituting: LHS = (sec[[sup:2]] θ - 1) - (csc[[sup:2]] θ - 1) = sec[[sup:2]] θ - csc[[sup:2]] θ. [1M]",
+          "LHS = RHS, the identity is proved. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T1.2-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.2",
+      "tags": [
+        "M2T1.2"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 csc θ = -[[f:13¦12]]，且 [[f:3π¦2]] < θ < 2π。 (a) 求 sin θ、cos θ、tan θ、sec θ 及 cot θ 的精確值。 (b) 由此驗證 1 + cot[[sup:2]] θ = csc[[sup:2]] θ。",
+        "options": null,
+        "answer": "(a) sin θ = -12/13, cos θ = 5/13, tan θ = -12/5, sec θ = 13/5, cot θ = -5/12; (b) 1 + 25/144 = 169/144 = 169/144 ✓",
+        "steps": [
+          "sin θ = [[f:1¦csc θ]] = -[[f:12¦13]]。[1M]",
+          "由 sin[[sup:2]] θ + cos[[sup:2]] θ = 1，得 cos[[sup:2]] θ = 1 - [[f:144¦169]] = [[f:25¦169]]，故 cos θ = ± [[f:5¦13]]；因 [[f:3π¦2]] < θ < 2π（第四象限），cos θ > 0，故 cos θ = [[f:5¦13]]。[1M]",
+          "tan θ = [[f:sin θ¦cos θ]] = [[f:-[[f:12¦13]]¦[[f:5¦13]]]] = -[[f:12¦5]]。[1M]",
+          "倒數關係：sec θ = [[f:13¦5]]，cot θ = -[[f:5¦12]]。[1M]",
+          "(b) 計算左方：1 + cot[[sup:2]] θ = 1 + (-[[f:5¦12]])[[sup:2]] = 1 + [[f:25¦144]] = [[f:169¦144]]。[1M]",
+          "右方：csc[[sup:2]] θ = (-[[f:13¦12]])[[sup:2]] = [[f:169¦144]]；左方 = 右方，恆等式成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given that csc θ = -[[f:13¦12]] and [[f:3π¦2]] < θ < 2π. (a) Find the exact values of sin θ, cos θ, tan θ, sec θ and cot θ. (b) Hence verify that 1 + cot[[sup:2]] θ = csc[[sup:2]] θ.",
+        "options": null,
+        "answer": "(a) sin θ = -12/13, cos θ = 5/13, tan θ = -12/5, sec θ = 13/5, cot θ = -5/12; (b) 1 + 25/144 = 169/144 = 169/144 ✓",
+        "steps": [
+          "sin θ = [[f:1¦csc θ]] = -[[f:12¦13]]. [1M]",
+          "From sin[[sup:2]] θ + cos[[sup:2]] θ = 1, we get cos[[sup:2]] θ = 1 - [[f:144¦169]] = [[f:25¦169]], so cos θ = ± [[f:5¦13]]; since [[f:3π¦2]] < θ < 2π (fourth quadrant), cos θ > 0, hence cos θ = [[f:5¦13]]. [1M]",
+          "tan θ = [[f:sin θ¦cos θ]] = [[f:-[[f:12¦13]]¦[[f:5¦13]]]] = -[[f:12¦5]]. [1M]",
+          "By reciprocals: sec θ = [[f:13¦5]] and cot θ = -[[f:5¦12]]. [1M]",
+          "(b) Compute the LHS: 1 + cot[[sup:2]] θ = 1 + (-[[f:5¦12]])[[sup:2]] = 1 + [[f:25¦144]] = [[f:169¦144]]. [1M]",
+          "RHS: csc[[sup:2]] θ = (-[[f:13¦12]])[[sup:2]] = [[f:169¦144]]; LHS = RHS, the identity holds. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T1.3-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.3",
+      "tags": [
+        "M2T1.3"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "下列何者為 y = csc x 的垂直漸近線？",
+        "options": {
+          "A": "x = π",
+          "B": "x = [[f:π¦2]]",
+          "C": "x = [[f:π¦4]]",
+          "D": "x = [[f:π¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "csc x = [[f:1¦sin x]]，當 sin x = 0 時無定義。[1M]",
+          "因 sin π = 0，故 x = π 為垂直漸近線，選 A。[1A]"
+        ],
+        "common_trap": "B：sin [[f:π¦2]] = 1 ≠ 0，該處 csc x = 1 有定義；C：sin [[f:π¦4]] ≠ 0，該處有定義非漸近線；D：sin [[f:π¦3]] ≠ 0，該處有定義非漸近線",
+        "distractor_notes": {
+          "B": "sin [[f:π¦2]] = 1 ≠ 0，該處 csc x = 1 有定義",
+          "C": "sin [[f:π¦4]] ≠ 0，該處有定義非漸近線",
+          "D": "sin [[f:π¦3]] ≠ 0，該處有定義非漸近線"
+        }
+      },
+      "emi": {
+        "stem": "Which of the following is a vertical asymptote of y = csc x?",
+        "options": {
+          "A": "x = π",
+          "B": "x = [[f:π¦2]]",
+          "C": "x = [[f:π¦4]]",
+          "D": "x = [[f:π¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "csc x = [[f:1¦sin x]], which is undefined when sin x = 0. [1M]",
+          "Since sin π = 0, x = π is a vertical asymptote, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T1.3-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.3",
+      "tags": [
+        "M2T1.3"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 y = cot(2x) 的週期。",
+        "options": {
+          "A": "π",
+          "B": "2π",
+          "C": "[[f:π¦2]]",
+          "D": "[[f:π¦4]]"
+        },
+        "answer": "C",
+        "steps": [
+          "cot x 的基本週期為 π，故 cot(2x) 的週期為 [[f:π¦|2|]]。[1M]",
+          "得週期為 [[f:π¦2]]，選 C。[1A]"
+        ],
+        "common_trap": "A：未除以係數 2，誤取基本週期；B：誤用 sec、csc 的週期 2π；D：多除一次，誤將 π 再除以 2",
+        "distractor_notes": {
+          "A": "未除以係數 2，誤取基本週期",
+          "B": "誤用 sec、csc 的週期 2π",
+          "D": "多除一次，誤將 π 再除以 2"
+        }
+      },
+      "emi": {
+        "stem": "Find the period of y = cot(2x).",
+        "options": {
+          "A": "π",
+          "B": "2π",
+          "C": "[[f:π¦2]]",
+          "D": "[[f:π¦4]]"
+        },
+        "answer": "C",
+        "steps": [
+          "The fundamental period of cot x is π, so the period of cot(2x) is [[f:π¦|2|]]. [1M]",
+          "Hence the period is [[f:π¦2]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T1.3-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.3",
+      "tags": [
+        "M2T1.3"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 y = sec x 的值域。",
+        "options": {
+          "A": "[-1, 1]",
+          "B": "(-∞, -1] ∪ [1, ∞)",
+          "C": "(-∞, ∞)",
+          "D": "[0, ∞)"
+        },
+        "answer": "B",
+        "steps": [
+          "sec x = [[f:1¦cos x]]，而 |cos x| ≤ 1，故 |sec x| ≥ 1。[1M]",
+          "得值域為 (-∞, -1] ∪ [1, ∞)，選 B。[1A]"
+        ],
+        "common_trap": "A：誤取 cos x 的值域 [-1, 1]；C：誤取 tan x、cot x 的值域 ℝ；D：誤認 sec x 恆為非負",
+        "distractor_notes": {
+          "A": "誤取 cos x 的值域 [-1, 1]",
+          "C": "誤取 tan x、cot x 的值域 ℝ",
+          "D": "誤認 sec x 恆為非負"
+        }
+      },
+      "emi": {
+        "stem": "Find the range of y = sec x.",
+        "options": {
+          "A": "[-1, 1]",
+          "B": "(-∞, -1] ∪ [1, ∞)",
+          "C": "(-∞, ∞)",
+          "D": "[0, ∞)"
+        },
+        "answer": "B",
+        "steps": [
+          "sec x = [[f:1¦cos x]] and |cos x| ≤ 1, so |sec x| ≥ 1. [1M]",
+          "Hence the range is (-∞, -1] ∪ [1, ∞), so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T1.3-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.3",
+      "tags": [
+        "M2T1.3"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 y = sec([[f:x¦2]]) 在 0 ≤ x ≤ 4π 內所有垂直漸近線的 x 值。",
+        "options": null,
+        "answer": "x = π or x = 3π",
+        "steps": [
+          "sec([[f:x¦2]]) 無定義當 [[f:x¦2]] = [[f:π¦2]] + nπ，即 x = π + 2nπ。[1M]",
+          "在 0 ≤ x ≤ 4π 內，取 n = 0 得 x = π，取 n = 1 得 x = 3π。[1M]",
+          "故垂直漸近線為 x = π 或 x = 3π。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find all vertical asymptotes of y = sec([[f:x¦2]]) for 0 ≤ x ≤ 4π.",
+        "options": null,
+        "answer": "x = π or x = 3π",
+        "steps": [
+          "sec([[f:x¦2]]) is undefined when [[f:x¦2]] = [[f:π¦2]] + nπ, i.e. x = π + 2nπ. [1M]",
+          "For 0 ≤ x ≤ 4π, taking n = 0 gives x = π and n = 1 gives x = 3π. [1M]",
+          "Hence the vertical asymptotes are x = π and x = 3π. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T1.3-5",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.3",
+      "tags": [
+        "M2T1.3"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮 y = 2 csc(3x)。求其週期及值域。",
+        "options": null,
+        "answer": "Period = [[f:2π¦3]]; Range = (-∞, -2] ∪ [2, ∞)",
+        "steps": [
+          "csc x 的基本週期為 2π，故 csc(3x) 的週期為 [[f:2π¦3]]。[1M]",
+          "得週期為 [[f:2π¦3]]。[1A]",
+          "因 |csc(3x)| ≥ 1，故 |y| = |2 csc(3x)| ≥ 2。[1M]",
+          "得值域為 (-∞, -2] ∪ [2, ∞)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider y = 2 csc(3x). Find its period and range.",
+        "options": null,
+        "answer": "Period = [[f:2π¦3]]; Range = (-∞, -2] ∪ [2, ∞)",
+        "steps": [
+          "The fundamental period of csc x is 2π, so the period of csc(3x) is [[f:2π¦3]]. [1M]",
+          "Hence the period is [[f:2π¦3]]. [1A]",
+          "Since |csc(3x)| ≥ 1, we have |y| = |2 csc(3x)| ≥ 2. [1M]",
+          "Thus the range is (-∞, -2] ∪ [2, ∞). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T1.3-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.3",
+      "tags": [
+        "M2T1.3"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 y = cot(3x) 在 0 < x < π 內所有垂直漸近線。",
+        "options": null,
+        "answer": "x = [[f:π¦3]] or x = [[f:2π¦3]]",
+        "steps": [
+          "cot(3x) 無定義當 sin(3x) = 0，即 3x = nπ。[1M]",
+          "解得 x = [[f:nπ¦3]]。[1M]",
+          "在 0 < x < π 內，取 n = 1 得 x = [[f:π¦3]]，取 n = 2 得 x = [[f:2π¦3]]。[1M]",
+          "故垂直漸近線為 x = [[f:π¦3]] 或 x = [[f:2π¦3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find all vertical asymptotes of y = cot(3x) for 0 < x < π.",
+        "options": null,
+        "answer": "x = [[f:π¦3]] or x = [[f:2π¦3]]",
+        "steps": [
+          "cot(3x) is undefined when sin(3x) = 0, i.e. 3x = nπ. [1M]",
+          "Solving gives x = [[f:nπ¦3]]. [1M]",
+          "For 0 < x < π, taking n = 1 gives x = [[f:π¦3]] and n = 2 gives x = [[f:2π¦3]]. [1M]",
+          "Hence the vertical asymptotes are x = [[f:π¦3]] and x = [[f:2π¦3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T1.3-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T1.3",
+      "tags": [
+        "M2T1.3"
+      ],
+      "l3_tab_id": "M2TRG-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮 y = 3 sec(2x)。\n(a) 求其週期。\n(b) 求在 (0, π) 內所有垂直漸近線。\n(c) 求其值域。",
+        "options": null,
+        "answer": "(a) π; (b) x = [[f:π¦4]], [[f:3π¦4]]; (c) (-∞, -3] ∪ [3, ∞)",
+        "steps": [
+          "sec x 的基本週期為 2π，故 sec(2x) 的週期為 [[f:2π¦2]] = π。[1M]",
+          "(a) 週期為 π。[1A]",
+          "sec(2x) 無定義當 2x = [[f:π¦2]] + nπ，即 x = [[f:π¦4]] + [[f:nπ¦2]]，在 (0, π) 內為 x = [[f:π¦4]] 及 x = [[f:3π¦4]]。[1M]",
+          "(b) 垂直漸近線為 x = [[f:π¦4]] 或 x = [[f:3π¦4]]。[1A]",
+          "因 |sec(2x)| ≥ 1，故 |y| = |3 sec(2x)| ≥ 3。[1M]",
+          "(c) 值域為 (-∞, -3] ∪ [3, ∞)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider y = 3 sec(2x).\n(a) Find its period.\n(b) Find all vertical asymptotes in (0, π).\n(c) Find its range.",
+        "options": null,
+        "answer": "(a) π; (b) x = [[f:π¦4]], [[f:3π¦4]]; (c) (-∞, -3] ∪ [3, ∞)",
+        "steps": [
+          "The fundamental period of sec x is 2π, so the period of sec(2x) is [[f:2π¦2]] = π. [1M]",
+          "(a) The period is π. [1A]",
+          "sec(2x) is undefined when 2x = [[f:π¦2]] + nπ, i.e. x = [[f:π¦4]] + [[f:nπ¦2]], giving x = [[f:π¦4]] and x = [[f:3π¦4]] in (0, π). [1M]",
+          "(b) The vertical asymptotes are x = [[f:π¦4]] and x = [[f:3π¦4]]. [1A]",
+          "Since |sec(2x)| ≥ 1, we have |y| = |3 sec(2x)| ≥ 3. [1M]",
+          "(c) The range is (-∞, -3] ∪ [3, ∞). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.1-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.1",
+      "tags": [
+        "M2T2.1"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用複角公式求 sin 75° 的精確值。",
+        "options": {
+          "A": "[[f:[[r:6]]+[[r:2]]¦4]]",
+          "B": "[[f:[[r:6]]-[[r:2]]¦4]]",
+          "C": "[[f:[[r:6]]+[[r:2]]¦2]]",
+          "D": "[[f:[[r:6]]-[[r:2]]¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "sin 75° = sin(45° + 30°) = sin 45° cos 30° + cos 45° sin 30°。[1M]",
+          "代入值得 [[f:[[r:2]]¦2]]·[[f:[[r:3]]¦2]] + [[f:[[r:2]]¦2]]·[[f:1¦2]] = [[f:[[r:6]]+[[r:2]]¦4]]，故選 A。[1A]"
+        ],
+        "common_trap": "B：複角公式中 sin 30° 項符號取反，誤用 sin(45° - 30°)；C：分母誤寫為 2 而非 4；D：同時犯 B 與 C 之錯誤",
+        "distractor_notes": {
+          "B": "複角公式中 sin 30° 項符號取反，誤用 sin(45° - 30°)",
+          "C": "分母誤寫為 2 而非 4",
+          "D": "同時犯 B 與 C 之錯誤"
+        }
+      },
+      "emi": {
+        "stem": "Using a compound angle formula, find the exact value of sin 75°.",
+        "options": {
+          "A": "[[f:[[r:6]]+[[r:2]]¦4]]",
+          "B": "[[f:[[r:6]]-[[r:2]]¦4]]",
+          "C": "[[f:[[r:6]]+[[r:2]]¦2]]",
+          "D": "[[f:[[r:6]]-[[r:2]]¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "sin 75° = sin(45° + 30°) = sin 45° cos 30° + cos 45° sin 30°. [1M]",
+          "Substituting gives [[f:[[r:2]]¦2]]·[[f:[[r:3]]¦2]] + [[f:[[r:2]]¦2]]·[[f:1¦2]] = [[f:[[r:6]]+[[r:2]]¦4]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.1-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.1",
+      "tags": [
+        "M2T2.1"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 tan 15° 的精確值。",
+        "options": {
+          "A": "2+[[r:3]]",
+          "B": "2-[[r:3]]",
+          "C": "[[r:3]]-2",
+          "D": "[[f:[[r:3]]¦3]]"
+        },
+        "answer": "B",
+        "steps": [
+          "tan 15° = tan(45° - 30°) = [[f:1-tan 30°¦1+tan 30°]]。[1M]",
+          "代入 tan 30° = [[f:[[r:3]]¦3]] 化簡得 2-[[r:3]]，故選 B。[1A]"
+        ],
+        "common_trap": "A：誤用 tan(A+B) 公式，符號相反；C：正負號顛倒；D：誤以 30° 代入得 tan 30°",
+        "distractor_notes": {
+          "A": "誤用 tan(A+B) 公式，符號相反",
+          "C": "正負號顛倒",
+          "D": "誤以 30° 代入得 tan 30°"
+        }
+      },
+      "emi": {
+        "stem": "Find the exact value of tan 15°.",
+        "options": {
+          "A": "2+[[r:3]]",
+          "B": "2-[[r:3]]",
+          "C": "[[r:3]]-2",
+          "D": "[[f:[[r:3]]¦3]]"
+        },
+        "answer": "B",
+        "steps": [
+          "tan 15° = tan(45° - 30°) = [[f:1-tan 30°¦1+tan 30°]]. [1M]",
+          "Substituting tan 30° = [[f:[[r:3]]¦3]] and simplifying gives 2-[[r:3]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.1-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.1",
+      "tags": [
+        "M2T2.1"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sin A = [[f:3¦5]] 及 cos B = [[f:5¦13]]，其中 A、B 為銳角，求 cos(A+B)。",
+        "options": {
+          "A": "[[f:16¦65]]",
+          "B": "[[f:56¦65]]",
+          "C": "-[[f:16¦65]]",
+          "D": "-[[f:56¦65]]"
+        },
+        "answer": "C",
+        "steps": [
+          "A、B 為銳角，故 cos A = [[f:4¦5]]，sin B = [[f:12¦13]]。[1M]",
+          "cos(A+B) = cos A cos B - sin A sin B = [[f:4¦5]]·[[f:5¦13]] - [[f:3¦5]]·[[f:12¦13]] = -[[f:16¦65]]，故選 C。[1A]"
+        ],
+        "common_trap": "A：漏去負號，取絕對值；B：公式中誤用加號，實為 cos(A-B)；D：同時誤用加號並取負號",
+        "distractor_notes": {
+          "A": "漏去負號，取絕對值",
+          "B": "公式中誤用加號，實為 cos(A-B)",
+          "D": "同時誤用加號並取負號"
+        }
+      },
+      "emi": {
+        "stem": "Given sin A = [[f:3¦5]] and cos B = [[f:5¦13]], where A and B are acute angles, find cos(A+B).",
+        "options": {
+          "A": "[[f:16¦65]]",
+          "B": "[[f:56¦65]]",
+          "C": "-[[f:16¦65]]",
+          "D": "-[[f:56¦65]]"
+        },
+        "answer": "C",
+        "steps": [
+          "Since A and B are acute, cos A = [[f:4¦5]] and sin B = [[f:12¦13]]. [1M]",
+          "cos(A+B) = cos A cos B - sin A sin B = [[f:4¦5]]·[[f:5¦13]] - [[f:3¦5]]·[[f:12¦13]] = -[[f:16¦65]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.1-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.1",
+      "tags": [
+        "M2T2.1"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "證明 [[f:sin(A+B)¦sin(A-B)]] = [[f:tan A+tan B¦tan A-tan B]]。",
+        "options": null,
+        "answer": "LHS = RHS (proved)",
+        "steps": [
+          "展開 sin(A ± B) = sin A cos B ± cos A sin B，分子分母同時呈此形式。[1M]",
+          "分子分母同除以 cos A cos B，得 [[f:tan A+tan B¦tan A-tan B]]。[1M]",
+          "故左式等於右式，得證。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove that [[f:sin(A+B)¦sin(A-B)]] = [[f:tan A+tan B¦tan A-tan B]].",
+        "options": null,
+        "answer": "LHS = RHS (proved)",
+        "steps": [
+          "Expand sin(A ± B) = sin A cos B ± cos A sin B; both numerator and denominator take this form. [1M]",
+          "Dividing numerator and denominator by cos A cos B yields [[f:tan A+tan B¦tan A-tan B]]. [1M]",
+          "Hence the left-hand side equals the right-hand side, completing the proof. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.1-5",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.1",
+      "tags": [
+        "M2T2.1"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 tan A = 2 及 tan B = [[f:1¦3]]，求 tan(A+B) 的精確值。",
+        "options": null,
+        "answer": "7",
+        "steps": [
+          "tan(A+B) = [[f:tan A+tan B¦1-tan A tan B]]。[1M]",
+          "代入得 [[f:2+[[f:1¦3]]¦1-2·[[f:1¦3]]]] = [[f:[[f:7¦3]]¦[[f:1¦3]]]]。[1M]",
+          "化簡得 7。[1M]",
+          "故 tan(A+B) = 7。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given tan A = 2 and tan B = [[f:1¦3]], find the exact value of tan(A+B).",
+        "options": null,
+        "answer": "7",
+        "steps": [
+          "tan(A+B) = [[f:tan A+tan B¦1-tan A tan B]]. [1M]",
+          "Substituting gives [[f:2+[[f:1¦3]]¦1-2·[[f:1¦3]]]] = [[f:[[f:7¦3]]¦[[f:1¦3]]]]. [1M]",
+          "Simplifying yields 7. [1M]",
+          "Hence tan(A+B) = 7. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.1-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.1",
+      "tags": [
+        "M2T2.1"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "證明 sin[[sup:2]](A+B) - sin[[sup:2]](A-B) = sin 2A sin 2B。",
+        "options": null,
+        "answer": "LHS = RHS (proved)",
+        "steps": [
+          "展開 sin(A+B) = sin A cos B+cos A sin B 及 sin(A-B) = sin A cos B-cos A sin B。[1M]",
+          "平方後相減：(sin A cos B+cos A sin B)[[sup:2]] - (sin A cos B-cos A sin B)[[sup:2]] = 4 sin A cos A sin B cos B。[1M]",
+          "改寫為 (2 sin A cos A)(2 sin B cos B) = sin 2A sin 2B。[1M]",
+          "故左式等於右式，得證。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove that sin[[sup:2]](A+B) - sin[[sup:2]](A-B) = sin 2A sin 2B.",
+        "options": null,
+        "answer": "LHS = RHS (proved)",
+        "steps": [
+          "Expand sin(A+B) = sin A cos B+cos A sin B and sin(A-B) = sin A cos B-cos A sin B. [1M]",
+          "Squaring and subtracting: (sin A cos B+cos A sin B)[[sup:2]] - (sin A cos B-cos A sin B)[[sup:2]] = 4 sin A cos A sin B cos B. [1M]",
+          "Rewrite as (2 sin A cos A)(2 sin B cos B) = sin 2A sin 2B. [1M]",
+          "Hence the left-hand side equals the right-hand side, completing the proof. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.1-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.1",
+      "tags": [
+        "M2T2.1"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 α、β 為銳角，且 sinα = [[f:3¦5]] 及 tanβ = [[f:5¦12]]。\n(a) 求 cosα、sinβ 及 cosβ 的值。\n(b) 由此求 sin(α+β) 的精確值。\n(c) 判斷 α+β 是銳角、直角還是鈍角，並說明理由。",
+        "options": null,
+        "answer": "(a) cos α=4/5, sin β=5/13, cos β=12/13; (b) 56/65; (c) acute",
+        "steps": [
+          "α 為銳角，故 cosα = [[r:1-sin[[sup:2]]α]] = [[f:4¦5]]。[1M]",
+          "由 tanβ = [[f:5¦12]] 且 β 為銳角，得 sinβ = [[f:5¦13]]、cosβ = [[f:12¦13]]。[1M]",
+          "sin(α+β) = sinα cosβ+cosα sinβ。[1M]",
+          "代入得 [[f:3¦5]]·[[f:12¦13]] + [[f:4¦5]]·[[f:5¦13]] = [[f:36¦65]] + [[f:20¦65]] = [[f:56¦65]]。[1A]",
+          "cos(α+β) = cosα cosβ-sinα sinβ = [[f:4¦5]]·[[f:12¦13]] - [[f:3¦5]]·[[f:5¦13]] = [[f:48¦65]] - [[f:15¦65]] = [[f:33¦65]] > 0。[1M]",
+          "sin(α+β) > 0 且 cos(α+β) > 0，故 α+β 為銳角。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let α and β be acute angles with sinα = [[f:3¦5]] and tanβ = [[f:5¦12]].\n(a) Find the values of cosα, sinβ and cosβ.\n(b) Hence find the exact value of sin(α+β).\n(c) Determine whether α+β is acute, right or obtuse, with justification.",
+        "options": null,
+        "answer": "(a) cos α=4/5, sin β=5/13, cos β=12/13; (b) 56/65; (c) acute",
+        "steps": [
+          "Since α is acute, cosα = [[r:1-sin[[sup:2]]α]] = [[f:4¦5]]. [1M]",
+          "From tanβ = [[f:5¦12]] with β acute, sinβ = [[f:5¦13]] and cosβ = [[f:12¦13]]. [1M]",
+          "sin(α+β) = sinα cosβ+cosα sinβ. [1M]",
+          "Substituting gives [[f:3¦5]]·[[f:12¦13]] + [[f:4¦5]]·[[f:5¦13]] = [[f:36¦65]] + [[f:20¦65]] = [[f:56¦65]]. [1A]",
+          "cos(α+β) = cosα cosβ-sinα sinβ = [[f:4¦5]]·[[f:12¦13]] - [[f:3¦5]]·[[f:5¦13]] = [[f:48¦65]] - [[f:15¦65]] = [[f:33¦65]] > 0. [1M]",
+          "Both sin(α+β) and cos(α+β) are positive, so α+β is acute. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.2-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.2",
+      "tags": [
+        "M2T2.2"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用降冪公式，把 cos[[sup:2]] x 以 cos 2x 表示。",
+        "options": {
+          "A": "[[f:1 + cos 2x¦2]]",
+          "B": "[[f:1 - cos 2x¦2]]",
+          "C": "[[f:cos 2x - 1¦2]]",
+          "D": "[[f:cos 2x¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由 cos 2x = 2 cos[[sup:2]] x - 1，移項得 cos[[sup:2]] x = [[f:1 + cos 2x¦2]]。[1M]",
+          "故答案為 [[f:1 + cos 2x¦2]]，選 A。[1A]"
+        ],
+        "common_trap": "B：誤用 sin[[sup:2]] x 的降冪公式，符號與函數名混淆；C：分子順序寫反，漏處理常數項符號；D：遺漏常數項 1，未完成降冪",
+        "distractor_notes": {
+          "B": "誤用 sin[[sup:2]] x 的降冪公式，符號與函數名混淆",
+          "C": "分子順序寫反，漏處理常數項符號",
+          "D": "遺漏常數項 1，未完成降冪"
+        }
+      },
+      "emi": {
+        "stem": "Using a power-reduction formula, express cos[[sup:2]] x in terms of cos 2x.",
+        "options": {
+          "A": "[[f:1 + cos 2x¦2]]",
+          "B": "[[f:1 - cos 2x¦2]]",
+          "C": "[[f:cos 2x - 1¦2]]",
+          "D": "[[f:cos 2x¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "From cos 2x = 2 cos[[sup:2]] x - 1, rearranging gives cos[[sup:2]] x = [[f:1 + cos 2x¦2]]. [1M]",
+          "Hence the answer is [[f:1 + cos 2x¦2]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.2-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.2",
+      "tags": [
+        "M2T2.2"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 1 - 2 cos[[sup:2]] x。",
+        "options": {
+          "A": "cos 2x",
+          "B": "-cos 2x",
+          "C": "sin 2x",
+          "D": "-sin 2x"
+        },
+        "answer": "B",
+        "steps": [
+          "由 cos 2x = 2 cos[[sup:2]] x - 1，故 1 - 2 cos[[sup:2]] x = -(2 cos[[sup:2]] x - 1) = -cos 2x。[1M]",
+          "所以化簡結果為 -cos 2x，選 B。[1A]"
+        ],
+        "common_trap": "A：未處理外層負號，直接套用 cos 2x；C：誤認降冪後出現 sin 2x，函數名判斷錯誤；D：函數名與符號同時誤判",
+        "distractor_notes": {
+          "A": "未處理外層負號，直接套用 cos 2x",
+          "C": "誤認降冪後出現 sin 2x，函數名判斷錯誤",
+          "D": "函數名與符號同時誤判"
+        }
+      },
+      "emi": {
+        "stem": "Simplify 1 - 2 cos[[sup:2]] x.",
+        "options": {
+          "A": "cos 2x",
+          "B": "-cos 2x",
+          "C": "sin 2x",
+          "D": "-sin 2x"
+        },
+        "answer": "B",
+        "steps": [
+          "Since cos 2x = 2 cos[[sup:2]] x - 1, we have 1 - 2 cos[[sup:2]] x = -(2 cos[[sup:2]] x - 1) = -cos 2x. [1M]",
+          "Thus the simplified form is -cos 2x, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.2-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.2",
+      "tags": [
+        "M2T2.2"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:1 - cos 2x¦1 + cos 2x]]。",
+        "options": null,
+        "answer": "tan[[sup:2]] x",
+        "steps": [
+          "以降冪公式代入：分子 1 - cos 2x = 2 sin[[sup:2]] x，分母 1 + cos 2x = 2 cos[[sup:2]] x。[1M]",
+          "故 [[f:1 - cos 2x¦1 + cos 2x]] = [[f:2 sin[[sup:2]] x¦2 cos[[sup:2]] x]] = tan[[sup:2]] x。[1M]",
+          "化簡結果為 tan[[sup:2]] x。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify [[f:1 - cos 2x¦1 + cos 2x]].",
+        "options": null,
+        "answer": "tan[[sup:2]] x",
+        "steps": [
+          "Apply power-reduction formulae: numerator 1 - cos 2x = 2 sin[[sup:2]] x, denominator 1 + cos 2x = 2 cos[[sup:2]] x. [1M]",
+          "Hence [[f:1 - cos 2x¦1 + cos 2x]] = [[f:2 sin[[sup:2]] x¦2 cos[[sup:2]] x]] = tan[[sup:2]] x. [1M]",
+          "The simplified result is tan[[sup:2]] x. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.2-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.2",
+      "tags": [
+        "M2T2.2"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 cos x = [[f:3¦5]]，求 cos 2x 的值。",
+        "options": {
+          "A": "[[f:7¦25]]",
+          "B": "-[[f:16¦25]]",
+          "C": "-[[f:7¦25]]",
+          "D": "[[f:16¦25]]"
+        },
+        "answer": "C",
+        "steps": [
+          "選用 cos 2x = 2 cos[[sup:2]] x - 1 = 2([[f:3¦5]])[[sup:2]] - 1 = [[f:18¦25]] - 1 = -[[f:7¦25]]。[1M]",
+          "故答案為 -[[f:7¦25]]，選 C。[1A]"
+        ],
+        "common_trap": "A：誤用 1 - 2 cos[[sup:2]] x 形式但未加負號；B：混入 sin[[sup:2]] x = [[f:16¦25]] 並加上負號；D：直接取 sin[[sup:2]] x 之值作為答案",
+        "distractor_notes": {
+          "A": "誤用 1 - 2 cos[[sup:2]] x 形式但未加負號",
+          "B": "混入 sin[[sup:2]] x = [[f:16¦25]] 並加上負號",
+          "D": "直接取 sin[[sup:2]] x 之值作為答案"
+        }
+      },
+      "emi": {
+        "stem": "Given that cos x = [[f:3¦5]], find the value of cos 2x.",
+        "options": {
+          "A": "[[f:7¦25]]",
+          "B": "-[[f:16¦25]]",
+          "C": "-[[f:7¦25]]",
+          "D": "[[f:16¦25]]"
+        },
+        "answer": "C",
+        "steps": [
+          "Use cos 2x = 2 cos[[sup:2]] x - 1 = 2([[f:3¦5]])[[sup:2]] - 1 = [[f:18¦25]] - 1 = -[[f:7¦25]]. [1M]",
+          "Hence the value is -[[f:7¦25]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.2-5",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.2",
+      "tags": [
+        "M2T2.2"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "試以 sin x 表示 sin 3x。",
+        "options": null,
+        "answer": "3*sin(x) - 4*sin(x)**3",
+        "steps": [
+          "展開 sin 3x = sin(2x + x) = sin 2x cos x + cos 2x sin x。[1M]",
+          "以二倍角公式代入：sin 2x = 2 sin x cos x，cos 2x = 1 - 2 sin[[sup:2]] x。[1M]",
+          "故 sin 3x = 2 sin x cos[[sup:2]] x + (1 - 2 sin[[sup:2]] x)sin x = 2 sin x(1 - sin[[sup:2]] x) + sin x - 2 sin[[sup:3]] x。[1M]",
+          "化簡得 sin 3x = 3 sin x - 4 sin[[sup:3]] x。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Express sin 3x in terms of sin x.",
+        "options": null,
+        "answer": "3*sin(x) - 4*sin(x)**3",
+        "steps": [
+          "Expand sin 3x = sin(2x + x) = sin 2x cos x + cos 2x sin x. [1M]",
+          "Apply double angle formulae: sin 2x = 2 sin x cos x, cos 2x = 1 - 2 sin[[sup:2]] x. [1M]",
+          "Thus sin 3x = 2 sin x cos[[sup:2]] x + (1 - 2 sin[[sup:2]] x)sin x = 2 sin x(1 - sin[[sup:2]] x) + sin x - 2 sin[[sup:3]] x. [1M]",
+          "Simplifying gives sin 3x = 3 sin x - 4 sin[[sup:3]] x. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.2-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.2",
+      "tags": [
+        "M2T2.2"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "把 cos[[sup:2]] x sin[[sup:2]] x 化為以 cos 4x 表示的單一表達式。",
+        "options": null,
+        "answer": "(1 - cos 4x)/8",
+        "steps": [
+          "以降冪公式代入：cos[[sup:2]] x = [[f:1 + cos 2x¦2]]，sin[[sup:2]] x = [[f:1 - cos 2x¦2]]。[1M]",
+          "故 cos[[sup:2]] x sin[[sup:2]] x = [[f:(1 + cos 2x)(1 - cos 2x)¦4]] = [[f:1 - cos[[sup:2]] 2x¦4]]。[1M]",
+          "再以 1 - cos[[sup:2]] 2x = sin[[sup:2]] 2x = [[f:1 - cos 4x¦2]] 代入。[1M]",
+          "得 cos[[sup:2]] x sin[[sup:2]] x = [[f:1 - cos 4x¦8]]。[1M]",
+          "答案為 [[f:1 - cos 4x¦8]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Express cos[[sup:2]] x sin[[sup:2]] x as a single expression in terms of cos 4x.",
+        "options": null,
+        "answer": "(1 - cos 4x)/8",
+        "steps": [
+          "Apply power-reduction formulae: cos[[sup:2]] x = [[f:1 + cos 2x¦2]] and sin[[sup:2]] x = [[f:1 - cos 2x¦2]]. [1M]",
+          "Thus cos[[sup:2]] x sin[[sup:2]] x = [[f:(1 + cos 2x)(1 - cos 2x)¦4]] = [[f:1 - cos[[sup:2]] 2x¦4]]. [1M]",
+          "Use 1 - cos[[sup:2]] 2x = sin[[sup:2]] 2x = [[f:1 - cos 4x¦2]]. [1M]",
+          "Hence cos[[sup:2]] x sin[[sup:2]] x = [[f:1 - cos 4x¦8]]. [1M]",
+          "The answer is [[f:1 - cos 4x¦8]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.2-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.2",
+      "tags": [
+        "M2T2.2"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 4 cos[[sup:2]] x - 2 sin[[sup:2]] x = 1，其中 -π ≤ x ≤ π。",
+        "options": null,
+        "answer": "x = -3*pi/4, -pi/4, pi/4, 3*pi/4",
+        "steps": [
+          "以降冪公式代入：4 · [[f:1 + cos 2x¦2]] - 2 · [[f:1 - cos 2x¦2]] = 1。[1M]",
+          "化簡得 2(1 + cos 2x) - (1 - cos 2x) = 1，即 1 + 3 cos 2x = 1。[1M]",
+          "故 cos 2x = 0。[1M]",
+          "在 -2π ≤ 2x ≤ 2π 內，2x = -[[f:3π¦2]], -[[f:π¦2]], [[f:π¦2]], [[f:3π¦2]]。[1M]",
+          "故 x = -[[f:3π¦4]], -[[f:π¦4]], [[f:π¦4]], [[f:3π¦4]]。[1M]",
+          "所以解為 x = -[[f:3π¦4]], -[[f:π¦4]], [[f:π¦4]], [[f:3π¦4]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation 4 cos[[sup:2]] x - 2 sin[[sup:2]] x = 1 for -π ≤ x ≤ π.",
+        "options": null,
+        "answer": "x = -3*pi/4, -pi/4, pi/4, 3*pi/4",
+        "steps": [
+          "Apply power-reduction formulae: 4 · [[f:1 + cos 2x¦2]] - 2 · [[f:1 - cos 2x¦2]] = 1. [1M]",
+          "Simplifying gives 2(1 + cos 2x) - (1 - cos 2x) = 1, i.e. 1 + 3 cos 2x = 1. [1M]",
+          "Hence cos 2x = 0. [1M]",
+          "For -2π ≤ 2x ≤ 2π, we have 2x = -[[f:3π¦2]], -[[f:π¦2]], [[f:π¦2]], [[f:3π¦2]]. [1M]",
+          "Thus x = -[[f:3π¦4]], -[[f:π¦4]], [[f:π¦4]], [[f:3π¦4]]. [1M]",
+          "Therefore the solutions are x = -[[f:3π¦4]], -[[f:π¦4]], [[f:π¦4]], [[f:3π¦4]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.3-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.3",
+      "tags": [
+        "M2T2.3"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 t = tan[[f:θ¦2]]。下列何者等於 sinθ？",
+        "options": {
+          "A": "[[f:2t¦1+t[[sup:2]]]]",
+          "B": "[[f:1-t[[sup:2]]¦1+t[[sup:2]]]]",
+          "C": "[[f:2t¦1-t[[sup:2]]]]",
+          "D": "[[f:1+t[[sup:2]]¦2t]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由 t-公式，sinθ = [[f:2t¦1+t[[sup:2]]]]。[1M]",
+          "故選 A。[1A]"
+        ],
+        "common_trap": "B：誤用 cosθ 的 t-公式；C：分母誤寫成 1 - t[[sup:2]]，即誤用 tanθ 的公式；D：將正確結果取倒數",
+        "distractor_notes": {
+          "B": "誤用 cosθ 的 t-公式",
+          "C": "分母誤寫成 1 - t[[sup:2]]，即誤用 tanθ 的公式",
+          "D": "將正確結果取倒數"
+        }
+      },
+      "emi": {
+        "stem": "Let t = tan[[f:θ¦2]]. Which of the following equals sinθ?",
+        "options": {
+          "A": "[[f:2t¦1+t[[sup:2]]]]",
+          "B": "[[f:1-t[[sup:2]]¦1+t[[sup:2]]]]",
+          "C": "[[f:2t¦1-t[[sup:2]]]]",
+          "D": "[[f:1+t[[sup:2]]¦2t]]"
+        },
+        "answer": "A",
+        "steps": [
+          "By the t-formulae, sinθ = [[f:2t¦1+t[[sup:2]]]]. [1M]",
+          "Hence A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.3-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.3",
+      "tags": [
+        "M2T2.3"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "將 4 sinθ + 3 cosθ 表成 R sin(θ+α) 的形式，其中 R > 0。求 R。",
+        "options": {
+          "A": "7",
+          "B": "[[r:7]]",
+          "C": "5",
+          "D": "1"
+        },
+        "answer": "C",
+        "steps": [
+          "R = [[r:4[[sup:2]] + 3[[sup:2]]]] = [[r:25]] = 5。[1M]",
+          "故 R = 5，選 C。[1A]"
+        ],
+        "common_trap": "A：把兩係數直接相加；B：誤將兩係數平方和寫成 4 + 3 後再開方；D：誤取兩係數之差",
+        "distractor_notes": {
+          "A": "把兩係數直接相加",
+          "B": "誤將兩係數平方和寫成 4 + 3 後再開方",
+          "D": "誤取兩係數之差"
+        }
+      },
+      "emi": {
+        "stem": "Express 4 sinθ + 3 cosθ in the form R sin(θ+α), where R > 0. Find R.",
+        "options": {
+          "A": "7",
+          "B": "[[r:7]]",
+          "C": "5",
+          "D": "1"
+        },
+        "answer": "C",
+        "steps": [
+          "R = [[r:4[[sup:2]] + 3[[sup:2]]]] = [[r:25]] = 5. [1M]",
+          "Hence R = 5, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.3-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.3",
+      "tags": [
+        "M2T2.3"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 2 sinθ + cosθ 的最大值。",
+        "options": {
+          "A": "2",
+          "B": "5",
+          "C": "[[r:3]]",
+          "D": "[[r:5]]"
+        },
+        "answer": "D",
+        "steps": [
+          "化為 [[r:5]]sin(θ+α)，其中 tanα = [[f:1¦2]]。[1M]",
+          "最大值為 [[r:5]]，選 D。[1A]"
+        ],
+        "common_trap": "A：誤取 sinθ 的係數為最大值；B：取兩係數平方和而未開方；C：取兩係數平方差再開方",
+        "distractor_notes": {
+          "A": "誤取 sinθ 的係數為最大值",
+          "B": "取兩係數平方和而未開方",
+          "C": "取兩係數平方差再開方"
+        }
+      },
+      "emi": {
+        "stem": "Find the maximum value of 2 sinθ + cosθ.",
+        "options": {
+          "A": "2",
+          "B": "5",
+          "C": "[[r:3]]",
+          "D": "[[r:5]]"
+        },
+        "answer": "D",
+        "steps": [
+          "Rewrite as [[r:5]]sin(θ+α), where tanα = [[f:1¦2]]. [1M]",
+          "The maximum is [[r:5]], so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.3-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.3",
+      "tags": [
+        "M2T2.3"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 t = tan[[f:θ¦2]]。利用 t-公式，解方程 2 sinθ + cosθ = 1，其中 0 ≤ θ < 2π。",
+        "options": null,
+        "answer": "θ = 0 or θ = 2 arctan 2",
+        "steps": [
+          "代入 sinθ = [[f:2t¦1+t[[sup:2]]]] 及 cosθ = [[f:1-t[[sup:2]]¦1+t[[sup:2]]]]，得 [[f:4t + 1 - t[[sup:2]]¦1+t[[sup:2]]]] = 1。[1M]",
+          "化簡得 4t - 2t[[sup:2]] = 0，即 2t(2 - t) = 0。[1M]",
+          "故 t = 0 或 t = 2。[1M]",
+          "t = 0 ⇒ θ = 0；t = 2 ⇒ θ = 2 arctan 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let t = tan[[f:θ¦2]]. Using the t-formulae, solve the equation 2 sinθ + cosθ = 1 for 0 ≤ θ < 2π.",
+        "options": null,
+        "answer": "θ = 0 or θ = 2 arctan 2",
+        "steps": [
+          "Substitute sinθ = [[f:2t¦1+t[[sup:2]]]] and cosθ = [[f:1-t[[sup:2]]¦1+t[[sup:2]]]] to obtain [[f:4t + 1 - t[[sup:2]]¦1+t[[sup:2]]]] = 1. [1M]",
+          "Simplify to 4t - 2t[[sup:2]] = 0, i.e. 2t(2 - t) = 0. [1M]",
+          "Hence t = 0 or t = 2. [1M]",
+          "t = 0 ⇒ θ = 0; t = 2 ⇒ θ = 2 arctan 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.3-5",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.3",
+      "tags": [
+        "M2T2.3"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "將 5 sinθ + 12 cosθ 表成 R sin(θ+α) 的形式，其中 R > 0 且 0 < α < [[f:π¦2]]。求 R 與 α，並由此寫出該式的最大值。",
+        "options": null,
+        "answer": "R = 13, α = arctan(12/5), max = 13",
+        "steps": [
+          "R = [[r:5[[sup:2]] + 12[[sup:2]]]] = [[r:169]] = 13。[1M]",
+          "由 R cosα = 5、R sinα = 12，得 tanα = [[f:12¦5]]，故 α = arctan[[f:12¦5]]。[1M]",
+          "故 5 sinθ + 12 cosθ = 13 sin(θ + arctan[[f:12¦5]])。[1A]",
+          "最大值為 13。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Express 5 sinθ + 12 cosθ in the form R sin(θ+α), where R > 0 and 0 < α < [[f:π¦2]]. Find R and α, and hence state the maximum value of the expression.",
+        "options": null,
+        "answer": "R = 13, α = arctan(12/5), max = 13",
+        "steps": [
+          "R = [[r:5[[sup:2]] + 12[[sup:2]]]] = [[r:169]] = 13. [1M]",
+          "From R cosα = 5 and R sinα = 12, we get tanα = [[f:12¦5]], so α = arctan[[f:12¦5]]. [1M]",
+          "Hence 5 sinθ + 12 cosθ = 13 sin(θ + arctan[[f:12¦5]]). [1A]",
+          "The maximum value is 13. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.3-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.3",
+      "tags": [
+        "M2T2.3"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 t = tan[[f:θ¦2]]。利用 t-公式，化簡 [[f:sinθ¦1 + cosθ]]。",
+        "options": null,
+        "answer": "tan(θ/2)",
+        "steps": [
+          "代入 sinθ = [[f:2t¦1+t[[sup:2]]]] 及 cosθ = [[f:1-t[[sup:2]]¦1+t[[sup:2]]]]，得 1 + cosθ = [[f:2¦1+t[[sup:2]]]]。[1M]",
+          "故 [[f:sinθ¦1+cosθ]] = [[f:2t/(1+t[[sup:2]])¦2/(1+t[[sup:2]])]] = t。[1M]",
+          "即 tan[[f:θ¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let t = tan[[f:θ¦2]]. Using the t-formulae, simplify [[f:sinθ¦1 + cosθ]].",
+        "options": null,
+        "answer": "tan(θ/2)",
+        "steps": [
+          "Substitute sinθ = [[f:2t¦1+t[[sup:2]]]] and cosθ = [[f:1-t[[sup:2]]¦1+t[[sup:2]]]], giving 1 + cosθ = [[f:2¦1+t[[sup:2]]]]. [1M]",
+          "Hence [[f:sinθ¦1+cosθ]] = [[f:2t/(1+t[[sup:2]])¦2/(1+t[[sup:2]])]] = t. [1M]",
+          "That is, tan[[f:θ¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T2.3-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T2.3",
+      "tags": [
+        "M2T2.3"
+      ],
+      "l3_tab_id": "M2TRG-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "將 7 sinθ + 24 cosθ 表成 R sin(θ+α) 的形式，其中 R > 0 且 0 < α < [[f:π¦2]]。由此求 (7 sinθ + 24 cosθ)[[sup:2]] 的最大值，並求取該最大值時對應的最小正數 θ。",
+        "options": null,
+        "answer": "max = 625, θ = π/2 - arctan(24/7)",
+        "steps": [
+          "R = [[r:7[[sup:2]] + 24[[sup:2]]]] = 25，且由 R cosα = 7、R sinα = 24 得 tanα = [[f:24¦7]]，故 α = arctan[[f:24¦7]]。[1M]",
+          "故 7 sinθ + 24 cosθ = 25 sin(θ + arctan[[f:24¦7]])。[1M]",
+          "該式的最大值為 25，因此平方的最大值為 25[[sup:2]] = 625。[1A]",
+          "取最大值時 sin(θ + arctan[[f:24¦7]]) = 1。[1M]",
+          "故 θ + arctan[[f:24¦7]] = [[f:π¦2]]。[1M]",
+          "最小正數解為 θ = [[f:π¦2]] - arctan[[f:24¦7]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Express 7 sinθ + 24 cosθ in the form R sin(θ+α), where R > 0 and 0 < α < [[f:π¦2]]. Hence find the maximum value of (7 sinθ + 24 cosθ)[[sup:2]] and the smallest positive value of θ at which this maximum is attained.",
+        "options": null,
+        "answer": "max = 625, θ = π/2 - arctan(24/7)",
+        "steps": [
+          "R = [[r:7[[sup:2]] + 24[[sup:2]]]] = 25 and from R cosα = 7, R sinα = 24 we get tanα = [[f:24¦7]], so α = arctan[[f:24¦7]]. [1M]",
+          "Hence 7 sinθ + 24 cosθ = 25 sin(θ + arctan[[f:24¦7]]). [1M]",
+          "The maximum of the expression is 25, so the maximum of its square is 25[[sup:2]] = 625. [1A]",
+          "The maximum is attained when sin(θ + arctan[[f:24¦7]]) = 1. [1M]",
+          "Thus θ + arctan[[f:24¦7]] = [[f:π¦2]]. [1M]",
+          "The smallest positive solution is θ = [[f:π¦2]] - arctan[[f:24¦7]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.1-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.1",
+      "tags": [
+        "M2T3.1"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "下列何者等於 2 sin A cos B？",
+        "options": {
+          "A": "sin(A+B) + sin(A-B)",
+          "B": "sin(A+B) - sin(A-B)",
+          "C": "cos(A+B) + cos(A-B)",
+          "D": "cos(A-B) - cos(A+B)"
+        },
+        "answer": "A",
+        "steps": [
+          "積化和差公式：sin A cos B = [[f:1¦2]][sin(A+B) + sin(A-B)]。[1M]",
+          "故 2 sin A cos B = sin(A+B) + sin(A-B)，選 A。[1A]"
+        ],
+        "common_trap": "B：混淆 2 cos A sin B 公式，正負號相反；C：誤用 cos A cos B 公式；D：誤用 sin A sin B 公式",
+        "distractor_notes": {
+          "B": "混淆 2 cos A sin B 公式，正負號相反",
+          "C": "誤用 cos A cos B 公式",
+          "D": "誤用 sin A sin B 公式"
+        }
+      },
+      "emi": {
+        "stem": "Which of the following equals 2 sin A cos B?",
+        "options": {
+          "A": "sin(A+B) + sin(A-B)",
+          "B": "sin(A+B) - sin(A-B)",
+          "C": "cos(A+B) + cos(A-B)",
+          "D": "cos(A-B) - cos(A+B)"
+        },
+        "answer": "A",
+        "steps": [
+          "Product-to-sum formula: sin A cos B = [[f:1¦2]][sin(A+B) + sin(A-B)]. [1M]",
+          "Hence 2 sin A cos B = sin(A+B) + sin(A-B), so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.1-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.1",
+      "tags": [
+        "M2T3.1"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用積化和差公式，求 cos[[f:5π¦12]]cos[[f:π¦12]] 的精確值。",
+        "options": {
+          "A": "[[f:[[r:3]]¦4]]",
+          "B": "[[f:1¦4]]",
+          "C": "[[f:1¦2]]",
+          "D": "[[f:2+[[r:3]]¦4]]"
+        },
+        "answer": "B",
+        "steps": [
+          "cos[[f:5π¦12]]cos[[f:π¦12]] = [[f:1¦2]][cos([[f:5π¦12]]+[[f:π¦12]]) + cos([[f:5π¦12]]-[[f:π¦12]])]。[1M]",
+          "= [[f:1¦2]][cos[[f:π¦2]] + cos[[f:π¦3]]] = [[f:1¦2]][0 + [[f:1¦2]]] = [[f:1¦4]]，選 B。[1A]"
+        ],
+        "common_trap": "A：將 [[f:π¦3]] 誤寫為 [[f:π¦6]]；C：漏乘係數 [[f:1¦2]]；D：誤用 sin A cos B 公式",
+        "distractor_notes": {
+          "A": "將 [[f:π¦3]] 誤寫為 [[f:π¦6]]",
+          "C": "漏乘係數 [[f:1¦2]]",
+          "D": "誤用 sin A cos B 公式"
+        }
+      },
+      "emi": {
+        "stem": "Using a product-to-sum formula, find the exact value of cos[[f:5π¦12]]cos[[f:π¦12]].",
+        "options": {
+          "A": "[[f:[[r:3]]¦4]]",
+          "B": "[[f:1¦4]]",
+          "C": "[[f:1¦2]]",
+          "D": "[[f:2+[[r:3]]¦4]]"
+        },
+        "answer": "B",
+        "steps": [
+          "cos[[f:5π¦12]]cos[[f:π¦12]] = [[f:1¦2]][cos([[f:5π¦12]]+[[f:π¦12]]) + cos([[f:5π¦12]]-[[f:π¦12]])]. [1M]",
+          "= [[f:1¦2]][cos[[f:π¦2]] + cos[[f:π¦3]]] = [[f:1¦2]][0 + [[f:1¦2]]] = [[f:1¦4]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.1-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.1",
+      "tags": [
+        "M2T3.1"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用積化和差公式，將 sin[[f:2π¦3]]sin[[f:π¦3]] 表為餘弦之差，並求其精確值。",
+        "options": null,
+        "answer": "3/4",
+        "steps": [
+          "積化和差：sin[[f:2π¦3]]sin[[f:π¦3]] = [[f:1¦2]][cos([[f:2π¦3]]-[[f:π¦3]]) - cos([[f:2π¦3]]+[[f:π¦3]])]。[1M]",
+          "= [[f:1¦2]][cos[[f:π¦3]] - cosπ] = [[f:1¦2]][[[f:1¦2]] - (-1)]。[1M]",
+          "= [[f:1¦2]] · [[f:3¦2]] = [[f:3¦4]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using a product-to-sum formula, express sin[[f:2π¦3]]sin[[f:π¦3]] as a difference of cosines and find its exact value.",
+        "options": null,
+        "answer": "3/4",
+        "steps": [
+          "Product-to-sum: sin[[f:2π¦3]]sin[[f:π¦3]] = [[f:1¦2]][cos([[f:2π¦3]]-[[f:π¦3]]) - cos([[f:2π¦3]]+[[f:π¦3]])]. [1M]",
+          "= [[f:1¦2]][cos[[f:π¦3]] - cosπ] = [[f:1¦2]][[[f:1¦2]] - (-1)]. [1M]",
+          "= [[f:1¦2]] · [[f:3¦2]] = [[f:3¦4]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.1-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.1",
+      "tags": [
+        "M2T3.1"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[f:3π¦8]] 及 B = [[f:π¦8]]。利用積化和差公式，分別展開 sin A sin B 及 cos A cos B，由此求 sin A sin B + cos A cos B 的精確值。",
+        "options": null,
+        "answer": "sqrt(2)/2",
+        "steps": [
+          "sin A sin B = [[f:1¦2]][cos(A-B) - cos(A+B)] = [[f:1¦2]][cos[[f:π¦4]] - cos[[f:π¦2]]] = [[f:1¦2]][[[f:[[r:2]]¦2]] - 0] = [[f:[[r:2]]¦4]]。[1M]",
+          "cos A cos B = [[f:1¦2]][cos(A-B) + cos(A+B)] = [[f:1¦2]][cos[[f:π¦4]] + cos[[f:π¦2]]] = [[f:1¦2]][[[f:[[r:2]]¦2]] + 0] = [[f:[[r:2]]¦4]]。[1M]",
+          "相加：sin A sin B + cos A cos B = [[f:[[r:2]]¦4]] + [[f:[[r:2]]¦4]] = [[f:[[r:2]]¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[f:3π¦8]] and B = [[f:π¦8]]. Using product-to-sum formulae, expand sin A sin B and cos A cos B separately, and hence find the exact value of sin A sin B + cos A cos B.",
+        "options": null,
+        "answer": "sqrt(2)/2",
+        "steps": [
+          "sin A sin B = [[f:1¦2]][cos(A-B) - cos(A+B)] = [[f:1¦2]][cos[[f:π¦4]] - cos[[f:π¦2]]] = [[f:1¦2]][[[f:[[r:2]]¦2]] - 0] = [[f:[[r:2]]¦4]]. [1M]",
+          "cos A cos B = [[f:1¦2]][cos(A-B) + cos(A+B)] = [[f:1¦2]][cos[[f:π¦4]] + cos[[f:π¦2]]] = [[f:1¦2]][[[f:[[r:2]]¦2]] + 0] = [[f:[[r:2]]¦4]]. [1M]",
+          "Adding: sin A sin B + cos A cos B = [[f:[[r:2]]¦4]] + [[f:[[r:2]]¦4]] = [[f:[[r:2]]¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.1-5",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.1",
+      "tags": [
+        "M2T3.1"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用積化和差公式，化簡 cos(2x)cos(x) + sin(2x)sin(x)，並求當 x = [[f:π¦6]] 時的精確值。",
+        "options": null,
+        "answer": "sqrt(3)/2",
+        "steps": [
+          "cos(2x)cos(x) = [[f:1¦2]][cos(3x) + cos(x)] 及 sin(2x)sin(x) = [[f:1¦2]][cos(x) - cos(3x)]。[1M]",
+          "相加得 cos(2x)cos(x) + sin(2x)sin(x) = [[f:1¦2]][2 cos(x)] = cos(x)。[1M]",
+          "當 x = [[f:π¦6]] 時，cos[[f:π¦6]] = [[f:[[r:3]]¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using product-to-sum formulae, simplify cos(2x)cos(x) + sin(2x)sin(x) and find its exact value when x = [[f:π¦6]].",
+        "options": null,
+        "answer": "sqrt(3)/2",
+        "steps": [
+          "cos(2x)cos(x) = [[f:1¦2]][cos(3x) + cos(x)] and sin(2x)sin(x) = [[f:1¦2]][cos(x) - cos(3x)]. [1M]",
+          "Adding gives cos(2x)cos(x) + sin(2x)sin(x) = [[f:1¦2]][2 cos(x)] = cos(x). [1M]",
+          "When x = [[f:π¦6]], cos[[f:π¦6]] = [[f:[[r:3]]¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.1-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.1",
+      "tags": [
+        "M2T3.1"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = cos(4x)cos(x) - sin(4x)sin(x)。利用積化和差公式化簡 f(x)，並求當 x = [[f:π¦5]] 時 f(x) 的精確值。",
+        "options": null,
+        "answer": "-1",
+        "steps": [
+          "cos(4x)cos(x) = [[f:1¦2]][cos(5x) + cos(3x)]。[1M]",
+          "sin(4x)sin(x) = [[f:1¦2]][cos(3x) - cos(5x)]。[1M]",
+          "相減：[[f:1¦2]][cos(5x) + cos(3x)] - [[f:1¦2]][cos(3x) - cos(5x)] = [[f:1¦2]][2 cos(5x)] = cos(5x)。[2M]",
+          "當 x = [[f:π¦5]] 時，cos(π) = -1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = cos(4x)cos(x) - sin(4x)sin(x). Using product-to-sum formulae, simplify f(x) and find the exact value of f(x) when x = [[f:π¦5]].",
+        "options": null,
+        "answer": "-1",
+        "steps": [
+          "cos(4x)cos(x) = [[f:1¦2]][cos(5x) + cos(3x)]. [1M]",
+          "sin(4x)sin(x) = [[f:1¦2]][cos(3x) - cos(5x)]. [1M]",
+          "Subtracting: [[f:1¦2]][cos(5x) + cos(3x)] - [[f:1¦2]][cos(3x) - cos(5x)] = [[f:1¦2]][2 cos(5x)] = cos(5x). [2M]",
+          "When x = [[f:π¦5]], cos(π) = -1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.1-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.1",
+      "tags": [
+        "M2T3.1"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 α = [[f:π¦3]] 及 β = [[f:π¦6]]。利用積化和差公式，分別求 sinα cosβ、cosα sinβ、cosα cosβ 及 sinα sinβ 的精確值。由此驗證 sinα cosβ + cosα sinβ = sin(α+β) 及 cosα cosβ - sinα sinβ = cos(α+β)。",
+        "options": null,
+        "answer": "sin a cos b = 3/4, cos a sin b = 1/4, cos a cos b = sqrt(3)/4, sin a sin b = sqrt(3)/4; both identities hold",
+        "steps": [
+          "sinα cosβ = [[f:1¦2]][sin(α+β) + sin(α-β)] = [[f:1¦2]][sin[[f:π¦2]] + sin[[f:π¦6]]] = [[f:1¦2]][1 + [[f:1¦2]]] = [[f:3¦4]]。[1M]",
+          "cosα sinβ = [[f:1¦2]][sin(α+β) - sin(α-β)] = [[f:1¦2]][1 - [[f:1¦2]]] = [[f:1¦4]]。[1M]",
+          "驗證：sinα cosβ + cosα sinβ = [[f:3¦4]] + [[f:1¦4]] = 1 = sin[[f:π¦2]] = sin(α+β)。[1M]",
+          "cosα cosβ = [[f:1¦2]][cos(α+β) + cos(α-β)] = [[f:1¦2]][cos[[f:π¦2]] + cos[[f:π¦6]]] = [[f:1¦2]][0 + [[f:[[r:3]]¦2]]] = [[f:[[r:3]]¦4]]。[1M]",
+          "sinα sinβ = [[f:1¦2]][cos(α-β) - cos(α+β)] = [[f:1¦2]][[[f:[[r:3]]¦2]] - 0] = [[f:[[r:3]]¦4]]。[1M]",
+          "驗證：cosα cosβ - sinα sinβ = [[f:[[r:3]]¦4]] - [[f:[[r:3]]¦4]] = 0 = cos[[f:π¦2]] = cos(α+β)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let α = [[f:π¦3]] and β = [[f:π¦6]]. Using product-to-sum formulae, find the exact values of sinα cosβ, cosα sinβ, cosα cosβ and sinα sinβ. Hence verify that sinα cosβ + cosα sinβ = sin(α+β) and cosα cosβ - sinα sinβ = cos(α+β).",
+        "options": null,
+        "answer": "sin a cos b = 3/4, cos a sin b = 1/4, cos a cos b = sqrt(3)/4, sin a sin b = sqrt(3)/4; both identities hold",
+        "steps": [
+          "sinα cosβ = [[f:1¦2]][sin(α+β) + sin(α-β)] = [[f:1¦2]][sin[[f:π¦2]] + sin[[f:π¦6]]] = [[f:1¦2]][1 + [[f:1¦2]]] = [[f:3¦4]]. [1M]",
+          "cosα sinβ = [[f:1¦2]][sin(α+β) - sin(α-β)] = [[f:1¦2]][1 - [[f:1¦2]]] = [[f:1¦4]]. [1M]",
+          "Verification: sinα cosβ + cosα sinβ = [[f:3¦4]] + [[f:1¦4]] = 1 = sin[[f:π¦2]] = sin(α+β). [1M]",
+          "cosα cosβ = [[f:1¦2]][cos(α+β) + cos(α-β)] = [[f:1¦2]][cos[[f:π¦2]] + cos[[f:π¦6]]] = [[f:1¦2]][0 + [[f:[[r:3]]¦2]]] = [[f:[[r:3]]¦4]]. [1M]",
+          "sinα sinβ = [[f:1¦2]][cos(α-β) - cos(α+β)] = [[f:1¦2]][[[f:[[r:3]]¦2]] - 0] = [[f:[[r:3]]¦4]]. [1M]",
+          "Verification: cosα cosβ - sinα sinβ = [[f:[[r:3]]¦4]] - [[f:[[r:3]]¦4]] = 0 = cos[[f:π¦2]] = cos(α+β). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.2-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.2",
+      "tags": [
+        "M2T3.2"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用和差化積公式，將 sin 75° + sin 15° 化為乘積形式。",
+        "options": {
+          "A": "2 sin 45° cos 30°",
+          "B": "2 cos 45° sin 30°",
+          "C": "2 sin 15° cos 45°",
+          "D": "-2 sin 45° sin 30°"
+        },
+        "answer": "A",
+        "steps": [
+          "套用 sin A + sin B = 2 sin[[f:A+B¦2]]cos[[f:A-B¦2]]，其中 A=75°、B=15°。[1M]",
+          "得 2 sin 45° cos 30°，故選 A。[1A]"
+        ],
+        "common_trap": "B：誤用 sin A - sin B 之公式，正餘弦位置調換；C：正確和差化積公式但 [[f:A+B¦2]] 與 [[f:A-B¦2]] 之正餘弦位置調換；D：誤用 cos A - cos B 之公式並漏寫負號",
+        "distractor_notes": {
+          "B": "誤用 sin A - sin B 之公式，正餘弦位置調換",
+          "C": "正確和差化積公式但 [[f:A+B¦2]] 與 [[f:A-B¦2]] 之正餘弦位置調換",
+          "D": "誤用 cos A - cos B 之公式並漏寫負號"
+        }
+      },
+      "emi": {
+        "stem": "Using a sum-to-product formula, express sin 75° + sin 15° as a product.",
+        "options": {
+          "A": "2 sin 45° cos 30°",
+          "B": "2 cos 45° sin 30°",
+          "C": "2 sin 15° cos 45°",
+          "D": "-2 sin 45° sin 30°"
+        },
+        "answer": "A",
+        "steps": [
+          "Apply sin A + sin B = 2 sin[[f:A+B¦2]]cos[[f:A-B¦2]] with A=75° and B=15°. [1M]",
+          "This gives 2 sin 45° cos 30°, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.2-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.2",
+      "tags": [
+        "M2T3.2"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "將 cos 105° - cos 15° 化為乘積形式。",
+        "options": {
+          "A": "2 sin 60° cos 45°",
+          "B": "-2 sin 60° sin 45°",
+          "C": "2 cos 60° cos 45°",
+          "D": "-2 cos 60° sin 45°"
+        },
+        "answer": "B",
+        "steps": [
+          "套用 cos A - cos B = -2 sin[[f:A+B¦2]]sin[[f:A-B¦2]]，其中 A=105°、B=15°。[1M]",
+          "得 -2 sin 60° sin 45°，故選 B。[1A]"
+        ],
+        "common_trap": "A：漏寫負號且誤用 sin A + sin B 之公式；C：誤用 cos A + cos B 之公式；D：正餘弦位置調換且漏寫負號",
+        "distractor_notes": {
+          "A": "漏寫負號且誤用 sin A + sin B 之公式",
+          "C": "誤用 cos A + cos B 之公式",
+          "D": "正餘弦位置調換且漏寫負號"
+        }
+      },
+      "emi": {
+        "stem": "Express cos 105° - cos 15° as a product.",
+        "options": {
+          "A": "2 sin 60° cos 45°",
+          "B": "-2 sin 60° sin 45°",
+          "C": "2 cos 60° cos 45°",
+          "D": "-2 cos 60° sin 45°"
+        },
+        "answer": "B",
+        "steps": [
+          "Apply cos A - cos B = -2 sin[[f:A+B¦2]]sin[[f:A-B¦2]] with A=105° and B=15°. [1M]",
+          "This gives -2 sin 60° sin 45°, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.2-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.2",
+      "tags": [
+        "M2T3.2"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 sin 3x - sin x 為乘積形式。",
+        "options": {
+          "A": "2 sin 2x cos x",
+          "B": "-2 sin 2x sin x",
+          "C": "2 cos 2x sin x",
+          "D": "2 cos 2x cos x"
+        },
+        "answer": "C",
+        "steps": [
+          "套用 sin A - sin B = 2 cos[[f:A+B¦2]]sin[[f:A-B¦2]]，其中 A=3x、B=x。[1M]",
+          "得 2 cos 2x sin x，故選 C。[1A]"
+        ],
+        "common_trap": "A：誤用 sin A + sin B 之公式；B：誤用 cos A - cos B 之公式；D：誤用 cos A + cos B 之公式",
+        "distractor_notes": {
+          "A": "誤用 sin A + sin B 之公式",
+          "B": "誤用 cos A - cos B 之公式",
+          "D": "誤用 cos A + cos B 之公式"
+        }
+      },
+      "emi": {
+        "stem": "Simplify sin 3x - sin x into product form.",
+        "options": {
+          "A": "2 sin 2x cos x",
+          "B": "-2 sin 2x sin x",
+          "C": "2 cos 2x sin x",
+          "D": "2 cos 2x cos x"
+        },
+        "answer": "C",
+        "steps": [
+          "Apply sin A - sin B = 2 cos[[f:A+B¦2]]sin[[f:A-B¦2]] with A=3x and B=x. [1M]",
+          "This gives 2 cos 2x sin x, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.2-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.2",
+      "tags": [
+        "M2T3.2"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "證明 cos(A+B)cos(A-B) = cos[[sup:2]] A - sin[[sup:2]] B。",
+        "options": null,
+        "answer": "identity proved",
+        "steps": [
+          "展開 cos(A+B) = cos A cos B - sin A sin B。[1M]",
+          "展開 cos(A-B) = cos A cos B + sin A sin B。[1M]",
+          "兩式相乘，利用平方差公式：(cos A cos B)[[sup:2]] - (sin A sin B)[[sup:2]] = cos[[sup:2]] A cos[[sup:2]] B - sin[[sup:2]] A sin[[sup:2]] B。[1M]",
+          "整理得 cos[[sup:2]] A(1-sin[[sup:2]] B) - sin[[sup:2]] B(1-cos[[sup:2]] A) = cos[[sup:2]] A - sin[[sup:2]] B，證訖。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove that cos(A+B)cos(A-B) = cos[[sup:2]] A - sin[[sup:2]] B.",
+        "options": null,
+        "answer": "identity proved",
+        "steps": [
+          "Expand cos(A+B) = cos A cos B - sin A sin B. [1M]",
+          "Expand cos(A-B) = cos A cos B + sin A sin B. [1M]",
+          "Multiply the two results and apply the difference of squares: (cos A cos B)[[sup:2]] - (sin A sin B)[[sup:2]] = cos[[sup:2]] A cos[[sup:2]] B - sin[[sup:2]] A sin[[sup:2]] B. [1M]",
+          "Simplify to cos[[sup:2]] A(1-sin[[sup:2]] B) - sin[[sup:2]] B(1-cos[[sup:2]] A) = cos[[sup:2]] A - sin[[sup:2]] B, completing the proof. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.2-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.2",
+      "tags": [
+        "M2T3.2"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "證明 sin 15° + sin 45° = sin 75°。",
+        "options": null,
+        "answer": "identity proved",
+        "steps": [
+          "左式應用和差化積：sin 15° + sin 45° = 2 sin[[f:15°+45°¦2]]cos[[f:15°-45°¦2]]。[1M]",
+          "化簡角度：= 2 sin 30° cos(-15°)。[1M]",
+          "代入 sin 30° = [[f:1¦2]] 並利用 cos(-15°)=cos 15°，得 2·[[f:1¦2]]cos 15° = cos 15°。[1M]",
+          "由餘角關係 cos 15° = sin(90°-15°) = sin 75°。[1M]",
+          "故左式等於右式，證訖。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove that sin 15° + sin 45° = sin 75°。",
+        "options": null,
+        "answer": "identity proved",
+        "steps": [
+          "Apply a sum-to-product formula on the left side: sin 15° + sin 45° = 2 sin[[f:15°+45°¦2]]cos[[f:15°-45°¦2]]. [1M]",
+          "Simplify the angles: = 2 sin 30° cos(-15°). [1M]",
+          "Substitute sin 30° = [[f:1¦2]] and use cos(-15°)=cos 15°, giving 2·[[f:1¦2]]cos 15° = cos 15°. [1M]",
+          "By the co-function relation cos 15° = sin(90°-15°) = sin 75°. [1M]",
+          "Hence the left side equals the right side, completing the proof. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.2-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.2",
+      "tags": [
+        "M2T3.2"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "證明 sin[[sup:2]] A - sin[[sup:2]] B = sin(A+B)sin(A-B)。",
+        "options": null,
+        "answer": "identity proved",
+        "steps": [
+          "左式先因式分解：sin[[sup:2]] A - sin[[sup:2]] B = (sin A - sin B)(sin A + sin B)。[1M]",
+          "對第一因子應用和差化積：sin A - sin B = 2 cos[[f:A+B¦2]]sin[[f:A-B¦2]]。[1M]",
+          "對第二因子應用和差化積：sin A + sin B = 2 sin[[f:A+B¦2]]cos[[f:A-B¦2]]。[1M]",
+          "兩式相乘並重組：[2 sin[[f:A+B¦2]]cos[[f:A+B¦2]]][2 sin[[f:A-B¦2]]cos[[f:A-B¦2]]]。[1M]",
+          "對第一括號套用倍角公式 2 sinθ cosθ = sin 2θ，得 sin(A+B)。[1M]",
+          "對第二括號同樣套用倍角公式得 sin(A-B)，故左式 = sin(A+B)sin(A-B)，證訖。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove that sin[[sup:2]] A - sin[[sup:2]] B = sin(A+B)sin(A-B).",
+        "options": null,
+        "answer": "identity proved",
+        "steps": [
+          "Factorise the left side first: sin[[sup:2]] A - sin[[sup:2]] B = (sin A - sin B)(sin A + sin B). [1M]",
+          "Apply a sum-to-product formula to the first factor: sin A - sin B = 2 cos[[f:A+B¦2]]sin[[f:A-B¦2]]. [1M]",
+          "Apply a sum-to-product formula to the second factor: sin A + sin B = 2 sin[[f:A+B¦2]]cos[[f:A-B¦2]]. [1M]",
+          "Multiply the two results and regroup: [2 sin[[f:A+B¦2]]cos[[f:A+B¦2]]][2 sin[[f:A-B¦2]]cos[[f:A-B¦2]]]. [1M]",
+          "Apply the double-angle identity 2 sinθ cosθ = sin 2θ to the first bracket, giving sin(A+B). [1M]",
+          "Apply the same double-angle identity to the second bracket to obtain sin(A-B), hence the left side equals sin(A+B)sin(A-B), completing the proof. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.3-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.3",
+      "tags": [
+        "M2T3.3"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用和差化積公式，將 sin x + sin y 化為乘積形式。",
+        "options": {
+          "A": "2 sin[[f:x+y¦2]]cos[[f:x-y¦2]]",
+          "B": "2 cos[[f:x+y¦2]]sin[[f:x-y¦2]]",
+          "C": "2 cos[[f:x+y¦2]]cos[[f:x-y¦2]]",
+          "D": "-2 sin[[f:x+y¦2]]sin[[f:x-y¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "套用和差化積 sin x + sin y = 2 sin[[f:x+y¦2]]cos[[f:x-y¦2]]。[1M]",
+          "比對選項，答案為 A。[1A]"
+        ],
+        "common_trap": "B：誤用 sin x - sin y 之公式；C：誤用 cos x + cos y 之公式；D：誤用 cos x - cos y 之公式並套用於正弦和",
+        "distractor_notes": {
+          "B": "誤用 sin x - sin y 之公式",
+          "C": "誤用 cos x + cos y 之公式",
+          "D": "誤用 cos x - cos y 之公式並套用於正弦和"
+        }
+      },
+      "emi": {
+        "stem": "Using the sum-to-product formula, express sin x + sin y as a product.",
+        "options": {
+          "A": "2 sin[[f:x+y¦2]]cos[[f:x-y¦2]]",
+          "B": "2 cos[[f:x+y¦2]]sin[[f:x-y¦2]]",
+          "C": "2 cos[[f:x+y¦2]]cos[[f:x-y¦2]]",
+          "D": "-2 sin[[f:x+y¦2]]sin[[f:x-y¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Apply the sum-to-product identity sin x + sin y = 2 sin[[f:x+y¦2]]cos[[f:x-y¦2]]. [1M]",
+          "Match with option A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.3-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.3",
+      "tags": [
+        "M2T3.3"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用積化和差公式，將 2 sinα cosβ 化為和的形式。",
+        "options": {
+          "A": "sin(α+β) + sin(α-β)",
+          "B": "sin(α+β) - sin(α-β)",
+          "C": "cos(α+β) + cos(α-β)",
+          "D": "cos(α-β) - cos(α+β)"
+        },
+        "answer": "A",
+        "steps": [
+          "套用積化和差 2 sinα cosβ = sin(α+β) + sin(α-β)。[1M]",
+          "比對選項，答案為 A。[1A]"
+        ],
+        "common_trap": "B：誤用 2 cosα sinβ 之公式；C：誤用 2 cosα cosβ 之公式；D：誤用 -2 sinα sinβ 之公式並整理錯誤",
+        "distractor_notes": {
+          "B": "誤用 2 cosα sinβ 之公式",
+          "C": "誤用 2 cosα cosβ 之公式",
+          "D": "誤用 -2 sinα sinβ 之公式並整理錯誤"
+        }
+      },
+      "emi": {
+        "stem": "Using the product-to-sum formula, express 2 sinα cosβ as a sum.",
+        "options": {
+          "A": "sin(α+β) + sin(α-β)",
+          "B": "sin(α+β) - sin(α-β)",
+          "C": "cos(α+β) + cos(α-β)",
+          "D": "cos(α-β) - cos(α+β)"
+        },
+        "answer": "A",
+        "steps": [
+          "Apply the product-to-sum identity 2 sinα cosβ = sin(α+β) + sin(α-β). [1M]",
+          "Match with option A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.3-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.3",
+      "tags": [
+        "M2T3.3"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A + B + C = π，下列何者為 cos A + cos B + cos C 之正確恆等式？",
+        "options": {
+          "A": "4 sin[[f:A¦2]]sin[[f:B¦2]]sin[[f:C¦2]]",
+          "B": "4 cos[[f:A¦2]]cos[[f:B¦2]]cos[[f:C¦2]]",
+          "C": "1 - 4 sin[[f:A¦2]]sin[[f:B¦2]]sin[[f:C¦2]]",
+          "D": "1 + 4 sin[[f:A¦2]]sin[[f:B¦2]]sin[[f:C¦2]]"
+        },
+        "answer": "D",
+        "steps": [
+          "三角形內角和為 π 時，標準恆等式為 cos A + cos B + cos C = 1 + 4 sin[[f:A¦2]]sin[[f:B¦2]]sin[[f:C¦2]]。[1M]",
+          "比對選項，答案為 D。[1A]"
+        ],
+        "common_trap": "A：誤記 cos 和為半角 sin 乘積，漏掉常數 1；B：誤把 cos 和等同 sin 和之半角 cos 乘積形式；C：半角 sin 乘積前符號寫反",
+        "distractor_notes": {
+          "A": "誤記 cos 和為半角 sin 乘積，漏掉常數 1",
+          "B": "誤把 cos 和等同 sin 和之半角 cos 乘積形式",
+          "C": "半角 sin 乘積前符號寫反"
+        }
+      },
+      "emi": {
+        "stem": "Given A + B + C = π, which of the following is the correct identity for cos A + cos B + cos C?",
+        "options": {
+          "A": "4 sin[[f:A¦2]]sin[[f:B¦2]]sin[[f:C¦2]]",
+          "B": "4 cos[[f:A¦2]]cos[[f:B¦2]]cos[[f:C¦2]]",
+          "C": "1 - 4 sin[[f:A¦2]]sin[[f:B¦2]]sin[[f:C¦2]]",
+          "D": "1 + 4 sin[[f:A¦2]]sin[[f:B¦2]]sin[[f:C¦2]]"
+        },
+        "answer": "D",
+        "steps": [
+          "For a triangle with A + B + C = π, the standard identity is cos A + cos B + cos C = 1 + 4 sin[[f:A¦2]]sin[[f:B¦2]]sin[[f:C¦2]]. [1M]",
+          "Match with option D. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.3-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.3",
+      "tags": [
+        "M2T3.3"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A + B + C = π。證明 sin 2A + sin 2B + sin 2C = 4 sin A sin B sin C。",
+        "options": null,
+        "answer": "sin 2A + sin 2B + sin 2C = 4 sin A sin B sin C",
+        "steps": [
+          "sin 2A + sin 2B = 2 sin(A+B)cos(A-B) = 2 sin C cos(A-B)。[1M]",
+          "又 sin 2C = 2 sin C cos C，且 cos C = -cos(A+B)，故 cos(A-B) + cos C = cos(A-B) - cos(A+B) = 2 sin A sin B。[1M]",
+          "因此 sin 2A + sin 2B + sin 2C = 2 sin C · 2 sin A sin B = 4 sin A sin B sin C。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A + B + C = π. Prove that sin 2A + sin 2B + sin 2C = 4 sin A sin B sin C.",
+        "options": null,
+        "answer": "sin 2A + sin 2B + sin 2C = 4 sin A sin B sin C",
+        "steps": [
+          "sin 2A + sin 2B = 2 sin(A+B)cos(A-B) = 2 sin C cos(A-B). [1M]",
+          "Also sin 2C = 2 sin C cos C, and since cos C = -cos(A+B), we have cos(A-B) + cos C = cos(A-B) - cos(A+B) = 2 sin A sin B. [1M]",
+          "Hence sin 2A + sin 2B + sin 2C = 2 sin C · 2 sin A sin B = 4 sin A sin B sin C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.3-5",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.3",
+      "tags": [
+        "M2T3.3"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "推導 [[sum:k=1¦n]]sin(kx) = [[f:sin[[f:nx¦2]] sin[[f:(n+1)x¦2]]¦sin[[f:x¦2]]]]（其中 sin[[f:x¦2]] ≠ 0）。",
+        "options": null,
+        "answer": "[[sum:k=1¦n]]sin(kx) = [[f:sin(nx/2)sin((n+1)x/2)¦sin(x/2)]]",
+        "steps": [
+          "將原和乘以 2 sin[[f:x¦2]]，並對每項使用積化和差 2 sin(kx)sin[[f:x¦2]] = cos[[f:(2k-1)x¦2]] - cos[[f:(2k+1)x¦2]]。[1M]",
+          "對 k = 1, 2, …, n 求和，中間項相消（裂項），得 2 sin[[f:x¦2]][[sum:k=1¦n]]sin(kx) = cos[[f:x¦2]] - cos[[f:(2n+1)x¦2]]。[1M]",
+          "再化和差：cos[[f:x¦2]] - cos[[f:(2n+1)x¦2]] = 2 sin[[f:(n+1)x¦2]]sin[[f:nx¦2]]。[1M]",
+          "兩邊除以 2 sin[[f:x¦2]]，即得 [[sum:k=1¦n]]sin(kx) = [[f:sin[[f:nx¦2]] sin[[f:(n+1)x¦2]]¦sin[[f:x¦2]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Derive the closed form [[sum:k=1¦n]]sin(kx) = [[f:sin[[f:nx¦2]] sin[[f:(n+1)x¦2]]¦sin[[f:x¦2]]]] for sin[[f:x¦2]] ≠ 0.",
+        "options": null,
+        "answer": "[[sum:k=1¦n]]sin(kx) = [[f:sin(nx/2)sin((n+1)x/2)¦sin(x/2)]]",
+        "steps": [
+          "Multiply the sum by 2 sin[[f:x¦2]] and apply the product-to-sum identity 2 sin(kx)sin[[f:x¦2]] = cos[[f:(2k-1)x¦2]] - cos[[f:(2k+1)x¦2]]. [1M]",
+          "Summing over k = 1, 2, …, n, the intermediate terms telescope, giving 2 sin[[f:x¦2]][[sum:k=1¦n]]sin(kx) = cos[[f:x¦2]] - cos[[f:(2n+1)x¦2]]. [1M]",
+          "Apply sum-to-product: cos[[f:x¦2]] - cos[[f:(2n+1)x¦2]] = 2 sin[[f:(n+1)x¦2]]sin[[f:nx¦2]]. [1M]",
+          "Divide both sides by 2 sin[[f:x¦2]] to obtain [[sum:k=1¦n]]sin(kx) = [[f:sin[[f:nx¦2]] sin[[f:(n+1)x¦2]]¦sin[[f:x¦2]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.3-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.3",
+      "tags": [
+        "M2T3.3"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A + B + C = π。證明 cos[[sup:2]] A + cos[[sup:2]] B + cos[[sup:2]] C = 1 - 2 cos A cos B cos C。",
+        "options": null,
+        "answer": "cos[[sup:2]] A + cos[[sup:2]] B + cos[[sup:2]] C = 1 - 2 cos A cos B cos C",
+        "steps": [
+          "利用半角公式 cos[[sup:2]]θ = [[f:1+cos 2θ¦2]]，得 cos[[sup:2]] A + cos[[sup:2]] B + cos[[sup:2]] C = [[f:3¦2]] + [[f:1¦2]](cos 2A + cos 2B + cos 2C)。[1M]",
+          "cos 2A + cos 2B = 2 cos(A+B)cos(A-B) = -2 cos C cos(A-B)。[1M]",
+          "cos 2C = 2 cos[[sup:2]] C - 1，故 cos 2A + cos 2B + cos 2C = -2 cos C cos(A-B) + 2 cos[[sup:2]] C - 1。[1M]",
+          "整理：-2 cos C[cos(A-B) - cos C] - 1；因 cos(A-B) - cos C = cos(A-B) + cos(A+B) = 2 cos A cos B，故上式 = -1 - 4 cos A cos B cos C。[1M]",
+          "代回：原式 = [[f:3¦2]] + [[f:1¦2]](-1 - 4 cos A cos B cos C) = 1 - 2 cos A cos B cos C。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A + B + C = π. Prove that cos[[sup:2]] A + cos[[sup:2]] B + cos[[sup:2]] C = 1 - 2 cos A cos B cos C.",
+        "options": null,
+        "answer": "cos[[sup:2]] A + cos[[sup:2]] B + cos[[sup:2]] C = 1 - 2 cos A cos B cos C",
+        "steps": [
+          "Using the half-angle identity cos[[sup:2]]θ = [[f:1+cos 2θ¦2]], we get cos[[sup:2]] A + cos[[sup:2]] B + cos[[sup:2]] C = [[f:3¦2]] + [[f:1¦2]](cos 2A + cos 2B + cos 2C). [1M]",
+          "cos 2A + cos 2B = 2 cos(A+B)cos(A-B) = -2 cos C cos(A-B). [1M]",
+          "cos 2C = 2 cos[[sup:2]] C - 1, so cos 2A + cos 2B + cos 2C = -2 cos C cos(A-B) + 2 cos[[sup:2]] C - 1. [1M]",
+          "Simplify: -2 cos C[cos(A-B) - cos C] - 1; since cos(A-B) - cos C = cos(A-B) + cos(A+B) = 2 cos A cos B, this equals -1 - 4 cos A cos B cos C. [1M]",
+          "Substitute back: the expression equals [[f:3¦2]] + [[f:1¦2]](-1 - 4 cos A cos B cos C) = 1 - 2 cos A cos B cos C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T3.3-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T3.3",
+      "tags": [
+        "M2T3.3"
+      ],
+      "l3_tab_id": "M2TRG-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 9,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 △ ABC 之三內角為 A, B, C。\n(a) 證明 sin A + sin B + sin C = 4 cos[[f:A¦2]]cos[[f:B¦2]]cos[[f:C¦2]]。\n(b) 由此推導 sin A + sin B + sin C ≤ [[f:3[[r:3]]¦2]]。",
+        "options": null,
+        "answer": "(a) sin A + sin B + sin C = 4 cos(A/2) cos(B/2) cos(C/2); (b) sin A + sin B + sin C <= 3*sqrt(3)/2",
+        "steps": [
+          "(a) sin A + sin B = 2 sin[[f:A+B¦2]]cos[[f:A-B¦2]] = 2 cos[[f:C¦2]]cos[[f:A-B¦2]]。[1M]",
+          "sin C = 2 sin[[f:C¦2]]cos[[f:C¦2]]，且 sin[[f:C¦2]] = cos[[f:A+B¦2]]，故 cos[[f:A-B¦2]] + sin[[f:C¦2]] = cos[[f:A-B¦2]] + cos[[f:A+B¦2]] = 2 cos[[f:A¦2]]cos[[f:B¦2]]。[1M]",
+          "因此 sin A + sin B + sin C = 2 cos[[f:C¦2]][cos[[f:A-B¦2]] + sin[[f:C¦2]]] = 2 cos[[f:C¦2]] · 2 cos[[f:A¦2]]cos[[f:B¦2]] = 4 cos[[f:A¦2]]cos[[f:B¦2]]cos[[f:C¦2]]。[1M]",
+          "(b) 由 (a)，sin A + sin B + sin C = 4 cos[[f:A¦2]]cos[[f:B¦2]]cos[[f:C¦2]]，其中 [[f:A¦2]]+[[f:B¦2]]+[[f:C¦2]] = [[f:π¦2]]。固定 C（即 [[f:A+B¦2]] 固定），由積化和差 cos[[f:A¦2]]cos[[f:B¦2]] = [[f:1¦2]](cos[[f:A-B¦2]]+cos[[f:A+B¦2]]) = [[f:1¦2]](cos[[f:A-B¦2]]+sin[[f:C¦2]]) ≤ [[f:1¦2]](1+sin[[f:C¦2]])，等號當 A = B 時成立。由對稱性（同法固定 A 或 B），乘積 cos[[f:A¦2]]cos[[f:B¦2]]cos[[f:C¦2]] 之最大值必在 A = B = C = [[f:π¦3]] 處取得。[1M]",
+          "此時 cos[[f:A¦2]]cos[[f:B¦2]]cos[[f:C¦2]] = cos[[sup:3]][[f:π¦6]] = ([[f:[[r:3]]¦2]])[[sup:3]] = [[f:3[[r:3]]¦8]]。[1M]",
+          "故 sin A + sin B + sin C ≤ 4 · [[f:3[[r:3]]¦8]] = [[f:3[[r:3]]¦2]]，等號當 A = B = C = [[f:π¦3]] 時成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A, B, C be the interior angles of △ ABC.\n(a) Prove that sin A + sin B + sin C = 4 cos[[f:A¦2]]cos[[f:B¦2]]cos[[f:C¦2]].\n(b) Hence deduce that sin A + sin B + sin C ≤ [[f:3[[r:3]]¦2]].",
+        "options": null,
+        "answer": "(a) sin A + sin B + sin C = 4 cos(A/2) cos(B/2) cos(C/2); (b) sin A + sin B + sin C <= 3*sqrt(3)/2",
+        "steps": [
+          "(a) sin A + sin B = 2 sin[[f:A+B¦2]]cos[[f:A-B¦2]] = 2 cos[[f:C¦2]]cos[[f:A-B¦2]]. [1M]",
+          "sin C = 2 sin[[f:C¦2]]cos[[f:C¦2]], and sin[[f:C¦2]] = cos[[f:A+B¦2]], so cos[[f:A-B¦2]] + sin[[f:C¦2]] = cos[[f:A-B¦2]] + cos[[f:A+B¦2]] = 2 cos[[f:A¦2]]cos[[f:B¦2]]. [1M]",
+          "Hence sin A + sin B + sin C = 2 cos[[f:C¦2]][cos[[f:A-B¦2]] + sin[[f:C¦2]]] = 2 cos[[f:C¦2]] · 2 cos[[f:A¦2]]cos[[f:B¦2]] = 4 cos[[f:A¦2]]cos[[f:B¦2]]cos[[f:C¦2]]. [1M]",
+          "(b) From (a), sin A + sin B + sin C = 4 cos[[f:A¦2]]cos[[f:B¦2]]cos[[f:C¦2]], where [[f:A¦2]]+[[f:B¦2]]+[[f:C¦2]] = [[f:π¦2]]. Fixing C (so [[f:A+B¦2]] is constant), the product-to-sum identity gives cos[[f:A¦2]]cos[[f:B¦2]] = [[f:1¦2]](cos[[f:A-B¦2]]+cos[[f:A+B¦2]]) = [[f:1¦2]](cos[[f:A-B¦2]]+sin[[f:C¦2]]) ≤ [[f:1¦2]](1+sin[[f:C¦2]]), with equality when A = B. By symmetry (the same argument fixing A or B), the product cos[[f:A¦2]]cos[[f:B¦2]]cos[[f:C¦2]] attains its maximum at A = B = C = [[f:π¦3]]. [1M]",
+          "At this point cos[[f:A¦2]]cos[[f:B¦2]]cos[[f:C¦2]] = cos[[sup:3]][[f:π¦6]] = ([[f:[[r:3]]¦2]])[[sup:3]] = [[f:3[[r:3]]¦8]]. [1M]",
+          "Therefore sin A + sin B + sin C ≤ 4 · [[f:3[[r:3]]¦8]] = [[f:3[[r:3]]¦2]], with equality when A = B = C = [[f:π¦3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T4.1-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.1",
+      "tags": [
+        "M2T4.1"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求方程 sin x = [[f:1¦2]] 的通解。",
+        "options": {
+          "A": "x = nπ + (-1)[[sup:n]] [[f:π¦6]]，n ∈ ℤ",
+          "B": "x = 2nπ ± [[f:π¦6]]，n ∈ ℤ",
+          "C": "x = nπ + [[f:π¦6]]，n ∈ ℤ",
+          "D": "x = nπ + (-1)[[sup:n]] [[f:π¦3]]，n ∈ ℤ"
+        },
+        "answer": "A",
+        "steps": [
+          "已知 sin[[f:π¦6]] = [[f:1¦2]]，故參考角為 [[f:π¦6]]。[1M]",
+          "sin x = a 的通解為 x = nπ + (-1)[[sup:n]] α（n ∈ ℤ），故 x = nπ + (-1)[[sup:n]] [[f:π¦6]]，選 A。[1A]"
+        ],
+        "common_trap": "B：誤用 cos 的通解公式 x = 2nπ ± α；C：誤用 tan 的通解公式 x = nπ + α；D：參考角誤取為 [[f:π¦3]]",
+        "distractor_notes": {
+          "B": "誤用 cos 的通解公式 x = 2nπ ± α",
+          "C": "誤用 tan 的通解公式 x = nπ + α",
+          "D": "參考角誤取為 [[f:π¦3]]"
+        }
+      },
+      "emi": {
+        "stem": "Determine the general solution of the equation sin x = [[f:1¦2]].",
+        "options": {
+          "A": "x = nπ + (-1)[[sup:n]] [[f:π¦6]], n ∈ ℤ",
+          "B": "x = 2nπ ± [[f:π¦6]], n ∈ ℤ",
+          "C": "x = nπ + [[f:π¦6]], n ∈ ℤ",
+          "D": "x = nπ + (-1)[[sup:n]] [[f:π¦3]], n ∈ ℤ"
+        },
+        "answer": "A",
+        "steps": [
+          "Since sin[[f:π¦6]] = [[f:1¦2]], the reference angle is [[f:π¦6]]. [1M]",
+          "The general solution of sin x = a is x = nπ + (-1)[[sup:n]] α (n ∈ ℤ), so x = nπ + (-1)[[sup:n]] [[f:π¦6]], hence A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T4.1-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.1",
+      "tags": [
+        "M2T4.1"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在 0 ≤ x ≤ 2π 的範圍內，求方程 sin x = [[f:[[r:2]]¦2]] 的所有解。",
+        "options": null,
+        "answer": "x = π/4 or x = 3π/4",
+        "steps": [
+          "sin[[f:π¦4]] = [[f:[[r:2]]¦2]]，故參考角為 [[f:π¦4]]。[1M]",
+          "sin 在第一、二象限為正，故 x = [[f:π¦4]] 或 x = π - [[f:π¦4]] = [[f:3π¦4]]。[1M]",
+          "因此 x = [[f:π¦4]] 或 x = [[f:3π¦4]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find all values of x satisfying sin x = [[f:[[r:2]]¦2]] in the interval 0 ≤ x ≤ 2π.",
+        "options": null,
+        "answer": "x = π/4 or x = 3π/4",
+        "steps": [
+          "sin[[f:π¦4]] = [[f:[[r:2]]¦2]], so the reference angle is [[f:π¦4]]. [1M]",
+          "Since sin is positive in the first and second quadrants, x = [[f:π¦4]] or x = π - [[f:π¦4]] = [[f:3π¦4]]. [1M]",
+          "Therefore x = [[f:π¦4]] or x = [[f:3π¦4]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T4.1-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.1",
+      "tags": [
+        "M2T4.1"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 cos x = [[f:1¦2]]，其中 0 ≤ x ≤ 2π。",
+        "options": null,
+        "answer": "x = π/3 or x = 5π/3",
+        "steps": [
+          "cos[[f:π¦3]] = [[f:1¦2]]，故參考角為 [[f:π¦3]]。[1M]",
+          "cos 在第一、四象限為正，故 x = [[f:π¦3]] 或 x = 2π - [[f:π¦3]] = [[f:5π¦3]]。[1M]",
+          "因此 x = [[f:π¦3]] 或 x = [[f:5π¦3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation cos x = [[f:1¦2]] for 0 ≤ x ≤ 2π.",
+        "options": null,
+        "answer": "x = π/3 or x = 5π/3",
+        "steps": [
+          "cos[[f:π¦3]] = [[f:1¦2]], so the reference angle is [[f:π¦3]]. [1M]",
+          "Since cos is positive in the first and fourth quadrants, x = [[f:π¦3]] or x = 2π - [[f:π¦3]] = [[f:5π¦3]]. [1M]",
+          "Therefore x = [[f:π¦3]] or x = [[f:5π¦3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T4.1-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.1",
+      "tags": [
+        "M2T4.1"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求方程 cos x = -[[f:[[r:3]]¦2]] 的通解。",
+        "options": {
+          "A": "x = 2nπ ± [[f:π¦6]]，n ∈ ℤ",
+          "B": "x = 2nπ ± [[f:5π¦6]]，n ∈ ℤ",
+          "C": "x = nπ + (-1)[[sup:n]] [[f:5π¦6]]，n ∈ ℤ",
+          "D": "x = nπ + [[f:5π¦6]]，n ∈ ℤ"
+        },
+        "answer": "B",
+        "steps": [
+          "cos[[f:5π¦6]] = -[[f:[[r:3]]¦2]]，故參考角為 [[f:5π¦6]]。[1M]",
+          "cos x = a 的通解為 x = 2nπ ± α（n ∈ ℤ），故 x = 2nπ ± [[f:5π¦6]]，選 B。[1A]"
+        ],
+        "common_trap": "A：參考角誤取為 [[f:π¦6]] 而非 [[f:5π¦6]]；C：誤用 sin 的通解公式 x = nπ + (-1)[[sup:n]] α；D：誤用 tan 的通解公式 x = nπ + α",
+        "distractor_notes": {
+          "A": "參考角誤取為 [[f:π¦6]] 而非 [[f:5π¦6]]",
+          "C": "誤用 sin 的通解公式 x = nπ + (-1)[[sup:n]] α",
+          "D": "誤用 tan 的通解公式 x = nπ + α"
+        }
+      },
+      "emi": {
+        "stem": "Find the general solution of the equation cos x = -[[f:[[r:3]]¦2]].",
+        "options": {
+          "A": "x = 2nπ ± [[f:π¦6]], n ∈ ℤ",
+          "B": "x = 2nπ ± [[f:5π¦6]], n ∈ ℤ",
+          "C": "x = nπ + (-1)[[sup:n]] [[f:5π¦6]], n ∈ ℤ",
+          "D": "x = nπ + [[f:5π¦6]], n ∈ ℤ"
+        },
+        "answer": "B",
+        "steps": [
+          "cos[[f:5π¦6]] = -[[f:[[r:3]]¦2]], so the reference angle is [[f:5π¦6]]. [1M]",
+          "The general solution of cos x = a is x = 2nπ ± α (n ∈ ℤ), so x = 2nπ ± [[f:5π¦6]], hence B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T4.1-5",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.1",
+      "tags": [
+        "M2T4.1"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在 0 ≤ x ≤ 2π 的範圍內，求方程 tan x = -1 的所有解。",
+        "options": null,
+        "answer": "x = 3π/4 or x = 7π/4",
+        "steps": [
+          "tan[[f:π¦4]] = 1，故參考角為 [[f:π¦4]]。[1M]",
+          "tan x = a 的通解為 x = nπ + α（n ∈ ℤ），此處 α = -[[f:π¦4]]，故 x = nπ - [[f:π¦4]]。[1M]",
+          "取 n = 1 得 x = [[f:3π¦4]]，取 n = 2 得 x = [[f:7π¦4]]。[1M]",
+          "因此 x = [[f:3π¦4]] 或 x = [[f:7π¦4]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find all solutions of tan x = -1 in 0 ≤ x ≤ 2π.",
+        "options": null,
+        "answer": "x = 3π/4 or x = 7π/4",
+        "steps": [
+          "tan[[f:π¦4]] = 1, so the reference angle is [[f:π¦4]]. [1M]",
+          "The general solution of tan x = a is x = nπ + α (n ∈ ℤ); here α = -[[f:π¦4]], so x = nπ - [[f:π¦4]]. [1M]",
+          "Taking n = 1 gives x = [[f:3π¦4]], and taking n = 2 gives x = [[f:7π¦4]]. [1M]",
+          "Therefore x = [[f:3π¦4]] or x = [[f:7π¦4]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T4.1-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.1",
+      "tags": [
+        "M2T4.1"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sin x = -[[f:1¦2]]。\n（a）寫出 x 的通解。\n（b）由此求在 0 ≤ x ≤ 2π 內的所有解。",
+        "options": null,
+        "answer": "(a) x = nπ + (-1)[[sup:n]] (-π/6), n∈ℤ; (b) x = 7π/6 or x = 11π/6",
+        "steps": [
+          "sin[[f:π¦6]] = [[f:1¦2]]，故參考角為 [[f:π¦6]]。[1M]",
+          "(a) sin x = a 的通解為 x = nπ + (-1)[[sup:n]] α（n ∈ ℤ），此處 α = -[[f:π¦6]]，故 x = nπ + (-1)[[sup:n]] (-[[f:π¦6]])。[1M]",
+          "(b) 取 n = 1：x = π + [[f:π¦6]] = [[f:7π¦6]]。[1M]",
+          "取 n = 2：x = 2π - [[f:π¦6]] = [[f:11π¦6]]。[1M]",
+          "因此 x = [[f:7π¦6]] 或 x = [[f:11π¦6]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given sin x = -[[f:1¦2]].\n(a) Write down the general solution of x.\n(b) Hence find all solutions in 0 ≤ x ≤ 2π.",
+        "options": null,
+        "answer": "(a) x = nπ + (-1)[[sup:n]] (-π/6), n∈ℤ; (b) x = 7π/6 or x = 11π/6",
+        "steps": [
+          "sin[[f:π¦6]] = [[f:1¦2]], so the reference angle is [[f:π¦6]]. [1M]",
+          "(a) The general solution of sin x = a is x = nπ + (-1)[[sup:n]] α (n ∈ ℤ); here α = -[[f:π¦6]], so x = nπ + (-1)[[sup:n]] (-[[f:π¦6]]). [1M]",
+          "(b) Taking n = 1: x = π + [[f:π¦6]] = [[f:7π¦6]]. [1M]",
+          "Taking n = 2: x = 2π - [[f:π¦6]] = [[f:11π¦6]]. [1M]",
+          "Therefore x = [[f:7π¦6]] or x = [[f:11π¦6]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T4.1-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.1",
+      "tags": [
+        "M2T4.1"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "mc",
+      "difficulty": "integrated",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "下列何者給出方程 tan x = [[r:3]] 在 0 ≤ x ≤ 2π 內的所有解？",
+        "options": {
+          "A": "x = [[f:π¦3]]",
+          "B": "x = [[f:π¦3]] 或 x = [[f:2π¦3]]",
+          "C": "x = [[f:π¦6]] 或 x = [[f:7π¦6]]",
+          "D": "x = [[f:π¦3]] 或 x = [[f:4π¦3]]"
+        },
+        "answer": "D",
+        "steps": [
+          "tan[[f:π¦3]] = [[r:3]]，故參考角為 [[f:π¦3]]。[1M]",
+          "tan x = a 的通解為 x = nπ + α（n ∈ ℤ），取 n = 0 得 [[f:π¦3]]，取 n = 1 得 [[f:4π¦3]]，選 D。[1A]"
+        ],
+        "common_trap": "A：遺漏了 tan 函數的週期為 π，少算一個解；B：第二個解誤取為 [[f:2π¦3]]，未正確加上週期 π；C：參考角誤取為 [[f:π¦6]] 而非 [[f:π¦3]]",
+        "distractor_notes": {
+          "A": "遺漏了 tan 函數的週期為 π，少算一個解",
+          "B": "第二個解誤取為 [[f:2π¦3]]，未正確加上週期 π",
+          "C": "參考角誤取為 [[f:π¦6]] 而非 [[f:π¦3]]"
+        }
+      },
+      "emi": {
+        "stem": "Which of the following gives all solutions of tan x = [[r:3]] in 0 ≤ x ≤ 2π?",
+        "options": {
+          "A": "x = [[f:π¦3]]",
+          "B": "x = [[f:π¦3]] or x = [[f:2π¦3]]",
+          "C": "x = [[f:π¦6]] or x = [[f:7π¦6]]",
+          "D": "x = [[f:π¦3]] or x = [[f:4π¦3]]"
+        },
+        "answer": "D",
+        "steps": [
+          "tan[[f:π¦3]] = [[r:3]], so the reference angle is [[f:π¦3]]. [1M]",
+          "The general solution of tan x = a is x = nπ + α (n ∈ ℤ); taking n = 0 gives [[f:π¦3]] and taking n = 1 gives [[f:4π¦3]], hence D. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T4.2-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.2",
+      "tags": [
+        "M2T4.2"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 2 sin[[sup:2]] x + sin x - 1 = 0，其中 0 ≤ x < 2π。",
+        "options": {
+          "A": "x = [[f:π¦6]], [[f:5π¦6]], [[f:3π¦2]]",
+          "B": "x = [[f:π¦6]], [[f:5π¦6]]",
+          "C": "x = [[f:π¦2]], [[f:7π¦6]], [[f:11π¦6]]",
+          "D": "x = [[f:π¦6]], [[f:3π¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "因式分解：(2 sin x - 1)(sin x + 1) = 0。[1M]",
+          "sin x = [[f:1¦2]] 得 x = [[f:π¦6]], [[f:5π¦6]]；sin x = -1 得 x = [[f:3π¦2]]，故選 A。[1A]"
+        ],
+        "common_trap": "B：漏解 sin x = -1 對應的根 x = [[f:3π¦2]]。；C：因式分解時符號顛倒，誤得 (2 sin x + 1)(sin x - 1) = 0，從而取 sin x = -[[f:1¦2]] 及 sin x = 1 的根。；D：漏取第二象限根 x = [[f:5π¦6]]。",
+        "distractor_notes": {
+          "B": "漏解 sin x = -1 對應的根 x = [[f:3π¦2]]。",
+          "C": "因式分解時符號顛倒，誤得 (2 sin x + 1)(sin x - 1) = 0，從而取 sin x = -[[f:1¦2]] 及 sin x = 1 的根。",
+          "D": "漏取第二象限根 x = [[f:5π¦6]]。"
+        }
+      },
+      "emi": {
+        "stem": "Solve the equation 2 sin[[sup:2]] x + sin x - 1 = 0 for 0 ≤ x < 2π.",
+        "options": {
+          "A": "x = [[f:π¦6]], [[f:5π¦6]], [[f:3π¦2]]",
+          "B": "x = [[f:π¦6]], [[f:5π¦6]]",
+          "C": "x = [[f:π¦2]], [[f:7π¦6]], [[f:11π¦6]]",
+          "D": "x = [[f:π¦6]], [[f:3π¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Factorising: (2 sin x - 1)(sin x + 1) = 0. [1M]",
+          "sin x = [[f:1¦2]] gives x = [[f:π¦6]], [[f:5π¦6]]; sin x = -1 gives x = [[f:3π¦2]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T4.2-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.2",
+      "tags": [
+        "M2T4.2"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 2 cos[[sup:2]] x = cos x，其中 0 ≤ x ≤ π。",
+        "options": null,
+        "answer": "x = [[f:π¦3]] or x = [[f:π¦2]]",
+        "steps": [
+          "移項：2 cos[[sup:2]] x - cos x = 0。[1M]",
+          "因式分解：cos x(2 cos x - 1) = 0，故 cos x = 0 或 cos x = [[f:1¦2]]。[1M]",
+          "在 0 ≤ x ≤ π 內，cos x = 0 得 x = [[f:π¦2]]；cos x = [[f:1¦2]] 得 x = [[f:π¦3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation 2 cos[[sup:2]] x = cos x for 0 ≤ x ≤ π.",
+        "options": null,
+        "answer": "x = [[f:π¦3]] or x = [[f:π¦2]]",
+        "steps": [
+          "Rearranging: 2 cos[[sup:2]] x - cos x = 0. [1M]",
+          "Factorising: cos x(2 cos x - 1) = 0, so cos x = 0 or cos x = [[f:1¦2]]. [1M]",
+          "Within 0 ≤ x ≤ π, cos x = 0 gives x = [[f:π¦2]] and cos x = [[f:1¦2]] gives x = [[f:π¦3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T4.2-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.2",
+      "tags": [
+        "M2T4.2"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 sin 2x = sin x，其中 0 ≤ x ≤ π。切勿兩邊直接除以 sin x。",
+        "options": null,
+        "answer": "x = 0, [[f:π¦3]] or π",
+        "steps": [
+          "以二倍角公式展開：2 sin x cos x = sin x。[1M]",
+          "移項並因式分解：sin x(2 cos x - 1) = 0，避免兩邊除以 sin x 以免漏根。[1M]",
+          "sin x = 0 得 x = 0, π。[1M]",
+          "cos x = [[f:1¦2]] 得 x = [[f:π¦3]]，故解為 x = 0, [[f:π¦3]], π。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation sin 2x = sin x for 0 ≤ x ≤ π. Do not divide both sides by sin x directly.",
+        "options": null,
+        "answer": "x = 0, [[f:π¦3]] or π",
+        "steps": [
+          "Using the double angle identity: 2 sin x cos x = sin x. [1M]",
+          "Rearranging and factorising: sin x(2 cos x - 1) = 0; dividing by sin x would lose roots. [1M]",
+          "sin x = 0 gives x = 0, π. [1M]",
+          "cos x = [[f:1¦2]] gives x = [[f:π¦3]], so the roots are x = 0, [[f:π¦3]], π. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T4.2-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.2",
+      "tags": [
+        "M2T4.2"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 sin 2x = [[r:3]] cos x，其中 0 ≤ x ≤ π。",
+        "options": {
+          "A": "x = [[f:π¦3]], [[f:2π¦3]]",
+          "B": "x = [[f:π¦3]], [[f:π¦2]], [[f:2π¦3]]",
+          "C": "x = [[f:π¦2]], [[f:2π¦3]]",
+          "D": "x = [[f:π¦3]], [[f:π¦2]]"
+        },
+        "answer": "B",
+        "steps": [
+          "以 sin 2x = 2 sin x cos x 代入：2 sin x cos x = [[r:3]]cos x。[1M]",
+          "因式分解得 cos x(2 sin x - [[r:3]]) = 0；cos x = 0 得 [[f:π¦2]]，sin x = [[f:[[r:3]]¦2]] 得 [[f:π¦3]], [[f:2π¦3]]，故選 B。[1A]"
+        ],
+        "common_trap": "A：漏解 cos x = 0 對應的根 x = [[f:π¦2]]。；C：漏取 sin x = [[f:[[r:3]]¦2]] 的第一象限根 x = [[f:π¦3]]。；D：漏取 sin x = [[f:[[r:3]]¦2]] 的第二象限根 x = [[f:2π¦3]]。",
+        "distractor_notes": {
+          "A": "漏解 cos x = 0 對應的根 x = [[f:π¦2]]。",
+          "C": "漏取 sin x = [[f:[[r:3]]¦2]] 的第一象限根 x = [[f:π¦3]]。",
+          "D": "漏取 sin x = [[f:[[r:3]]¦2]] 的第二象限根 x = [[f:2π¦3]]。"
+        }
+      },
+      "emi": {
+        "stem": "Solve the equation sin 2x = [[r:3]] cos x for 0 ≤ x ≤ π.",
+        "options": {
+          "A": "x = [[f:π¦3]], [[f:2π¦3]]",
+          "B": "x = [[f:π¦3]], [[f:π¦2]], [[f:2π¦3]]",
+          "C": "x = [[f:π¦2]], [[f:2π¦3]]",
+          "D": "x = [[f:π¦3]], [[f:π¦2]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Substituting sin 2x = 2 sin x cos x: 2 sin x cos x = [[r:3]]cos x. [1M]",
+          "Factorising gives cos x(2 sin x - [[r:3]]) = 0; cos x = 0 yields [[f:π¦2]] and sin x = [[f:[[r:3]]¦2]] yields [[f:π¦3]], [[f:2π¦3]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T4.2-5",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.2",
+      "tags": [
+        "M2T4.2"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 0 ≤ x < π 且 cos 3x + cos x = 0。求 x 的所有可能值。",
+        "options": {
+          "A": "x = [[f:π¦4]], [[f:3π¦4]]",
+          "B": "x = [[f:π¦4]], [[f:π¦2]], [[f:3π¦4]]",
+          "C": "x = [[f:π¦4]], [[f:π¦2]]",
+          "D": "x = [[f:π¦2]], [[f:3π¦4]]"
+        },
+        "answer": "B",
+        "steps": [
+          "利用和差化積：cos 3x + cos x = 2 cos 2x cos x = 0。[1M]",
+          "cos 2x = 0 得 x = [[f:π¦4]], [[f:3π¦4]]；cos x = 0 得 x = [[f:π¦2]]，故選 B。[1A]"
+        ],
+        "common_trap": "A：遺漏 cos x = 0 所對應的 x = [[f:π¦2]]。；C：未取 cos 2x = 0 的第二根 x = [[f:3π¦4]]。；D：未取 cos 2x = 0 的第一根 x = [[f:π¦4]]。",
+        "distractor_notes": {
+          "A": "遺漏 cos x = 0 所對應的 x = [[f:π¦2]]。",
+          "C": "未取 cos 2x = 0 的第二根 x = [[f:3π¦4]]。",
+          "D": "未取 cos 2x = 0 的第一根 x = [[f:π¦4]]。"
+        }
+      },
+      "emi": {
+        "stem": "Given 0 ≤ x < π and cos 3x + cos x = 0, determine all possible values of x.",
+        "options": {
+          "A": "x = [[f:π¦4]], [[f:3π¦4]]",
+          "B": "x = [[f:π¦4]], [[f:π¦2]], [[f:3π¦4]]",
+          "C": "x = [[f:π¦4]], [[f:π¦2]]",
+          "D": "x = [[f:π¦2]], [[f:3π¦4]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Applying sum-to-product: cos 3x + cos x = 2 cos 2x cos x = 0. [1M]",
+          "cos 2x = 0 gives x = [[f:π¦4]], [[f:3π¦4]] and cos x = 0 gives x = [[f:π¦2]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T4.2-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.2",
+      "tags": [
+        "M2T4.2"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 cos[[sup:2]] x - sin[[sup:2]] x = [[f:1¦2]]，其中 0 ≤ x < π。",
+        "options": null,
+        "answer": "x = [[f:π¦6]] or x = [[f:5π¦6]]",
+        "steps": [
+          "以 cos[[sup:2]] x - sin[[sup:2]] x = cos 2x 化簡：cos 2x = [[f:1¦2]]。[1M]",
+          "故 2x = ±[[f:π¦3]] + 2kπ，即 x = ±[[f:π¦6]] + kπ，k ∈ ℤ。[1M]",
+          "在 0 ≤ x < π 內，x = [[f:π¦6]] 或 x = [[f:5π¦6]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation cos[[sup:2]] x - sin[[sup:2]] x = [[f:1¦2]] for 0 ≤ x < π.",
+        "options": null,
+        "answer": "x = [[f:π¦6]] or x = [[f:5π¦6]]",
+        "steps": [
+          "Simplifying with cos[[sup:2]] x - sin[[sup:2]] x = cos 2x: cos 2x = [[f:1¦2]]. [1M]",
+          "Hence 2x = ±[[f:π¦3]] + 2kπ, so x = ±[[f:π¦6]] + kπ for k ∈ ℤ. [1M]",
+          "Within 0 ≤ x < π, x = [[f:π¦6]] or x = [[f:5π¦6]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T4.2-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.2",
+      "tags": [
+        "M2T4.2"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 cos 2x = 2 sin x - [[f:1¦2]]，其中 0 ≤ x ≤ π，並指出任何需捨去的增根。",
+        "options": null,
+        "answer": "x = [[f:π¦6]] or x = [[f:5π¦6]]",
+        "steps": [
+          "以 cos 2x = 1 - 2 sin[[sup:2]] x 代入：1 - 2 sin[[sup:2]] x = 2 sin x - [[f:1¦2]]。[1M]",
+          "整理為標準二次式：4 sin[[sup:2]] x + 4 sin x - 3 = 0。[1M]",
+          "因式分解：(2 sin x - 1)(2 sin x + 3) = 0。[1M]",
+          "sin x = -[[f:3¦2]] 不在 [-1, 1] 內，為增根須捨去；餘下 sin x = [[f:1¦2]]。[1M]",
+          "在 0 ≤ x ≤ π 內，x = [[f:π¦6]] 或 x = [[f:5π¦6]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation cos 2x = 2 sin x - [[f:1¦2]] for 0 ≤ x ≤ π, identifying any extraneous roots to be rejected.",
+        "options": null,
+        "answer": "x = [[f:π¦6]] or x = [[f:5π¦6]]",
+        "steps": [
+          "Substituting cos 2x = 1 - 2 sin[[sup:2]] x: 1 - 2 sin[[sup:2]] x = 2 sin x - [[f:1¦2]]. [1M]",
+          "Rearranging into a standard quadratic: 4 sin[[sup:2]] x + 4 sin x - 3 = 0. [1M]",
+          "Factorising: (2 sin x - 1)(2 sin x + 3) = 0. [1M]",
+          "sin x = -[[f:3¦2]] lies outside [-1, 1] and is rejected as an extraneous root; this leaves sin x = [[f:1¦2]]. [1M]",
+          "Within 0 ≤ x ≤ π, x = [[f:π¦6]] or x = [[f:5π¦6]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T4.3-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.3",
+      "tags": [
+        "M2T4.3"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "下列哪個角度值必須從 secθ 的定義域中排除？",
+        "options": {
+          "A": "[[f:π¦6]]",
+          "B": "[[f:π¦3]]",
+          "C": "[[f:π¦2]]",
+          "D": "π"
+        },
+        "answer": "C",
+        "steps": [
+          "因 secθ = [[f:1¦cosθ]]，定義域要求 cosθ ≠ 0。[1M]",
+          "而 cos[[f:π¦2]] = 0，故 [[f:π¦2]] 必須排除，選 C。[1A]"
+        ],
+        "common_trap": "A：cos[[f:π¦6]] ≠ 0，仍在定義域內；B：cos[[f:π¦3]] ≠ 0，仍在定義域內；D：cosπ = -1 ≠ 0，仍在定義域內",
+        "distractor_notes": {
+          "A": "cos[[f:π¦6]] ≠ 0，仍在定義域內",
+          "B": "cos[[f:π¦3]] ≠ 0，仍在定義域內",
+          "D": "cosπ = -1 ≠ 0，仍在定義域內"
+        }
+      },
+      "emi": {
+        "stem": "Which value of θ must be excluded from the domain of secθ?",
+        "options": {
+          "A": "[[f:π¦6]]",
+          "B": "[[f:π¦3]]",
+          "C": "[[f:π¦2]]",
+          "D": "π"
+        },
+        "answer": "C",
+        "steps": [
+          "Since secθ = [[f:1¦cosθ]], the domain requires cosθ ≠ 0. [1M]",
+          "As cos[[f:π¦2]] = 0, [[f:π¦2]] must be excluded, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2T4.3-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.3",
+      "tags": [
+        "M2T4.3"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 cosθ tanθ = cosθ，其中 0 ≤ θ < 2π，並排除所有不在定義域之值。",
+        "options": {
+          "A": "[[f:π¦4]] 或 [[f:5π¦4]]",
+          "B": "[[f:π¦4]]、[[f:5π¦4]]、[[f:π¦2]] 或 [[f:3π¦2]]",
+          "C": "[[f:π¦2]] 或 [[f:3π¦2]]",
+          "D": "[[f:π¦4]] 或 [[f:3π¦4]]"
+        },
+        "answer": "A",
+        "steps": [
+          "移項因式分解：cosθ (tanθ - 1) = 0。[1M]",
+          "cosθ = 0 給 θ = [[f:π¦2]], [[f:3π¦2]]，但此時 tanθ = [[f:sinθ¦cosθ]] 無定義，須拒；tanθ = 1 給 θ = [[f:π¦4]], [[f:5π¦4]]，兩者皆有效，選 A。[1A]"
+        ],
+        "common_trap": "B：未排除令 tanθ 無定義之增根；C：誤取 cosθ = 0 之根而未察 tan 定義域；D：tanθ = 1 誤為 tanθ = -1",
+        "distractor_notes": {
+          "B": "未排除令 tanθ 無定義之增根",
+          "C": "誤取 cosθ = 0 之根而未察 tan 定義域",
+          "D": "tanθ = 1 誤為 tanθ = -1"
+        }
+      },
+      "emi": {
+        "stem": "Solve cosθ tanθ = cosθ for 0 ≤ θ < 2π, rejecting any value outside the domain.",
+        "options": {
+          "A": "[[f:π¦4]] or [[f:5π¦4]]",
+          "B": "[[f:π¦4]], [[f:5π¦4]], [[f:π¦2]] or [[f:3π¦2]]",
+          "C": "[[f:π¦2]] or [[f:3π¦2]]",
+          "D": "[[f:π¦4]] or [[f:3π¦4]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Rearrange and factorise: cosθ (tanθ - 1) = 0. [1M]",
+          "cosθ = 0 gives θ = [[f:π¦2]], [[f:3π¦2]], but tanθ = [[f:sinθ¦cosθ]] is undefined there and must be rejected; tanθ = 1 gives θ = [[f:π¦4]], [[f:5π¦4]], both valid, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T4.3-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.3",
+      "tags": [
+        "M2T4.3"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "寫出函數 f(θ) = cscθ 之定義域（以弧度表示），並解方程 cscθ = [[r:2]]，其中 0 ≤ θ ≤ 2π。",
+        "options": null,
+        "answer": "θ = π/4 or 3π/4",
+        "steps": [
+          "因 cscθ = [[f:1¦sinθ]]，定義域要求 sinθ ≠ 0，即 θ ≠ 0, π, 2π。[1M]",
+          "cscθ = [[r:2]] 即 sinθ = [[f:1¦[[r:2]]]]，得 θ = [[f:π¦4]] 或 [[f:3π¦4]]。[1M]",
+          "兩值皆不使 sinθ = 0，故皆為有效解。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "State the domain of f(θ) = cscθ in radians, and solve cscθ = [[r:2]] for 0 ≤ θ ≤ 2π.",
+        "options": null,
+        "answer": "θ = π/4 or 3π/4",
+        "steps": [
+          "Since cscθ = [[f:1¦sinθ]], the domain requires sinθ ≠ 0, i.e. θ ≠ 0, π, 2π. [1M]",
+          "cscθ = [[r:2]] gives sinθ = [[f:1¦[[r:2]]]], so θ = [[f:π¦4]] or [[f:3π¦4]]. [1M]",
+          "Neither value makes sinθ = 0, so both are valid. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T4.3-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.3",
+      "tags": [
+        "M2T4.3"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 cosθ (tan[[sup:2]]θ - 3) = 0，其中 0 ≤ θ < 2π，並排除所有令 tanθ 無定義之增根。",
+        "options": {
+          "A": "[[f:π¦3]]、[[f:2π¦3]]、[[f:4π¦3]]、[[f:5π¦3]]、[[f:π¦2]] 或 [[f:3π¦2]]",
+          "B": "[[f:π¦2]] 或 [[f:3π¦2]]",
+          "C": "[[f:π¦6]]、[[f:5π¦6]]、[[f:7π¦6]] 或 [[f:11π¦6]]",
+          "D": "[[f:π¦3]]、[[f:2π¦3]]、[[f:4π¦3]] 或 [[f:5π¦3]]"
+        },
+        "answer": "D",
+        "steps": [
+          "因式分解已給 cosθ (tan[[sup:2]]θ - 3) = 0。[1M]",
+          "cosθ = 0 給 θ = [[f:π¦2]], [[f:3π¦2]]，但此時 tanθ 無定義，須拒；tan[[sup:2]]θ = 3 給 tanθ = ±[[r:3]]，即 θ = [[f:π¦3]], [[f:2π¦3]], [[f:4π¦3]], [[f:5π¦3]]，皆有效，選 D。[1A]"
+        ],
+        "common_trap": "A：未排除令 tanθ 無定義之增根；B：誤取 cosθ = 0 之根而未察 tan 定義域；C：tanθ = ±[[r:3]] 誤為 tanθ = ±[[f:1¦[[r:3]]]]",
+        "distractor_notes": {
+          "A": "未排除令 tanθ 無定義之增根",
+          "B": "誤取 cosθ = 0 之根而未察 tan 定義域",
+          "C": "tanθ = ±[[r:3]] 誤為 tanθ = ±[[f:1¦[[r:3]]]]"
+        }
+      },
+      "emi": {
+        "stem": "Solve cosθ (tan[[sup:2]]θ - 3) = 0 for 0 ≤ θ < 2π, rejecting any value that makes tanθ undefined.",
+        "options": {
+          "A": "[[f:π¦3]], [[f:2π¦3]], [[f:4π¦3]], [[f:5π¦3]], [[f:π¦2]] or [[f:3π¦2]]",
+          "B": "[[f:π¦2]] or [[f:3π¦2]]",
+          "C": "[[f:π¦6]], [[f:5π¦6]], [[f:7π¦6]] or [[f:11π¦6]]",
+          "D": "[[f:π¦3]], [[f:2π¦3]], [[f:4π¦3]] or [[f:5π¦3]]"
+        },
+        "answer": "D",
+        "steps": [
+          "The equation is already factorised as cosθ (tan[[sup:2]]θ - 3) = 0. [1M]",
+          "cosθ = 0 gives θ = [[f:π¦2]], [[f:3π¦2]], where tanθ is undefined, so reject; tan[[sup:2]]θ = 3 gives tanθ = ±[[r:3]], i.e. θ = [[f:π¦3]], [[f:2π¦3]], [[f:4π¦3]], [[f:5π¦3]], all valid, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T4.3-5",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.3",
+      "tags": [
+        "M2T4.3"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 sinθ (cscθ - 2) = 0，其中 0 ≤ θ ≤ 2π，並明確列出所有被排除之增根。",
+        "options": null,
+        "answer": "θ = π/6 or 5π/6",
+        "steps": [
+          "因式分解：sinθ (cscθ - 2) = 0。[1M]",
+          "sinθ = 0 給 θ = 0, π, 2π，但 cscθ = [[f:1¦sinθ]] 此時無定義，三值皆為增根，須拒。[1M]",
+          "cscθ = 2 即 sinθ = [[f:1¦2]]，得 θ = [[f:π¦6]] 或 [[f:5π¦6]]。[1M]",
+          "兩值皆不使 sinθ = 0，故有效解為 θ = [[f:π¦6]] 或 [[f:5π¦6]]；被排除之增根為 0, π, 2π。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve sinθ (cscθ - 2) = 0 for 0 ≤ θ ≤ 2π, listing explicitly all rejected values.",
+        "options": null,
+        "answer": "θ = π/6 or 5π/6",
+        "steps": [
+          "Factorise: sinθ (cscθ - 2) = 0. [1M]",
+          "sinθ = 0 gives θ = 0, π, 2π, but cscθ = [[f:1¦sinθ]] is undefined there, so all three are extraneous and rejected. [1M]",
+          "cscθ = 2 gives sinθ = [[f:1¦2]], so θ = [[f:π¦6]] or [[f:5π¦6]]. [1M]",
+          "Neither makes sinθ = 0, so the valid solutions are θ = [[f:π¦6]] or [[f:5π¦6]]; rejected values are 0, π, 2π. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T4.3-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.3",
+      "tags": [
+        "M2T4.3"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 0 ≤ θ < 2π。已知 secθ + tanθ = [[r:3]]。(a) 寫出使 secθ 與 tanθ 同時有定義之條件。(b) 利用恆等式 sec[[sup:2]]θ - tan[[sup:2]]θ = 1 求 secθ - tanθ。(c) 由此解 θ，並驗算所求解不使分母為零。",
+        "options": null,
+        "answer": "θ = π/6",
+        "steps": [
+          "(a) secθ = [[f:1¦cosθ]]、tanθ = [[f:sinθ¦cosθ]] 均要求 cosθ ≠ 0，即 θ ≠ [[f:π¦2]], [[f:3π¦2]]。[1M]",
+          "(b) (secθ - tanθ)(secθ + tanθ) = sec[[sup:2]]θ - tan[[sup:2]]θ = 1，故 secθ - tanθ = [[f:1¦[[r:3]]]]。[1M]",
+          "(c) 兩式相加：2 secθ = [[r:3]] + [[f:1¦[[r:3]]]] = [[f:4¦[[r:3]]]]，得 secθ = [[f:2¦[[r:3]]]]，即 cosθ = [[f:[[r:3]]¦2]]。[1M]",
+          "故 θ = [[f:π¦6]] 或 [[f:11π¦6]]。[1M]",
+          "驗算：θ = [[f:π¦6]] 時 tanθ = [[f:1¦[[r:3]]]]，secθ + tanθ = [[f:2¦[[r:3]]]] + [[f:1¦[[r:3]]]] = [[r:3]] 且 cos[[f:π¦6]] ≠ 0；θ = [[f:11π¦6]] 時 tanθ = -[[f:1¦[[r:3]]]]，和為 [[f:1¦[[r:3]]]] ≠ [[r:3]]，拒之。故 θ = [[f:π¦6]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let 0 ≤ θ < 2π. Given secθ + tanθ = [[r:3]]. (a) State the condition for both secθ and tanθ to be defined. (b) Using sec[[sup:2]]θ - tan[[sup:2]]θ = 1, find secθ - tanθ. (c) Hence solve for θ, verifying the solution does not make any denominator zero.",
+        "options": null,
+        "answer": "θ = π/6",
+        "steps": [
+          "(a) secθ = [[f:1¦cosθ]] and tanθ = [[f:sinθ¦cosθ]] both require cosθ ≠ 0, i.e. θ ≠ [[f:π¦2]], [[f:3π¦2]]. [1M]",
+          "(b) (secθ - tanθ)(secθ + tanθ) = sec[[sup:2]]θ - tan[[sup:2]]θ = 1, so secθ - tanθ = [[f:1¦[[r:3]]]]. [1M]",
+          "(c) Adding the two equations: 2 secθ = [[r:3]] + [[f:1¦[[r:3]]]] = [[f:4¦[[r:3]]]], giving secθ = [[f:2¦[[r:3]]]], i.e. cosθ = [[f:[[r:3]]¦2]]. [1M]",
+          "Hence θ = [[f:π¦6]] or [[f:11π¦6]]. [1M]",
+          "Check: at θ = [[f:π¦6]], tanθ = [[f:1¦[[r:3]]]] and secθ + tanθ = [[f:2¦[[r:3]]]] + [[f:1¦[[r:3]]]] = [[r:3]] with cos[[f:π¦6]] ≠ 0; at θ = [[f:11π¦6]], tanθ = -[[f:1¦[[r:3]]]] and the sum is [[f:1¦[[r:3]]]] ≠ [[r:3]], so reject. Thus θ = [[f:π¦6]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2T4.3-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2T4.3",
+      "tags": [
+        "M2T4.3"
+      ],
+      "l3_tab_id": "M2TRG-T4",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 0 ≤ θ ≤ 2π。解方程 (1 + sinθ)tanθ = cosθ。(a) 說明 tanθ 之定義域限制。(b) 兩邊乘以 cosθ 後化簡為 sinθ 之多項式方程。(c) 解所得方程。(d) 驗算每個候選解，排除所有令 tanθ 無定義之增根。",
+        "options": null,
+        "answer": "θ = π/6 or 5π/6",
+        "steps": [
+          "(a) tanθ = [[f:sinθ¦cosθ]] 要求 cosθ ≠ 0，即 θ ≠ [[f:π¦2]], [[f:3π¦2]]。[1M]",
+          "(b) 乘以 cosθ ≠ 0 得 (1 + sinθ)sinθ = cos[[sup:2]]θ = 1 - sin[[sup:2]]θ。[1M]",
+          "整理：sinθ + sin[[sup:2]]θ = 1 - sin[[sup:2]]θ，即 2 sin[[sup:2]]θ + sinθ - 1 = 0。[1M]",
+          "(c) 因式分解 (2 sinθ - 1)(sinθ + 1) = 0，故 sinθ = [[f:1¦2]] 或 sinθ = -1。[1M]",
+          "sinθ = [[f:1¦2]] 給 θ = [[f:π¦6]], [[f:5π¦6]]；sinθ = -1 給 θ = [[f:3π¦2]]。[1M]",
+          "(d) 驗算：cos[[f:π¦6]] ≠ 0、cos[[f:5π¦6]] ≠ 0，兩者有效；cos[[f:3π¦2]] = 0，令 tanθ 無定義，為增根，須拒。故 θ = [[f:π¦6]] 或 [[f:5π¦6]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let 0 ≤ θ ≤ 2π. Solve (1 + sinθ)tanθ = cosθ. (a) State the domain restriction on tanθ. (b) Multiply both sides by cosθ and reduce to a polynomial equation in sinθ. (c) Solve the resulting equation. (d) Verify each candidate and reject any value that makes tanθ undefined.",
+        "options": null,
+        "answer": "θ = π/6 or 5π/6",
+        "steps": [
+          "(a) tanθ = [[f:sinθ¦cosθ]] requires cosθ ≠ 0, i.e. θ ≠ [[f:π¦2]], [[f:3π¦2]]. [1M]",
+          "(b) Multiplying by cosθ ≠ 0 gives (1 + sinθ)sinθ = cos[[sup:2]]θ = 1 - sin[[sup:2]]θ. [1M]",
+          "Simplifying: sinθ + sin[[sup:2]]θ = 1 - sin[[sup:2]]θ, i.e. 2 sin[[sup:2]]θ + sinθ - 1 = 0. [1M]",
+          "(c) Factorise (2 sinθ - 1)(sinθ + 1) = 0, so sinθ = [[f:1¦2]] or sinθ = -1. [1M]",
+          "sinθ = [[f:1¦2]] gives θ = [[f:π¦6]], [[f:5π¦6]]; sinθ = -1 gives θ = [[f:3π¦2]]. [1M]",
+          "(d) Check: cos[[f:π¦6]] ≠ 0 and cos[[f:5π¦6]] ≠ 0, so both are valid; cos[[f:3π¦2]] = 0, making tanθ undefined, so it is extraneous and rejected. Hence θ = [[f:π¦6]] or [[f:5π¦6]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2TRG-INT-1",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T1",
+      "tags": [
+        "M2TRG-T1",
+        "M2TRG-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:sin(A+B)+sin(A-B)¦cos(A+B)+cos(A-B)]]。",
+        "options": {
+          "A": "tan A",
+          "B": "cot A",
+          "C": "sin A",
+          "D": "tan B"
+        },
+        "answer": "A",
+        "steps": [
+          "展開分子：sin(A+B)+sin(A-B)=2 sin A cos B。[1M]",
+          "同理分母：cos(A+B)+cos(A-B)=2 cos A cos B，故商 =[[f:2 sin A cos B¦2 cos A cos B]]=tan A，選 A。[1A]"
+        ],
+        "common_trap": "B：將分子分母倒置致取倒數；C：約去 cos B 後誤保留 sin A；D：混淆 A 與 B 的角色",
+        "distractor_notes": {
+          "B": "將分子分母倒置致取倒數",
+          "C": "約去 cos B 後誤保留 sin A",
+          "D": "混淆 A 與 B 的角色"
+        }
+      },
+      "emi": {
+        "stem": "Simplify [[f:sin(A+B)+sin(A-B)¦cos(A+B)+cos(A-B)]].",
+        "options": {
+          "A": "tan A",
+          "B": "cot A",
+          "C": "sin A",
+          "D": "tan B"
+        },
+        "answer": "A",
+        "steps": [
+          "Expand the numerator: sin(A+B)+sin(A-B)=2 sin A cos B. [1M]",
+          "Likewise the denominator: cos(A+B)+cos(A-B)=2 cos A cos B, so the quotient =[[f:2 sin A cos B¦2 cos A cos B]]=tan A, hence A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2TRG-INT-2",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T2",
+      "tags": [
+        "M2TRG-T2",
+        "M2TRG-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 tanθ=t，以 t 表達 cos 2θ。",
+        "options": {
+          "A": "[[f:2t¦1+t[[sup:2]]]]",
+          "B": "[[f:1-t[[sup:2]]¦1+t[[sup:2]]]]",
+          "C": "[[f:1+t[[sup:2]]¦1-t[[sup:2]]]]",
+          "D": "[[f:t[[sup:2]]-1¦1+t[[sup:2]]]]"
+        },
+        "answer": "B",
+        "steps": [
+          "cos 2θ=cos[[sup:2]]θ-sin[[sup:2]]θ=[[f:cos[[sup:2]]θ-sin[[sup:2]]θ¦cos[[sup:2]]θ+sin[[sup:2]]θ]]=[[f:1-tan[[sup:2]]θ¦1+tan[[sup:2]]θ]]=[[f:1-t[[sup:2]]¦1+t[[sup:2]]]]。[1M]",
+          "故選 B。[1A]"
+        ],
+        "common_trap": "A：誤用 sin 2θ 的公式；C：分子分母倒置；D：分子符號寫反",
+        "distractor_notes": {
+          "A": "誤用 sin 2θ 的公式",
+          "C": "分子分母倒置",
+          "D": "分子符號寫反"
+        }
+      },
+      "emi": {
+        "stem": "Let tanθ=t. Express cos 2θ in terms of t.",
+        "options": {
+          "A": "[[f:2t¦1+t[[sup:2]]]]",
+          "B": "[[f:1-t[[sup:2]]¦1+t[[sup:2]]]]",
+          "C": "[[f:1+t[[sup:2]]¦1-t[[sup:2]]]]",
+          "D": "[[f:t[[sup:2]]-1¦1+t[[sup:2]]]]"
+        },
+        "answer": "B",
+        "steps": [
+          "cos 2θ=cos[[sup:2]]θ-sin[[sup:2]]θ=[[f:cos[[sup:2]]θ-sin[[sup:2]]θ¦cos[[sup:2]]θ+sin[[sup:2]]θ]]=[[f:1-tan[[sup:2]]θ¦1+tan[[sup:2]]θ]]=[[f:1-t[[sup:2]]¦1+t[[sup:2]]]]. [1M]",
+          "Hence B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2TRG-INT-3",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T2",
+      "tags": [
+        "M2TRG-T2",
+        "M2TRG-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以 sinθ 表達 sin 3θ。",
+        "options": {
+          "A": "4 sin[[sup:3]]θ-3 sinθ",
+          "B": "3 sinθ-4 cos[[sup:3]]θ",
+          "C": "3 sinθ-4 sin[[sup:3]]θ",
+          "D": "4 sinθ-3 sin[[sup:3]]θ"
+        },
+        "answer": "C",
+        "steps": [
+          "sin 3θ=sin(2θ+θ)=sin 2θ cosθ+cos 2θ sinθ=2 sinθ cos[[sup:2]]θ+(1-2 sin[[sup:2]]θ)sinθ。[1M]",
+          "化簡得 =2 sinθ(1-sin[[sup:2]]θ)+sinθ-2 sin[[sup:3]]θ=3 sinθ-4 sin[[sup:3]]θ，選 C。[1A]"
+        ],
+        "common_trap": "A：全式取負，符號相反；B：誤以 cos 表達；D：係數 3 與 4 對調",
+        "distractor_notes": {
+          "A": "全式取負，符號相反",
+          "B": "誤以 cos 表達",
+          "D": "係數 3 與 4 對調"
+        }
+      },
+      "emi": {
+        "stem": "Express sin 3θ in terms of sinθ.",
+        "options": {
+          "A": "4 sin[[sup:3]]θ-3 sinθ",
+          "B": "3 sinθ-4 cos[[sup:3]]θ",
+          "C": "3 sinθ-4 sin[[sup:3]]θ",
+          "D": "4 sinθ-3 sin[[sup:3]]θ"
+        },
+        "answer": "C",
+        "steps": [
+          "sin 3θ=sin(2θ+θ)=sin 2θ cosθ+cos 2θ sinθ=2 sinθ cos[[sup:2]]θ+(1-2 sin[[sup:2]]θ)sinθ. [1M]",
+          "Simplifying gives =2 sinθ(1-sin[[sup:2]]θ)+sinθ-2 sin[[sup:3]]θ=3 sinθ-4 sin[[sup:3]]θ, hence C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2TRG-INT-4",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T1",
+      "tags": [
+        "M2TRG-T1",
+        "M2TRG-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sinα=[[f:5¦13]] 及 cosβ=[[f:3¦5]]，其中 α 與 β 均為銳角。求 sin(α+β) 及 cos(α-β)。",
+        "options": null,
+        "answer": "sin(a+b)=63/65, cos(a-b)=56/65",
+        "steps": [
+          "因 α 為銳角，cosα=[[r:1-sin[[sup:2]]α]]=[[f:12¦13]]；因 β 為銳角，sinβ=[[r:1-cos[[sup:2]]β]]=[[f:4¦5]]。[1M]",
+          "sin(α+β)=sinα cosβ+cosα sinβ=[[f:5¦13]]·[[f:3¦5]]+[[f:12¦13]]·[[f:4¦5]]=[[f:15+48¦65]]=[[f:63¦65]]。[1M]",
+          "cos(α-β)=cosα cosβ+sinα sinβ=[[f:12¦13]]·[[f:3¦5]]+[[f:5¦13]]·[[f:4¦5]]=[[f:36+20¦65]]=[[f:56¦65]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given sinα=[[f:5¦13]] and cosβ=[[f:3¦5]], where α and β are both acute, find sin(α+β) and cos(α-β).",
+        "options": null,
+        "answer": "sin(a+b)=63/65, cos(a-b)=56/65",
+        "steps": [
+          "Since α is acute, cosα=[[r:1-sin[[sup:2]]α]]=[[f:12¦13]]; since β is acute, sinβ=[[r:1-cos[[sup:2]]β]]=[[f:4¦5]]. [1M]",
+          "sin(α+β)=sinα cosβ+cosα sinβ=[[f:5¦13]]·[[f:3¦5]]+[[f:12¦13]]·[[f:4¦5]]=[[f:15+48¦65]]=[[f:63¦65]]. [1M]",
+          "cos(α-β)=cosα cosβ+sinα sinβ=[[f:12¦13]]·[[f:3¦5]]+[[f:5¦13]]·[[f:4¦5]]=[[f:36+20¦65]]=[[f:56¦65]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2TRG-INT-5",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T2",
+      "tags": [
+        "M2TRG-T2",
+        "M2TRG-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "證明 [[f:sin 3θ¦sinθ]]-[[f:cos 3θ¦cosθ]]=2。",
+        "options": null,
+        "answer": "2 (identity proved)",
+        "steps": [
+          "原式 =[[f:sin 3θ cosθ-cos 3θ sinθ¦sinθ cosθ]]。[1M]",
+          "利用複角公式，分子 =sin(3θ-θ)=sin 2θ。[1M]",
+          "由二倍角公式，sin 2θ=2 sinθ cosθ。[1M]",
+          "故原式 =[[f:2 sinθ cosθ¦sinθ cosθ]]=2。[1M]",
+          "因此 [[f:sin 3θ¦sinθ]]-[[f:cos 3θ¦cosθ]]=2，得證。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove that [[f:sin 3θ¦sinθ]]-[[f:cos 3θ¦cosθ]]=2.",
+        "options": null,
+        "answer": "2 (identity proved)",
+        "steps": [
+          "The expression =[[f:sin 3θ cosθ-cos 3θ sinθ¦sinθ cosθ]]. [1M]",
+          "By the compound-angle formula, the numerator =sin(3θ-θ)=sin 2θ. [1M]",
+          "By the double-angle formula, sin 2θ=2 sinθ cosθ. [1M]",
+          "Hence the expression =[[f:2 sinθ cosθ¦sinθ cosθ]]=2. [1M]",
+          "Therefore [[f:sin 3θ¦sinθ]]-[[f:cos 3θ¦cosθ]]=2, as required. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2TRG-INT-6",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T2",
+      "tags": [
+        "M2TRG-T2",
+        "M2TRG-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解 cos x+cos 3x+cos 5x=0，其中 0≤ x≤ 2π。",
+        "options": null,
+        "answer": "x=pi/6, pi/3, pi/2, 2*pi/3, 5*pi/6, 7*pi/6, 4*pi/3, 3*pi/2, 5*pi/3, 11*pi/6",
+        "steps": [
+          "由複角公式展開多倍角：cos 3x=4 cos[[sup:3]] x-3 cos x，cos 5x=16 cos[[sup:5]] x-20 cos[[sup:3]] x+5 cos x。[1M]",
+          "故 cos x+cos 3x+cos 5x=cos x+(4 cos[[sup:3]] x-3 cos x)+(16 cos[[sup:5]] x-20 cos[[sup:3]] x+5 cos x)=16 cos[[sup:5]] x-16 cos[[sup:3]] x+3 cos x=cos x(4 cos[[sup:2]] x-3)(4 cos[[sup:2]] x-1)=0。[1M]",
+          "cos x=0：x=[[f:π¦2]],[[f:3π¦2]]；4 cos[[sup:2]] x-3=0 即 cos x=±[[f:[[r:3]]¦2]]：x=[[f:π¦6]],[[f:5π¦6]],[[f:7π¦6]],[[f:11π¦6]]。[1M]",
+          "4 cos[[sup:2]] x-1=0 即 cos x=±[[f:1¦2]]：x=[[f:π¦3]],[[f:2π¦3]],[[f:4π¦3]],[[f:5π¦3]]。[1M]",
+          "因此 x=[[f:π¦6]],[[f:π¦3]],[[f:π¦2]],[[f:2π¦3]],[[f:5π¦6]],[[f:7π¦6]],[[f:4π¦3]],[[f:3π¦2]],[[f:5π¦3]],[[f:11π¦6]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve cos x+cos 3x+cos 5x=0 for 0≤ x≤ 2π.",
+        "options": null,
+        "answer": "x=pi/6, pi/3, pi/2, 2*pi/3, 5*pi/6, 7*pi/6, 4*pi/3, 3*pi/2, 5*pi/3, 11*pi/6",
+        "steps": [
+          "By the compound-angle formula, expand the multiple angles: cos 3x=4 cos[[sup:3]] x-3 cos x and cos 5x=16 cos[[sup:5]] x-20 cos[[sup:3]] x+5 cos x. [1M]",
+          "Hence cos x+cos 3x+cos 5x=cos x+(4 cos[[sup:3]] x-3 cos x)+(16 cos[[sup:5]] x-20 cos[[sup:3]] x+5 cos x)=16 cos[[sup:5]] x-16 cos[[sup:3]] x+3 cos x=cos x(4 cos[[sup:2]] x-3)(4 cos[[sup:2]] x-1)=0. [1M]",
+          "cos x=0: x=[[f:π¦2]],[[f:3π¦2]]; 4 cos[[sup:2]] x-3=0, i.e. cos x=±[[f:[[r:3]]¦2]]: x=[[f:π¦6]],[[f:5π¦6]],[[f:7π¦6]],[[f:11π¦6]]. [1M]",
+          "4 cos[[sup:2]] x-1=0, i.e. cos x=±[[f:1¦2]]: x=[[f:π¦3]],[[f:2π¦3]],[[f:4π¦3]],[[f:5π¦3]]. [1M]",
+          "Therefore x=[[f:π¦6]],[[f:π¦3]],[[f:π¦2]],[[f:2π¦3]],[[f:5π¦6]],[[f:7π¦6]],[[f:4π¦3]],[[f:3π¦2]],[[f:5π¦3]],[[f:11π¦6]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2TRG-INT-7",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T1",
+      "tags": [
+        "M2TRG-T1",
+        "M2TRG-T2",
+        "M2TRG-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "(a) 證明 [[f:1+cos 2θ¦2]]=cos[[sup:2]]θ。[3]\n(b) 利用 (a) 的結果，求方程 cos[[sup:2]] x=[[f:3¦4]] 在區間 0≤ x≤ 2π 內的所有解。[3]",
+        "options": null,
+        "answer": "(a) cos[[sup:2]] t = (1+cos 2t)/2 (b) x=pi/6, 5*pi/6, 7*pi/6, 11*pi/6",
+        "steps": [
+          "(a) 由二倍角公式 cos 2θ=2 cos[[sup:2]]θ-1。[1M]",
+          "重整理得 2 cos[[sup:2]]θ=1+cos 2θ，即 cos[[sup:2]]θ=[[f:1+cos 2θ¦2]]。[1M]",
+          "得證。[1A]",
+          "(b) 由 (a)，cos[[sup:2]] x=[[f:3¦4]]，故 cos x=±[[f:[[r:3]]¦2]]。[1M]",
+          "cos x=[[f:[[r:3]]¦2]] 得 x=[[f:π¦6]],[[f:11π¦6]]；cos x=-[[f:[[r:3]]¦2]] 得 x=[[f:5π¦6]],[[f:7π¦6]]。[1M]",
+          "故 x=[[f:π¦6]],[[f:5π¦6]],[[f:7π¦6]],[[f:11π¦6]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Prove that [[f:1+cos 2θ¦2]]=cos[[sup:2]]θ. [3]\n(b) Using the result of (a), find all solutions of the equation cos[[sup:2]] x=[[f:3¦4]] in the interval 0≤ x≤ 2π. [3]",
+        "options": null,
+        "answer": "(a) cos[[sup:2]] t = (1+cos 2t)/2 (b) x=pi/6, 5*pi/6, 7*pi/6, 11*pi/6",
+        "steps": [
+          "(a) By the double-angle formula, cos 2θ=2 cos[[sup:2]]θ-1. [1M]",
+          "Rearranging gives 2 cos[[sup:2]]θ=1+cos 2θ, i.e. cos[[sup:2]]θ=[[f:1+cos 2θ¦2]]. [1M]",
+          "Hence proved. [1A]",
+          "(b) By (a), cos[[sup:2]] x=[[f:3¦4]], so cos x=±[[f:[[r:3]]¦2]]. [1M]",
+          "cos x=[[f:[[r:3]]¦2]] gives x=[[f:π¦6]],[[f:11π¦6]]; cos x=-[[f:[[r:3]]¦2]] gives x=[[f:5π¦6]],[[f:7π¦6]]. [1M]",
+          "Therefore x=[[f:π¦6]],[[f:5π¦6]],[[f:7π¦6]],[[f:11π¦6]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2TRG-INT-8",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T2",
+      "tags": [
+        "M2TRG-T2",
+        "M2TRG-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "challenge",
+      "marks": 8,
+      "est_minutes": 10,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "(a) 以 cosθ 表達 cos 3θ。[3]\n(b) 由此解 8 cos[[sup:3]] x-6 cos x=[[r:2]]，其中 0≤ x≤ 2π。[3]\n(c) 求 f(θ)=8 cos[[sup:3]]θ-6 cosθ 的最大值與最小值。[2]",
+        "options": null,
+        "answer": "(a) 4cos[[sup:3]] t - 3cos t (b) x=pi/12, 7*pi/12, 3*pi/4, 5*pi/4, 17*pi/12, 23*pi/12 (c) max=2, min=-2",
+        "steps": [
+          "(a) cos 3θ=cos(2θ+θ)=cos 2θ cosθ-sin 2θ sinθ。[1M]",
+          "代入 cos 2θ=2 cos[[sup:2]]θ-1 及 sin 2θ=2 sinθ cosθ：=(2 cos[[sup:2]]θ-1)cosθ-2 sin[[sup:2]]θ cosθ=2 cos[[sup:3]]θ-cosθ-2(1-cos[[sup:2]]θ)cosθ。[1M]",
+          "化簡得 cos 3θ=4 cos[[sup:3]]θ-3 cosθ。[1A]",
+          "(b) 由 (a)，8 cos[[sup:3]] x-6 cos x=2(4 cos[[sup:3]] x-3 cos x)=2 cos 3x=[[r:2]]，故 cos 3x=[[f:[[r:2]]¦2]]。[1M]",
+          "3x=[[f:π¦4]],[[f:7π¦4]],[[f:9π¦4]],[[f:15π¦4]],[[f:17π¦4]],[[f:23π¦4]]。[1M]",
+          "故 x=[[f:π¦12]],[[f:7π¦12]],[[f:3π¦4]],[[f:5π¦4]],[[f:17π¦12]],[[f:23π¦12]]。[1A]",
+          "(c) 由 (a)，f(θ)=8 cos[[sup:3]]θ-6 cosθ=2 cos 3θ。[1M]",
+          "故最大值為 2（當 cos 3θ=1），最小值為 -2（當 cos 3θ=-1）。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Express cos 3θ in terms of cosθ. [3]\n(b) Hence solve 8 cos[[sup:3]] x-6 cos x=[[r:2]] for 0≤ x≤ 2π. [3]\n(c) Find the maximum and minimum values of f(θ)=8 cos[[sup:3]]θ-6 cosθ. [2]",
+        "options": null,
+        "answer": "(a) 4cos[[sup:3]] t - 3cos t (b) x=pi/12, 7*pi/12, 3*pi/4, 5*pi/4, 17*pi/12, 23*pi/12 (c) max=2, min=-2",
+        "steps": [
+          "(a) cos 3θ=cos(2θ+θ)=cos 2θ cosθ-sin 2θ sinθ. [1M]",
+          "Substituting cos 2θ=2 cos[[sup:2]]θ-1 and sin 2θ=2 sinθ cosθ: =(2 cos[[sup:2]]θ-1)cosθ-2 sin[[sup:2]]θ cosθ=2 cos[[sup:3]]θ-cosθ-2(1-cos[[sup:2]]θ)cosθ. [1M]",
+          "Simplifying gives cos 3θ=4 cos[[sup:3]]θ-3 cosθ. [1A]",
+          "(b) By (a), 8 cos[[sup:3]] x-6 cos x=2(4 cos[[sup:3]] x-3 cos x)=2 cos 3x=[[r:2]], so cos 3x=[[f:[[r:2]]¦2]]. [1M]",
+          "3x=[[f:π¦4]],[[f:7π¦4]],[[f:9π¦4]],[[f:15π¦4]],[[f:17π¦4]],[[f:23π¦4]]. [1M]",
+          "Hence x=[[f:π¦12]],[[f:7π¦12]],[[f:3π¦4]],[[f:5π¦4]],[[f:17π¦12]],[[f:23π¦12]]. [1A]",
+          "(c) By (a), f(θ)=8 cos[[sup:3]]θ-6 cosθ=2 cos 3θ. [1M]",
+          "The maximum value is 2 (when cos 3θ=1) and the minimum value is -2 (when cos 3θ=-1). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2TRG-INT-9",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T1",
+      "tags": [
+        "M2TRG-T1",
+        "M2TRG-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若 sin θ + cos θ = a，試以 a 表示 sin θ cos θ。",
+        "options": {
+          "A": "[[f:a[[sup:2]] - 1¦2]]",
+          "B": "[[f:a[[sup:2]] + 1¦2]]",
+          "C": "[[f:a[[sup:2]] - 1¦4]]",
+          "D": "[[f:a[[sup:2]]¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "因 (sin θ + cos θ)[[sup:2]] = sin[[sup:2]] θ + cos[[sup:2]] θ + 2 sin θ cos θ，即 a[[sup:2]] = 1 + 2 sin θ cos θ。[1M]",
+          "故 sin θ cos θ = [[f:a[[sup:2]] - 1¦2]]，選 A。[1A]"
+        ],
+        "common_trap": "B：符號錯誤，誤用加號；C：誤除以 4；D：忘記減去 1",
+        "distractor_notes": {
+          "B": "符號錯誤，誤用加號",
+          "C": "誤除以 4",
+          "D": "忘記減去 1"
+        }
+      },
+      "emi": {
+        "stem": "If sin θ + cos θ = a, express sin θ cos θ in terms of a.",
+        "options": {
+          "A": "[[f:a[[sup:2]] - 1¦2]]",
+          "B": "[[f:a[[sup:2]] + 1¦2]]",
+          "C": "[[f:a[[sup:2]] - 1¦4]]",
+          "D": "[[f:a[[sup:2]]¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Since (sin θ + cos θ)[[sup:2]] = sin[[sup:2]] θ + cos[[sup:2]] θ + 2 sin θ cos θ, we have a[[sup:2]] = 1 + 2 sin θ cos θ. [1M]",
+          "Hence sin θ cos θ = [[f:a[[sup:2]] - 1¦2]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2TRG-INT-10",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T1",
+      "tags": [
+        "M2TRG-T1",
+        "M2TRG-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "證明 [[f:1 - sin θ¦1 + sin θ]] = (sec θ - tan θ)[[sup:2]]。",
+        "options": null,
+        "answer": "Identity proved",
+        "steps": [
+          "LHS = [[f:1 - sin θ¦1 + sin θ]] × [[f:1 - sin θ¦1 - sin θ]] = [[f:(1 - sin θ)[[sup:2]]¦1 - sin[[sup:2]] θ]]。[1M]",
+          "= [[f:(1 - sin θ)[[sup:2]]¦cos[[sup:2]] θ]]。[1M]",
+          "= ([[f:1 - sin θ¦cos θ]])[[sup:2]] = (sec θ - tan θ)[[sup:2]]。[1M]",
+          "故 LHS = RHS，得證。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove that [[f:1 - sin θ¦1 + sin θ]] = (sec θ - tan θ)[[sup:2]].",
+        "options": null,
+        "answer": "Identity proved",
+        "steps": [
+          "LHS = [[f:1 - sin θ¦1 + sin θ]] × [[f:1 - sin θ¦1 - sin θ]] = [[f:(1 - sin θ)[[sup:2]]¦1 - sin[[sup:2]] θ]]. [1M]",
+          "= [[f:(1 - sin θ)[[sup:2]]¦cos[[sup:2]] θ]]. [1M]",
+          "= ([[f:1 - sin θ¦cos θ]])[[sup:2]] = (sec θ - tan θ)[[sup:2]]. [1M]",
+          "Hence LHS = RHS, the identity is proved. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2TRG-INT-11",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T2",
+      "tags": [
+        "M2TRG-T2",
+        "M2TRG-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sin α = [[f:3¦5]]，cos β = [[f:5¦13]]，其中 α、β 為銳角。求 cos(α - β) 的值。",
+        "options": null,
+        "answer": "[[f:56¦65]]",
+        "steps": [
+          "因 α 為銳角，cos α = [[r:1 - sin[[sup:2]] α]] = [[r:1 - [[f:9¦25]]]] = [[f:4¦5]]。[1M]",
+          "因 β 為銳角，sin β = [[r:1 - cos[[sup:2]] β]] = [[r:1 - [[f:25¦169]]]] = [[f:12¦13]]。[1M]",
+          "cos(α - β) = cos α cos β + sin α sin β = [[f:4¦5]] · [[f:5¦13]] + [[f:3¦5]] · [[f:12¦13]]。[1M]",
+          "= [[f:20¦65]] + [[f:36¦65]] = [[f:56¦65]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given sin α = [[f:3¦5]] and cos β = [[f:5¦13]], where α and β are acute angles, find the value of cos(α - β).",
+        "options": null,
+        "answer": "[[f:56¦65]]",
+        "steps": [
+          "Since α is acute, cos α = [[r:1 - sin[[sup:2]] α]] = [[r:1 - [[f:9¦25]]]] = [[f:4¦5]]. [1M]",
+          "Since β is acute, sin β = [[r:1 - cos[[sup:2]] β]] = [[r:1 - [[f:25¦169]]]] = [[f:12¦13]]. [1M]",
+          "cos(α - β) = cos α cos β + sin α sin β = [[f:4¦5]] · [[f:5¦13]] + [[f:3¦5]] · [[f:12¦13]]. [1M]",
+          "= [[f:20¦65]] + [[f:36¦65]] = [[f:56¦65]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2TRG-INT-12",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T2",
+      "tags": [
+        "M2TRG-T2",
+        "M2TRG-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "(a) 證明 (sin θ + cos θ)[[sup:2]] = 1 + sin 2θ。\n(b) 由此解 (sin θ + cos θ)[[sup:2]] = [[f:3¦2]]，其中 0 ≤ θ ≤ [[f:π¦2]]。",
+        "options": null,
+        "answer": "θ = [[f:π¦12]] or [[f:5π¦12]]",
+        "steps": [
+          "(a) (sin θ + cos θ)[[sup:2]] = sin[[sup:2]] θ + 2 sin θ cos θ + cos[[sup:2]] θ。[1M]",
+          "= 1 + 2 sin θ cos θ = 1 + sin 2θ，得證。[1M]",
+          "(b) 由 (a)，1 + sin 2θ = [[f:3¦2]]。[1M]",
+          "sin 2θ = [[f:1¦2]]。[1M]",
+          "因 0 ≤ 2θ ≤ π，故 2θ = [[f:π¦6]] 或 [[f:5π¦6]]。[1M]",
+          "θ = [[f:π¦12]] 或 [[f:5π¦12]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Prove that (sin θ + cos θ)[[sup:2]] = 1 + sin 2θ.\n(b) Hence solve (sin θ + cos θ)[[sup:2]] = [[f:3¦2]], where 0 ≤ θ ≤ [[f:π¦2]].",
+        "options": null,
+        "answer": "θ = [[f:π¦12]] or [[f:5π¦12]]",
+        "steps": [
+          "(a) (sin θ + cos θ)[[sup:2]] = sin[[sup:2]] θ + 2 sin θ cos θ + cos[[sup:2]] θ. [1M]",
+          "= 1 + 2 sin θ cos θ = 1 + sin 2θ, proved. [1M]",
+          "(b) From (a), 1 + sin 2θ = [[f:3¦2]]. [1M]",
+          "sin 2θ = [[f:1¦2]]. [1M]",
+          "Since 0 ≤ 2θ ≤ π, 2θ = [[f:π¦6]] or [[f:5π¦6]]. [1M]",
+          "θ = [[f:π¦12]] or [[f:5π¦12]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2TRG-INT-13",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T2",
+      "tags": [
+        "M2TRG-T2",
+        "M2TRG-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "(a) 證明 tan θ + cot θ = [[f:2¦sin 2θ]]。\n(b) 已知 tan θ + cot θ = 4，求 sin 2θ 的值。\n(c) 由此求最小正角 θ。",
+        "options": null,
+        "answer": "θ = [[f:π¦12]]",
+        "steps": [
+          "(a) tan θ + cot θ = [[f:sin θ¦cos θ]] + [[f:cos θ¦sin θ]]。[1M]",
+          "= [[f:sin[[sup:2]] θ + cos[[sup:2]] θ¦sin θ cos θ]] = [[f:1¦sin θ cos θ]] = [[f:2¦sin 2θ]]，得證。[1A]",
+          "(b) 由 (a)，[[f:2¦sin 2θ]] = 4。[1M]",
+          "sin 2θ = [[f:1¦2]]。[1A]",
+          "(c) 由 sin 2θ = [[f:1¦2]]，最小正角滿足 2θ = [[f:π¦6]]。[1M]",
+          "θ = [[f:π¦12]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Prove that tan θ + cot θ = [[f:2¦sin 2θ]].\n(b) Given tan θ + cot θ = 4, find the value of sin 2θ.\n(c) Hence find the smallest positive angle θ.",
+        "options": null,
+        "answer": "θ = [[f:π¦12]]",
+        "steps": [
+          "(a) tan θ + cot θ = [[f:sin θ¦cos θ]] + [[f:cos θ¦sin θ]]. [1M]",
+          "= [[f:sin[[sup:2]] θ + cos[[sup:2]] θ¦sin θ cos θ]] = [[f:1¦sin θ cos θ]] = [[f:2¦sin 2θ]], proved. [1A]",
+          "(b) From (a), [[f:2¦sin 2θ]] = 4. [1M]",
+          "sin 2θ = [[f:1¦2]]. [1A]",
+          "(c) From sin 2θ = [[f:1¦2]], the smallest positive angle satisfies 2θ = [[f:π¦6]]. [1M]",
+          "θ = [[f:π¦12]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2TRG-INT-14",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T1",
+      "tags": [
+        "M2TRG-T1",
+        "M2TRG-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "(a) 展開 sin([[f:π¦4]]+θ)+sin([[f:π¦4]]-θ)，並以 cosθ 表示。 [3]\n(b) 由此求 sin([[f:π¦4]]+θ)+sin([[f:π¦4]]-θ) 的最大值及對應的 θ 值（其中 0≤θ≤ 2π）。 [3]",
+        "options": null,
+        "answer": "Maximum value = [[r:2]], θ = 0 or 2π",
+        "steps": [
+          "(a) 由複角公式 sin([[f:π¦4]]+θ)=sin[[f:π¦4]]cosθ+cos[[f:π¦4]]sinθ=[[f:[[r:2]]¦2]](cosθ+sinθ)。[1M]",
+          "同理 sin([[f:π¦4]]-θ)=[[f:[[r:2]]¦2]](cosθ-sinθ)。[1M]",
+          "兩式相加得 sin([[f:π¦4]]+θ)+sin([[f:π¦4]]-θ)=[[r:2]]cosθ。[1A]",
+          "(b) 因 -1≤cosθ≤ 1，故最大值為 [[r:2]]。[1M]",
+          "此時 cosθ=1，即 θ=0 或 2π。[1M]",
+          "故最大值為 [[r:2]]，對應 θ=0 或 2π。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Expand sin([[f:π¦4]]+θ)+sin([[f:π¦4]]-θ) and express it in terms of cosθ. [3]\n(b) Hence find the maximum value of sin([[f:π¦4]]+θ)+sin([[f:π¦4]]-θ) and the corresponding value of θ, where 0≤θ≤ 2π. [3]",
+        "options": null,
+        "answer": "Maximum value = [[r:2]], θ = 0 or 2π",
+        "steps": [
+          "(a) By the compound-angle formula, sin([[f:π¦4]]+θ)=sin[[f:π¦4]]cosθ+cos[[f:π¦4]]sinθ=[[f:[[r:2]]¦2]](cosθ+sinθ). [1M]",
+          "Likewise sin([[f:π¦4]]-θ)=[[f:[[r:2]]¦2]](cosθ-sinθ). [1M]",
+          "Adding gives sin([[f:π¦4]]+θ)+sin([[f:π¦4]]-θ)=[[r:2]]cosθ. [1A]",
+          "(b) Since -1≤cosθ≤ 1, the maximum value is [[r:2]]. [1M]",
+          "This occurs when cosθ=1, i.e. θ=0 or 2π. [1M]",
+          "Hence the maximum value is [[r:2]], attained at θ=0 or 2π. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2TRG-INT-15",
+      "unit_code": "M2_02_TRIG_IDENTITIES",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2TRG-T2",
+      "tags": [
+        "M2TRG-T2",
+        "M2TRG-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 7,
+      "est_minutes": 8,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "(a) 證明 cos 2θ = 2 cos[[sup:2]]θ - 1。 [3]\n(b) 已知 cosθ=[[f:[[r:3]]¦2]] 且 0<θ<[[f:π¦2]]，不使用計算機，求 cos 2θ 及 cos 4θ 的值。 [3]\n(c) 由此判斷 4θ 是否為銳角。 [1]",
+        "options": null,
+        "answer": "cos 2θ = [[f:1¦2]], cos 4θ = -[[f:1¦2]], 4θ not acute",
+        "steps": [
+          "(a) cos 2θ=cos[[sup:2]]θ-sin[[sup:2]]θ。[1M]",
+          "代入 sin[[sup:2]]θ=1-cos[[sup:2]]θ。[1M]",
+          "得 cos 2θ=cos[[sup:2]]θ-(1-cos[[sup:2]]θ)=2 cos[[sup:2]]θ-1，得證。[1A]",
+          "(b) 由 (a)，cos 2θ=2([[f:[[r:3]]¦2]])[[sup:2]]-1=2·[[f:3¦4]]-1=[[f:1¦2]]。[1M]",
+          "cos 4θ=2 cos[[sup:2]] 2θ-1=2([[f:1¦2]])[[sup:2]]-1=[[f:1¦2]]-1=-[[f:1¦2]]。[1M]",
+          "故 cos 2θ=[[f:1¦2]]，cos 4θ=-[[f:1¦2]]。[1A]",
+          "(c) 因 cos 4θ=-[[f:1¦2]]<0，4θ 的餘弦值為負數，故 4θ 不是銳角。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Prove that cos 2θ = 2 cos[[sup:2]]θ - 1. [3]\n(b) Given cosθ=[[f:[[r:3]]¦2]] and 0<θ<[[f:π¦2]], without using a calculator, find the values of cos 2θ and cos 4θ. [3]\n(c) Hence determine whether 4θ is acute. [1]",
+        "options": null,
+        "answer": "cos 2θ = [[f:1¦2]], cos 4θ = -[[f:1¦2]], 4θ not acute",
+        "steps": [
+          "(a) cos 2θ=cos[[sup:2]]θ-sin[[sup:2]]θ. [1M]",
+          "Substituting sin[[sup:2]]θ=1-cos[[sup:2]]θ. [1M]",
+          "Gives cos 2θ=cos[[sup:2]]θ-(1-cos[[sup:2]]θ)=2 cos[[sup:2]]θ-1, as required. [1A]",
+          "(b) From (a), cos 2θ=2([[f:[[r:3]]¦2]])[[sup:2]]-1=2·[[f:3¦4]]-1=[[f:1¦2]]. [1M]",
+          "cos 4θ=2 cos[[sup:2]] 2θ-1=2([[f:1¦2]])[[sup:2]]-1=[[f:1¦2]]-1=-[[f:1¦2]]. [1M]",
+          "Hence cos 2θ=[[f:1¦2]] and cos 4θ=-[[f:1¦2]]. [1A]",
+          "(c) Since cos 4θ=-[[f:1¦2]]<0, the cosine of 4θ is negative, so 4θ is not acute. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    }
+  ]
+}

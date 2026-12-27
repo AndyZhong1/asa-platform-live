@@ -1,0 +1,3930 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "S5_MATH_CIRCLE_EQ",
+  "track": "Core",
+  "domain_zh": "度量、圖形與空間",
+  "domain_en": "Measures, Shape and Space",
+  "title_zh": "圓的方程",
+  "title_en": "Equations of Circles",
+  "grade_range": [
+    "S4",
+    "S5"
+  ],
+  "status": "ready",
+  "question_count": 78,
+  "stats": {
+    "question_count": 78,
+    "cmi_count": 78,
+    "emi_count": 78,
+    "bilingual_count": 78,
+    "mc_count": 30,
+    "short_count": 37,
+    "long_count": 11,
+    "structured_count": 0,
+    "steps_cmi_count": 78,
+    "steps_emi_count": 78,
+    "trap_cmi_count": 30,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 27,
+      "challenge": 3,
+      "integrated": 14,
+      "standard": 34
+    }
+  },
+  "questions": [
+    {
+      "id": "CE1.1-1",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.1",
+      "tags": [
+        "CE1.1"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 x[[sup:2]] + y[[sup:2]] - 6x + 8y - 11 = 0 的圓心為何？",
+        "options": {
+          "A": "(3, -4)",
+          "B": "(-3, 4)",
+          "C": "(3, 4)",
+          "D": "(-3, -4)"
+        },
+        "answer": "A",
+        "steps": [
+          "由一般式 x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0，圓心為 (-[[f:D¦2]], -[[f:E¦2]])；此處 D = -6、E = 8。[1M]",
+          "故圓心為 (3, -4)，選 A。[1A]"
+        ],
+        "common_trap": "B：D、E 符號均取反；C：E 的符號未取反；D：D 的符號未取反",
+        "distractor_notes": {
+          "B": "D、E 符號均取反",
+          "C": "E 的符號未取反",
+          "D": "D 的符號未取反"
+        }
+      },
+      "emi": {
+        "stem": "Find the centre of the circle x[[sup:2]] + y[[sup:2]] - 6x + 8y - 11 = 0.",
+        "options": {
+          "A": "(3, -4)",
+          "B": "(-3, 4)",
+          "C": "(3, 4)",
+          "D": "(-3, -4)"
+        },
+        "answer": "A",
+        "steps": [
+          "For x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0, the centre is (-[[f:D¦2]], -[[f:E¦2]]); here D = -6 and E = 8. [1M]",
+          "Hence the centre is (3, -4), so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.1-2",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.1",
+      "tags": [
+        "CE1.1"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 2x[[sup:2]] + 2y[[sup:2]] - 8x + 12y + 2 = 0 的半徑為何？",
+        "options": {
+          "A": "5[[r:2]]",
+          "B": "2[[r:3]]",
+          "C": "[[r:13]]",
+          "D": "[[r:14]]"
+        },
+        "answer": "B",
+        "steps": [
+          "先除以 2 得 x[[sup:2]] + y[[sup:2]] - 4x + 6y + 1 = 0，故 D = -4、E = 6、F = 1。[1M]",
+          "r[[sup:2]] = [[f:16¦4]] + [[f:36¦4]] - 1 = 12，故 r = 2[[r:3]]，選 B。[1A]"
+        ],
+        "common_trap": "A：未先除以 2，直接以原 D、E、F 計算得 r[[sup:2]] = 50；C：除以 2 後漏減 F，得 r[[sup:2]] = 13；D：除以 2 後 F 變號，得 r[[sup:2]] = 14",
+        "distractor_notes": {
+          "A": "未先除以 2，直接以原 D、E、F 計算得 r[[sup:2]] = 50",
+          "C": "除以 2 後漏減 F，得 r[[sup:2]] = 13",
+          "D": "除以 2 後 F 變號，得 r[[sup:2]] = 14"
+        }
+      },
+      "emi": {
+        "stem": "Find the radius of the circle 2x[[sup:2]] + 2y[[sup:2]] - 8x + 12y + 2 = 0.",
+        "options": {
+          "A": "5[[r:2]]",
+          "B": "2[[r:3]]",
+          "C": "[[r:13]]",
+          "D": "[[r:14]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Divide by 2 to obtain x[[sup:2]] + y[[sup:2]] - 4x + 6y + 1 = 0, so D = -4, E = 6, F = 1. [1M]",
+          "r[[sup:2]] = [[f:16¦4]] + [[f:36¦4]] - 1 = 12, hence r = 2[[r:3]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.1-3",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.1",
+      "tags": [
+        "CE1.1"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求圓 x[[sup:2]] + y[[sup:2]] + 10x - 4y + 13 = 0 的圓心及半徑。",
+        "options": null,
+        "answer": "centre (-5, 2), radius 4",
+        "steps": [
+          "由 D = 10、E = -4，圓心為 (-5, 2)。[1M]",
+          "r[[sup:2]] = [[f:100¦4]] + [[f:16¦4]] - 13 = 16。[1M]",
+          "故半徑 r = 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the centre and radius of the circle x[[sup:2]] + y[[sup:2]] + 10x - 4y + 13 = 0.",
+        "options": null,
+        "answer": "centre (-5, 2), radius 4",
+        "steps": [
+          "With D = 10 and E = -4, the centre is (-5, 2). [1M]",
+          "r[[sup:2]] = [[f:100¦4]] + [[f:16¦4]] - 13 = 16. [1M]",
+          "Hence the radius is r = 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.1-4",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.1",
+      "tags": [
+        "CE1.1"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若方程 3x[[sup:2]] + 3y[[sup:2]] - 6x + 12y + k = 0 表示實圓，求 k 的取值範圍。",
+        "options": {
+          "A": "k < 5",
+          "B": "k > 15",
+          "C": "k ≤ 15",
+          "D": "k < 15"
+        },
+        "answer": "D",
+        "steps": [
+          "先除以 3 得 x[[sup:2]] + y[[sup:2]] - 2x + 4y + [[f:k¦3]] = 0。[1M]",
+          "r[[sup:2]] = 1 + 4 - [[f:k¦3]] = 5 - [[f:k¦3]] > 0，故 k < 15，選 D。[1A]"
+        ],
+        "common_trap": "A：未先除以 3，誤得 r[[sup:2]] = 5 - k > 0；B：不等號方向反轉；C：將退化情形（點圓）計入，誤取 k ≤ 15",
+        "distractor_notes": {
+          "A": "未先除以 3，誤得 r[[sup:2]] = 5 - k > 0",
+          "B": "不等號方向反轉",
+          "C": "將退化情形（點圓）計入，誤取 k ≤ 15"
+        }
+      },
+      "emi": {
+        "stem": "If the equation 3x[[sup:2]] + 3y[[sup:2]] - 6x + 12y + k = 0 represents a real circle, find the range of values of k.",
+        "options": {
+          "A": "k < 5",
+          "B": "k > 15",
+          "C": "k ≤ 15",
+          "D": "k < 15"
+        },
+        "answer": "D",
+        "steps": [
+          "Divide by 3 to obtain x[[sup:2]] + y[[sup:2]] - 2x + 4y + [[f:k¦3]] = 0. [1M]",
+          "r[[sup:2]] = 1 + 4 - [[f:k¦3]] = 5 - [[f:k¦3]] > 0, hence k < 15, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.1-5",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.1",
+      "tags": [
+        "CE1.1"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求圓 4x[[sup:2]] + 4y[[sup:2]] + 12x - 16y - 11 = 0 的圓心及半徑。",
+        "options": null,
+        "answer": "centre (-3/2, 2), radius 3",
+        "steps": [
+          "先除以 4 得 x[[sup:2]] + y[[sup:2]] + 3x - 4y - [[f:11¦4]] = 0。[1M]",
+          "圓心為 (-[[f:3¦2]], 2)。[1M]",
+          "r[[sup:2]] = [[f:9¦4]] + 4 + [[f:11¦4]] = [[f:36¦4]] = 9。[1M]",
+          "故半徑 r = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Determine the centre and radius of the circle 4x[[sup:2]] + 4y[[sup:2]] + 12x - 16y - 11 = 0.",
+        "options": null,
+        "answer": "centre (-3/2, 2), radius 3",
+        "steps": [
+          "Divide by 4 to obtain x[[sup:2]] + y[[sup:2]] + 3x - 4y - [[f:11¦4]] = 0. [1M]",
+          "The centre is (-[[f:3¦2]], 2). [1M]",
+          "r[[sup:2]] = [[f:9¦4]] + 4 + [[f:11¦4]] = [[f:36¦4]] = 9. [1M]",
+          "Hence the radius is r = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.1-6",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.1",
+      "tags": [
+        "CE1.1"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知圓 x[[sup:2]] + y[[sup:2]] - 8x + 6y + F = 0 通過原點。(a) 求 F。(b) 求圓心及半徑。",
+        "options": null,
+        "answer": "F = 0; centre (4, -3), radius 5",
+        "steps": [
+          "代入 (0, 0) 得 F = 0。[1M]",
+          "圓心為 (4, -3)。[1M]",
+          "r[[sup:2]] = [[f:64¦4]] + [[f:36¦4]] - 0 = 25。[1M]",
+          "故半徑 r = 5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The circle x[[sup:2]] + y[[sup:2]] - 8x + 6y + F = 0 passes through the origin. (a) Find F. (b) Find the centre and radius.",
+        "options": null,
+        "answer": "F = 0; centre (4, -3), radius 5",
+        "steps": [
+          "Substituting (0, 0) gives F = 0. [1M]",
+          "The centre is (4, -3). [1M]",
+          "r[[sup:2]] = [[f:64¦4]] + [[f:36¦4]] - 0 = 25. [1M]",
+          "Hence the radius is r = 5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.1-7",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.1",
+      "tags": [
+        "CE1.1"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 Γ 為圓 2x[[sup:2]] + 2y[[sup:2]] - 12x + 8y + 5 = 0。\n(a) 求 Γ 的圓心及半徑。\n(b) 判斷點 (7, -2) 在 Γ 之內、之上還是之外。",
+        "options": null,
+        "answer": "(a) centre (3, -2), radius √42/2; (b) outside",
+        "steps": [
+          "先除以 2 得 x[[sup:2]] + y[[sup:2]] - 6x + 4y + [[f:5¦2]] = 0。[1M]",
+          "圓心為 (3, -2)。[1M]",
+          "r[[sup:2]] = 9 + 4 - [[f:5¦2]] = [[f:21¦2]]，故 r = [[f:[[r:42]]¦2]]。[1M]",
+          "點 (7, -2) 至圓心距離平方 = (7 - 3)[[sup:2]] + (-2 + 2)[[sup:2]] = 16。[1M]",
+          "因 [[f:21¦2]] < 16，距離大於半徑。[1M]",
+          "故點在圓外。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let Γ be the circle 2x[[sup:2]] + 2y[[sup:2]] - 12x + 8y + 5 = 0.\n(a) Find the centre and radius of Γ.\n(b) Determine whether the point (7, -2) lies inside, on, or outside Γ.",
+        "options": null,
+        "answer": "(a) centre (3, -2), radius √42/2; (b) outside",
+        "steps": [
+          "Divide by 2 to obtain x[[sup:2]] + y[[sup:2]] - 6x + 4y + [[f:5¦2]] = 0. [1M]",
+          "The centre is (3, -2). [1M]",
+          "r[[sup:2]] = 9 + 4 - [[f:5¦2]] = [[f:21¦2]], so r = [[f:[[r:42]]¦2]]. [1M]",
+          "The squared distance from (7, -2) to the centre is (7 - 3)[[sup:2]] + (-2 + 2)[[sup:2]] = 16. [1M]",
+          "Since [[f:21¦2]] < 16, the distance exceeds the radius. [1M]",
+          "Hence the point lies outside the circle. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.2-1",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.2",
+      "tags": [
+        "CE1.2"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知圓 C: x[[sup:2]] + y[[sup:2]] = 25 及點 P(3, 4)。點 P 的位置為何？",
+        "options": {
+          "A": "圓內",
+          "B": "圓上",
+          "C": "圓外",
+          "D": "無法判定"
+        },
+        "answer": "B",
+        "steps": [
+          "點 P 到圓心 (0, 0) 的距離 d = [[r:3[[sup:2]] + 4[[sup:2]]]] = [[r:25]] = 5，而半徑 r = 5。[1M]",
+          "因 d = r，故點 P 在圓上，選 B。[1A]"
+        ],
+        "common_trap": "A：誤認 d = r 為圓內，實際 d = r 表示在圓上；C：距離計算時正負號出錯，誤判 d > r；D：誤以為資料不足，實際可由 d 與 r 比較判定",
+        "distractor_notes": {
+          "A": "誤認 d = r 為圓內，實際 d = r 表示在圓上",
+          "C": "距離計算時正負號出錯，誤判 d > r",
+          "D": "誤以為資料不足，實際可由 d 與 r 比較判定"
+        }
+      },
+      "emi": {
+        "stem": "Given the circle C: x[[sup:2]] + y[[sup:2]] = 25 and the point P(3, 4). What is the position of point P?",
+        "options": {
+          "A": "Inside the circle",
+          "B": "On the circle",
+          "C": "Outside the circle",
+          "D": "Cannot be determined"
+        },
+        "answer": "B",
+        "steps": [
+          "The distance from P to the centre (0, 0) is d = [[r:3[[sup:2]] + 4[[sup:2]]]] = [[r:25]] = 5, and the radius is r = 5. [1M]",
+          "Since d = r, point P lies on the circle, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.2-2",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.2",
+      "tags": [
+        "CE1.2"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知圓 C[[sub:1]] 的圓心為 (0, 0)、半徑為 3，圓 C[[sub:2]] 的圓心為 (8, 0)、半徑為 3。兩圓的位置關係為何？",
+        "options": {
+          "A": "相交於兩點",
+          "B": "內切",
+          "C": "相離",
+          "D": "外切"
+        },
+        "answer": "C",
+        "steps": [
+          "兩圓心距離 d = 8，而 r[[sub:1]] + r[[sub:2]] = 3 + 3 = 6。[1M]",
+          "因 d > r[[sub:1]] + r[[sub:2]]，兩圓沒有交點，即相離，選 C。[1A]"
+        ],
+        "common_trap": "A：誤用相交條件 |r[[sub:1]] - r[[sub:2]]| < d < r[[sub:1]] + r[[sub:2]]，忽略 d 已大於 r[[sub:1]] + r[[sub:2]]；B：混淆內切（d = |r[[sub:1]] - r[[sub:2]]|）與相離之條件；D：誤算 d = r[[sub:1]] + r[[sub:2]]，將 8 誤為 6",
+        "distractor_notes": {
+          "A": "誤用相交條件 |r[[sub:1]] - r[[sub:2]]| < d < r[[sub:1]] + r[[sub:2]]，忽略 d 已大於 r[[sub:1]] + r[[sub:2]]",
+          "B": "混淆內切（d = |r[[sub:1]] - r[[sub:2]]|）與相離之條件",
+          "D": "誤算 d = r[[sub:1]] + r[[sub:2]]，將 8 誤為 6"
+        }
+      },
+      "emi": {
+        "stem": "Circle C[[sub:1]] has centre (0, 0) and radius 3, and circle C[[sub:2]] has centre (8, 0) and radius 3. What is the positional relationship between the two circles?",
+        "options": {
+          "A": "Intersect at two points",
+          "B": "Internally tangent",
+          "C": "Separate",
+          "D": "Externally tangent"
+        },
+        "answer": "C",
+        "steps": [
+          "The distance between the centres is d = 8, and r[[sub:1]] + r[[sub:2]] = 3 + 3 = 6. [1M]",
+          "Since d > r[[sub:1]] + r[[sub:2]], the two circles have no common point, i.e. they are separate, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.2-3",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.2",
+      "tags": [
+        "CE1.2"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮圓 C: (x - 2)[[sup:2]] + (y - 3)[[sup:2]] = 16 及點 P(5, 7)。點 P 相對於圓 C 的位置為何？",
+        "options": {
+          "A": "圓外",
+          "B": "圓內",
+          "C": "圓上",
+          "D": "圓心"
+        },
+        "answer": "A",
+        "steps": [
+          "圓心為 (2, 3)，半徑 r = 4；距離 d = [[r:(5 - 2)[[sup:2]] + (7 - 3)[[sup:2]]]] = [[r:9 + 16]] = 5。[1M]",
+          "因 d > r，故點 P 在圓外，選 A。[1A]"
+        ],
+        "common_trap": "B：不等式方向寫反，誤判 d < r 為圓內；C：將 d[[sup:2]] 誤算為 16，誤判 d = r 為圓上；D：誤認 d = 0 即圓心，忽略座標差非零",
+        "distractor_notes": {
+          "B": "不等式方向寫反，誤判 d < r 為圓內",
+          "C": "將 d[[sup:2]] 誤算為 16，誤判 d = r 為圓上",
+          "D": "誤認 d = 0 即圓心，忽略座標差非零"
+        }
+      },
+      "emi": {
+        "stem": "Consider the circle C: (x - 2)[[sup:2]] + (y - 3)[[sup:2]] = 16 and the point P(5, 7). Where does the point P lie relative to the circle?",
+        "options": {
+          "A": "Outside the circle",
+          "B": "Inside the circle",
+          "C": "On the circle",
+          "D": "At the centre"
+        },
+        "answer": "A",
+        "steps": [
+          "The centre is (2, 3) and the radius is r = 4; the distance is d = [[r:(5 - 2)[[sup:2]] + (7 - 3)[[sup:2]]]] = [[r:9 + 16]] = 5. [1M]",
+          "Since d > r, point P lies outside the circle, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.2-4",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.2",
+      "tags": [
+        "CE1.2"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 C 的方程為 x[[sup:2]] + y[[sup:2]] - 6x + 4y - 12 = 0。判斷點 P(1, -2) 在圓內、圓上還是圓外。",
+        "options": null,
+        "answer": "點 P 在圓內",
+        "steps": [
+          "配方可得 (x - 3)[[sup:2]] + (y + 2)[[sup:2]] = 25，故圓心為 (3, -2)，半徑 r = 5。[1M]",
+          "點 P 到圓心的距離 d = [[r:(1 - 3)[[sup:2]] + (-2 + 2)[[sup:2]]]] = [[r:4]] = 2。[1M]",
+          "因 d < r，故點 P 在圓內。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The equation of circle C is x[[sup:2]] + y[[sup:2]] - 6x + 4y - 12 = 0. Determine whether the point P(1, -2) lies inside, on, or outside the circle.",
+        "options": null,
+        "answer": "點 P 在圓內",
+        "steps": [
+          "Completing the square gives (x - 3)[[sup:2]] + (y + 2)[[sup:2]] = 25, so the centre is (3, -2) and the radius is r = 5. [1M]",
+          "The distance from P to the centre is d = [[r:(1 - 3)[[sup:2]] + (-2 + 2)[[sup:2]]]] = [[r:4]] = 2. [1M]",
+          "Since d < r, point P lies inside the circle. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.2-5",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.2",
+      "tags": [
+        "CE1.2"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知兩圓 C[[sub:1]]: x[[sup:2]] + y[[sup:2]] = 9 及 C[[sub:2]]: x[[sup:2]] + y[[sup:2]] - 10x + 21 = 0。判斷兩圓的位置關係，並加以說明。",
+        "options": null,
+        "answer": "兩圓外切",
+        "steps": [
+          "C[[sub:1]] 的圓心為 (0, 0)，r[[sub:1]] = 3；C[[sub:2]] 配方得 (x - 5)[[sup:2]] + y[[sup:2]] = 4，圓心為 (5, 0)，r[[sub:2]] = 2。[1M]",
+          "兩圓心距離 d = [[r:(5 - 0)[[sup:2]] + (0 - 0)[[sup:2]]]] = 5。[1M]",
+          "r[[sub:1]] + r[[sub:2]] = 3 + 2 = 5。[1M]",
+          "因 d = r[[sub:1]] + r[[sub:2]]，故兩圓外切。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given two circles C[[sub:1]]: x[[sup:2]] + y[[sup:2]] = 9 and C[[sub:2]]: x[[sup:2]] + y[[sup:2]] - 10x + 21 = 0. Determine the positional relationship between the two circles and justify your answer.",
+        "options": null,
+        "answer": "兩圓外切",
+        "steps": [
+          "C[[sub:1]] has centre (0, 0) and r[[sub:1]] = 3; completing the square for C[[sub:2]] gives (x - 5)[[sup:2]] + y[[sup:2]] = 4, so centre (5, 0) and r[[sub:2]] = 2. [1M]",
+          "The distance between the centres is d = [[r:(5 - 0)[[sup:2]] + (0 - 0)[[sup:2]]]] = 5. [1M]",
+          "r[[sub:1]] + r[[sub:2]] = 3 + 2 = 5. [1M]",
+          "Since d = r[[sub:1]] + r[[sub:2]], the two circles are externally tangent. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.2-6",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.2",
+      "tags": [
+        "CE1.2"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 C 的方程為 x[[sup:2]] + y[[sup:2]] - 4x + 2y - 4 = 0。若點 P(k, 0) 在圓內，求 k 的取值範圍。",
+        "options": null,
+        "answer": "2 - 2[[r:2]] < k < 2 + 2[[r:2]]",
+        "steps": [
+          "配方可得 (x - 2)[[sup:2]] + (y + 1)[[sup:2]] = 9，故圓心為 (2, -1)，半徑 r = 3。[1M]",
+          "點 P(k, 0) 到圓心的距離平方 d[[sup:2]] = (k - 2)[[sup:2]] + (0 + 1)[[sup:2]] = (k - 2)[[sup:2]] + 1。[1M]",
+          "點在圓內須 d < r，即 (k - 2)[[sup:2]] + 1 < 9，化簡得 (k - 2)[[sup:2]] < 8，即 |k - 2| < 2[[r:2]]。[1M]",
+          "故 2 - 2[[r:2]] < k < 2 + 2[[r:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The equation of circle C is x[[sup:2]] + y[[sup:2]] - 4x + 2y - 4 = 0. If the point P(k, 0) lies inside the circle, find the range of values of k.",
+        "options": null,
+        "answer": "2 - 2[[r:2]] < k < 2 + 2[[r:2]]",
+        "steps": [
+          "Completing the square gives (x - 2)[[sup:2]] + (y + 1)[[sup:2]] = 9, so the centre is (2, -1) and the radius is r = 3. [1M]",
+          "The squared distance from P(k, 0) to the centre is d[[sup:2]] = (k - 2)[[sup:2]] + (0 + 1)[[sup:2]] = (k - 2)[[sup:2]] + 1. [1M]",
+          "For P to lie inside the circle, d < r, i.e. (k - 2)[[sup:2]] + 1 < 9, which simplifies to (k - 2)[[sup:2]] < 8, i.e. |k - 2| < 2[[r:2]]. [1M]",
+          "Hence 2 - 2[[r:2]] < k < 2 + 2[[r:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.2-7",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.2",
+      "tags": [
+        "CE1.2"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知兩圓 C[[sub:1]]: x[[sup:2]] + y[[sup:2]] = 4 及 C[[sub:2]]: x[[sup:2]] + y[[sup:2]] - 8x - 6y + 16 = 0。\n(a) 求兩圓的圓心及半徑。\n(b) 求兩圓心之間的距離。\n(c) 判斷兩圓的位置關係，並加以說明。",
+        "options": null,
+        "answer": "兩圓外切",
+        "steps": [
+          "C[[sub:1]] 的圓心為 (0, 0)，r[[sub:1]] = 2；C[[sub:2]] 配方可得 (x - 4)[[sup:2]] + (y - 3)[[sup:2]] = 9，圓心為 (4, 3)，r[[sub:2]] = 3。[2M]",
+          "兩圓心距離 d = [[r:(4 - 0)[[sup:2]] + (3 - 0)[[sup:2]]]] = [[r:16 + 9]] = [[r:25]] = 5。[2M]",
+          "r[[sub:1]] + r[[sub:2]] = 2 + 3 = 5 = d，故兩圓外切。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given two circles C[[sub:1]]: x[[sup:2]] + y[[sup:2]] = 4 and C[[sub:2]]: x[[sup:2]] + y[[sup:2]] - 8x - 6y + 16 = 0.\n(a) Find the centre and radius of each circle.\n(b) Find the distance between the two centres.\n(c) Determine the positional relationship between the two circles and justify your answer.",
+        "options": null,
+        "answer": "兩圓外切",
+        "steps": [
+          "C[[sub:1]] has centre (0, 0) and r[[sub:1]] = 2; completing the square for C[[sub:2]] gives (x - 4)[[sup:2]] + (y - 3)[[sup:2]] = 9, so centre (4, 3) and r[[sub:2]] = 3. [2M]",
+          "The distance between the centres is d = [[r:(4 - 0)[[sup:2]] + (3 - 0)[[sup:2]]]] = [[r:16 + 9]] = [[r:25]] = 5. [2M]",
+          "r[[sub:1]] + r[[sub:2]] = 2 + 3 = 5 = d, so the two circles are externally tangent. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.3-1",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.3",
+      "tags": [
+        "CE1.3"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 x[[sup:2]] + y[[sup:2]] + 4x - 2y - 5 = 0 的圓心為 (-2, 1)，半徑平方為 10。原點 (0, 0) 位於此圓的哪一個位置？",
+        "options": {
+          "A": "在圓內部",
+          "B": "在圓周上",
+          "C": "在圓外部",
+          "D": "無法判斷"
+        },
+        "answer": "A",
+        "steps": [
+          "把 (0, 0) 代入圓方程左方：0 + 0 + 0 - 0 - 5 = -5。[1M]",
+          "由於 -5 < 0，故原點在圓內部，選 A。[1A]"
+        ],
+        "common_trap": "B：誤以為原點到圓心距離等於半徑，未實際代入判斷；C：符號反向，誤以為 F > 0 為內部；D：誤以為需另求其他資料方可判斷",
+        "distractor_notes": {
+          "B": "誤以為原點到圓心距離等於半徑，未實際代入判斷",
+          "C": "符號反向，誤以為 F > 0 為內部",
+          "D": "誤以為需另求其他資料方可判斷"
+        }
+      },
+      "emi": {
+        "stem": "For the circle x[[sup:2]] + y[[sup:2]] + 4x - 2y - 5 = 0 with centre (-2, 1) and squared radius 10, state the position of the origin (0, 0) relative to the circle.",
+        "options": {
+          "A": "Inside the circle",
+          "B": "On the circle",
+          "C": "Outside the circle",
+          "D": "Cannot be determined"
+        },
+        "answer": "A",
+        "steps": [
+          "Substitute (0, 0) into the left-hand side: 0 + 0 + 0 - 0 - 5 = -5. [1M]",
+          "Since -5 < 0, the origin lies inside the circle, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.3-2",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.3",
+      "tags": [
+        "CE1.3"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 x[[sup:2]] + y[[sup:2]] - 6x + 2y + 5 = 0 與 x 軸有多少個交點？",
+        "options": {
+          "A": "0 個",
+          "B": "1 個",
+          "C": "2 個",
+          "D": "4 個"
+        },
+        "answer": "C",
+        "steps": [
+          "令 y = 0：x[[sup:2]] - 6x + 5 = 0，判別式 Δ = (-6)[[sup:2]] - 4(1)(5) = 16 > 0。[1M]",
+          "故圓與 x 軸有 2 個交點，選 C。[1A]"
+        ],
+        "common_trap": "A：見 F = 5 > 0 誤判無交點，未算判別式；B：誤算判別式為 0；D：把 x 軸與 y 軸交點合計",
+        "distractor_notes": {
+          "A": "見 F = 5 > 0 誤判無交點，未算判別式",
+          "B": "誤算判別式為 0",
+          "D": "把 x 軸與 y 軸交點合計"
+        }
+      },
+      "emi": {
+        "stem": "How many points of intersection does the circle x[[sup:2]] + y[[sup:2]] - 6x + 2y + 5 = 0 have with the x-axis?",
+        "options": {
+          "A": "0 points",
+          "B": "1 point",
+          "C": "2 points",
+          "D": "4 points"
+        },
+        "answer": "C",
+        "steps": [
+          "Set y = 0: x[[sup:2]] - 6x + 5 = 0, discriminant Δ = (-6)[[sup:2]] - 4(1)(5) = 16 > 0. [1M]",
+          "Hence the circle meets the x-axis at 2 points, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.3-3",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.3",
+      "tags": [
+        "CE1.3"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 x[[sup:2]] + y[[sup:2]] - 4x + 6y - 3 = 0 的圓心位於哪一個象限？",
+        "options": {
+          "A": "第 I 象限",
+          "B": "第 II 象限",
+          "C": "第 III 象限",
+          "D": "第 IV 象限"
+        },
+        "answer": "D",
+        "steps": [
+          "圓心 = (-[[f:-4¦2]], -[[f:6¦2]]) = (2, -3)。[1M]",
+          "x > 0 且 y < 0，故圓心在第 IV 象限，選 D。[1A]"
+        ],
+        "common_trap": "A：誤以為圓心為 ([[f:D¦2]], [[f:E¦2]])，得 (-2, 3) 後誤判；B：僅對 D 取相反數而漏算 E；C：對 D、E 均錯取相同符號",
+        "distractor_notes": {
+          "A": "誤以為圓心為 ([[f:D¦2]], [[f:E¦2]])，得 (-2, 3) 後誤判",
+          "B": "僅對 D 取相反數而漏算 E",
+          "C": "對 D、E 均錯取相同符號"
+        }
+      },
+      "emi": {
+        "stem": "In which quadrant does the centre of the circle x[[sup:2]] + y[[sup:2]] - 4x + 6y - 3 = 0 lie?",
+        "options": {
+          "A": "Quadrant I",
+          "B": "Quadrant II",
+          "C": "Quadrant III",
+          "D": "Quadrant IV"
+        },
+        "answer": "D",
+        "steps": [
+          "Centre = (-[[f:-4¦2]], -[[f:6¦2]]) = (2, -3). [1M]",
+          "Since x > 0 and y < 0, the centre lies in quadrant IV, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.3-4",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.3",
+      "tags": [
+        "CE1.3"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 C 的方程為 x[[sup:2]] + y[[sup:2]] + 2x - 8y + F = 0。已知 C 通過點 (3, 2)，求 F 的值，並判斷原點在 C 內部、圓周上還是外部。",
+        "options": null,
+        "answer": "F = -3; the origin lies inside C.",
+        "steps": [
+          "把 (3, 2) 代入：9 + 4 + 6 - 16 + F = 0，即 F = -3。[1M]",
+          "原點代入圓方程左方：0 + 0 + 0 - 0 + F = F = -3。[1M]",
+          "由於 -3 < 0，原點在圓 C 內部。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The circle C has equation x[[sup:2]] + y[[sup:2]] + 2x - 8y + F = 0. Given that C passes through (3, 2), find the value of F and determine whether the origin lies inside, on, or outside C.",
+        "options": null,
+        "answer": "F = -3; the origin lies inside C.",
+        "steps": [
+          "Substitute (3, 2): 9 + 4 + 6 - 16 + F = 0, giving F = -3. [1M]",
+          "At the origin, the left-hand side equals 0 + 0 + 0 - 0 + F = F = -3. [1M]",
+          "Since -3 < 0, the origin lies inside C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.3-5",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.3",
+      "tags": [
+        "CE1.3"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 k 為實數。求 k 的取值範圍，使原點位於圓 x[[sup:2]] + y[[sup:2]] - 4x + 6y + k = 0 的外部。",
+        "options": null,
+        "answer": "0 < k < 13",
+        "steps": [
+          "原點在外部：把 (0, 0) 代入左方得 k，故須 k > 0。[1M]",
+          "所以 k > 0。[1A]",
+          "圓為實圓：半徑平方 = [[f:(-4)[[sup:2]] + 6[[sup:2]]¦4]] - k = 13 - k > 0，即 k < 13。[1M]",
+          "合併得 0 < k < 13。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let k be a real number. Find the range of values of k for which the origin lies outside the circle x[[sup:2]] + y[[sup:2]] - 4x + 6y + k = 0.",
+        "options": null,
+        "answer": "0 < k < 13",
+        "steps": [
+          "Origin outside: substituting (0, 0) gives k, so k > 0. [1M]",
+          "Hence k > 0. [1A]",
+          "Real circle: squared radius = [[f:(-4)[[sup:2]] + 6[[sup:2]]¦4]] - k = 13 - k > 0, so k < 13. [1M]",
+          "Combining gives 0 < k < 13. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.3-6",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.3",
+      "tags": [
+        "CE1.3"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 x[[sup:2]] + y[[sup:2]] + 6x - 2y - 8 = 0 分別與 x 軸、y 軸相交。求與兩坐標軸的交點數目各為多少。",
+        "options": null,
+        "answer": "x-axis: 2 points; y-axis: 2 points",
+        "steps": [
+          "與 x 軸相交：令 y = 0，x[[sup:2]] + 6x - 8 = 0，Δ = 36 + 32 = 68 > 0，故有 2 個交點。[1M]",
+          "與 y 軸相交：令 x = 0，y[[sup:2]] - 2y - 8 = 0，Δ = 4 + 32 = 36 > 0，故有 2 個交點。[1M]",
+          "所以與 x 軸有 2 個交點，與 y 軸有 2 個交點。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The circle x[[sup:2]] + y[[sup:2]] + 6x - 2y - 8 = 0 meets the x-axis and the y-axis respectively. Find the number of intersection points with each coordinate axis.",
+        "options": null,
+        "answer": "x-axis: 2 points; y-axis: 2 points",
+        "steps": [
+          "With the x-axis: set y = 0, x[[sup:2]] + 6x - 8 = 0, Δ = 36 + 32 = 68 > 0, so 2 points. [1M]",
+          "With the y-axis: set x = 0, y[[sup:2]] - 2y - 8 = 0, Δ = 4 + 32 = 36 > 0, so 2 points. [1M]",
+          "Hence there are 2 intersections with the x-axis and 2 with the y-axis. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE1.3-7",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE1.3",
+      "tags": [
+        "CE1.3"
+      ],
+      "l3_tab_id": "CPCEQ-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 C 的方程為 x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0，其中 D、E、F 為實常數。已知圓心位於第 III 象限，C 與 x 軸相交於 A、B 兩點且 |AB| = 8，C 通過 (0, 1)，且圓的半徑為 5。求 D、E、F 的值，並判斷原點在 C 內部、圓周上還是外部。",
+        "options": null,
+        "answer": "D = 6, E = 6, F = -7; the origin lies inside C.",
+        "steps": [
+          "令 y = 0：x[[sup:2]] + Dx + F = 0，兩根 x[[sub:1]], x[[sub:2]] 滿足 |AB|[[sup:2]] = (x[[sub:1]] - x[[sub:2]])[[sup:2]] = D[[sup:2]] - 4F = 64。[1M]",
+          "通過 (0, 1)：1 + E + F = 0，即 E + F = -1。[1M]",
+          "半徑為 5：[[f:D[[sup:2]] + E[[sup:2]]¦4]] - F = 25。[1M]",
+          "由 D[[sup:2]] = 64 + 4F 及 E = -1 - F 代入：[[f:64 + 4F + (1 + F)[[sup:2]]¦4]] - F = 25，化簡得 F[[sup:2]] + 2F - 35 = 0，故 F = -7 或 F = 5。F = 5 時 E = -6 < 0，圓心不在第 III 象限，捨去；取 F = -7，則 E = 6，D[[sup:2]] = 36，由 D > 0 得 D = 6。[1M]",
+          "圓心 (-3, -3)，半徑平方 = 9 + 9 + 7 = 25，與題意相符。[1M]",
+          "原點代入左方得 F = -7 < 0，故原點在圓 C 內部。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The circle C has equation x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0, where D, E, F are real constants. The centre lies in quadrant III, C cuts the x-axis at two points A and B with |AB| = 8, C passes through (0, 1), and the radius is 5. Find D, E, F and determine whether the origin lies inside, on, or outside C.",
+        "options": null,
+        "answer": "D = 6, E = 6, F = -7; the origin lies inside C.",
+        "steps": [
+          "Set y = 0: x[[sup:2]] + Dx + F = 0 with roots x[[sub:1]], x[[sub:2]] satisfying |AB|[[sup:2]] = (x[[sub:1]] - x[[sub:2]])[[sup:2]] = D[[sup:2]] - 4F = 64. [1M]",
+          "Passing through (0, 1): 1 + E + F = 0, so E + F = -1. [1M]",
+          "Radius 5: [[f:D[[sup:2]] + E[[sup:2]]¦4]] - F = 25. [1M]",
+          "Using D[[sup:2]] = 64 + 4F and E = -1 - F: [[f:64 + 4F + (1 + F)[[sup:2]]¦4]] - F = 25, which simplifies to F[[sup:2]] + 2F - 35 = 0, giving F = -7 or F = 5. When F = 5, E = -6 < 0, so the centre is not in quadrant III; reject. Thus F = -7, E = 6, D[[sup:2]] = 36, and since D > 0, D = 6. [1M]",
+          "Centre (-3, -3) with squared radius 9 + 9 + 7 = 25, matching the given radius. [1M]",
+          "At the origin, the left-hand side equals F = -7 < 0, so the origin lies inside C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.1-1",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.1",
+      "tags": [
+        "CE2.1"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(1, 2) 與 B(5, 6) 為某圓直徑的兩端點，求該圓的方程。",
+        "options": {
+          "A": "(x-3)[[sup:2]] + (y-4)[[sup:2]] = 8",
+          "B": "(x-3)[[sup:2]] + (y-4)[[sup:2]] = 16",
+          "C": "(x-3)[[sup:2]] + (y-4)[[sup:2]] = 32",
+          "D": "(x-1)[[sup:2]] + (y-2)[[sup:2]] = 8"
+        },
+        "answer": "A",
+        "steps": [
+          "圓心為直徑中點：(3, 4)，r[[sup:2]] = [[f:(5-1)[[sup:2]] + (6-2)[[sup:2]]¦4]] = 8。[1M]",
+          "故 (x-3)[[sup:2]] + (y-4)[[sup:2]] = 8，選 A。[1A]"
+        ],
+        "common_trap": "B：以直徑長度平方作 r[[sup:2]]（未除以 4）；C：以直徑兩端點距離平方直接作 r[[sup:2]]；D：以直徑端點作圓心",
+        "distractor_notes": {
+          "B": "以直徑長度平方作 r[[sup:2]]（未除以 4）",
+          "C": "以直徑兩端點距離平方直接作 r[[sup:2]]",
+          "D": "以直徑端點作圓心"
+        }
+      },
+      "emi": {
+        "stem": "Given that A(1, 2) and B(5, 6) are the endpoints of a diameter of a circle, find the equation of the circle.",
+        "options": {
+          "A": "(x-3)[[sup:2]] + (y-4)[[sup:2]] = 8",
+          "B": "(x-3)[[sup:2]] + (y-4)[[sup:2]] = 16",
+          "C": "(x-3)[[sup:2]] + (y-4)[[sup:2]] = 32",
+          "D": "(x-1)[[sup:2]] + (y-2)[[sup:2]] = 8"
+        },
+        "answer": "A",
+        "steps": [
+          "The centre is the midpoint of the diameter: (3, 4), with r[[sup:2]] = [[f:(5-1)[[sup:2]] + (6-2)[[sup:2]]¦4]] = 8. [1M]",
+          "Hence (x-3)[[sup:2]] + (y-4)[[sup:2]] = 8, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.1-2",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.1",
+      "tags": [
+        "CE2.1"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓的圓心為 (2, -3) 且與 x 軸相切，求該圓的方程。",
+        "options": {
+          "A": "(x-2)[[sup:2]] + (y+3)[[sup:2]] = 4",
+          "B": "(x-2)[[sup:2]] + (y+3)[[sup:2]] = 9",
+          "C": "(x-2)[[sup:2]] + (y-3)[[sup:2]] = 9",
+          "D": "(x-2)[[sup:2]] + (y+3)[[sup:2]] = 3"
+        },
+        "answer": "B",
+        "steps": [
+          "因圓切 x 軸，半徑 r = |-3| = 3，故 r[[sup:2]] = 9。[1M]",
+          "圓方程為 (x-2)[[sup:2]] + (y+3)[[sup:2]] = 9，選 B。[1A]"
+        ],
+        "common_trap": "A：誤用 r = |h| = 2，r[[sup:2]] = 4；C：圓心 y 坐標符號錯誤；D：半徑未平方",
+        "distractor_notes": {
+          "A": "誤用 r = |h| = 2，r[[sup:2]] = 4",
+          "C": "圓心 y 坐標符號錯誤",
+          "D": "半徑未平方"
+        }
+      },
+      "emi": {
+        "stem": "A circle has centre (2, -3) and is tangent to the x-axis. Find the equation of the circle.",
+        "options": {
+          "A": "(x-2)[[sup:2]] + (y+3)[[sup:2]] = 4",
+          "B": "(x-2)[[sup:2]] + (y+3)[[sup:2]] = 9",
+          "C": "(x-2)[[sup:2]] + (y-3)[[sup:2]] = 9",
+          "D": "(x-2)[[sup:2]] + (y+3)[[sup:2]] = 3"
+        },
+        "answer": "B",
+        "steps": [
+          "Since the circle is tangent to the x-axis, the radius is r = |-3| = 3, so r[[sup:2]] = 9. [1M]",
+          "The equation of the circle is (x-2)[[sup:2]] + (y+3)[[sup:2]] = 9, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.1-3",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.1",
+      "tags": [
+        "CE2.1"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓的圓心為 (-1, 4)，半徑為 3。求該圓的方程。",
+        "options": {
+          "A": "(x+1)[[sup:2]] + (y-4)[[sup:2]] = 9",
+          "B": "(x-1)[[sup:2]] + (y-4)[[sup:2]] = 9",
+          "C": "(x+1)[[sup:2]] + (y+4)[[sup:2]] = 9",
+          "D": "(x+1)[[sup:2]] + (y-4)[[sup:2]] = 3"
+        },
+        "answer": "A",
+        "steps": [
+          "圓心 (-1, 4)，半徑 r = 3，故 r[[sup:2]] = 9。[1M]",
+          "圓方程為 (x+1)[[sup:2]] + (y-4)[[sup:2]] = 9，選 A。[1A]"
+        ],
+        "common_trap": "B：圓心 x 坐標符號錯誤；C：圓心 y 坐標符號錯誤；D：半徑未平方",
+        "distractor_notes": {
+          "B": "圓心 x 坐標符號錯誤",
+          "C": "圓心 y 坐標符號錯誤",
+          "D": "半徑未平方"
+        }
+      },
+      "emi": {
+        "stem": "A circle has centre (-1, 4) and radius 3. Find the equation of the circle.",
+        "options": {
+          "A": "(x+1)[[sup:2]] + (y-4)[[sup:2]] = 9",
+          "B": "(x-1)[[sup:2]] + (y-4)[[sup:2]] = 9",
+          "C": "(x+1)[[sup:2]] + (y+4)[[sup:2]] = 9",
+          "D": "(x+1)[[sup:2]] + (y-4)[[sup:2]] = 3"
+        },
+        "answer": "A",
+        "steps": [
+          "The centre is (-1, 4) and the radius is r = 3, so r[[sup:2]] = 9. [1M]",
+          "The equation of the circle is (x+1)[[sup:2]] + (y-4)[[sup:2]] = 9, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.1-4",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.1",
+      "tags": [
+        "CE2.1"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓的圓心為 C(-1, 3)，且該圓通過點 P(2, 7)。求該圓的方程。",
+        "options": null,
+        "answer": "(x+1)[[sup:2]] + (y-3)[[sup:2]] = 25",
+        "steps": [
+          "半徑平方為圓心至點 P 的距離平方：r[[sup:2]] = (2-(-1))[[sup:2]] + (7-3)[[sup:2]] = 9 + 16 = 25。[2M]",
+          "故圓方程為 (x+1)[[sup:2]] + (y-3)[[sup:2]] = 25。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle has centre C(-1, 3) and passes through the point P(2, 7). Find the equation of the circle.",
+        "options": null,
+        "answer": "(x+1)[[sup:2]] + (y-3)[[sup:2]] = 25",
+        "steps": [
+          "The squared radius equals the squared distance from the centre to P: r[[sup:2]] = (2-(-1))[[sup:2]] + (7-3)[[sup:2]] = 9 + 16 = 25. [2M]",
+          "Hence the equation of the circle is (x+1)[[sup:2]] + (y-3)[[sup:2]] = 25. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.1-5",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.1",
+      "tags": [
+        "CE2.1"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓的圓心為 (3, -4) 且與 x 軸相切。（a）求該圓的方程；（b）判斷點 (6, -6) 在圓內、圓外還是圓上。",
+        "options": null,
+        "answer": "(a) (x-3)[[sup:2]] + (y+4)[[sup:2]] = 16; (b) inside the circle",
+        "steps": [
+          "因圓切 x 軸，半徑 r = |-4| = 4，故 r[[sup:2]] = 16。[1M]",
+          "(a) 圓方程為 (x-3)[[sup:2]] + (y+4)[[sup:2]] = 16。[1A]",
+          "(b) 點 (6, -6) 至圓心距離平方 = (6-3)[[sup:2]] + (-6-(-4))[[sup:2]] = 9 + 4 = 13。[1M]",
+          "因 13 < 16，距離小於半徑，故點在圓內。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle has centre (3, -4) and is tangent to the x-axis. (a) Find the equation of the circle. (b) Determine whether the point (6, -6) lies inside, outside, or on the circle.",
+        "options": null,
+        "answer": "(a) (x-3)[[sup:2]] + (y+4)[[sup:2]] = 16; (b) inside the circle",
+        "steps": [
+          "Since the circle is tangent to the x-axis, the radius is r = |-4| = 4, so r[[sup:2]] = 16. [1M]",
+          "(a) The equation of the circle is (x-3)[[sup:2]] + (y+4)[[sup:2]] = 16. [1A]",
+          "(b) The squared distance from (6, -6) to the centre is (6-3)[[sup:2]] + (-6-(-4))[[sup:2]] = 9 + 4 = 13. [1M]",
+          "Since 13 < 16, the distance is less than the radius, so the point lies inside the circle. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.1-6",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.1",
+      "tags": [
+        "CE2.1"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(-4, -1) 與 B(2, 3) 為某圓直徑的兩端點。（a）求該圓的方程；（b）判斷點 (1, 5) 是否在圓上。",
+        "options": null,
+        "answer": "(a) (x+1)[[sup:2]] + (y-1)[[sup:2]] = 13; (b) not on the circle",
+        "steps": [
+          "圓心為中點：C = ([[f:-4+2¦2]], [[f:-1+3¦2]]) = (-1, 1)。[1M]",
+          "r[[sup:2]] = [[f:(2-(-4))[[sup:2]] + (3-(-1))[[sup:2]]¦4]] = [[f:52¦4]] = 13。[1M]",
+          "(a) 圓方程為 (x+1)[[sup:2]] + (y-1)[[sup:2]] = 13。[1A]",
+          "(b) 代入 (1, 5)：(1+1)[[sup:2]] + (5-1)[[sup:2]] = 4 + 16 = 20 ≠ 13，故點不在圓上。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given that A(-4, -1) and B(2, 3) are the endpoints of a diameter of a circle. (a) Find the equation of the circle. (b) Determine whether the point (1, 5) lies on the circle.",
+        "options": null,
+        "answer": "(a) (x+1)[[sup:2]] + (y-1)[[sup:2]] = 13; (b) not on the circle",
+        "steps": [
+          "The centre is the midpoint: C = ([[f:-4+2¦2]], [[f:-1+3¦2]]) = (-1, 1). [1M]",
+          "r[[sup:2]] = [[f:(2-(-4))[[sup:2]] + (3-(-1))[[sup:2]]¦4]] = [[f:52¦4]] = 13. [1M]",
+          "(a) The equation of the circle is (x+1)[[sup:2]] + (y-1)[[sup:2]] = 13. [1A]",
+          "(b) Substituting (1, 5): (1+1)[[sup:2]] + (5-1)[[sup:2]] = 4 + 16 = 20 ≠ 13, so the point does not lie on the circle. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.1-7",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.1",
+      "tags": [
+        "CE2.1"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓 C 同時與 x 軸及 y 軸相切，且圓心在第一象限。已知該圓通過點 (5, 10)，求圓 C 的方程。",
+        "options": null,
+        "answer": "(x-5)[[sup:2]] + (y-5)[[sup:2]] = 25 or (x-25)[[sup:2]] + (y-25)[[sup:2]] = 625",
+        "steps": [
+          "因圓 C 同時切兩軸且圓心在第一象限，設圓心為 (r, r)，半徑為 r，其中 r > 0。[1M]",
+          "代入 (5, 10)：(5-r)[[sup:2]] + (10-r)[[sup:2]] = r[[sup:2]]，展開得 25 - 10r + r[[sup:2]] + 100 - 20r + r[[sup:2]] = r[[sup:2]]，即 r[[sup:2]] - 30r + 125 = 0。[1M]",
+          "因式分解：(r-5)(r-25) = 0，故 r = 5 或 r = 25。[1M]",
+          "當 r = 5 時，圓方程為 (x-5)[[sup:2]] + (y-5)[[sup:2]] = 25。[1A]",
+          "當 r = 25 時，圓方程為 (x-25)[[sup:2]] + (y-25)[[sup:2]] = 625。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle C is tangent to both the x-axis and the y-axis, and its centre lies in the first quadrant. Given that the circle passes through the point (5, 10), find the equation of C.",
+        "options": null,
+        "answer": "(x-5)[[sup:2]] + (y-5)[[sup:2]] = 25 or (x-25)[[sup:2]] + (y-25)[[sup:2]] = 625",
+        "steps": [
+          "Since C is tangent to both axes with centre in the first quadrant, let the centre be (r, r) and the radius be r, where r > 0. [1M]",
+          "Substituting (5, 10): (5-r)[[sup:2]] + (10-r)[[sup:2]] = r[[sup:2]], which expands to r[[sup:2]] - 30r + 125 = 0. [1M]",
+          "Factorising: (r-5)(r-25) = 0, so r = 5 or r = 25. [1M]",
+          "When r = 5, the equation is (x-5)[[sup:2]] + (y-5)[[sup:2]] = 25. [1A]",
+          "When r = 25, the equation is (x-25)[[sup:2]] + (y-25)[[sup:2]] = 625. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.2-1",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.2",
+      "tags": [
+        "CE2.2"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓經過原點 O(0, 0) 及 P(4, 0)、Q(0, 4) 三點。求該圓的方程。",
+        "options": {
+          "A": "x[[sup:2]] + y[[sup:2]] - 4x - 4y = 0",
+          "B": "x[[sup:2]] + y[[sup:2]] + 4x + 4y = 0",
+          "C": "x[[sup:2]] + y[[sup:2]] - 4x - 4y + 8 = 0",
+          "D": "x[[sup:2]] + y[[sup:2]] - 8x - 8y = 0"
+        },
+        "answer": "A",
+        "steps": [
+          "設圓方程為 x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0，代入 (0,0) 得 F = 0。[1M]",
+          "代入 (4,0) 得 16 + 4D = 0，故 D = -4；同理 E = -4，方程為 x[[sup:2]] + y[[sup:2]] - 4x - 4y = 0，選 A。[1A]"
+        ],
+        "common_trap": "B：D、E 符號寫反，誤以為圓心在第三象限；C：誤將 r[[sup:2]] = 8 當作常數項 F 直接加進方程；D：將 D、E 兩值放大一倍，混淆半徑與係數關係",
+        "distractor_notes": {
+          "B": "D、E 符號寫反，誤以為圓心在第三象限",
+          "C": "誤將 r[[sup:2]] = 8 當作常數項 F 直接加進方程",
+          "D": "將 D、E 兩值放大一倍，混淆半徑與係數關係"
+        }
+      },
+      "emi": {
+        "stem": "A circle passes through the origin O(0, 0) and the points P(4, 0) and Q(0, 4). Find the equation of the circle.",
+        "options": {
+          "A": "x[[sup:2]] + y[[sup:2]] - 4x - 4y = 0",
+          "B": "x[[sup:2]] + y[[sup:2]] + 4x + 4y = 0",
+          "C": "x[[sup:2]] + y[[sup:2]] - 4x - 4y + 8 = 0",
+          "D": "x[[sup:2]] + y[[sup:2]] - 8x - 8y = 0"
+        },
+        "answer": "A",
+        "steps": [
+          "Let the circle be x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0. Substituting (0,0) gives F = 0. [1M]",
+          "Substituting (4,0) gives 16 + 4D = 0, so D = -4; similarly E = -4. The equation is x[[sup:2]] + y[[sup:2]] - 4x - 4y = 0, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.2-2",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.2",
+      "tags": [
+        "CE2.2"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓經過 A(2, 0)、B(-2, 0)、C(0, 2) 三點。求圓心坐標。",
+        "options": {
+          "A": "(2, 2)",
+          "B": "(0, 0)",
+          "C": "(1, 1)",
+          "D": "(-2, 2)"
+        },
+        "answer": "B",
+        "steps": [
+          "AB 的垂直平分線為 x = 0；AC 的中點為 (1, 1)，斜率為 -1，其垂直平分線為 y = x。[1M]",
+          "兩垂直平分線交於 (0, 0)，故圓心為 (0, 0)，選 B。[1A]"
+        ],
+        "common_trap": "A：誤取三點座標的最大值作為圓心；C：誤把弦 AC 的中點當作圓心；D：將 B 點的 x 值與 C 點的 y 值組合，反射方向錯誤",
+        "distractor_notes": {
+          "A": "誤取三點座標的最大值作為圓心",
+          "C": "誤把弦 AC 的中點當作圓心",
+          "D": "將 B 點的 x 值與 C 點的 y 值組合，反射方向錯誤"
+        }
+      },
+      "emi": {
+        "stem": "A circle passes through A(2, 0), B(-2, 0) and C(0, 2). Find the coordinates of the centre.",
+        "options": {
+          "A": "(2, 2)",
+          "B": "(0, 0)",
+          "C": "(1, 1)",
+          "D": "(-2, 2)"
+        },
+        "answer": "B",
+        "steps": [
+          "The perpendicular bisector of AB is x = 0; the midpoint of AC is (1, 1) with slope -1, so its perpendicular bisector is y = x. [1M]",
+          "These two bisectors intersect at (0, 0), so the centre is (0, 0), and B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.2-3",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.2",
+      "tags": [
+        "CE2.2"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓經過 A(3, 0)、B(-1, 0)、C(0, 1) 三點。先以垂直平分線方法求圓心坐標，再求半徑，並寫出該圓的方程（以標準式 (x-h)[[sup:2]] + (y-k)[[sup:2]] = r[[sup:2]] 表示）。",
+        "options": null,
+        "answer": "Centre (1, -1), r = sqrt(5); (x-1)[[sup:2]] + (y+1)[[sup:2]] = 5",
+        "steps": [
+          "AB 為水平線段，中點為 (1, 0)，故其垂直平分線為 x = 1。[1M]",
+          "AC 的中點為 ([[f:3¦2]], [[f:1¦2]])，斜率為 -[[f:1¦3]]，故其垂直平分線斜率為 3，方程為 y - [[f:1¦2]] = 3(x - [[f:3¦2]])，化簡得 y = 3x - 4。[1M]",
+          "代入 x = 1 得 y = -1，故圓心為 (1, -1)；半徑平方 r[[sup:2]] = (3-1)[[sup:2]] + (0+1)[[sup:2]] = 5，圓方程為 (x-1)[[sup:2]] + (y+1)[[sup:2]] = 5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle passes through A(3, 0), B(-1, 0) and C(0, 1). Use the perpendicular bisector method to find the centre, then find the radius, and write down the equation of the circle in standard form (x-h)[[sup:2]] + (y-k)[[sup:2]] = r[[sup:2]].",
+        "options": null,
+        "answer": "Centre (1, -1), r = sqrt(5); (x-1)[[sup:2]] + (y+1)[[sup:2]] = 5",
+        "steps": [
+          "AB is horizontal with midpoint (1, 0), so its perpendicular bisector is x = 1. [1M]",
+          "The midpoint of AC is ([[f:3¦2]], [[f:1¦2]]) and the slope of AC is -[[f:1¦3]], so the perpendicular bisector has slope 3: y - [[f:1¦2]] = 3(x - [[f:3¦2]]), i.e. y = 3x - 4. [1M]",
+          "Substituting x = 1 gives y = -1, so the centre is (1, -1); the squared radius is r[[sup:2]] = (3-1)[[sup:2]] + (0+1)[[sup:2]] = 5, hence the equation is (x-1)[[sup:2]] + (y+1)[[sup:2]] = 5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.2-4",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.2",
+      "tags": [
+        "CE2.2"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓經過 (0, 0) 與 (6, 0)，且圓心在直線 y = x 上。若圓方程為 x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0，求 F。",
+        "options": {
+          "A": "-6",
+          "B": "9",
+          "C": "18",
+          "D": "0"
+        },
+        "answer": "D",
+        "steps": [
+          "兩點連線的垂直平分線為 x = 3，與 y = x 交於 (3, 3)，故圓心為 (3, 3)。[1M]",
+          "代入 (0, 0) 得 F = 0，選 D。[1A]"
+        ],
+        "common_trap": "A：誤將 D（或 E）的值 -6 當作 F；B：誤用 [[f:D[[sup:2]]¦4]] = 9 作為常數項 F；C：誤將 r[[sup:2]] = 18 直接寫成 F，未扣減展開後的常數",
+        "distractor_notes": {
+          "A": "誤將 D（或 E）的值 -6 當作 F",
+          "B": "誤用 [[f:D[[sup:2]]¦4]] = 9 作為常數項 F",
+          "C": "誤將 r[[sup:2]] = 18 直接寫成 F，未扣減展開後的常數"
+        }
+      },
+      "emi": {
+        "stem": "A circle passes through (0, 0) and (6, 0), and its centre lies on the line y = x. If the equation of the circle is x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0, find F.",
+        "options": {
+          "A": "-6",
+          "B": "9",
+          "C": "18",
+          "D": "0"
+        },
+        "answer": "D",
+        "steps": [
+          "The perpendicular bisector of the two points is x = 3, which intersects y = x at (3, 3), so the centre is (3, 3). [1M]",
+          "Substituting (0, 0) into the equation gives F = 0, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.2-5",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.2",
+      "tags": [
+        "CE2.2"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓經過 A(1, 3) 與 B(7, 3)，且圓心在直線 x - 2y = 0 上。求該圓的方程，答案以一般式表示。",
+        "options": null,
+        "answer": "x[[sup:2]] + y[[sup:2]] - 8x - 4y + 10 = 0",
+        "steps": [
+          "AB 為水平線段，中點為 (4, 3)，故垂直平分線為 x = 4。[1M]",
+          "代入 x - 2y = 0 得 y = 2，圓心為 (4, 2)。[1M]",
+          "半徑平方 r[[sup:2]] = (4 - 1)[[sup:2]] + (2 - 3)[[sup:2]] = 9 + 1 = 10。[1M]",
+          "圓方程為 (x - 4)[[sup:2]] + (y - 2)[[sup:2]] = 10，展開得 x[[sup:2]] + y[[sup:2]] - 8x - 4y + 10 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle passes through A(1, 3) and B(7, 3), and its centre lies on the line x - 2y = 0. Find the equation of the circle in general form.",
+        "options": null,
+        "answer": "x[[sup:2]] + y[[sup:2]] - 8x - 4y + 10 = 0",
+        "steps": [
+          "Since AB is horizontal with midpoint (4, 3), its perpendicular bisector is x = 4. [1M]",
+          "Substituting into x - 2y = 0 gives y = 2, so the centre is (4, 2). [1M]",
+          "The squared radius is r[[sup:2]] = (4 - 1)[[sup:2]] + (2 - 3)[[sup:2]] = 9 + 1 = 10. [1M]",
+          "The equation is (x - 4)[[sup:2]] + (y - 2)[[sup:2]] = 10, which expands to x[[sup:2]] + y[[sup:2]] - 8x - 4y + 10 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.2-6",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.2",
+      "tags": [
+        "CE2.2"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓經過 P(1, 2)、Q(2, 1)、R(4, 3) 三點。設圓方程為 x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0，以聯立方法求 D、E、F 及該圓的方程。",
+        "options": null,
+        "answer": "D = -5, E = -5, F = 10; x[[sup:2]] + y[[sup:2]] - 5x - 5y + 10 = 0",
+        "steps": [
+          "代入三點得：D + 2E + F = -5、2D + E + F = -5、4D + 3E + F = -25。[1M]",
+          "前兩式相減得 -D + E = 0，即 D = E。[1M]",
+          "把 D = E 代入第一式得 3D + F = -5，代入第三式得 7D + F = -25；兩式相減得 4D = -20，故 D = -5，從而 E = -5。[1M]",
+          "代回得 F = -5 - 3(-5) = 10。[1M]",
+          "故圓方程為 x[[sup:2]] + y[[sup:2]] - 5x - 5y + 10 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle passes through P(1, 2), Q(2, 1) and R(4, 3). Let the equation of the circle be x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0. Using simultaneous equations, find D, E, F and the equation of the circle.",
+        "options": null,
+        "answer": "D = -5, E = -5, F = 10; x[[sup:2]] + y[[sup:2]] - 5x - 5y + 10 = 0",
+        "steps": [
+          "Substituting the three points gives D + 2E + F = -5, 2D + E + F = -5 and 4D + 3E + F = -25. [1M]",
+          "Subtracting the first two equations gives -D + E = 0, so D = E. [1M]",
+          "Substituting D = E into the first equation gives 3D + F = -5, and into the third gives 7D + F = -25; subtracting yields 4D = -20, so D = -5 and hence E = -5. [1M]",
+          "Substituting back gives F = -5 - 3(-5) = 10. [1M]",
+          "Hence the equation of the circle is x[[sup:2]] + y[[sup:2]] - 5x - 5y + 10 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.2-7",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.2",
+      "tags": [
+        "CE2.2"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓經過 A(0, 0) 與 B(4, 0)，且圓心在直線 2x + y = 8 上。\n(a) 求圓心坐標。\n(b) 求該圓的方程（以一般式表示）。\n(c) 判斷點 P(2, 5) 在圓內、圓上還是圓外，並說明理由。",
+        "options": null,
+        "answer": "(a) (2, 4); (b) x[[sup:2]] + y[[sup:2]] - 4x - 8y = 0; (c) inside",
+        "steps": [
+          "AB 的中點為 (2, 0)，且 AB 為水平線段，故垂直平分線為 x = 2。[1M]",
+          "代入 2x + y = 8 得 y = 4，圓心為 (2, 4)。[1M]",
+          "半徑平方 r[[sup:2]] = (2 - 0)[[sup:2]] + (4 - 0)[[sup:2]] = 4 + 16 = 20。[1M]",
+          "圓方程為 (x - 2)[[sup:2]] + (y - 4)[[sup:2]] = 20，展開得 x[[sup:2]] + y[[sup:2]] - 4x - 8y = 0。[1A]",
+          "計算 P(2, 5) 與圓心 (2, 4) 的距離平方：(2 - 2)[[sup:2]] + (5 - 4)[[sup:2]] = 1。[1M]",
+          "因 1 < 20，距離小於半徑，故 P 在圓內。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle passes through A(0, 0) and B(4, 0), and its centre lies on the line 2x + y = 8.\n(a) Find the coordinates of the centre.\n(b) Find the equation of the circle in general form.\n(c) Determine whether the point P(2, 5) lies inside, on, or outside the circle, and explain your reasoning.",
+        "options": null,
+        "answer": "(a) (2, 4); (b) x[[sup:2]] + y[[sup:2]] - 4x - 8y = 0; (c) inside",
+        "steps": [
+          "The midpoint of AB is (2, 0) and AB is horizontal, so the perpendicular bisector is x = 2. [1M]",
+          "Substituting into 2x + y = 8 gives y = 4, so the centre is (2, 4). [1M]",
+          "The squared radius is r[[sup:2]] = (2 - 0)[[sup:2]] + (4 - 0)[[sup:2]] = 4 + 16 = 20. [1M]",
+          "The equation is (x - 2)[[sup:2]] + (y - 4)[[sup:2]] = 20, which expands to x[[sup:2]] + y[[sup:2]] - 4x - 8y = 0. [1A]",
+          "Compute the squared distance from P(2, 5) to the centre (2, 4): (2 - 2)[[sup:2]] + (5 - 4)[[sup:2]] = 1. [1M]",
+          "Since 1 < 20, the distance is less than the radius, so P lies inside the circle. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.3-1",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.3",
+      "tags": [
+        "CE2.3"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓的圓心為 C。弦 AB 長 8，C 至 AB 的弦心距為 3。求半徑。",
+        "options": {
+          "A": "5",
+          "B": "[[r:73]]",
+          "C": "[[r:7]]",
+          "D": "7"
+        },
+        "answer": "A",
+        "steps": [
+          "半弦長為 4，弦心距為 3。由畢氏定理，r[[sup:2]] = 3[[sup:2]] + 4[[sup:2]] = 25。[1M]",
+          "故 r = 5，選 A。[1A]"
+        ],
+        "common_trap": "B：以全弦長 8 代入而非半弦 4，得 [[r:3[[sup:2]] + 8[[sup:2]]]] = [[r:73]]；C：誤將半弦平方減弦心距平方，得 [[r:4[[sup:2]] - 3[[sup:2]]]] = [[r:7]]；D：將弦心距與半弦直接相加，3 + 4 = 7",
+        "distractor_notes": {
+          "B": "以全弦長 8 代入而非半弦 4，得 [[r:3[[sup:2]] + 8[[sup:2]]]] = [[r:73]]",
+          "C": "誤將半弦平方減弦心距平方，得 [[r:4[[sup:2]] - 3[[sup:2]]]] = [[r:7]]",
+          "D": "將弦心距與半弦直接相加，3 + 4 = 7"
+        }
+      },
+      "emi": {
+        "stem": "A circle has center C. A chord AB has length 8. The perpendicular distance from C to AB is 3. Find the radius.",
+        "options": {
+          "A": "5",
+          "B": "[[r:73]]",
+          "C": "[[r:7]]",
+          "D": "7"
+        },
+        "answer": "A",
+        "steps": [
+          "The half-chord is 4 and the perpendicular distance is 3. By the Pythagorean theorem, r[[sup:2]] = 3[[sup:2]] + 4[[sup:2]] = 25. [1M]",
+          "Hence r = 5, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.3-2",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.3",
+      "tags": [
+        "CE2.3"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓的圓心在 y 軸上，一長 8 的弦在 x 軸上。若圓心至該弦的弦心距為 3，求半徑。",
+        "options": {
+          "A": "[[r:7]]",
+          "B": "[[r:73]]",
+          "C": "5",
+          "D": "7"
+        },
+        "answer": "C",
+        "steps": [
+          "圓心在 y 軸上，弦心距為 3，半弦長為 4。由畢氏定理，r[[sup:2]] = 3[[sup:2]] + 4[[sup:2]] = 25。[1M]",
+          "故 r = 5，選 C。[1A]"
+        ],
+        "common_trap": "A：誤將半弦平方減弦心距平方，得 [[r:4[[sup:2]] - 3[[sup:2]]]] = [[r:7]]；B：以全弦長 8 代入而非半弦 4，得 [[r:3[[sup:2]] + 8[[sup:2]]]] = [[r:73]]；D：將弦心距與半弦直接相加，3 + 4 = 7",
+        "distractor_notes": {
+          "A": "誤將半弦平方減弦心距平方，得 [[r:4[[sup:2]] - 3[[sup:2]]]] = [[r:7]]",
+          "B": "以全弦長 8 代入而非半弦 4，得 [[r:3[[sup:2]] + 8[[sup:2]]]] = [[r:73]]",
+          "D": "將弦心距與半弦直接相加，3 + 4 = 7"
+        }
+      },
+      "emi": {
+        "stem": "The center of a circle lies on the y-axis. A chord of length 8 lies on the x-axis. If the perpendicular distance from the center to the chord is 3, find the radius.",
+        "options": {
+          "A": "[[r:7]]",
+          "B": "[[r:73]]",
+          "C": "5",
+          "D": "7"
+        },
+        "answer": "C",
+        "steps": [
+          "The center is on the y-axis with perpendicular distance 3 and half-chord 4. By the Pythagorean theorem, r[[sup:2]] = 3[[sup:2]] + 4[[sup:2]] = 25. [1M]",
+          "Hence r = 5, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.3-3",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.3",
+      "tags": [
+        "CE2.3"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓的圓心為 C(0, 8)，弦 AB 的兩端點為 A(-6, 0) 及 B(6, 0)。求該圓的半徑。",
+        "options": {
+          "A": "10",
+          "B": "8",
+          "C": "[[r:28]]",
+          "D": "[[r:208]]"
+        },
+        "answer": "A",
+        "steps": [
+          "AB 在 x 軸上，圓心 C(0, 8) 至 AB 的距離為 8。[1M]",
+          "半弦長為 6。由畢氏定理，r[[sup:2]] = 8[[sup:2]] + 6[[sup:2]] = 100，故 r = 10，選 A。[1A]"
+        ],
+        "common_trap": "B：誤取圓心至弦的距離 8 作為半徑；C：誤用 [[r:8[[sup:2]] - 6[[sup:2]]]] = [[r:28]]；D：以全弦長 12 代入而非半弦 6，得 [[r:8[[sup:2]] + 12[[sup:2]]]] = [[r:208]]",
+        "distractor_notes": {
+          "B": "誤取圓心至弦的距離 8 作為半徑",
+          "C": "誤用 [[r:8[[sup:2]] - 6[[sup:2]]]] = [[r:28]]",
+          "D": "以全弦長 12 代入而非半弦 6，得 [[r:8[[sup:2]] + 12[[sup:2]]]] = [[r:208]]"
+        }
+      },
+      "emi": {
+        "stem": "A circle has center C(0, 8). A chord AB has endpoints A(-6, 0) and B(6, 0). Find the radius of the circle.",
+        "options": {
+          "A": "10",
+          "B": "8",
+          "C": "[[r:28]]",
+          "D": "[[r:208]]"
+        },
+        "answer": "A",
+        "steps": [
+          "AB lies on the x-axis, and the distance from C(0, 8) to AB is 8. [1M]",
+          "The half-chord is 6. By the Pythagorean theorem, r[[sup:2]] = 8[[sup:2]] + 6[[sup:2]] = 100, so r = 10 and A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.3-4",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.3",
+      "tags": [
+        "CE2.3"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓通過 A(0, 0) 及 B(8, 0)，圓心在直線 x = 4 上。若圓心至弦 AB 的弦心距為 3，且圓心在 x 軸上方，求圓心坐標及半徑。",
+        "options": null,
+        "answer": "Center (4, 3), radius 5",
+        "steps": [
+          "AB 的中點為 (4, 0)，圓心在 x = 4 上。設圓心為 (4, k)。[1M]",
+          "弦心距 = |k| = 3，且圓心在 x 軸上方，故 k = 3，圓心為 (4, 3)。[1M]",
+          "r[[sup:2]] = 3[[sup:2]] + 4[[sup:2]] = 25，故 r = 5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle passes through A(0, 0) and B(8, 0). The center lies on the line x = 4. If the perpendicular distance from the center to chord AB is 3 and the center is above the x-axis, find the center and the radius.",
+        "options": null,
+        "answer": "Center (4, 3), radius 5",
+        "steps": [
+          "The midpoint of AB is (4, 0) and the center lies on x = 4. Let the center be (4, k). [1M]",
+          "The perpendicular distance is |k| = 3. Since the center is above the x-axis, k = 3, so the center is (4, 3). [1M]",
+          "r[[sup:2]] = 3[[sup:2]] + 4[[sup:2]] = 25, giving r = 5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.3-5",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.3",
+      "tags": [
+        "CE2.3"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓通過 A(2, 1) 及 B(2, 7)，半徑為 5。求圓心坐標。",
+        "options": null,
+        "answer": "(6, 4) or (-2, 4)",
+        "steps": [
+          "AB 為鉛直線段，中點為 (2, 4)，故圓心在垂直平分線 y = 4 上。設圓心為 (h, 4)。[1M]",
+          "圓心至弦 AB（直線 x = 2）的弦心距 = |h - 2|。[1M]",
+          "由畢氏定理，r[[sup:2]] = (h - 2)[[sup:2]] + 3[[sup:2]] = 25，得 (h - 2)[[sup:2]] = 16，故 h = 6 或 h = -2。[1M]",
+          "圓心為 (6, 4) 或 (-2, 4)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle passes through A(2, 1) and B(2, 7). The radius of the circle is 5. Find the coordinates of the center.",
+        "options": null,
+        "answer": "(6, 4) or (-2, 4)",
+        "steps": [
+          "AB is vertical with midpoint (2, 4), so the center lies on the perpendicular bisector y = 4. Let the center be (h, 4). [1M]",
+          "The perpendicular distance from the center to chord AB (the line x = 2) is |h - 2|. [1M]",
+          "By the Pythagorean theorem, r[[sup:2]] = (h - 2)[[sup:2]] + 3[[sup:2]] = 25, giving (h - 2)[[sup:2]] = 16 and h = 6 or h = -2. [1M]",
+          "The center is (6, 4) or (-2, 4). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.3-6",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.3",
+      "tags": [
+        "CE2.3"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓通過 A(0, 3) 及 B(0, -3)。若圓心至弦 AB 的弦心距為 4，求圓心坐標及半徑。",
+        "options": null,
+        "answer": "(4, 0) or (-4, 0), radius 5",
+        "steps": [
+          "AB 在直線 x = 0 上，中點為 (0, 0)，垂直平分線為 y = 0。設圓心為 (a, 0)。[1M]",
+          "弦心距 = |a| = 4，故 a = 4 或 a = -4。[1M]",
+          "r[[sup:2]] = 4[[sup:2]] + 3[[sup:2]] = 25，故 r = 5。[1M]",
+          "圓心為 (4, 0) 或 (-4, 0)，半徑為 5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle passes through A(0, 3) and B(0, -3). If the perpendicular distance from the center to chord AB is 4, find the center and the radius.",
+        "options": null,
+        "answer": "(4, 0) or (-4, 0), radius 5",
+        "steps": [
+          "AB lies on the line x = 0 with midpoint (0, 0), so the perpendicular bisector is y = 0. Let the center be (a, 0). [1M]",
+          "The perpendicular distance is |a| = 4, so a = 4 or a = -4. [1M]",
+          "r[[sup:2]] = 4[[sup:2]] + 3[[sup:2]] = 25, giving r = 5. [1M]",
+          "The center is (4, 0) or (-4, 0), and the radius is 5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE2.3-7",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE2.3",
+      "tags": [
+        "CE2.3"
+      ],
+      "l3_tab_id": "CPCEQ-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓通過 A(1, 2) 及 B(7, 2)，圓心在直線 x + y = 7 上。\n(a) 求 AB 的中點 M 及 AB 的垂直平分線方程。\n(b) 利用圓心至弦 AB 的弦心距及畢氏定理，求圓心坐標及半徑。",
+        "options": null,
+        "answer": "(a) M = (4, 2), perpendicular bisector x = 4; (b) Center (4, 3), radius sqrt(10)",
+        "steps": [
+          "(a) M = ([[f:1+7¦2]], [[f:2+2¦2]]) = (4, 2)。[1M]",
+          "AB 為水平線段（y = 2），故垂直平分線為 x = 4。[1M]",
+          "(b) 圓心在 x = 4 及 x + y = 7 上，解得圓心為 (4, 3)。[1M]",
+          "弦心距 = |3 - 2| = 1。[1M]",
+          "AB 的半弦長 = [[f:6¦2]] = 3。由畢氏定理，r[[sup:2]] = 1[[sup:2]] + 3[[sup:2]] = 10。[1M]",
+          "故 r = [[r:10]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle passes through A(1, 2) and B(7, 2). The center of the circle lies on the line x + y = 7.\n(a) Find the midpoint M of AB and the equation of the perpendicular bisector of AB.\n(b) Using the perpendicular distance from the center to chord AB and the Pythagorean theorem, find the center and the radius of the circle.",
+        "options": null,
+        "answer": "(a) M = (4, 2), perpendicular bisector x = 4; (b) Center (4, 3), radius sqrt(10)",
+        "steps": [
+          "(a) M = ([[f:1+7¦2]], [[f:2+2¦2]]) = (4, 2). [1M]",
+          "AB is horizontal (y = 2), so the perpendicular bisector is x = 4. [1M]",
+          "(b) The center lies on both x = 4 and x + y = 7, giving the center (4, 3). [1M]",
+          "The perpendicular distance from the center to AB is |3 - 2| = 1. [1M]",
+          "Half of AB is [[f:6¦2]] = 3. By the Pythagorean theorem, r[[sup:2]] = 1[[sup:2]] + 3[[sup:2]] = 10. [1M]",
+          "Hence r = [[r:10]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.1-1",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.1",
+      "tags": [
+        "CE3.1"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 x[[sup:2]] + y[[sup:2]] = 2 與直線 y = x + k 相切，求 k 的值。",
+        "options": {
+          "A": "k = 2 或 k = -2",
+          "B": "k = 4 或 k = -4",
+          "C": "k = 1 或 k = -1",
+          "D": "k = 2"
+        },
+        "answer": "A",
+        "steps": [
+          "以 y = x + k 代入圓方程：x[[sup:2]] + (x + k)[[sup:2]] = 2，化簡得 2x[[sup:2]] + 2kx + k[[sup:2]] - 2 = 0。[1M]",
+          "相切即判別式 Δ = 0：(2k)[[sup:2]] - 4(2)(k[[sup:2]] - 2) = -4k[[sup:2]] + 16 = 0，故 k[[sup:2]] = 4，k = 2 或 k = -2，選 A。[1A]"
+        ],
+        "common_trap": "B：將判別式展開時誤算為 -4k[[sup:2]] + 64 = 0，得 k[[sup:2]] = 16；C：誤以 k[[sup:2]] = 2 直接開方而未正確化簡；D：只取正根而遺漏負根",
+        "distractor_notes": {
+          "B": "將判別式展開時誤算為 -4k[[sup:2]] + 64 = 0，得 k[[sup:2]] = 16",
+          "C": "誤以 k[[sup:2]] = 2 直接開方而未正確化簡",
+          "D": "只取正根而遺漏負根"
+        }
+      },
+      "emi": {
+        "stem": "The circle x[[sup:2]] + y[[sup:2]] = 2 and the line y = x + k are tangent to each other. Find the value(s) of k.",
+        "options": {
+          "A": "k = 2 or k = -2",
+          "B": "k = 4 or k = -4",
+          "C": "k = 1 or k = -1",
+          "D": "k = 2"
+        },
+        "answer": "A",
+        "steps": [
+          "Substitute y = x + k into the circle: x[[sup:2]] + (x + k)[[sup:2]] = 2, giving 2x[[sup:2]] + 2kx + k[[sup:2]] - 2 = 0. [1M]",
+          "Tangency requires the discriminant Δ = 0: (2k)[[sup:2]] - 4(2)(k[[sup:2]] - 2) = -4k[[sup:2]] + 16 = 0, so k[[sup:2]] = 4 and k = 2 or k = -2; choose A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.1-2",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.1",
+      "tags": [
+        "CE3.1"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 x[[sup:2]] + y[[sup:2]] = 9 與直線 y = 2x + 1 的交點數目為何？",
+        "options": {
+          "A": "0 個",
+          "B": "1 個",
+          "C": "2 個",
+          "D": "無法確定"
+        },
+        "answer": "C",
+        "steps": [
+          "以 y = 2x + 1 代入 x[[sup:2]] + y[[sup:2]] = 9，得 5x[[sup:2]] + 4x - 8 = 0，判別式 Δ = 4[[sup:2]] - 4(5)(-8) = 176 > 0。[1M]",
+          "故有兩個相異實根，即兩線相交於兩點，選 C。[1A]"
+        ],
+        "common_trap": "A：誤判 Δ < 0 而以為相離；B：誤判 Δ = 0 而以為相切；D：未計算判別式即斷言無法判斷",
+        "distractor_notes": {
+          "A": "誤判 Δ < 0 而以為相離",
+          "B": "誤判 Δ = 0 而以為相切",
+          "D": "未計算判別式即斷言無法判斷"
+        }
+      },
+      "emi": {
+        "stem": "How many intersection points do the circle x[[sup:2]] + y[[sup:2]] = 9 and the line y = 2x + 1 have?",
+        "options": {
+          "A": "0 points",
+          "B": "1 point",
+          "C": "2 points",
+          "D": "Cannot be determined"
+        },
+        "answer": "C",
+        "steps": [
+          "Substituting y = 2x + 1 into x[[sup:2]] + y[[sup:2]] = 9 yields 5x[[sup:2]] + 4x - 8 = 0 with discriminant Δ = 4[[sup:2]] - 4(5)(-8) = 176 > 0. [1M]",
+          "Hence there are two distinct real roots, meaning two intersection points; choose C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.1-3",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.1",
+      "tags": [
+        "CE3.1"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 (x - 1)[[sup:2]] + (y - 2)[[sup:2]] = 9 與水平線 y = 5 的交點數目為何？",
+        "options": {
+          "A": "0 個",
+          "B": "1 個",
+          "C": "2 個",
+          "D": "3 個"
+        },
+        "answer": "B",
+        "steps": [
+          "以 y = 5 代入：(x - 1)[[sup:2]] + (5 - 2)[[sup:2]] = 9，即 (x - 1)[[sup:2]] + 9 = 9，化簡得 (x - 1)[[sup:2]] = 0，亦即 x[[sup:2]] - 2x + 1 = 0，判別式 Δ = 0。[1M]",
+          "故重根對應唯一交點，即相切於一點，選 B。[1A]"
+        ],
+        "common_trap": "A：代入時正負號出錯，誤得 (x-1)[[sup:2]] = -9；C：未留意 Δ = 0 對應重根，誤以為兩交點；D：誤以半徑 3 為交點數目",
+        "distractor_notes": {
+          "A": "代入時正負號出錯，誤得 (x-1)[[sup:2]] = -9",
+          "C": "未留意 Δ = 0 對應重根，誤以為兩交點",
+          "D": "誤以半徑 3 為交點數目"
+        }
+      },
+      "emi": {
+        "stem": "How many common points do the circle (x - 1)[[sup:2]] + (y - 2)[[sup:2]] = 9 and the horizontal line y = 5 share?",
+        "options": {
+          "A": "0 points",
+          "B": "1 point",
+          "C": "2 points",
+          "D": "3 points"
+        },
+        "answer": "B",
+        "steps": [
+          "Substitute y = 5: (x - 1)[[sup:2]] + (5 - 2)[[sup:2]] = 9, giving (x - 1)[[sup:2]] + 9 = 9, so (x - 1)[[sup:2]] = 0, i.e. x[[sup:2]] - 2x + 1 = 0 with Δ = 0. [1M]",
+          "The repeated root corresponds to exactly one common point, i.e. tangency; choose B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.1-4",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.1",
+      "tags": [
+        "CE3.1"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 k 的取值範圍，使直線 y = x + k 與圓 x[[sup:2]] + y[[sup:2]] = 4 相交於兩個相異點。",
+        "options": null,
+        "answer": "-2[[r:2]] < k < 2[[r:2]]",
+        "steps": [
+          "以 y = x + k 代入 x[[sup:2]] + y[[sup:2]] = 4，得 2x[[sup:2]] + 2kx + k[[sup:2]] - 4 = 0。[1M]",
+          "兩相異交點要求 Δ > 0：(2k)[[sup:2]] - 4(2)(k[[sup:2]] - 4) = -4k[[sup:2]] + 32 > 0，即 k[[sup:2]] < 8。[1M]",
+          "故 -2[[r:2]] < k < 2[[r:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the range of values of k for which the line y = x + k cuts the circle x[[sup:2]] + y[[sup:2]] = 4 at two distinct points.",
+        "options": null,
+        "answer": "-2[[r:2]] < k < 2[[r:2]]",
+        "steps": [
+          "Substitute y = x + k into x[[sup:2]] + y[[sup:2]] = 4 to obtain 2x[[sup:2]] + 2kx + k[[sup:2]] - 4 = 0. [1M]",
+          "Two distinct intersections require Δ > 0: (2k)[[sup:2]] - 4(2)(k[[sup:2]] - 4) = -4k[[sup:2]] + 32 > 0, so k[[sup:2]] < 8. [1M]",
+          "Hence -2[[r:2]] < k < 2[[r:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.1-5",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.1",
+      "tags": [
+        "CE3.1"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 y = x + k 與圓 x[[sup:2]] + y[[sup:2]] - 4x + 2y - 4 = 0 相切，求 k 的可能值。",
+        "options": null,
+        "answer": "k = -3 + 3[[r:2]] or k = -3 - 3[[r:2]]",
+        "steps": [
+          "以 y = x + k 代入圓方程：x[[sup:2]] + (x + k)[[sup:2]] - 4x + 2(x + k) - 4 = 0。[1M]",
+          "展開並合併同類項得 2x[[sup:2]] + (2k - 2)x + (k[[sup:2]] + 2k - 4) = 0。[1M]",
+          "相切即 Δ = 0：(2k - 2)[[sup:2]] - 4(2)(k[[sup:2]] + 2k - 4) = -4k[[sup:2]] - 24k + 36 = 0，即 k[[sup:2]] + 6k - 9 = 0。[1M]",
+          "解得 k = [[f:-6 ± [[r:36 + 36]]¦2]] = -3 ± 3[[r:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The line y = x + k is tangent to the circle x[[sup:2]] + y[[sup:2]] - 4x + 2y - 4 = 0. Find the possible values of k.",
+        "options": null,
+        "answer": "k = -3 + 3[[r:2]] or k = -3 - 3[[r:2]]",
+        "steps": [
+          "Substitute y = x + k into the circle: x[[sup:2]] + (x + k)[[sup:2]] - 4x + 2(x + k) - 4 = 0. [1M]",
+          "Expanding and collecting like terms gives 2x[[sup:2]] + (2k - 2)x + (k[[sup:2]] + 2k - 4) = 0. [1M]",
+          "Tangency requires Δ = 0: (2k - 2)[[sup:2]] - 4(2)(k[[sup:2]] + 2k - 4) = -4k[[sup:2]] - 24k + 36 = 0, i.e. k[[sup:2]] + 6k - 9 = 0. [1M]",
+          "Solving yields k = [[f:-6 ± [[r:36 + 36]]¦2]] = -3 ± 3[[r:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.1-6",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.1",
+      "tags": [
+        "CE3.1"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 y = mx + 3 與圓 x[[sup:2]] + y[[sup:2]] = 4 相切，求 m 的值。",
+        "options": null,
+        "answer": "m = [[f:[[r:5]]¦2]] or m = -[[f:[[r:5]]¦2]]",
+        "steps": [
+          "以 y = mx + 3 代入 x[[sup:2]] + y[[sup:2]] = 4，得 x[[sup:2]] + (mx + 3)[[sup:2]] = 4。[1M]",
+          "展開並整理為標準形 (1 + m[[sup:2]])x[[sup:2]] + 6mx + 5 = 0。[1M]",
+          "相切即判別式 Δ = 0：(6m)[[sup:2]] - 4(1 + m[[sup:2]])(5) = 16m[[sup:2]] - 20 = 0。[1M]",
+          "化簡得 m[[sup:2]] = [[f:5¦4]]，故 m = ± [[f:[[r:5]]¦2]]。[1M]",
+          "故 m = [[f:[[r:5]]¦2]] 或 m = -[[f:[[r:5]]¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The line y = mx + 3 is tangent to the circle x[[sup:2]] + y[[sup:2]] = 4. Determine the values of m.",
+        "options": null,
+        "answer": "m = [[f:[[r:5]]¦2]] or m = -[[f:[[r:5]]¦2]]",
+        "steps": [
+          "Substitute y = mx + 3 into x[[sup:2]] + y[[sup:2]] = 4, giving x[[sup:2]] + (mx + 3)[[sup:2]] = 4. [1M]",
+          "Expand and rearrange to standard form (1 + m[[sup:2]])x[[sup:2]] + 6mx + 5 = 0. [1M]",
+          "Tangency requires the discriminant Δ = 0: (6m)[[sup:2]] - 4(1 + m[[sup:2]])(5) = 16m[[sup:2]] - 20 = 0. [1M]",
+          "Simplifying gives m[[sup:2]] = [[f:5¦4]], so m = ± [[f:[[r:5]]¦2]]. [1M]",
+          "Hence m = [[f:[[r:5]]¦2]] or m = -[[f:[[r:5]]¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.1-7",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.1",
+      "tags": [
+        "CE3.1"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知圓 C: x[[sup:2]] + y[[sup:2]] - 6x + 4y + 4 = 0 及直線 L: 2x + y = k。\n(a) 求 C 的圓心及半徑。\n(b) 求 k 的值，使 L 與 C 相切。",
+        "options": null,
+        "answer": "(a) centre (3, -2), radius 3; (b) k = 4 + 3[[r:5]] or k = 4 - 3[[r:5]]",
+        "steps": [
+          "完成平方：(x[[sup:2]] - 6x + 9) + (y[[sup:2]] + 4y + 4) - 9 - 4 + 4 = 0，即 (x - 3)[[sup:2]] + (y + 2)[[sup:2]] = 9，故圓心為 (3, -2)，半徑為 3。[1M]",
+          "(a) 圓心 (3, -2)，半徑 3。[1A]",
+          "由 L 得 y = k - 2x，代入 C：x[[sup:2]] + (k - 2x)[[sup:2]] - 6x + 4(k - 2x) + 4 = 0，展開並合併同類項得 5x[[sup:2]] + (-4k - 14)x + (k[[sup:2]] + 4k + 4) = 0。[1M]",
+          "相切即判別式 Δ = 0：(-4k - 14)[[sup:2]] - 4(5)(k[[sup:2]] + 4k + 4) = -4k[[sup:2]] + 32k + 116 = 0。[1M]",
+          "化簡得 k[[sup:2]] - 8k - 29 = 0，解得 k = [[f:8 ± [[r:64 + 116]]¦2]] = [[f:8 ± 6[[r:5]]¦2]] = 4 ± 3[[r:5]]。[1M]",
+          "(b) k = 4 + 3[[r:5]] 或 k = 4 - 3[[r:5]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given the circle C: x[[sup:2]] + y[[sup:2]] - 6x + 4y + 4 = 0 and the line L: 2x + y = k.\n(a) Find the centre and radius of C.\n(b) Find the values of k for which L is tangent to C.",
+        "options": null,
+        "answer": "(a) centre (3, -2), radius 3; (b) k = 4 + 3[[r:5]] or k = 4 - 3[[r:5]]",
+        "steps": [
+          "Completing the square: (x[[sup:2]] - 6x + 9) + (y[[sup:2]] + 4y + 4) - 9 - 4 + 4 = 0, giving (x - 3)[[sup:2]] + (y + 2)[[sup:2]] = 9, so the centre is (3, -2) and the radius is 3. [1M]",
+          "(a) Centre (3, -2), radius 3. [1A]",
+          "From L, y = k - 2x; substituting into C: x[[sup:2]] + (k - 2x)[[sup:2]] - 6x + 4(k - 2x) + 4 = 0, which expands and simplifies to 5x[[sup:2]] + (-4k - 14)x + (k[[sup:2]] + 4k + 4) = 0. [1M]",
+          "Tangency requires the discriminant Δ = 0: (-4k - 14)[[sup:2]] - 4(5)(k[[sup:2]] + 4k + 4) = -4k[[sup:2]] + 32k + 116 = 0. [1M]",
+          "Simplifying gives k[[sup:2]] - 8k - 29 = 0, so k = [[f:8 ± [[r:64 + 116]]¦2]] = [[f:8 ± 6[[r:5]]¦2]] = 4 ± 3[[r:5]]. [1M]",
+          "(b) k = 4 + 3[[r:5]] or k = 4 - 3[[r:5]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.2-1",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.2",
+      "tags": [
+        "CE3.2"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 (x - 2)[[sup:2]] + (y + 1)[[sup:2]] = 9 的垂直切線方程為何？",
+        "options": {
+          "A": "x = 5 或 x = -1",
+          "B": "x = 1 或 x = -5",
+          "C": "x = 5 或 x = 1",
+          "D": "x = -1 或 x = -5"
+        },
+        "answer": "A",
+        "steps": [
+          "圓心為 (2, -1)，半徑 r = 3，垂直切線滿足 x = 2 ± 3。[1M]",
+          "故 x = 5 或 x = -1，選 A。[1A]"
+        ],
+        "common_trap": "B：圓心橫坐標與半徑符號均取反；C：以圓心 y 坐標代替半徑作加減；D：兩條切線橫坐標皆誤取負值",
+        "distractor_notes": {
+          "B": "圓心橫坐標與半徑符號均取反",
+          "C": "以圓心 y 坐標代替半徑作加減",
+          "D": "兩條切線橫坐標皆誤取負值"
+        }
+      },
+      "emi": {
+        "stem": "Which of the following gives the equation(s) of the vertical tangent(s) to the circle (x - 2)[[sup:2]] + (y + 1)[[sup:2]] = 9?",
+        "options": {
+          "A": "x = 5 or x = -1",
+          "B": "x = 1 or x = -5",
+          "C": "x = 5 or x = 1",
+          "D": "x = -1 or x = -5"
+        },
+        "answer": "A",
+        "steps": [
+          "The centre is (2, -1) and the radius is r = 3; vertical tangents satisfy x = 2 ± 3. [1M]",
+          "Hence x = 5 or x = -1, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.2-2",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.2",
+      "tags": [
+        "CE3.2"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 x[[sup:2]] + y[[sup:2]] + 6x - 2y - 6 = 0。下列何者為該圓的一條垂直切線？",
+        "options": {
+          "A": "x = 3",
+          "B": "x = -1",
+          "C": "x = 7",
+          "D": "x = 1"
+        },
+        "answer": "D",
+        "steps": [
+          "配方得 (x + 3)[[sup:2]] + (y - 1)[[sup:2]] = 16，圓心 (-3, 1)，半徑 r = 4，垂直切線為 x = -3 ± 4。[1M]",
+          "故 x = 1 或 x = -7，選 D。[1A]"
+        ],
+        "common_trap": "A：圓心橫坐標符號取反後加半徑；B：僅取圓心橫坐標而未加減半徑；C：圓心橫坐標符號錯誤並加半徑",
+        "distractor_notes": {
+          "A": "圓心橫坐標符號取反後加半徑",
+          "B": "僅取圓心橫坐標而未加減半徑",
+          "C": "圓心橫坐標符號錯誤並加半徑"
+        }
+      },
+      "emi": {
+        "stem": "The circle is given by x[[sup:2]] + y[[sup:2]] + 6x - 2y - 6 = 0. Which of the following is a vertical tangent to this circle?",
+        "options": {
+          "A": "x = 3",
+          "B": "x = -1",
+          "C": "x = 7",
+          "D": "x = 1"
+        },
+        "answer": "D",
+        "steps": [
+          "Completing the square gives (x + 3)[[sup:2]] + (y - 1)[[sup:2]] = 16; the centre is (-3, 1) and r = 4, so vertical tangents are x = -3 ± 4. [1M]",
+          "Hence x = 1 or x = -7, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.2-3",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.2",
+      "tags": [
+        "CE3.2"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "點 P(7, 2) 在圓 (x - 3)[[sup:2]] + (y - 2)[[sup:2]] = 16 上。求該圓在 P 點的切線方程。",
+        "options": {
+          "A": "y = 2",
+          "B": "x + y = 9",
+          "C": "x = 7",
+          "D": "y = 2x - 12"
+        },
+        "answer": "C",
+        "steps": [
+          "圓心為 (3, 2)，半徑至 P(7, 2) 為水平線段，斜率為 0；切線與半徑垂直，故切線為鉛垂線。[1M]",
+          "切線方程為 x = 7，選 C。[1A]"
+        ],
+        "common_trap": "A：誤以為切線與半徑方向相同而取水平線；B：以過 P 點斜率為 -1 的直線當作切線；D：以半徑斜率當作切線斜率所得之直線",
+        "distractor_notes": {
+          "A": "誤以為切線與半徑方向相同而取水平線",
+          "B": "以過 P 點斜率為 -1 的直線當作切線",
+          "D": "以半徑斜率當作切線斜率所得之直線"
+        }
+      },
+      "emi": {
+        "stem": "The point P(7, 2) lies on the circle (x - 3)[[sup:2]] + (y - 2)[[sup:2]] = 16. Find the equation of the tangent to the circle at P.",
+        "options": {
+          "A": "y = 2",
+          "B": "x + y = 9",
+          "C": "x = 7",
+          "D": "y = 2x - 12"
+        },
+        "answer": "C",
+        "steps": [
+          "The centre is (3, 2); the radius to P(7, 2) is horizontal with slope 0, so the tangent is perpendicular to it and hence vertical. [1M]",
+          "The tangent equation is x = 7, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.2-4",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.2",
+      "tags": [
+        "CE3.2"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 C 的方程為 (x - 1)[[sup:2]] + (y - 1)[[sup:2]] = 4，外部點 P 的坐標為 (3, 2)。求從 P 引至圓 C 的所有切線方程。",
+        "options": null,
+        "answer": "x = 3 or 3x + 4y - 17 = 0",
+        "steps": [
+          "圓心 (1, 1)，r = 2；(3 - 1)[[sup:2]] + (2 - 1)[[sup:2]] = 5 > 4，故 P 在圓外。[1M]",
+          "過 P 的鉛垂線 x = 3 與圓心距離為 |3 - 1| = 2 = r，故 x = 3 為一條切線。[1M]",
+          "設非鉛垂切線為 y - 2 = m(x - 3)，代入圓方程並令判別式為零，解得 m = -[[f:3¦4]]。[1M]",
+          "得 y - 2 = -[[f:3¦4]](x - 3)，即 3x + 4y - 17 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The circle C has equation (x - 1)[[sup:2]] + (y - 1)[[sup:2]] = 4. An external point P has coordinates (3, 2). Find the equations of all tangent lines that can be drawn from P to C.",
+        "options": null,
+        "answer": "x = 3 or 3x + 4y - 17 = 0",
+        "steps": [
+          "The centre is (1, 1) with r = 2; since (3 - 1)[[sup:2]] + (2 - 1)[[sup:2]] = 5 > 4, the point P is external. [1M]",
+          "The vertical line through P, namely x = 3, is at distance |3 - 1| = 2 = r from the centre, so x = 3 is a tangent. [1M]",
+          "Let the non-vertical tangent be y - 2 = m(x - 3); substituting into the circle equation and setting the discriminant to zero gives m = -[[f:3¦4]]. [1M]",
+          "Hence y - 2 = -[[f:3¦4]](x - 3), i.e. 3x + 4y - 17 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.2-5",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.2",
+      "tags": [
+        "CE3.2"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 (x + 2)[[sup:2]] + (y - 3)[[sup:2]] = 25。判斷下列兩條直線是否為該圓的切線，並以距離計算說明理由：L[[sub:1]]: x = 3，L[[sub:2]]: 4x + 3y - 26 = 0。",
+        "options": null,
+        "answer": "L1 tangent; L2 tangent",
+        "steps": [
+          "圓心為 (-2, 3)，半徑 r = 5。[1M]",
+          "L[[sub:1]]: x = 3，圓心至 L[[sub:1]] 的距離為 |3 - (-2)| = 5 = r，故 L[[sub:1]] 為切線。[1A]",
+          "L[[sub:2]]: 4x + 3y - 26 = 0，距離為 [[f:|4(-2) + 3(3) - 26|¦[[r:4[[sup:2]] + 3[[sup:2]]]]]] = [[f:25¦5]] = 5 = r。[1M]",
+          "故 L[[sub:2]] 亦為切線。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For the circle (x + 2)[[sup:2]] + (y - 3)[[sup:2]] = 25, determine whether each of the following lines is a tangent to the circle, justifying by distance calculations: L[[sub:1]]: x = 3 and L[[sub:2]]: 4x + 3y - 26 = 0.",
+        "options": null,
+        "answer": "L1 tangent; L2 tangent",
+        "steps": [
+          "The centre is (-2, 3) and the radius is r = 5. [1M]",
+          "For L[[sub:1]]: x = 3, the distance from the centre to L[[sub:1]] is |3 - (-2)| = 5 = r, so L[[sub:1]] is a tangent. [1A]",
+          "For L[[sub:2]]: 4x + 3y - 26 = 0, the distance is [[f:|4(-2) + 3(3) - 26|¦[[r:4[[sup:2]] + 3[[sup:2]]]]]] = [[f:25¦5]] = 5 = r. [1M]",
+          "Hence L[[sub:2]] is also a tangent. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.2-6",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.2",
+      "tags": [
+        "CE3.2"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 C 的方程為 (x - 2)[[sup:2]] + (y + 1)[[sup:2]] = 9，點 P(5, 1) 在圓外。(a) 證明過 P 的鉛垂線為 C 的一條切線，並寫出其方程。(b) 求從 P 引至 C 的另一條切線方程。",
+        "options": null,
+        "answer": "(a) x = 5; (b) 5x + 12y - 37 = 0",
+        "steps": [
+          "圓心 (2, -1)，r = 3；(5 - 2)[[sup:2]] + (1 + 1)[[sup:2]] = 13 > 9，P 在圓外。過 P 的鉛垂線為 x = 5，與圓心距離 |5 - 2| = 3 = r，故為切線。[1M]",
+          "(a) 切線方程為 x = 5。[1M]",
+          "(b) 設 y - 1 = m(x - 5)，代入 (x - 2)[[sup:2]] + (y + 1)[[sup:2]] = 9 並令判別式為零，得 48m + 20 = 0，即 m = -[[f:5¦12]]。[2M]",
+          "故 y - 1 = -[[f:5¦12]](x - 5)，即 5x + 12y - 37 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The circle C has equation (x - 2)[[sup:2]] + (y + 1)[[sup:2]] = 9 and the point P(5, 1) is external to C. (a) Show that the vertical line through P is a tangent to C and state its equation. (b) Find the equation of the other tangent from P to C.",
+        "options": null,
+        "answer": "(a) x = 5; (b) 5x + 12y - 37 = 0",
+        "steps": [
+          "The centre is (2, -1) with r = 3; since (5 - 2)[[sup:2]] + (1 + 1)[[sup:2]] = 13 > 9, P is external. The vertical line through P is x = 5, at distance |5 - 2| = 3 = r from the centre, so it is a tangent. [1M]",
+          "(a) The tangent equation is x = 5. [1M]",
+          "(b) Let y - 1 = m(x - 5); substituting into (x - 2)[[sup:2]] + (y + 1)[[sup:2]] = 9 and setting the discriminant to zero yields 48m + 20 = 0, so m = -[[f:5¦12]]. [2M]",
+          "Hence y - 1 = -[[f:5¦12]](x - 5), i.e. 5x + 12y - 37 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.2-7",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.2",
+      "tags": [
+        "CE3.2"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 C 的方程為 x[[sup:2]] + y[[sup:2]] - 4x + 6y + 4 = 0，點 P(5, -2)。(a) 求 C 的圓心與半徑。(b) 求從 P 引至 C 的所有切線方程。",
+        "options": null,
+        "answer": "(a) centre (2, -3), radius 3; (b) x = 5 and 4x + 3y - 14 = 0",
+        "steps": [
+          "(a) 配方：(x - 2)[[sup:2]] + (y + 3)[[sup:2]] = 9，圓心為 (2, -3)，半徑 r = 3。[2M]",
+          "(b) (5 - 2)[[sup:2]] + (-2 + 3)[[sup:2]] = 10 > 9，P 在圓外。過 P 的鉛垂線 x = 5 與圓心距離 |5 - 2| = 3 = r，故 x = 5 為一條切線。[1M]",
+          "設非鉛垂切線 y + 2 = m(x - 5)，代入圓方程並令判別式為零，得 24m + 32 = 0，即 m = -[[f:4¦3]]。[2M]",
+          "故 y + 2 = -[[f:4¦3]](x - 5)，即 4x + 3y - 14 = 0；兩條切線為 x = 5 及 4x + 3y - 14 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The circle C has equation x[[sup:2]] + y[[sup:2]] - 4x + 6y + 4 = 0 and the point P is (5, -2). (a) Find the centre and radius of C. (b) Hence find the equations of all tangents from P to C.",
+        "options": null,
+        "answer": "(a) centre (2, -3), radius 3; (b) x = 5 and 4x + 3y - 14 = 0",
+        "steps": [
+          "(a) Completing the square: (x - 2)[[sup:2]] + (y + 3)[[sup:2]] = 9; the centre is (2, -3) and the radius is r = 3. [2M]",
+          "(b) Since (5 - 2)[[sup:2]] + (-2 + 3)[[sup:2]] = 10 > 9, P is external. The vertical line through P, x = 5, is at distance |5 - 2| = 3 = r from the centre, so x = 5 is a tangent. [1M]",
+          "Let the non-vertical tangent be y + 2 = m(x - 5); substituting into the circle equation and setting the discriminant to zero gives 24m + 32 = 0, so m = -[[f:4¦3]]. [2M]",
+          "Hence y + 2 = -[[f:4¦3]](x - 5), i.e. 4x + 3y - 14 = 0; the two tangents are x = 5 and 4x + 3y - 14 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.3-1",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.3",
+      "tags": [
+        "CE3.3"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 x[[sup:2]] + y[[sup:2]] = 25 被鉛垂線 x = 3 截出一弦，求該弦中點坐標。",
+        "options": {
+          "A": "(3, 0)",
+          "B": "(0, 3)",
+          "C": "(3, 4)",
+          "D": "(0, 0)"
+        },
+        "answer": "A",
+        "steps": [
+          "代入 x = 3：9 + y[[sup:2]] = 25，即 y[[sup:2]] = 16，y = ± 4。[1M]",
+          "中點 y 坐標 = [[f:4 + (-4)¦2]] = 0，故中點為 (3, 0)，選 A。[1A]"
+        ],
+        "common_trap": "B：將 x、y 坐標對調；C：誤取其中一交點作中點；D：誤以圓心為中點",
+        "distractor_notes": {
+          "B": "將 x、y 坐標對調",
+          "C": "誤取其中一交點作中點",
+          "D": "誤以圓心為中點"
+        }
+      },
+      "emi": {
+        "stem": "The vertical line x = 3 cuts the circle x[[sup:2]] + y[[sup:2]] = 25 in a chord. Find the midpoint of this chord.",
+        "options": {
+          "A": "(3, 0)",
+          "B": "(0, 3)",
+          "C": "(3, 4)",
+          "D": "(0, 0)"
+        },
+        "answer": "A",
+        "steps": [
+          "Substitute x = 3: 9 + y[[sup:2]] = 25, so y[[sup:2]] = 16 and y = ± 4. [1M]",
+          "The midpoint has y = [[f:4 + (-4)¦2]] = 0, hence (3, 0), so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.3-2",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.3",
+      "tags": [
+        "CE3.3"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 3x + y - 10 = 0 與圓 x[[sup:2]] + y[[sup:2]] = 50 相交於 A、B 兩點，求弦 AB 的中點。",
+        "options": {
+          "A": "(1, 3)",
+          "B": "(3, 1)",
+          "C": "(-3, -1)",
+          "D": "(5, -5)"
+        },
+        "answer": "B",
+        "steps": [
+          "由 y = 10 - 3x 代入：x[[sup:2]] + (10 - 3x)[[sup:2]] = 50，化簡得 x[[sup:2]] - 6x + 5 = 0。[1M]",
+          "兩根 x = 1, 5，中點 x = 3；對應 y = 7, -5，中點 y = 1，故 (3, 1)，選 B。[1A]"
+        ],
+        "common_trap": "A：將中點兩坐標對調；C：兩坐標同時取相反符號；D：誤取其中一交點作中點",
+        "distractor_notes": {
+          "A": "將中點兩坐標對調",
+          "C": "兩坐標同時取相反符號",
+          "D": "誤取其中一交點作中點"
+        }
+      },
+      "emi": {
+        "stem": "The line 3x + y - 10 = 0 intersects the circle x[[sup:2]] + y[[sup:2]] = 50 at points A and B. Find the midpoint of chord AB.",
+        "options": {
+          "A": "(1, 3)",
+          "B": "(3, 1)",
+          "C": "(-3, -1)",
+          "D": "(5, -5)"
+        },
+        "answer": "B",
+        "steps": [
+          "Using y = 10 - 3x: x[[sup:2]] + (10 - 3x)[[sup:2]] = 50, which simplifies to x[[sup:2]] - 6x + 5 = 0. [1M]",
+          "Roots x = 1, 5 give midpoint x = 3; with y = 7, -5 the midpoint y = 1, so (3, 1) and B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.3-3",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.3",
+      "tags": [
+        "CE3.3"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 (x - 1)[[sup:2]] + (y + 2)[[sup:2]] = r[[sup:2]] 的圓心為 C。已知某弦的中點為 M(3, 4)，求該弦的斜率。",
+        "options": {
+          "A": "-3",
+          "B": "3",
+          "C": "-[[f:1¦3]]",
+          "D": "[[f:1¦3]]"
+        },
+        "answer": "C",
+        "steps": [
+          "圓心 C = (1, -2)，CM 斜率 = [[f:4 - (-2)¦3 - 1]] = 3。[1M]",
+          "弦垂直於 CM，故弦斜率 = -[[f:1¦3]]，選 C。[1A]"
+        ],
+        "common_trap": "A：倒數後符號再取反；B：誤以 CM 斜率為弦斜率；D：取倒數而未變號",
+        "distractor_notes": {
+          "A": "倒數後符號再取反",
+          "B": "誤以 CM 斜率為弦斜率",
+          "D": "取倒數而未變號"
+        }
+      },
+      "emi": {
+        "stem": "The circle (x - 1)[[sup:2]] + (y + 2)[[sup:2]] = r[[sup:2]] has centre C. A chord of this circle has midpoint M(3, 4). Find the slope of this chord.",
+        "options": {
+          "A": "-3",
+          "B": "3",
+          "C": "-[[f:1¦3]]",
+          "D": "[[f:1¦3]]"
+        },
+        "answer": "C",
+        "steps": [
+          "Centre C = (1, -2), so the slope of CM is [[f:4 - (-2)¦3 - 1]] = 3. [1M]",
+          "The chord is perpendicular to CM, hence its slope is -[[f:1¦3]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.3-4",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.3",
+      "tags": [
+        "CE3.3"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 y = x + 1 與圓 x[[sup:2]] + y[[sup:2]] = 25 交於 A、B 兩點。將 y = x + 1 代入圓方程，所得關於 x 的二次方程兩根之和為 -1。利用此結果求弦 AB 的中點坐標。",
+        "options": null,
+        "answer": "(-1/2, 1/2)",
+        "steps": [
+          "代入 y = x + 1：x[[sup:2]] + (x + 1)[[sup:2]] = 25，化簡得 x[[sup:2]] + x - 12 = 0。[1A]",
+          "由韋達定理兩根之和 = -1，故中點 x 坐標 = -[[f:1¦2]]。[1M]",
+          "中點在直線上，y = -[[f:1¦2]] + 1 = [[f:1¦2]]。[1M]",
+          "中點為 (-[[f:1¦2]], [[f:1¦2]])。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The line y = x + 1 meets the circle x[[sup:2]] + y[[sup:2]] = 25 at A and B. By substituting y = x + 1 into the circle equation, the resulting quadratic in x has sum of roots equal to -1. Use this result to find the midpoint of chord AB.",
+        "options": null,
+        "answer": "(-1/2, 1/2)",
+        "steps": [
+          "Substitute y = x + 1: x[[sup:2]] + (x + 1)[[sup:2]] = 25, which simplifies to x[[sup:2]] + x - 12 = 0. [1A]",
+          "By Vieta's formula the sum of roots is -1, so the midpoint has x = -[[f:1¦2]]. [1M]",
+          "The midpoint lies on the line, so y = -[[f:1¦2]] + 1 = [[f:1¦2]]. [1M]",
+          "Hence the midpoint is (-[[f:1¦2]], [[f:1¦2]]). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.3-5",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.3",
+      "tags": [
+        "CE3.3"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 (x - 2)[[sup:2]] + (y - 1)[[sup:2]] = 10 的圓心為 C。已知某弦的中點為 M(3, 2)，求該弦的方程。",
+        "options": null,
+        "answer": "x + y - 5 = 0",
+        "steps": [
+          "圓心 C = (2, 1)，CM 斜率 = [[f:2 - 1¦3 - 2]] = 1。[1M]",
+          "弦垂直於 CM，故弦斜率 = -1。[1M]",
+          "弦過 M(3, 2)，方程為 y - 2 = -(x - 3)，即 x + y - 5 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The circle (x - 2)[[sup:2]] + (y - 1)[[sup:2]] = 10 has centre C. A chord of this circle has midpoint M(3, 2). Find the equation of this chord.",
+        "options": null,
+        "answer": "x + y - 5 = 0",
+        "steps": [
+          "Centre C = (2, 1), so the slope of CM is [[f:2 - 1¦3 - 2]] = 1. [1M]",
+          "The chord is perpendicular to CM, hence its slope is -1. [1M]",
+          "Passing through M(3, 2), its equation is y - 2 = -(x - 3), i.e. x + y - 5 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.3-6",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.3",
+      "tags": [
+        "CE3.3"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 x - y + 1 = 0 與圓 x[[sup:2]] + y[[sup:2]] + 2x - 4y - 20 = 0 相交，截出弦 AB。求弦 AB 的中點坐標。",
+        "options": null,
+        "answer": "(0, 1)",
+        "steps": [
+          "配方得 (x + 1)[[sup:2]] + (y - 2)[[sup:2]] = 25，圓心 C = (-1, 2)。[1A]",
+          "弦中點即由 C 到直線 x - y + 1 = 0 的垂足。[1M]",
+          "設 t = [[f:(-1) - 2 + 1¦1[[sup:2]] + (-1)[[sup:2]]]] = -1，垂足 M = (x[[sub:0]] - at, y[[sub:0]] - bt) = (0, 1)。[1M]",
+          "中點為 (0, 1)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The line x - y + 1 = 0 intersects the circle x[[sup:2]] + y[[sup:2]] + 2x - 4y - 20 = 0, cutting out chord AB. Find the midpoint of AB.",
+        "options": null,
+        "answer": "(0, 1)",
+        "steps": [
+          "Completing the square gives (x + 1)[[sup:2]] + (y - 2)[[sup:2]] = 25, so the centre is C = (-1, 2). [1A]",
+          "The midpoint of the chord is the foot of the perpendicular from C to x - y + 1 = 0. [1M]",
+          "Let t = [[f:(-1) - 2 + 1¦1[[sup:2]] + (-1)[[sup:2]]]] = -1; the foot is M = (x[[sub:0]] - at, y[[sub:0]] - bt) = (0, 1). [1M]",
+          "Hence the midpoint is (0, 1). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CE3.3-7",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "CE3.3",
+      "tags": [
+        "CE3.3"
+      ],
+      "l3_tab_id": "CPCEQ-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設圓 Γ: x[[sup:2]] + y[[sup:2]] = 25。A(5, 0) 與 B(0, 5) 為 Γ 上兩點，P 為 Γ 在第一象限的動點。\n(a) 求 AB 的中點 M。\n(b) 求 △ PAB 面積的最大值。",
+        "options": null,
+        "answer": "(a) M = (5/2, 5/2); (b) max area = (25/2)(sqrt(2) - 1)",
+        "steps": [
+          "直線 AB 為 x + y = 5；代入 y = 5 - x 入圓方程得 x[[sup:2]] + (5 - x)[[sup:2]] = 25，化簡 x[[sup:2]] - 5x = 0，兩根 x = 0, 5。[1M]",
+          "由韋達定理兩根之和 = 5，中點 x = [[f:5¦2]]，y = [[f:5¦2]]，故 M = ([[f:5¦2]], [[f:5¦2]])。[1A]",
+          "△ PAB 面積 = [[f:1¦2]]| 5(x + y - 5) | = [[f:5¦2]]|x + y - 5|。[1A]",
+          "由 x + y ≤ [[r:2(x[[sup:2]] + y[[sup:2]])]] = 5[[r:2]]，等號當 x = y = [[f:5¦[[r:2]]]] 時成立。[1M]",
+          "在第一象限內 x + y ≥ 5，故 |x + y - 5| = x + y - 5，最大值在 x + y = 5[[r:2]] 時取得。[1M]",
+          "最大面積 = [[f:5¦2]](5[[r:2]] - 5) = [[f:25¦2]]([[r:2]] - 1)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let Γ: x[[sup:2]] + y[[sup:2]] = 25. Points A(5, 0) and B(0, 5) lie on Γ, and P is a moving point on Γ in the first quadrant.\n(a) Find the midpoint M of AB.\n(b) Find the maximum area of △ PAB.",
+        "options": null,
+        "answer": "(a) M = (5/2, 5/2); (b) max area = (25/2)(sqrt(2) - 1)",
+        "steps": [
+          "The line AB is x + y = 5; substituting y = 5 - x gives x[[sup:2]] + (5 - x)[[sup:2]] = 25, i.e. x[[sup:2]] - 5x = 0 with roots x = 0, 5. [1M]",
+          "By Vieta's formula the sum of roots is 5, so the midpoint has x = [[f:5¦2]], y = [[f:5¦2]], hence M = ([[f:5¦2]], [[f:5¦2]]). [1A]",
+          "The area of △ PAB is [[f:1¦2]]| 5(x + y - 5) | = [[f:5¦2]]|x + y - 5|. [1A]",
+          "Since x + y ≤ [[r:2(x[[sup:2]] + y[[sup:2]])]] = 5[[r:2]], equality holds when x = y = [[f:5¦[[r:2]]]]. [1M]",
+          "In the first quadrant x + y ≥ 5, so |x + y - 5| = x + y - 5, maximised when x + y = 5[[r:2]]. [1M]",
+          "Thus the maximum area is [[f:5¦2]](5[[r:2]] - 5) = [[f:25¦2]]([[r:2]] - 1). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPCEQ-INT-1",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T1-QS01",
+      "tags": [
+        "CPCEQ-T1-QS01"
+      ],
+      "l3_tab_id": "CPCEQ",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 x[[sup:2]] + 4x - 5 = 0。",
+        "options": {
+          "A": "x = 1 或 x = -5",
+          "B": "x = -1 或 x = 5",
+          "C": "x = 1 或 x = 5",
+          "D": "x = -1 或 x = -5"
+        },
+        "answer": "A",
+        "steps": [
+          "因式分解：(x - 1)(x + 5) = 0。[1M]",
+          "故 x = 1 或 x = -5，選 A。[1A]"
+        ],
+        "common_trap": "B：兩根符號均寫反；C：誤把常數項正負混用；D：一次項符號判斷錯誤",
+        "distractor_notes": {
+          "B": "兩根符號均寫反",
+          "C": "誤把常數項正負混用",
+          "D": "一次項符號判斷錯誤"
+        }
+      },
+      "emi": {
+        "stem": "Solve the equation x[[sup:2]] + 4x - 5 = 0.",
+        "options": {
+          "A": "x = 1 or x = -5",
+          "B": "x = -1 or x = 5",
+          "C": "x = 1 or x = 5",
+          "D": "x = -1 or x = -5"
+        },
+        "answer": "A",
+        "steps": [
+          "Factorise: (x - 1)(x + 5) = 0. [1M]",
+          "Hence x = 1 or x = -5, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPCEQ-INT-2",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T2-CR01",
+      "tags": [
+        "CPCEQ-T2-CR01",
+        "CPCEQ-T1-QS01"
+      ],
+      "l3_tab_id": "CPCEQ",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 x[[sup:2]] + y[[sup:2]] - 4x + 6y - 12 = 0 的圓心坐標及半徑為何？",
+        "options": {
+          "A": "圓心 (2, -3)，半徑 5",
+          "B": "圓心 (-2, 3)，半徑 5",
+          "C": "圓心 (2, 3)，半徑 5",
+          "D": "圓心 (2, -3)，半徑 25"
+        },
+        "answer": "A",
+        "steps": [
+          "配方：(x - 2)[[sup:2]] + (y + 3)[[sup:2]] = 4 + 9 + 12 = 25。[1M]",
+          "故圓心 (2, -3)，半徑 5，選 A。[1A]"
+        ],
+        "common_trap": "B：圓心坐標符號均寫反；C：y 坐標符號判斷錯誤；D：把右方常數直接當作半徑而非半徑平方",
+        "distractor_notes": {
+          "B": "圓心坐標符號均寫反",
+          "C": "y 坐標符號判斷錯誤",
+          "D": "把右方常數直接當作半徑而非半徑平方"
+        }
+      },
+      "emi": {
+        "stem": "Find the centre and radius of the circle x[[sup:2]] + y[[sup:2]] - 4x + 6y - 12 = 0.",
+        "options": {
+          "A": "Centre (2, -3), radius 5",
+          "B": "Centre (-2, 3), radius 5",
+          "C": "Centre (2, 3), radius 5",
+          "D": "Centre (2, -3), radius 25"
+        },
+        "answer": "A",
+        "steps": [
+          "Complete the square: (x - 2)[[sup:2]] + (y + 3)[[sup:2]] = 4 + 9 + 12 = 25. [1M]",
+          "Hence centre (2, -3), radius 5, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPCEQ-INT-3",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T2-CF01",
+      "tags": [
+        "CPCEQ-T2-CF01",
+        "CPCEQ-T1-QS01"
+      ],
+      "l3_tab_id": "CPCEQ",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 4,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求經過三點 (0, 0)、(6, 0)、(0, 8) 的圓方程。",
+        "options": null,
+        "answer": "x[[sup:2]] + y[[sup:2]] - 6x - 8y = 0",
+        "steps": [
+          "設圓方程為 x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0；代入 (0,0) 得 F = 0。[1M]",
+          "代入 (6,0) 得 36 + 6D = 0，故 D = -6；代入 (0,8) 得 64 + 8E = 0，故 E = -8。[1M]",
+          "圓方程為 x[[sup:2]] + y[[sup:2]] - 6x - 8y = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the equation of the circle passing through (0, 0), (6, 0) and (0, 8).",
+        "options": null,
+        "answer": "x[[sup:2]] + y[[sup:2]] - 6x - 8y = 0",
+        "steps": [
+          "Let the circle be x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0; substituting (0,0) gives F = 0. [1M]",
+          "Substituting (6,0) gives 36 + 6D = 0, so D = -6; substituting (0,8) gives 64 + 8E = 0, so E = -8. [1M]",
+          "The circle is x[[sup:2]] + y[[sup:2]] - 6x - 8y = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPCEQ-INT-4",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T3-IX01",
+      "tags": [
+        "CPCEQ-T3-IX01",
+        "CPCEQ-T1-QS01"
+      ],
+      "l3_tab_id": "CPCEQ",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求圓 x[[sup:2]] + y[[sup:2]] = 25 與直線 y = x + 1 的交點。",
+        "options": null,
+        "answer": "(3, 4) and (-4, -3)",
+        "steps": [
+          "代入 y = x + 1：x[[sup:2]] + (x + 1)[[sup:2]] = 25。[1M]",
+          "化簡：2x[[sup:2]] + 2x - 24 = 0，即 x[[sup:2]] + x - 12 = 0。[1M]",
+          "因式分解：(x + 4)(x - 3) = 0，故 x = 3 或 x = -4。[1M]",
+          "對應 y 值為 4 及 -3，交點為 (3, 4) 及 (-4, -3)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the points of intersection of the circle x[[sup:2]] + y[[sup:2]] = 25 and the line y = x + 1.",
+        "options": null,
+        "answer": "(3, 4) and (-4, -3)",
+        "steps": [
+          "Substitute y = x + 1: x[[sup:2]] + (x + 1)[[sup:2]] = 25. [1M]",
+          "Simplify: 2x[[sup:2]] + 2x - 24 = 0, i.e. x[[sup:2]] + x - 12 = 0. [1M]",
+          "Factorise: (x + 4)(x - 3) = 0, so x = 3 or x = -4. [1M]",
+          "Corresponding y values are 4 and -3; intersection points are (3, 4) and (-4, -3). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPCEQ-INT-5",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T3-TG01",
+      "tags": [
+        "CPCEQ-T3-TG01",
+        "CPCEQ-T2-CR01"
+      ],
+      "l3_tab_id": "CPCEQ",
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 C: x[[sup:2]] + y[[sup:2]] - 4x - 2y - 20 = 0 上有一點 P(-2, 4)。\n(a) 求 C 的圓心及半徑。\n(b) 求 C 在點 P 處的切線方程。",
+        "options": null,
+        "answer": "(a) Centre (2, 1), radius 5; (b) 4x - 3y + 20 = 0",
+        "steps": [
+          "配方：(x - 2)[[sup:2]] + (y - 1)[[sup:2]] = 25，圓心 (2, 1)，半徑 5。[1M]",
+          "驗證 P 在 C 上：(-2)[[sup:2]] + 4[[sup:2]] - 4(-2) - 2(4) - 20 = 4 + 16 + 8 - 8 - 20 = 0。[1M]",
+          "圓心至 P 的斜率 m = [[f:4 - 1¦-2 - 2]] = -[[f:3¦4]]。[1M]",
+          "切線斜率為 [[f:4¦3]]（與半徑垂直）。[1M]",
+          "切線方程：y - 4 = [[f:4¦3]](x + 2)，即 4x - 3y + 20 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let P(-2, 4) be a point on the circle C: x[[sup:2]] + y[[sup:2]] - 4x - 2y - 20 = 0.\n(a) Find the centre and radius of C.\n(b) Find the equation of the tangent to C at P.",
+        "options": null,
+        "answer": "(a) Centre (2, 1), radius 5; (b) 4x - 3y + 20 = 0",
+        "steps": [
+          "Complete the square: (x - 2)[[sup:2]] + (y - 1)[[sup:2]] = 25; centre (2, 1), radius 5. [1M]",
+          "Verify P lies on C: (-2)[[sup:2]] + 4[[sup:2]] - 4(-2) - 2(4) - 20 = 4 + 16 + 8 - 8 - 20 = 0. [1M]",
+          "Slope from centre to P: m = [[f:4 - 1¦-2 - 2]] = -[[f:3¦4]]. [1M]",
+          "Tangent slope is [[f:4¦3]] (perpendicular to the radius). [1M]",
+          "Tangent equation: y - 4 = [[f:4¦3]](x + 2), i.e. 4x - 3y + 20 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPCEQ-INT-6",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T3-TG01",
+      "tags": [
+        "CPCEQ-T3-TG01",
+        "CPCEQ-T3-IX01"
+      ],
+      "l3_tab_id": "CPCEQ",
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知圓 C: x[[sup:2]] + y[[sup:2]] = 25 及直線 L: 3x + 4y - 25 = 0。\n(a) 證明 L 為 C 的切線。\n(b) 求切點坐標。",
+        "options": null,
+        "answer": "(a) L is tangent to C; (b) (3, 4)",
+        "steps": [
+          "圓心 (0, 0) 到 L 的距離 d = [[f:|3(0) + 4(0) - 25|¦[[r:3[[sup:2]] + 4[[sup:2]]]]]] = [[f:25¦5]] = 5。[1M]",
+          "圓 C 的半徑為 5。[1M]",
+          "因 d = 半徑，故 L 為 C 的切線。[1A]",
+          "由圓心 (0,0) 向 L 作垂線，其方向向量為 (3, 4)，故垂足可設為 (3t, 4t)。[1M]",
+          "代入 L：3(3t) + 4(4t) - 25 = 0，即 25t = 25，t = 1。[1M]",
+          "切點為 (3, 4)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given the circle C: x[[sup:2]] + y[[sup:2]] = 25 and the line L: 3x + 4y - 25 = 0.\n(a) Show that L is tangent to C.\n(b) Find the coordinates of the point of tangency.",
+        "options": null,
+        "answer": "(a) L is tangent to C; (b) (3, 4)",
+        "steps": [
+          "Distance from centre (0, 0) to L: d = [[f:|3(0) + 4(0) - 25|¦[[r:3[[sup:2]] + 4[[sup:2]]]]]] = [[f:25¦5]] = 5. [1M]",
+          "The radius of C is 5. [1M]",
+          "Since d = radius, L is tangent to C. [1A]",
+          "The perpendicular from (0,0) to L has direction (3, 4), so the foot may be written as (3t, 4t). [1M]",
+          "Substitute into L: 3(3t) + 4(4t) - 25 = 0, i.e. 25t = 25, so t = 1. [1M]",
+          "The point of tangency is (3, 4). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPCEQ-INT-7",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T3-IX01",
+      "tags": [
+        "CPCEQ-T3-IX01",
+        "CPCEQ-T2-CR01",
+        "CPCEQ-T2-CF01"
+      ],
+      "l3_tab_id": "CPCEQ",
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 7,
+      "est_minutes": 10,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "兩圓 C[[sub:1]]: x[[sup:2]] + y[[sup:2]] = 25 及 C[[sub:2]]: x[[sup:2]] + y[[sup:2]] + 8x + 6y - 25 = 0。\n(a) 求 C[[sub:1]] 及 C[[sub:2]] 的圓心與半徑。\n(b) 求 C[[sub:1]] 與 C[[sub:2]] 的公共弦方程。\n(c) 求 C[[sub:1]] 與 C[[sub:2]] 的交點。",
+        "options": null,
+        "answer": "(a) C1 centre (0,0) r=5; C2 centre (-4,-3) r=5√2; (b) 4x + 3y = 0; (c) (3, -4) and (-3, 4)",
+        "steps": [
+          "C[[sub:1]] 圓心 (0, 0)，半徑 5。[1M]",
+          "C[[sub:2]] 配方：(x + 4)[[sup:2]] + (y + 3)[[sup:2]] = 50，圓心 (-4, -3)，半徑 5[[r:2]]。[1A]",
+          "以 C[[sub:2]] 減 C[[sub:1]]：8x + 6y = 0。[1M]",
+          "化簡得 4x + 3y = 0，此即公共弦方程。[1M]",
+          "故公共弦為 4x + 3y = 0。[1A]",
+          "由 y = -[[f:4¦3]]x 代入 C[[sub:1]]：x[[sup:2]] + [[f:16¦9]]x[[sup:2]] = 25，得 25x[[sup:2]] = 225，x[[sup:2]] = 9。[1M]",
+          "故 x = ± 3，交點為 (3, -4) 及 (-3, 4)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Two circles C[[sub:1]]: x[[sup:2]] + y[[sup:2]] = 25 and C[[sub:2]]: x[[sup:2]] + y[[sup:2]] + 8x + 6y - 25 = 0.\n(a) Find the centres and radii of C[[sub:1]] and C[[sub:2]].\n(b) Find the equation of the common chord of C[[sub:1]] and C[[sub:2]].\n(c) Find the points of intersection of C[[sub:1]] and C[[sub:2]].",
+        "options": null,
+        "answer": "(a) C1 centre (0,0) r=5; C2 centre (-4,-3) r=5√2; (b) 4x + 3y = 0; (c) (3, -4) and (-3, 4)",
+        "steps": [
+          "C[[sub:1]] has centre (0, 0) and radius 5. [1M]",
+          "For C[[sub:2]], complete the square: (x + 4)[[sup:2]] + (y + 3)[[sup:2]] = 50; centre (-4, -3), radius 5[[r:2]]. [1A]",
+          "Subtract C[[sub:1]] from C[[sub:2]]: 8x + 6y = 0. [1M]",
+          "Simplify to 4x + 3y = 0; this is the common chord. [1M]",
+          "Hence the common chord is 4x + 3y = 0. [1A]",
+          "Substitute y = -[[f:4¦3]]x into C[[sub:1]]: x[[sup:2]] + [[f:16¦9]]x[[sup:2]] = 25, giving 25x[[sup:2]] = 225, so x[[sup:2]] = 9. [1M]",
+          "Thus x = ± 3; intersection points are (3, -4) and (-3, 4). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPCEQ-INT-8",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T3-TG01",
+      "tags": [
+        "CPCEQ-T3-TG01",
+        "CPCEQ-T2-CR01",
+        "CPCEQ-T1-QS01"
+      ],
+      "l3_tab_id": "CPCEQ",
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 8,
+      "est_minutes": 12,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圓 C: x[[sup:2]] + y[[sup:2]] - 8x - 6y + 9 = 0，外部點 P(0, 0)。\n(a) 求 C 的圓心及半徑，並證明 P 在 C 外部。\n(b) 求由 P 向 C 所作的兩條切線方程。\n(c) 求兩切線之間的夾角（以反餘弦表示）。",
+        "options": null,
+        "answer": "(a) Centre (4,3), radius 4, OP=5>4 external; (b) x = 0 and 7x + 24y = 0; (c) arccos(7/25)",
+        "steps": [
+          "配方：(x - 4)[[sup:2]] + (y - 3)[[sup:2]] = 16，圓心 (4, 3)，半徑 4。[1M]",
+          "OP = [[r:4[[sup:2]] + 3[[sup:2]]]] = 5 > 4，故 P 在 C 外部。[1A]",
+          "鉛直切線 x = 0：圓心 (4, 3) 到 x = 0 的距離為 4，等於半徑，故為切線。[1M]",
+          "非鉛直切線設 y = mx，圓心到 mx - y = 0 的距離 [[f:|4m - 3|¦[[r:m[[sup:2]] + 1]]]] = 4。[1M]",
+          "平方得 (4m - 3)[[sup:2]] = 16(m[[sup:2]] + 1)，化簡 16m[[sup:2]] - 24m + 9 = 16m[[sup:2]] + 16，故 m = -[[f:7¦24]]。[1M]",
+          "切線為 y = -[[f:7¦24]]x，即 7x + 24y = 0。[1A]",
+          "切線 7x + 24y = 0 的斜率為 -[[f:7¦24]]；設其與 x 軸所夾銳角為 α，則 tan α = [[f:7¦24]]，故 sin α = [[f:7¦25]]。[1M]",
+          "鉛直切線 x = 0 與 x 軸成 90°，故兩切線夾角 θ = 90° - α，cos θ = sin α = [[f:7¦25]]，即 θ = arccos [[f:7¦25]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let C: x[[sup:2]] + y[[sup:2]] - 8x - 6y + 9 = 0 and P(0, 0) be an external point.\n(a) Find the centre and radius of C, and show that P is external to C.\n(b) Find the equations of the two tangents from P to C.\n(c) Find the angle between the two tangents (expressed using inverse cosine).",
+        "options": null,
+        "answer": "(a) Centre (4,3), radius 4, OP=5>4 external; (b) x = 0 and 7x + 24y = 0; (c) arccos(7/25)",
+        "steps": [
+          "Complete the square: (x - 4)[[sup:2]] + (y - 3)[[sup:2]] = 16; centre (4, 3), radius 4. [1M]",
+          "OP = [[r:4[[sup:2]] + 3[[sup:2]]]] = 5 > 4, so P is external to C. [1A]",
+          "Vertical tangent x = 0: distance from (4, 3) to x = 0 is 4, equal to the radius, so it is a tangent. [1M]",
+          "For the non-vertical tangent, let y = mx; distance from (4, 3) to mx - y = 0 is [[f:|4m - 3|¦[[r:m[[sup:2]] + 1]]]] = 4. [1M]",
+          "Squaring gives (4m - 3)[[sup:2]] = 16(m[[sup:2]] + 1), i.e. 16m[[sup:2]] - 24m + 9 = 16m[[sup:2]] + 16, so m = -[[f:7¦24]]. [1M]",
+          "The tangent is y = -[[f:7¦24]]x, i.e. 7x + 24y = 0. [1A]",
+          "The tangent 7x + 24y = 0 has slope -[[f:7¦24]]; let α be the acute angle it makes with the x-axis, so tan α = [[f:7¦24]] and sin α = [[f:7¦25]]. [1M]",
+          "The vertical tangent x = 0 makes a 90° angle with the x-axis, so the angle between the two tangents is θ = 90° - α; cos θ = sin α = [[f:7¦25]], i.e. θ = arccos [[f:7¦25]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPCEQ-INT-9",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T1-STD",
+      "tags": [
+        "CPCEQ-T1-STD",
+        "CPCEQ-T2-GEN"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知圓 x[[sup:2]] + y[[sup:2]] - 6x + 8y = 0，求其圓心與半徑。",
+        "options": {
+          "A": "圓心 (3, -4)，半徑 5",
+          "B": "圓心 (-3, 4)，半徑 5",
+          "C": "圓心 (3, -4)，半徑 25",
+          "D": "圓心 (3, 4)，半徑 5"
+        },
+        "answer": "A",
+        "steps": [
+          "配方：(x - 3)[[sup:2]] + (y + 4)[[sup:2]] = 25。[1M]",
+          "故圓心為 (3, -4)，半徑為 5，選 A。[1A]"
+        ],
+        "common_trap": "B：配方時 x、y 項符號均取反；C：將右側 r[[sup:2]] 誤認為半徑 r；D：y 項配方符號判斷錯誤",
+        "distractor_notes": {
+          "B": "配方時 x、y 項符號均取反",
+          "C": "將右側 r[[sup:2]] 誤認為半徑 r",
+          "D": "y 項配方符號判斷錯誤"
+        }
+      },
+      "emi": {
+        "stem": "Given the circle x[[sup:2]] + y[[sup:2]] - 6x + 8y = 0, find its centre and radius.",
+        "options": {
+          "A": "Centre (3, -4), radius 5",
+          "B": "Centre (-3, 4), radius 5",
+          "C": "Centre (3, -4), radius 25",
+          "D": "Centre (3, 4), radius 5"
+        },
+        "answer": "A",
+        "steps": [
+          "Complete the square: (x - 3)[[sup:2]] + (y + 4)[[sup:2]] = 25. [1M]",
+          "Hence the centre is (3, -4) and the radius is 5, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPCEQ-INT-10",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T2-GEN",
+      "tags": [
+        "CPCEQ-T2-GEN",
+        "CPCEQ-T3-INT"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知圓 C: x[[sup:2]] + y[[sup:2]] - 4x - 2y - 4 = 0 與直線 L: y = x + 2 相交於 P、Q 兩點，求 P、Q 的坐標。",
+        "options": null,
+        "answer": "P(2, 4), Q(-1, 1)",
+        "steps": [
+          "代入 y = x + 2：x[[sup:2]] + (x + 2)[[sup:2]] - 4x - 2(x + 2) - 4 = 0。[1M]",
+          "化簡得 2x[[sup:2]] - 2x - 4 = 0，即 x[[sup:2]] - x - 2 = 0。[1M]",
+          "因式分解 (x - 2)(x + 1) = 0，故 x = 2 或 x = -1。[1A]",
+          "代回 y = x + 2 得 P(2, 4) 及 Q(-1, 1)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The circle C: x[[sup:2]] + y[[sup:2]] - 4x - 2y - 4 = 0 meets the line L: y = x + 2 at two points P and Q. Find the coordinates of P and Q.",
+        "options": null,
+        "answer": "P(2, 4), Q(-1, 1)",
+        "steps": [
+          "Substitute y = x + 2: x[[sup:2]] + (x + 2)[[sup:2]] - 4x - 2(x + 2) - 4 = 0. [1M]",
+          "Simplify to 2x[[sup:2]] - 2x - 4 = 0, i.e. x[[sup:2]] - x - 2 = 0. [1M]",
+          "Factorise (x - 2)(x + 1) = 0, so x = 2 or x = -1. [1A]",
+          "Back-substitute into y = x + 2 to obtain P(2, 4) and Q(-1, 1). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPCEQ-INT-11",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T1-STD",
+      "tags": [
+        "CPCEQ-T1-STD",
+        "CPCEQ-T2-GEN"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓通過 A(0, 0)、B(4, 0)、C(0, 3) 三點，求該圓的方程（一般式），並寫出圓心與半徑。",
+        "options": null,
+        "answer": "x[[sup:2]] + y[[sup:2]] - 4x - 3y = 0; centre (2, 3/2), r = 5/2",
+        "steps": [
+          "設方程為 x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0，代入 A(0, 0) 得 F = 0。[1M]",
+          "代入 B、C 得 16 + 4D = 0 及 9 + 3E = 0，解得 D = -4、E = -3。[1M]",
+          "故方程為 x[[sup:2]] + y[[sup:2]] - 4x - 3y = 0；圓心 (2, [[f:3¦2]])，半徑 [[f:5¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle passes through A(0, 0), B(4, 0) and C(0, 3). Find its equation in general form and state the centre and radius.",
+        "options": null,
+        "answer": "x[[sup:2]] + y[[sup:2]] - 4x - 3y = 0; centre (2, 3/2), r = 5/2",
+        "steps": [
+          "Let the equation be x[[sup:2]] + y[[sup:2]] + Dx + Ey + F = 0. Substituting A(0, 0) gives F = 0. [1M]",
+          "Substituting B and C gives 16 + 4D = 0 and 9 + 3E = 0, so D = -4 and E = -3. [1M]",
+          "Hence the equation is x[[sup:2]] + y[[sup:2]] - 4x - 3y = 0; centre (2, [[f:3¦2]]), radius [[f:5¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPCEQ-INT-12",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T2-GEN",
+      "tags": [
+        "CPCEQ-T2-GEN",
+        "CPCEQ-T3-INT"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知圓 C: x[[sup:2]] + y[[sup:2]] - 2x - 4y - 20 = 0 與直線 L: 3x + 4y + 4 = 0。證明 L 與 C 相交於兩點，並求所得弦的長度。",
+        "options": null,
+        "answer": "chord length = 8",
+        "steps": [
+          "圓心為 (1, 2)，半徑 r = [[r:1 + 4 + 20]] = 5。[1M]",
+          "圓心到 L 的距離 d = [[f:|3(1) + 4(2) + 4|¦[[r:3[[sup:2]] + 4[[sup:2]]]]]] = [[f:15¦5]] = 3。[1M]",
+          "因 d = 3 < 5 = r，故 L 與 C 相交於兩點。[1A]",
+          "弦長 = 2[[r:r[[sup:2]] - d[[sup:2]]]] = 2[[r:25 - 9]] = 8。[1M]",
+          "故所得弦的長度為 8 單位。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given the circle C: x[[sup:2]] + y[[sup:2]] - 2x - 4y - 20 = 0 and the line L: 3x + 4y + 4 = 0, show that L cuts C at two distinct points and find the length of the resulting chord.",
+        "options": null,
+        "answer": "chord length = 8",
+        "steps": [
+          "The centre is (1, 2) and the radius is r = [[r:1 + 4 + 20]] = 5. [1M]",
+          "The distance from the centre to L is d = [[f:|3(1) + 4(2) + 4|¦[[r:3[[sup:2]] + 4[[sup:2]]]]]] = [[f:15¦5]] = 3. [1M]",
+          "Since d = 3 < 5 = r, the line L cuts C at two distinct points. [1A]",
+          "The chord length is 2[[r:r[[sup:2]] - d[[sup:2]]]] = 2[[r:25 - 9]] = 8. [1M]",
+          "Hence the chord length is 8 units. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPCEQ-INT-13",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T1-STD",
+      "tags": [
+        "CPCEQ-T1-STD",
+        "CPCEQ-T3-INT"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知圓 C: (x - 2)[[sup:2]] + (y - 3)[[sup:2]] = 4。求所有過原點 O(0, 0) 且與 C 相切的直線方程。",
+        "options": null,
+        "answer": "x = 0 and 5x - 12y = 0",
+        "steps": [
+          "設斜率為 m 的切線為 y = mx，代入圓方程得 (x - 2)[[sup:2]] + (mx - 3)[[sup:2]] = 4。[1M]",
+          "展開整理得 (1 + m[[sup:2]])x[[sup:2]] - (4 + 6m)x + 9 = 0；相切條件為判別式等於 0。[1M]",
+          "解 (-4 - 6m)[[sup:2]] - 4(1 + m[[sup:2]])(9) = 0 得 48m - 20 = 0，即 m = [[f:5¦12]]，對應直線 5x - 12y = 0。[1A]",
+          "另考慮鉛直線 x = 0，代入得 4 + (y - 3)[[sup:2]] = 4，即 (y - 3)[[sup:2]] = 0，為重根，故 x = 0 亦為切線。[1M]",
+          "故兩條切線為 x = 0 及 5x - 12y = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given the circle C: (x - 2)[[sup:2]] + (y - 3)[[sup:2]] = 4, find the equations of all lines through the origin O(0, 0) that are tangent to C.",
+        "options": null,
+        "answer": "x = 0 and 5x - 12y = 0",
+        "steps": [
+          "Let the tangent with slope m be y = mx. Substituting into the circle gives (x - 2)[[sup:2]] + (mx - 3)[[sup:2]] = 4. [1M]",
+          "Expanding yields (1 + m[[sup:2]])x[[sup:2]] - (4 + 6m)x + 9 = 0; tangency requires the discriminant to be 0. [1M]",
+          "Solving (-4 - 6m)[[sup:2]] - 4(1 + m[[sup:2]])(9) = 0 gives 48m - 20 = 0, i.e. m = [[f:5¦12]], corresponding to 5x - 12y = 0. [1A]",
+          "Also consider the vertical line x = 0: substituting gives 4 + (y - 3)[[sup:2]] = 4, i.e. (y - 3)[[sup:2]] = 0, a double root, so x = 0 is also a tangent. [1M]",
+          "Hence the two tangents are x = 0 and 5x - 12y = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPCEQ-INT-14",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T2-GEN",
+      "tags": [
+        "CPCEQ-T2-GEN",
+        "CPCEQ-T3-INT"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設兩圓 C[[sub:1]]: x[[sup:2]] + y[[sup:2]] = 25 及 C[[sub:2]]: x[[sup:2]] + y[[sup:2]] - 6x - 8y + 15 = 0。求兩圓的公共弦方程，並求該公共弦的長度。",
+        "options": null,
+        "answer": "3x + 4y - 20 = 0; chord length = 6",
+        "steps": [
+          "以 C[[sub:1]] 減 C[[sub:2]] 得 6x + 8y - 40 = 0，即公共弦方程 3x + 4y - 20 = 0。[1M]",
+          "C[[sub:1]] 的圓心為 (0, 0)，半徑 r[[sub:1]] = 5。[1M]",
+          "圓心到公共弦的距離 d = [[f:|0 + 0 - 20|¦[[r:3[[sup:2]] + 4[[sup:2]]]]]] = [[f:20¦5]] = 4。[1M]",
+          "因 d < r[[sub:1]]，公共弦長度 = 2[[r:r[[sub:1]][[sup:2]] - d[[sup:2]]]] = 2[[r:25 - 16]] = 6。[1A]",
+          "驗證：C[[sub:2]] 圓心 (3, 4)，到公共弦距離 [[f:|9 + 16 - 20|¦5]] = 1，r[[sub:2]] = [[r:9 + 16 - 15]] = [[r:10]]，弦長 = 2[[r:10 - 1]] = 6，一致。[1M]",
+          "故公共弦方程為 3x + 4y - 20 = 0，長度為 6。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let C[[sub:1]]: x[[sup:2]] + y[[sup:2]] = 25 and C[[sub:2]]: x[[sup:2]] + y[[sup:2]] - 6x - 8y + 15 = 0. Find the equation of the common chord of the two circles and determine its length.",
+        "options": null,
+        "answer": "3x + 4y - 20 = 0; chord length = 6",
+        "steps": [
+          "Subtracting C[[sub:2]] from C[[sub:1]] gives 6x + 8y - 40 = 0, i.e. the common chord 3x + 4y - 20 = 0. [1M]",
+          "The centre of C[[sub:1]] is (0, 0) with radius r[[sub:1]] = 5. [1M]",
+          "The distance from the centre to the common chord is d = [[f:|0 + 0 - 20|¦[[r:3[[sup:2]] + 4[[sup:2]]]]]] = [[f:20¦5]] = 4. [1M]",
+          "Since d < r[[sub:1]], the chord length is 2[[r:r[[sub:1]][[sup:2]] - d[[sup:2]]]] = 2[[r:25 - 16]] = 6. [1A]",
+          "Verification: the centre of C[[sub:2]] is (3, 4), its distance to the chord is [[f:|9 + 16 - 20|¦5]] = 1, r[[sub:2]] = [[r:9 + 16 - 15]] = [[r:10]], and the chord length is 2[[r:10 - 1]] = 6, consistent. [1M]",
+          "Hence the common chord is 3x + 4y - 20 = 0 with length 6. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPCEQ-INT-15",
+      "unit_code": "S5_MATH_CIRCLE_EQ",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPCEQ-T1-STD",
+      "tags": [
+        "CPCEQ-T1-STD",
+        "CPCEQ-T3-INT"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓在第一象限內與兩坐標軸相切，且通過點 P(1, 4)。求該圓的方程。",
+        "options": null,
+        "answer": "(x - 5 - 2[[r:2]])[[sup:2]] + (y - 5 - 2[[r:2]])[[sup:2]] = (5 + 2[[r:2]])[[sup:2]] and (x - 5 + 2[[r:2]])[[sup:2]] + (y - 5 + 2[[r:2]])[[sup:2]] = (5 - 2[[r:2]])[[sup:2]]",
+        "steps": [
+          "設圓心為 (r, r)，半徑為 r（r > 0），方程為 (x - r)[[sup:2]] + (y - r)[[sup:2]] = r[[sup:2]]。[1M]",
+          "代入 P(1, 4) 得 (1 - r)[[sup:2]] + (4 - r)[[sup:2]] = r[[sup:2]]。[1M]",
+          "展開整理得 r[[sup:2]] - 10r + 17 = 0。[1M]",
+          "解得 r = 5 ± 2[[r:2]]（兩值皆為正，故均合理）。[1A]",
+          "第一個圓：(x - 5 - 2[[r:2]])[[sup:2]] + (y - 5 - 2[[r:2]])[[sup:2]] = (5 + 2[[r:2]])[[sup:2]]。[1A]",
+          "第二個圓：(x - 5 + 2[[r:2]])[[sup:2]] + (y - 5 + 2[[r:2]])[[sup:2]] = (5 - 2[[r:2]])[[sup:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A circle in the first quadrant is tangent to both coordinate axes and passes through the point P(1, 4). Find the equation(s) of the circle.",
+        "options": null,
+        "answer": "(x - 5 - 2[[r:2]])[[sup:2]] + (y - 5 - 2[[r:2]])[[sup:2]] = (5 + 2[[r:2]])[[sup:2]] and (x - 5 + 2[[r:2]])[[sup:2]] + (y - 5 + 2[[r:2]])[[sup:2]] = (5 - 2[[r:2]])[[sup:2]]",
+        "steps": [
+          "Let the centre be (r, r) with radius r (r > 0); the equation is (x - r)[[sup:2]] + (y - r)[[sup:2]] = r[[sup:2]]. [1M]",
+          "Substituting P(1, 4) gives (1 - r)[[sup:2]] + (4 - r)[[sup:2]] = r[[sup:2]]. [1M]",
+          "Expanding and simplifying yields r[[sup:2]] - 10r + 17 = 0. [1M]",
+          "Solving gives r = 5 ± 2[[r:2]] (both values are positive, so both are valid). [1A]",
+          "The first circle: (x - 5 - 2[[r:2]])[[sup:2]] + (y - 5 - 2[[r:2]])[[sup:2]] = (5 + 2[[r:2]])[[sup:2]]. [1A]",
+          "The second circle: (x - 5 + 2[[r:2]])[[sup:2]] + (y - 5 + 2[[r:2]])[[sup:2]] = (5 - 2[[r:2]])[[sup:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    }
+  ]
+}

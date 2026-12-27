@@ -1,0 +1,5023 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "M2_05_DIFF_APPS_CURVE",
+  "track": "M2",
+  "domain_zh": "微積分",
+  "domain_en": "Calculus",
+  "title_zh": "微分應用（切法線、極值、拐點、漸近線與曲線描繪）",
+  "title_en": "Applications of Differentiation and Curve Sketching",
+  "grade_range": [
+    "S5",
+    "S6"
+  ],
+  "status": "ready",
+  "question_count": 99,
+  "stats": {
+    "question_count": 99,
+    "cmi_count": 99,
+    "emi_count": 99,
+    "bilingual_count": 99,
+    "mc_count": 39,
+    "short_count": 40,
+    "long_count": 20,
+    "structured_count": 0,
+    "steps_cmi_count": 99,
+    "steps_emi_count": 99,
+    "trap_cmi_count": 39,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 37,
+      "challenge": 3,
+      "integrated": 17,
+      "standard": 42
+    }
+  },
+  "questions": [
+    {
+      "id": "M2A1.1-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.1",
+      "tags": [
+        "M2A1.1"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知曲線 y = x[[sup:2]] - 3x，求該曲線在 x = 2 處之切線斜率。",
+        "options": {
+          "A": "-1",
+          "B": "2",
+          "C": "1",
+          "D": "-3"
+        },
+        "answer": "C",
+        "steps": [
+          "先求導數 [[f:dy¦dx]] = 2x - 3。[1M]",
+          "代入 x = 2 得斜率 m = 2(2) - 3 = 1，故選 C。[1A]"
+        ],
+        "common_trap": "A：誤取法線斜率 -1/m = -1 而非切線斜率；B：只取 2x 之值而漏減常數項 -3；D：誤以導數中常數項 -3 作為斜率",
+        "distractor_notes": {
+          "A": "誤取法線斜率 -1/m = -1 而非切線斜率",
+          "B": "只取 2x 之值而漏減常數項 -3",
+          "D": "誤以導數中常數項 -3 作為斜率"
+        }
+      },
+      "emi": {
+        "stem": "For the curve y = x[[sup:2]] - 3x, find the slope of the tangent at x = 2.",
+        "options": {
+          "A": "-1",
+          "B": "2",
+          "C": "1",
+          "D": "-3"
+        },
+        "answer": "C",
+        "steps": [
+          "Differentiate to obtain [[f:dy¦dx]] = 2x - 3. [1M]",
+          "Substitute x = 2: the slope is m = 2(2) - 3 = 1, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.1-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.1",
+      "tags": [
+        "M2A1.1"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "曲線 y = x[[sup:3]] - 6x[[sup:2]] + 9x 在哪些 x 值處有水平切線？",
+        "options": {
+          "A": "x = -1 或 x = -3",
+          "B": "x = 1 或 x = 3",
+          "C": "x = 1 或 x = 9",
+          "D": "x = 2 或 x = 3"
+        },
+        "answer": "B",
+        "steps": [
+          "水平切線條件為 [[f:dy¦dx]] = 0，即 3x[[sup:2]] - 12x + 9 = 0。[1M]",
+          "因式分解 3(x - 1)(x - 3) = 0，故 x = 1 或 x = 3，選 B。[1A]"
+        ],
+        "common_trap": "A：兩根符號皆取反；C：因式分解誤作 (x - 1)(x - 9)，積為 9 但和不等於 4；D：誤用 x = 2（頂點對稱軸）取代其中一根",
+        "distractor_notes": {
+          "A": "兩根符號皆取反",
+          "C": "因式分解誤作 (x - 1)(x - 9)，積為 9 但和不等於 4",
+          "D": "誤用 x = 2（頂點對稱軸）取代其中一根"
+        }
+      },
+      "emi": {
+        "stem": "At which values of x does the curve y = x[[sup:3]] - 6x[[sup:2]] + 9x have a horizontal tangent?",
+        "options": {
+          "A": "x = -1 or x = -3",
+          "B": "x = 1 or x = 3",
+          "C": "x = 1 or x = 9",
+          "D": "x = 2 or x = 3"
+        },
+        "answer": "B",
+        "steps": [
+          "A horizontal tangent requires [[f:dy¦dx]] = 0, so 3x[[sup:2]] - 12x + 9 = 0. [1M]",
+          "Factorising gives 3(x - 1)(x - 3) = 0, hence x = 1 or x = 3, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.1-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.1",
+      "tags": [
+        "M2A1.1"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知曲線於某點之切線斜率為 m = 2，求該點之法線斜率。",
+        "options": {
+          "A": "[[f:1¦2]]",
+          "B": "-2",
+          "C": "2",
+          "D": "-[[f:1¦2]]"
+        },
+        "answer": "D",
+        "steps": [
+          "法線斜率為切線斜率之負倒數，即 -[[f:1¦m]]。[1M]",
+          "代入 m = 2 得 -[[f:1¦2]]，故選 D。[1A]"
+        ],
+        "common_trap": "A：取倒數而漏負號；B：取 -m 而非負倒數；C：誤以切線斜率本身作答",
+        "distractor_notes": {
+          "A": "取倒數而漏負號",
+          "B": "取 -m 而非負倒數",
+          "C": "誤以切線斜率本身作答"
+        }
+      },
+      "emi": {
+        "stem": "Given that the tangent slope at a point on a curve is m = 2, find the slope of the normal at that point.",
+        "options": {
+          "A": "[[f:1¦2]]",
+          "B": "-2",
+          "C": "2",
+          "D": "-[[f:1¦2]]"
+        },
+        "answer": "D",
+        "steps": [
+          "The slope of the normal is the negative reciprocal of the tangent slope, namely -[[f:1¦m]]. [1M]",
+          "With m = 2, the slope is -[[f:1¦2]], so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.1-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.1",
+      "tags": [
+        "M2A1.1"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知曲線 y = x[[sup:2]] - 4x + 1。求該曲線在 x = 3 處之切線方程與法線方程。",
+        "options": null,
+        "answer": "Tangent: y = 2x - 8; Normal: x + 2y + 1 = 0",
+        "steps": [
+          "當 x = 3 時 y = 9 - 12 + 1 = -2，切點為 (3, -2)。又 [[f:dy¦dx]] = 2x - 4，故 m = 2(3) - 4 = 2。[1M]",
+          "切線方程：y - (-2) = 2(x - 3)，即 y = 2x - 8。[1M]",
+          "法線斜率為 -[[f:1¦2]]。[1M]",
+          "法線方程：y + 2 = -[[f:1¦2]](x - 3)，化簡得 x + 2y + 1 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For the curve y = x[[sup:2]] - 4x + 1, find the equations of the tangent and the normal at x = 3.",
+        "options": null,
+        "answer": "Tangent: y = 2x - 8; Normal: x + 2y + 1 = 0",
+        "steps": [
+          "At x = 3, y = 9 - 12 + 1 = -2, so the point of contact is (3, -2). Since [[f:dy¦dx]] = 2x - 4, the slope is m = 2(3) - 4 = 2. [1M]",
+          "Tangent: y - (-2) = 2(x - 3), i.e. y = 2x - 8. [1M]",
+          "The slope of the normal is -[[f:1¦2]]. [1M]",
+          "Normal: y + 2 = -[[f:1¦2]](x - 3), which simplifies to x + 2y + 1 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.1-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.1",
+      "tags": [
+        "M2A1.1"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知曲線 x = y[[sup:2]] - 2y。求該曲線上有垂直切線之點的坐標。",
+        "options": null,
+        "answer": "(-1, 1)",
+        "steps": [
+          "垂直切線條件為 [[f:dx¦dy]] = 0。由 [[f:dx¦dy]] = 2y - 2 = 0 得 y = 1。[1M]",
+          "代入曲線方程：x = 1[[sup:2]] - 2(1) = -1。[1M]",
+          "故該點為 (-1, 1)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For the curve x = y[[sup:2]] - 2y, find the coordinates of the point at which the tangent is vertical.",
+        "options": null,
+        "answer": "(-1, 1)",
+        "steps": [
+          "A vertical tangent requires [[f:dx¦dy]] = 0. From [[f:dx¦dy]] = 2y - 2 = 0, we get y = 1. [1M]",
+          "Substituting into the curve: x = 1[[sup:2]] - 2(1) = -1. [1M]",
+          "Hence the required point is (-1, 1). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.1-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.1",
+      "tags": [
+        "M2A1.1"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知參數曲線 x = t[[sup:2]]、y = t[[sup:3]]（t ≠ 0）。求該曲線在 t = 2 處之切線方程與法線方程。",
+        "options": null,
+        "answer": "Tangent: y = 3x - 4; Normal: x + 3y - 28 = 0",
+        "steps": [
+          "由 [[f:dx¦dt]] = 2t、[[f:dy¦dt]] = 3t[[sup:2]]，得 [[f:dy¦dx]] = [[f:3t[[sup:2]]¦2t]] = [[f:3t¦2]]。[1M]",
+          "當 t = 2 時切點為 (4, 8)，斜率 m = [[f:3(2)¦2]] = 3。[1M]",
+          "切線方程：y - 8 = 3(x - 4)，即 y = 3x - 4。[1A]",
+          "法線斜率為 -[[f:1¦3]]。[1M]",
+          "法線方程：y - 8 = -[[f:1¦3]](x - 4)，化簡得 x + 3y - 28 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For the parametric curve x = t[[sup:2]], y = t[[sup:3]] (t ≠ 0), find the equations of the tangent and the normal at t = 2.",
+        "options": null,
+        "answer": "Tangent: y = 3x - 4; Normal: x + 3y - 28 = 0",
+        "steps": [
+          "Since [[f:dx¦dt]] = 2t and [[f:dy¦dt]] = 3t[[sup:2]], we have [[f:dy¦dx]] = [[f:3t[[sup:2]]¦2t]] = [[f:3t¦2]]. [1M]",
+          "At t = 2, the point of contact is (4, 8) and the slope is m = [[f:3(2)¦2]] = 3. [1M]",
+          "Tangent: y - 8 = 3(x - 4), i.e. y = 3x - 4. [1A]",
+          "The slope of the normal is -[[f:1¦3]]. [1M]",
+          "Normal: y - 8 = -[[f:1¦3]](x - 4), which simplifies to x + 3y - 28 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.1-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.1",
+      "tags": [
+        "M2A1.1"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知隱函數曲線 x[[sup:2]] + y[[sup:2]] = 25。求該曲線在點 (3, 4) 處之切線方程與法線方程，並指出法線通過哪個固定點。",
+        "options": null,
+        "answer": "Tangent: 3x + 4y - 25 = 0; Normal: 4x - 3y = 0; Normal passes through the origin (0, 0)",
+        "steps": [
+          "對曲線作隱函數求導：2x + 2y [[f:dy¦dx]] = 0，故 [[f:dy¦dx]] = -[[f:x¦y]]。[1M]",
+          "在 (3, 4) 處切線斜率 m = -[[f:3¦4]]。[1M]",
+          "切線方程：y - 4 = -[[f:3¦4]](x - 3)，化簡得 3x + 4y - 25 = 0。[1A]",
+          "法線斜率為 [[f:4¦3]]。[1M]",
+          "法線方程：y - 4 = [[f:4¦3]](x - 3)，化簡得 4x - 3y = 0。[1A]",
+          "由 4x - 3y = 0 通過原點 (0, 0)，亦即圓心，符合法線為半徑所在直線。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For the implicit curve x[[sup:2]] + y[[sup:2]] = 25, find the equations of the tangent and the normal at the point (3, 4), and state the fixed point through which the normal passes.",
+        "options": null,
+        "answer": "Tangent: 3x + 4y - 25 = 0; Normal: 4x - 3y = 0; Normal passes through the origin (0, 0)",
+        "steps": [
+          "Differentiating implicitly: 2x + 2y [[f:dy¦dx]] = 0, so [[f:dy¦dx]] = -[[f:x¦y]]. [1M]",
+          "At (3, 4), the tangent slope is m = -[[f:3¦4]]. [1M]",
+          "Tangent: y - 4 = -[[f:3¦4]](x - 3), which simplifies to 3x + 4y - 25 = 0. [1A]",
+          "The slope of the normal is [[f:4¦3]]. [1M]",
+          "Normal: y - 4 = [[f:4¦3]](x - 3), which simplifies to 4x - 3y = 0. [1A]",
+          "Since 4x - 3y = 0 passes through the origin (0, 0), namely the centre of the circle, the normal lies along the radius. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.2-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.2",
+      "tags": [
+        "M2A1.2"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "從點 P(0, -1) 到拋物線 y = x[[sup:2]] 可作多少條切線？",
+        "options": {
+          "A": "2 條",
+          "B": "1 條",
+          "C": "3 條",
+          "D": "0 條"
+        },
+        "answer": "A",
+        "steps": [
+          "設切點為 (a, a[[sup:2]])，則 y = x[[sup:2]] 在該點之切線為 y = 2ax - a[[sup:2]]。[1M]",
+          "代入 (0, -1) 得 -1 = -a[[sup:2]]，即 a = ± 1，故有 2 條切線，選 A。[1A]"
+        ],
+        "common_trap": "B：只計正根而忽略負根；C：誤以為方程為三次故有三解；D：誤認外部點無切線",
+        "distractor_notes": {
+          "B": "只計正根而忽略負根",
+          "C": "誤以為方程為三次故有三解",
+          "D": "誤認外部點無切線"
+        }
+      },
+      "emi": {
+        "stem": "How many tangents can be drawn from the point P(0, -1) to the parabola y = x[[sup:2]]?",
+        "options": {
+          "A": "2",
+          "B": "1",
+          "C": "3",
+          "D": "0"
+        },
+        "answer": "A",
+        "steps": [
+          "Let the point of contact be (a, a[[sup:2]]); the tangent to y = x[[sup:2]] there is y = 2ax - a[[sup:2]]. [1M]",
+          "Substituting (0, -1) gives -1 = -a[[sup:2]], so a = ± 1; hence 2 tangents exist and A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.2-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.2",
+      "tags": [
+        "M2A1.2"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "兩曲線於交點處正交。若一曲線於該點之斜率為 3，則另一曲線於該點之斜率為",
+        "options": {
+          "A": "-3",
+          "B": "-[[f:1¦3]]",
+          "C": "[[f:1¦3]]",
+          "D": "3"
+        },
+        "answer": "B",
+        "steps": [
+          "正交條件為 m[[sub:1]] m[[sub:2]] = -1。[1M]",
+          "代入 m[[sub:1]] = 3 得 m[[sub:2]] = -[[f:1¦3]]，選 B。[1A]"
+        ],
+        "common_trap": "A：取倒數時遺漏負號；C：遺漏負號；D：誤用相同斜率",
+        "distractor_notes": {
+          "A": "取倒數時遺漏負號",
+          "C": "遺漏負號",
+          "D": "誤用相同斜率"
+        }
+      },
+      "emi": {
+        "stem": "Two curves meet orthogonally at their intersection. If one curve has slope 3 at that point, the slope of the other curve at that point is",
+        "options": {
+          "A": "-3",
+          "B": "-[[f:1¦3]]",
+          "C": "[[f:1¦3]]",
+          "D": "3"
+        },
+        "answer": "B",
+        "steps": [
+          "Orthogonality requires m[[sub:1]] m[[sub:2]] = -1. [1M]",
+          "With m[[sub:1]] = 3, we obtain m[[sub:2]] = -[[f:1¦3]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.2-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.2",
+      "tags": [
+        "M2A1.2"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求從點 (1, 0) 到曲線 y = x[[sup:2]] 的所有切線方程。",
+        "options": null,
+        "answer": "y = 0 及 y = 4x - 4",
+        "steps": [
+          "設切點為 (a, a[[sup:2]])，則切線為 y = 2ax - a[[sup:2]]。[1M]",
+          "代入 (1, 0) 得 0 = 2a - a[[sup:2]]，即 a(a - 2) = 0，故 a = 0 或 a = 2。[1M]",
+          "a = 0 時切線為 y = 0；a = 2 時斜率為 4，切線 y - 4 = 4(x - 2)，即 y = 4x - 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the equations of all tangents drawn from the point (1, 0) to the curve y = x[[sup:2]].",
+        "options": null,
+        "answer": "y = 0 及 y = 4x - 4",
+        "steps": [
+          "Let the point of contact be (a, a[[sup:2]]); the tangent is y = 2ax - a[[sup:2]]. [1M]",
+          "Substituting (1, 0) gives 0 = 2a - a[[sup:2]], i.e. a(a - 2) = 0, so a = 0 or a = 2. [1M]",
+          "For a = 0 the tangent is y = 0; for a = 2 the slope is 4 and the tangent y - 4 = 4(x - 2), i.e. y = 4x - 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.2-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.2",
+      "tags": [
+        "M2A1.2"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "兩拋物線 y = x[[sup:2]] 與 y = -x[[sup:2]] 的公切線數目為",
+        "options": {
+          "A": "0 條",
+          "B": "2 條",
+          "C": "1 條",
+          "D": "4 條"
+        },
+        "answer": "C",
+        "steps": [
+          "y = x[[sup:2]] 於 (a, a[[sup:2]]) 之切線為 y = 2ax - a[[sup:2]]；y = -x[[sup:2]] 於 (b, -b[[sup:2]]) 之切線為 y = -2bx + b[[sup:2]]。[1M]",
+          "由斜率與截距相等得 a = -b 及 -a[[sup:2]] = b[[sup:2]]，解得 a = 0，故僅一條公切線 y = 0，選 C。[1A]"
+        ],
+        "common_trap": "A：誤判方程組無實解；B：錯誤計入上下對稱之兩條；D：過度推算為四條",
+        "distractor_notes": {
+          "A": "誤判方程組無實解",
+          "B": "錯誤計入上下對稱之兩條",
+          "D": "過度推算為四條"
+        }
+      },
+      "emi": {
+        "stem": "The number of common tangents to the parabolas y = x[[sup:2]] and y = -x[[sup:2]] is",
+        "options": {
+          "A": "0",
+          "B": "2",
+          "C": "1",
+          "D": "4"
+        },
+        "answer": "C",
+        "steps": [
+          "The tangent to y = x[[sup:2]] at (a, a[[sup:2]]) is y = 2ax - a[[sup:2]]; the tangent to y = -x[[sup:2]] at (b, -b[[sup:2]]) is y = -2bx + b[[sup:2]]. [1M]",
+          "Equating slope and intercept gives a = -b and -a[[sup:2]] = b[[sup:2]], yielding a = 0; hence only one common tangent y = 0 exists, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.2-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.2",
+      "tags": [
+        "M2A1.2"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求所有實數 k 之值，使直線 y = 2x 與曲線 y = x[[sup:2]] + k 相切（即僅有一個交點）。",
+        "options": null,
+        "answer": "k = 1",
+        "steps": [
+          "相切表示方程 x[[sup:2]] + k = 2x，即 x[[sup:2]] - 2x + k = 0 有重根，故判別式 Δ = (-2)[[sup:2]] - 4k = 0。[1M]",
+          "解得 4 - 4k = 0，即 k = 1。[1M]",
+          "代回得 x[[sup:2]] - 2x + 1 = 0，即 (x - 1)[[sup:2]] = 0，故切點為 (1, 2)。[1M]",
+          "因此唯一之 k 值為 k = 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find all real values of k such that the line y = 2x is tangent to the curve y = x[[sup:2]] + k (i.e. they meet at exactly one point).",
+        "options": null,
+        "answer": "k = 1",
+        "steps": [
+          "Tangency means x[[sup:2]] + k = 2x, i.e. x[[sup:2]] - 2x + k = 0 has a double root, so the discriminant Δ = (-2)[[sup:2]] - 4k = 0. [1M]",
+          "Solving gives 4 - 4k = 0, hence k = 1. [1M]",
+          "Substituting back yields x[[sup:2]] - 2x + 1 = 0, i.e. (x - 1)[[sup:2]] = 0, so the point of contact is (1, 2). [1M]",
+          "Therefore the only value of k is k = 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.2-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.2",
+      "tags": [
+        "M2A1.2"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "證明曲線 C[[sub:1]]: y = x[[sup:2]] 與 C[[sub:2]]: y = [[f:1¦2]] - x[[sup:2]] 於所有交點處皆正交。",
+        "options": null,
+        "answer": "兩曲線於 x = 1/2 及 x = -1/2 處皆正交",
+        "steps": [
+          "求交點：x[[sup:2]] = [[f:1¦2]] - x[[sup:2]]，即 2x[[sup:2]] = [[f:1¦2]]，故 x[[sup:2]] = [[f:1¦4]]，x = ± [[f:1¦2]]。[1M]",
+          "C[[sub:1]] 之斜率 m[[sub:1]] = 2x，C[[sub:2]] 之斜率 m[[sub:2]] = -2x。[1M]",
+          "於 x = [[f:1¦2]]：m[[sub:1]] = 1，m[[sub:2]] = -1，m[[sub:1]] m[[sub:2]] = -1。[1M]",
+          "於 x = -[[f:1¦2]]：m[[sub:1]] = -1，m[[sub:2]] = 1，m[[sub:1]] m[[sub:2]] = -1。[1M]",
+          "故兩曲線於所有交點處皆正交。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Show that the curves C[[sub:1]]: y = x[[sup:2]] and C[[sub:2]]: y = [[f:1¦2]] - x[[sup:2]] meet orthogonally at every intersection point.",
+        "options": null,
+        "answer": "兩曲線於 x = 1/2 及 x = -1/2 處皆正交",
+        "steps": [
+          "Find intersections: x[[sup:2]] = [[f:1¦2]] - x[[sup:2]], i.e. 2x[[sup:2]] = [[f:1¦2]], so x[[sup:2]] = [[f:1¦4]] and x = ± [[f:1¦2]]. [1M]",
+          "The slope of C[[sub:1]] is m[[sub:1]] = 2x and that of C[[sub:2]] is m[[sub:2]] = -2x. [1M]",
+          "At x = [[f:1¦2]]: m[[sub:1]] = 1, m[[sub:2]] = -1, so m[[sub:1]] m[[sub:2]] = -1. [1M]",
+          "At x = -[[f:1¦2]]: m[[sub:1]] = -1, m[[sub:2]] = 1, so m[[sub:1]] m[[sub:2]] = -1. [1M]",
+          "Hence the two curves meet orthogonally at every intersection point. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.2-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.2",
+      "tags": [
+        "M2A1.2"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知曲線 C: y = x[[sup:2]] - x + 1。\n(a) 求所有從原點 (0, 0) 到 C 的切線方程。\n(b) 求 k 之值，使直線 y = k - x 與 C 於交點處正交。",
+        "options": null,
+        "answer": "(a) y = x 及 y = -3x; (b) k = 2",
+        "steps": [
+          "(a) 設切點為 (a, a[[sup:2]] - a + 1)，則切線為 y = (2a - 1)x - a[[sup:2]] + 1。[1M]",
+          "代入 (0, 0) 得 a[[sup:2]] = 1，故 a = ± 1。[1M]",
+          "a = 1 時切線為 y = x；a = -1 時切線為 y = -3x。[1A]",
+          "(b) 交點方程 x[[sup:2]] - x + 1 = k - x，化簡得 x[[sup:2]] = k - 1。[1M]",
+          "C 於交點之斜率為 2x - 1，直線斜率為 -1；由 (2x - 1)(-1) = -1 得 x = 1。[1M]",
+          "故 k - 1 = 1，即 k = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let C: y = x[[sup:2]] - x + 1.\n(a) Find the equations of all tangents drawn from the origin (0, 0) to C.\n(b) Find the value of k such that the line y = k - x meets C orthogonally.",
+        "options": null,
+        "answer": "(a) y = x 及 y = -3x; (b) k = 2",
+        "steps": [
+          "(a) Let the point of contact be (a, a[[sup:2]] - a + 1); the tangent is y = (2a - 1)x - a[[sup:2]] + 1. [1M]",
+          "Substituting (0, 0) gives a[[sup:2]] = 1, so a = ± 1. [1M]",
+          "For a = 1 the tangent is y = x; for a = -1 the tangent is y = -3x. [1A]",
+          "(b) The intersection equation is x[[sup:2]] - x + 1 = k - x, simplifying to x[[sup:2]] = k - 1. [1M]",
+          "The slope of C at the intersection is 2x - 1 and the slope of the line is -1; from (2x - 1)(-1) = -1 we get x = 1. [1M]",
+          "Hence k - 1 = 1, so k = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.3-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.3",
+      "tags": [
+        "M2A1.3"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一圓形氣球的半徑以每秒 3 cm 的速率增加。當半徑為 5 cm 時，其面積的瞬間變化率 [[f:dA¦dt]] 為何？",
+        "options": {
+          "A": "30π cm[[sup:2]]/s",
+          "B": "15π cm[[sup:2]]/s",
+          "C": "75π cm[[sup:2]]/s",
+          "D": "6π cm[[sup:2]]/s"
+        },
+        "answer": "A",
+        "steps": [
+          "圓面積 A = π r[[sup:2]]，對 t 求導得 [[f:dA¦dt]] = 2π r[[f:dr¦dt]]。[1M]",
+          "代入 r = 5、[[f:dr¦dt]] = 3：[[f:dA¦dt]] = 2π(5)(3) = 30π cm[[sup:2]]/s，選 A。[1A]"
+        ],
+        "common_trap": "B：漏乘 2，誤算 [[f:dA¦dt]] = π r[[f:dr¦dt]] = 15π；C：誤以 [[f:dA¦dt]] = π r[[sup:2]][[f:dr¦dt]] = 75π（把 r[[sup:2]] 當作係數相乘）；D：漏乘 r，誤算 [[f:dA¦dt]] = 2π[[f:dr¦dt]] = 6π",
+        "distractor_notes": {
+          "B": "漏乘 2，誤算 [[f:dA¦dt]] = π r[[f:dr¦dt]] = 15π",
+          "C": "誤以 [[f:dA¦dt]] = π r[[sup:2]][[f:dr¦dt]] = 75π（把 r[[sup:2]] 當作係數相乘）",
+          "D": "漏乘 r，誤算 [[f:dA¦dt]] = 2π[[f:dr¦dt]] = 6π"
+        }
+      },
+      "emi": {
+        "stem": "The radius of a circular balloon increases at 3 cm/s. When the radius is 5 cm, what is the instantaneous rate of change [[f:dA¦dt]] of its area?",
+        "options": {
+          "A": "30π cm[[sup:2]]/s",
+          "B": "15π cm[[sup:2]]/s",
+          "C": "75π cm[[sup:2]]/s",
+          "D": "6π cm[[sup:2]]/s"
+        },
+        "answer": "A",
+        "steps": [
+          "Since A = π r[[sup:2]], differentiating with respect to t gives [[f:dA¦dt]] = 2π r[[f:dr¦dt]]. [1M]",
+          "Substituting r = 5 and [[f:dr¦dt]] = 3: [[f:dA¦dt]] = 2π(5)(3) = 30π cm[[sup:2]]/s, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.3-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.3",
+      "tags": [
+        "M2A1.3"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一球形冰塊的半徑以每秒 1 cm 的速率縮小。當半徑為 4 cm 時，其體積的瞬間變化率 [[f:dV¦dt]] 為何？",
+        "options": {
+          "A": "64π cm[[sup:3]]/s",
+          "B": "-64π cm[[sup:3]]/s",
+          "C": "-16π cm[[sup:3]]/s",
+          "D": "-32π cm[[sup:3]]/s"
+        },
+        "answer": "B",
+        "steps": [
+          "球體積 V = [[f:4¦3]]π r[[sup:3]]，對 t 求導得 [[f:dV¦dt]] = 4π r[[sup:2]][[f:dr¦dt]]。[1M]",
+          "代入 r = 4、[[f:dr¦dt]] = -1：[[f:dV¦dt]] = 4π(16)(-1) = -64π cm[[sup:3]]/s，選 B。[1A]"
+        ],
+        "common_trap": "A：漏寫負號，忽略 [[f:dr¦dt]] = -1；C：誤用 [[f:dV¦dt]] = 4π r[[f:dr¦dt]]（圓面積導數形式）；D：誤用 [[f:dV¦dt]] = 2π r[[sup:2]][[f:dr¦dt]]（係數少乘 2）",
+        "distractor_notes": {
+          "A": "漏寫負號，忽略 [[f:dr¦dt]] = -1",
+          "C": "誤用 [[f:dV¦dt]] = 4π r[[f:dr¦dt]]（圓面積導數形式）",
+          "D": "誤用 [[f:dV¦dt]] = 2π r[[sup:2]][[f:dr¦dt]]（係數少乘 2）"
+        }
+      },
+      "emi": {
+        "stem": "A spherical ice ball shrinks so that its radius decreases at 1 cm/s. When the radius is 4 cm, what is the instantaneous rate of change [[f:dV¦dt]] of its volume?",
+        "options": {
+          "A": "64π cm[[sup:3]]/s",
+          "B": "-64π cm[[sup:3]]/s",
+          "C": "-16π cm[[sup:3]]/s",
+          "D": "-32π cm[[sup:3]]/s"
+        },
+        "answer": "B",
+        "steps": [
+          "With V = [[f:4¦3]]π r[[sup:3]], differentiating gives [[f:dV¦dt]] = 4π r[[sup:2]][[f:dr¦dt]]. [1M]",
+          "Substituting r = 4 and [[f:dr¦dt]] = -1: [[f:dV¦dt]] = 4π(16)(-1) = -64π cm[[sup:3]]/s, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.3-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.3",
+      "tags": [
+        "M2A1.3"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一長方形的長以每秒 2 cm 的速率增加，而其闊固定為 7 cm。當長為 8 cm 時，求該長方形面積的瞬間變化率 [[f:dA¦dt]]。",
+        "options": null,
+        "answer": "[[f:dA¦dt]] = 14 cm[[sup:2]]/s",
+        "steps": [
+          "設長為 ℓ、闊為 w，面積 A = ℓ w。因 w 固定，[[f:dw¦dt]] = 0。[1M]",
+          "對 t 求導：[[f:dA¦dt]] = w[[f:dℓ¦dt]] = 7 × 2 = 14。[1M]",
+          "故 [[f:dA¦dt]] = 14 cm[[sup:2]]/s。注意長 8 cm 僅驗證時刻，不影響變化率。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The length of a rectangle increases at 2 cm/s while its width is held fixed at 7 cm. When the length is 8 cm, find the instantaneous rate of change [[f:dA¦dt]] of the area.",
+        "options": null,
+        "answer": "[[f:dA¦dt]] = 14 cm[[sup:2]]/s",
+        "steps": [
+          "Let length be ℓ and width be w, so A = ℓ w. Since w is fixed, [[f:dw¦dt]] = 0. [1M]",
+          "Differentiating with respect to t: [[f:dA¦dt]] = w[[f:dℓ¦dt]] = 7 × 2 = 14. [1M]",
+          "Hence [[f:dA¦dt]] = 14 cm[[sup:2]]/s. The given length 8 cm only fixes the instant and does not affect the rate. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.3-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.3",
+      "tags": [
+        "M2A1.3"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一長 5 m 的梯子斜靠於垂直牆上。梯腳以每秒 1 m 的速率向外拉離牆身。當梯腳離牆 4 m 時，設 θ 為梯與地面所成的銳角，求 [[f:dθ¦dt]]。",
+        "options": {
+          "A": "[[f:1¦3]] rad/s",
+          "B": "[[f:3¦5]] rad/s",
+          "C": "-[[f:1¦3]] rad/s",
+          "D": "-[[f:3¦5]] rad/s"
+        },
+        "answer": "C",
+        "steps": [
+          "設梯腳離牆 x m，則 cosθ = [[f:x¦5]]。對 t 求導：-sinθ[[f:dθ¦dt]] = [[f:1¦5]][[f:dx¦dt]]。[1M]",
+          "當 x = 4 時 cosθ = [[f:4¦5]]，故 sinθ = [[f:3¦5]]。代入 [[f:dx¦dt]] = 1：[[f:dθ¦dt]] = -[[f:1/5¦3/5]] = -[[f:1¦3]] rad/s，選 C。[1A]"
+        ],
+        "common_trap": "A：符號寫反，忽略 cosθ 對 t 導數中的負號；B：誤以 [[f:dθ¦dt]] = sinθ[[f:dx¦dt]] = [[f:3¦5]]；D：同 B 之誤並加上錯負號",
+        "distractor_notes": {
+          "A": "符號寫反，忽略 cosθ 對 t 導數中的負號",
+          "B": "誤以 [[f:dθ¦dt]] = sinθ[[f:dx¦dt]] = [[f:3¦5]]",
+          "D": "同 B 之誤並加上錯負號"
+        }
+      },
+      "emi": {
+        "stem": "A 5 m ladder leans against a vertical wall. Its foot is pulled away from the wall at 1 m/s. When the foot is 4 m from the wall, let θ be the acute angle between the ladder and the ground. Find [[f:dθ¦dt]].",
+        "options": {
+          "A": "[[f:1¦3]] rad/s",
+          "B": "[[f:3¦5]] rad/s",
+          "C": "-[[f:1¦3]] rad/s",
+          "D": "-[[f:3¦5]] rad/s"
+        },
+        "answer": "C",
+        "steps": [
+          "Let x be the distance from the foot to the wall, so cosθ = [[f:x¦5]]. Differentiating: -sinθ[[f:dθ¦dt]] = [[f:1¦5]][[f:dx¦dt]]. [1M]",
+          "When x = 4, cosθ = [[f:4¦5]] so sinθ = [[f:3¦5]]. With [[f:dx¦dt]] = 1: [[f:dθ¦dt]] = -[[f:1/5¦3/5]] = -[[f:1¦3]] rad/s, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.3-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.3",
+      "tags": [
+        "M2A1.3"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "水以每秒 8π cm[[sup:3]] 的速率注入一倒立圓錐形容器（頂點在下方）。容器深 12 cm，頂部開口半徑為 6 cm。當水深為 4 cm 時，求水面半徑的瞬間變化率 [[f:dr¦dt]]。",
+        "options": null,
+        "answer": "[[f:dr¦dt]] = 1 cm/s",
+        "steps": [
+          "由相似三角形，水面半徑 r 與水深 h 滿足 [[f:r¦h]] = [[f:6¦12]] = [[f:1¦2]]，故 r = [[f:h¦2]]。[1M]",
+          "水的體積 V = [[f:1¦3]]π r[[sup:2]] h = [[f:1¦3]]π([[f:h¦2]])[[sup:2]] h = [[f:π¦12]]h[[sup:3]]。[1M]",
+          "對 t 求導：[[f:dV¦dt]] = [[f:π¦4]]h[[sup:2]][[f:dh¦dt]]。代入 h = 4、[[f:dV¦dt]] = 8π 得 8π = [[f:π¦4]](16)[[f:dh¦dt]]，故 [[f:dh¦dt]] = 2 cm/s。[1M]",
+          "因此 [[f:dr¦dt]] = [[f:1¦2]][[f:dh¦dt]] = 1 cm/s。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Water is poured into an inverted cone (vertex at the bottom) at 8π cm[[sup:3]]/s. The cone is 12 cm deep with top radius 6 cm. When the water depth is 4 cm, find the instantaneous rate of change [[f:dr¦dt]] of the surface radius.",
+        "options": null,
+        "answer": "[[f:dr¦dt]] = 1 cm/s",
+        "steps": [
+          "By similar triangles, the surface radius r and water depth h satisfy [[f:r¦h]] = [[f:6¦12]] = [[f:1¦2]], so r = [[f:h¦2]]. [1M]",
+          "The water volume is V = [[f:1¦3]]π r[[sup:2]] h = [[f:1¦3]]π([[f:h¦2]])[[sup:2]] h = [[f:π¦12]]h[[sup:3]]. [1M]",
+          "Differentiating: [[f:dV¦dt]] = [[f:π¦4]]h[[sup:2]][[f:dh¦dt]]. Substituting h = 4 and [[f:dV¦dt]] = 8π gives 8π = [[f:π¦4]](16)[[f:dh¦dt]], so [[f:dh¦dt]] = 2 cm/s. [1M]",
+          "Hence [[f:dr¦dt]] = [[f:1¦2]][[f:dh¦dt]] = 1 cm/s. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.3-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.3",
+      "tags": [
+        "M2A1.3"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一長 10 m 的梯子斜靠於垂直牆上。梯腳以每秒 1.2 m 的速率勻速向外拉離牆身。當梯腳離牆 6 m 時，求\n(a) 梯頂沿牆向下滑動的速率；\n(b) 梯與地面夾角 θ 的瞬間變化率 [[f:dθ¦dt]]。",
+        "options": null,
+        "answer": "(a) [[f:dy¦dt]] = -0.9 m/s；(b) [[f:dθ¦dt]] = -0.15 rad/s",
+        "steps": [
+          "(a) 設梯腳離牆 x m、梯頂離地 y m，則 x[[sup:2]] + y[[sup:2]] = 100。[1M]",
+          "對 t 求導：2x[[f:dx¦dt]] + 2y[[f:dy¦dt]] = 0。當 x = 6 時 y = 8，代入 [[f:dx¦dt]] = 1.2 得 12(1.2) + 16[[f:dy¦dt]] = 0。[1M]",
+          "故 [[f:dy¦dt]] = -0.9 m/s，即梯頂以 0.9 m/s 向下滑。[1A]",
+          "(b) 由 cosθ = [[f:x¦10]]，對 t 求導得 -sinθ[[f:dθ¦dt]] = [[f:1¦10]][[f:dx¦dt]]。[1M]",
+          "當 x = 6 時 sinθ = [[f:8¦10]] = [[f:4¦5]]，故 [[f:dθ¦dt]] = -[[f:1.2/10¦4/5]] = -0.15 rad/s。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A 10 m ladder leans against a vertical wall. Its foot is pulled steadily away from the wall at 1.2 m/s. When the foot is 6 m from the wall, find\n(a) the speed at which the top of the ladder slides down the wall;\n(b) the instantaneous rate of change [[f:dθ¦dt]] of the angle θ between the ladder and the ground.",
+        "options": null,
+        "answer": "(a) [[f:dy¦dt]] = -0.9 m/s；(b) [[f:dθ¦dt]] = -0.15 rad/s",
+        "steps": [
+          "(a) Let x be the distance from the foot to the wall and y the height of the top, so x[[sup:2]] + y[[sup:2]] = 100. [1M]",
+          "Differentiating: 2x[[f:dx¦dt]] + 2y[[f:dy¦dt]] = 0. When x = 6, y = 8; substituting [[f:dx¦dt]] = 1.2 gives 12(1.2) + 16[[f:dy¦dt]] = 0. [1M]",
+          "Hence [[f:dy¦dt]] = -0.9 m/s, i.e. the top slides down at 0.9 m/s. [1A]",
+          "(b) Since cosθ = [[f:x¦10]], differentiating gives -sinθ[[f:dθ¦dt]] = [[f:1¦10]][[f:dx¦dt]]. [1M]",
+          "When x = 6, sinθ = [[f:8¦10]] = [[f:4¦5]], so [[f:dθ¦dt]] = -[[f:1.2/10¦4/5]] = -0.15 rad/s. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A1.3-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A1.3",
+      "tags": [
+        "M2A1.3"
+      ],
+      "l3_tab_id": "M2APP-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一枚火箭鉛直上升，其高度 h m 以每秒 10 m 的速率增加。在離發射台水平距離 30 m 處，一部攝影機持續追蹤火箭。設攝影機的仰角為 θ。當火箭升至 40 m 高時，求攝影機仰角的瞬間變化率 [[f:dθ¦dt]]。",
+        "options": null,
+        "answer": "[[f:dθ¦dt]] = [[f:3¦25]] rad/s",
+        "steps": [
+          "設攝影機與發射台的水平距離為 30 m，火箭高度為 h m，仰角為 θ。[1M]",
+          "建立三角約束：tanθ = [[f:h¦30]]。[1M]",
+          "對 t 隱函數求導：sec[[sup:2]]θ[[f:dθ¦dt]] = [[f:1¦30]][[f:dh¦dt]]。[1M]",
+          "當 h = 40 時 tanθ = [[f:4¦3]]，故 sec[[sup:2]]θ = 1 + tan[[sup:2]]θ = 1 + [[f:16¦9]] = [[f:25¦9]]。[1M]",
+          "代入 [[f:dh¦dt]] = 10：[[f:25¦9]][[f:dθ¦dt]] = [[f:10¦30]] = [[f:1¦3]]。[1M]",
+          "故 [[f:dθ¦dt]] = [[f:1¦3]] · [[f:9¦25]] = [[f:3¦25]] rad/s。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A rocket rises vertically so that its height h m increases at 10 m/s. A camera, located 30 m horizontally from the launch pad, tracks the rocket. Let θ be the camera's angle of elevation. When the rocket reaches a height of 40 m, find the instantaneous rate of change [[f:dθ¦dt]] of the angle of elevation.",
+        "options": null,
+        "answer": "[[f:dθ¦dt]] = [[f:3¦25]] rad/s",
+        "steps": [
+          "Let the horizontal distance from the camera to the launch pad be 30 m, the rocket's height be h m, and the angle of elevation be θ. [1M]",
+          "Establish the trigonometric constraint tanθ = [[f:h¦30]]. [1M]",
+          "Differentiating implicitly with respect to t: sec[[sup:2]]θ[[f:dθ¦dt]] = [[f:1¦30]][[f:dh¦dt]]. [1M]",
+          "When h = 40, tanθ = [[f:4¦3]], so sec[[sup:2]]θ = 1 + tan[[sup:2]]θ = 1 + [[f:16¦9]] = [[f:25¦9]]. [1M]",
+          "Substituting [[f:dh¦dt]] = 10: [[f:25¦9]][[f:dθ¦dt]] = [[f:10¦30]] = [[f:1¦3]]. [1M]",
+          "Hence [[f:dθ¦dt]] = [[f:1¦3]] · [[f:9¦25]] = [[f:3¦25]] rad/s. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.1-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.1",
+      "tags": [
+        "M2A2.1"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = x[[sup:3]] - 3x。求 f 的所有平穩點並判別其性質。",
+        "options": {
+          "A": "x = -1 為極大值點，x = 1 為極小值點",
+          "B": "x = 1 為極大值點，x = -1 為極小值點",
+          "C": "x = -1 與 x = 1 皆為水平拐點",
+          "D": "x = -1 與 x = 1 皆為極大值點"
+        },
+        "answer": "A",
+        "steps": [
+          "由 f'(x) = 3x[[sup:2]] - 3 = 3(x - 1)(x + 1) = 0 得 x = -1 或 x = 1。[1M]",
+          "因 f''(x) = 6x，f''(-1) = -6 < 0 故 x = -1 為極大值；f''(1) = 6 > 0 故 x = 1 為極小值，選 A。[1A]"
+        ],
+        "common_trap": "B：將二階導數的正負號與極值類型的對應關係顛倒；C：誤把二階導數檢驗失效等同於拐點，未檢驗 f'' ≠ 0；D：未計算二階導數符號，憑直覺認為兩點同類",
+        "distractor_notes": {
+          "B": "將二階導數的正負號與極值類型的對應關係顛倒",
+          "C": "誤把二階導數檢驗失效等同於拐點，未檢驗 f'' ≠ 0",
+          "D": "未計算二階導數符號，憑直覺認為兩點同類"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 3x. Find all stationary points of f and determine their nature.",
+        "options": {
+          "A": "x = -1 is a local maximum point and x = 1 is a local minimum point",
+          "B": "x = 1 is a local maximum point and x = -1 is a local minimum point",
+          "C": "Both x = -1 and x = 1 are horizontal points of inflection",
+          "D": "Both x = -1 and x = 1 are local maximum points"
+        },
+        "answer": "A",
+        "steps": [
+          "Solving f'(x) = 3x[[sup:2]] - 3 = 3(x - 1)(x + 1) = 0 gives x = -1 or x = 1. [1M]",
+          "Since f''(x) = 6x, f''(-1) = -6 < 0 so x = -1 is a local maximum; f''(1) = 6 > 0 so x = 1 is a local minimum. Hence A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.1-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.1",
+      "tags": [
+        "M2A2.1"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = 2x[[sup:3]] - 3x[[sup:2]] - 12x + 8。在 x = 2 處，f 的性質為何？",
+        "options": {
+          "A": "極大值",
+          "B": "極小值",
+          "C": "水平拐點",
+          "D": "非平穩點"
+        },
+        "answer": "B",
+        "steps": [
+          "由 f'(x) = 6x[[sup:2]] - 6x - 12 = 6(x - 2)(x + 1) = 0 得 x = 2 為平穩點。[1M]",
+          "因 f''(x) = 12x - 6，f''(2) = 18 > 0，故 x = 2 為極小值，選 B。[1A]"
+        ],
+        "common_trap": "A：錯把 f'' > 0 判為極大值，符號判別顛倒；C：見 f' 含因式 (x - 2) 為單根，誤判為拐點；D：未驗算 f'(2) = 0，誤以為 x = 2 非平穩點",
+        "distractor_notes": {
+          "A": "錯把 f'' > 0 判為極大值，符號判別顛倒",
+          "C": "見 f' 含因式 (x - 2) 為單根，誤判為拐點",
+          "D": "未驗算 f'(2) = 0，誤以為 x = 2 非平穩點"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = 2x[[sup:3]] - 3x[[sup:2]] - 12x + 8. At x = 2, what is the nature of f?",
+        "options": {
+          "A": "Local maximum",
+          "B": "Local minimum",
+          "C": "Horizontal point of inflection",
+          "D": "Not a stationary point"
+        },
+        "answer": "B",
+        "steps": [
+          "Solving f'(x) = 6x[[sup:2]] - 6x - 12 = 6(x - 2)(x + 1) = 0 shows that x = 2 is a stationary point. [1M]",
+          "Since f''(x) = 12x - 6 and f''(2) = 18 > 0, x = 2 is a local minimum. Hence B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.1-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.1",
+      "tags": [
+        "M2A2.1"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:4]] - 2x[[sup:2]]。在 x = 0 處，f 取得何種極值？",
+        "options": {
+          "A": "極小值",
+          "B": "水平拐點",
+          "C": "極大值",
+          "D": "非平穩點"
+        },
+        "answer": "C",
+        "steps": [
+          "由 f'(x) = 4x[[sup:3]] - 4x = 4x(x[[sup:2]] - 1) = 0 得 x = 0 為平穩點。[1M]",
+          "因 f''(x) = 12x[[sup:2]] - 4，f''(0) = -4 < 0，故 x = 0 為極大值，選 C。[1A]"
+        ],
+        "common_trap": "A：見偶函數 x[[sup:4]] 項主導，誤判為極小值；B：未算 f''(0)，誤以為臨界點必為拐點；D：錯算 f'(0) ≠ 0，誤判為非平穩點",
+        "distractor_notes": {
+          "A": "見偶函數 x[[sup:4]] 項主導，誤判為極小值",
+          "B": "未算 f''(0)，誤以為臨界點必為拐點",
+          "D": "錯算 f'(0) ≠ 0，誤判為非平穩點"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:4]] - 2x[[sup:2]]. At x = 0, what type of extremum does f attain?",
+        "options": {
+          "A": "Local minimum",
+          "B": "Horizontal point of inflection",
+          "C": "Local maximum",
+          "D": "Not a stationary point"
+        },
+        "answer": "C",
+        "steps": [
+          "Solving f'(x) = 4x[[sup:3]] - 4x = 4x(x[[sup:2]] - 1) = 0 shows that x = 0 is a stationary point. [1M]",
+          "Since f''(x) = 12x[[sup:2]] - 4 and f''(0) = -4 < 0, x = 0 is a local maximum. Hence C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.1-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.1",
+      "tags": [
+        "M2A2.1"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - 6x[[sup:2]] + 9x + 1。求所有平穩點並用二階導數檢驗判別其性質。",
+        "options": null,
+        "answer": "Local maximum at (1, 5); local minimum at (3, 1)",
+        "steps": [
+          "由 f'(x) = 3x[[sup:2]] - 12x + 9 = 3(x - 1)(x - 3) = 0 得 x = 1 或 x = 3。[1M]",
+          "因 f''(x) = 6x - 12，f''(1) = -6 < 0，故 (1, f(1)) = (1, 5) 為極大值點。[1M]",
+          "f''(3) = 6 > 0，故 (3, f(3)) = (3, 1) 為極小值點。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 6x[[sup:2]] + 9x + 1. Find all stationary points and determine their nature using the second derivative test.",
+        "options": null,
+        "answer": "Local maximum at (1, 5); local minimum at (3, 1)",
+        "steps": [
+          "Solving f'(x) = 3x[[sup:2]] - 12x + 9 = 3(x - 1)(x - 3) = 0 gives x = 1 or x = 3. [1M]",
+          "Since f''(x) = 6x - 12 and f''(1) = -6 < 0, the point (1, f(1)) = (1, 5) is a local maximum. [1M]",
+          "f''(3) = 6 > 0, so (3, f(3)) = (3, 1) is a local minimum. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.1-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.1",
+      "tags": [
+        "M2A2.1"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - 3x[[sup:2]] + 3x - 1。求 f 的所有平穩點，並判別其為極大值、極小值或水平拐點。",
+        "options": null,
+        "answer": "Horizontal point of inflection at (1, 0)",
+        "steps": [
+          "由 f'(x) = 3x[[sup:2]] - 6x + 3 = 3(x - 1)[[sup:2]] = 0 得 x = 1（重根）。[1M]",
+          "f''(x) = 6x - 6，f''(1) = 0，二階導數檢驗不適用。[1M]",
+          "檢驗 f'' 變號：當 x < 1 時 f''(x) < 0，當 x > 1 時 f''(x) > 0，f'' 在 x = 1 兩側異號。[1M]",
+          "故 (1, f(1)) = (1, 0) 為水平拐點。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 3x[[sup:2]] + 3x - 1. Find all stationary points of f and determine whether each is a local maximum, a local minimum or a horizontal point of inflection.",
+        "options": null,
+        "answer": "Horizontal point of inflection at (1, 0)",
+        "steps": [
+          "Solving f'(x) = 3x[[sup:2]] - 6x + 3 = 3(x - 1)[[sup:2]] = 0 gives x = 1 (a double root). [1M]",
+          "f''(x) = 6x - 6 and f''(1) = 0, so the second derivative test is inconclusive. [1M]",
+          "Examine the sign of f'': for x < 1, f''(x) < 0; for x > 1, f''(x) > 0, so f'' changes sign across x = 1. [1M]",
+          "Hence (1, f(1)) = (1, 0) is a horizontal point of inflection. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.1-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.1",
+      "tags": [
+        "M2A2.1"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:4]] - 4x[[sup:3]]。求 f 的所有平穩點，並判別每個平穩點的性質。",
+        "options": null,
+        "answer": "Horizontal point of inflection at (0, 0); local minimum at (3, -27)",
+        "steps": [
+          "由 f'(x) = 4x[[sup:3]] - 12x[[sup:2]] = 4x[[sup:2]](x - 3) = 0 得 x = 0（重根）或 x = 3。[1M]",
+          "f''(x) = 12x[[sup:2]] - 24x = 12x(x - 2)，f''(3) = 36 > 0，故 (3, f(3)) = (3, -27) 為極小值點。[1M]",
+          "f''(0) = 0，二階導數檢驗不適用；檢驗 f' 變號：當 x 在 0 兩側附近時 (x - 3) < 0 且 x[[sup:2]] ≥ 0，故 f' 在 x = 0 兩側皆為負，不變號。[1M]",
+          "故 (0, f(0)) = (0, 0) 為水平拐點，而 (3, -27) 為極小值點。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:4]] - 4x[[sup:3]]. Find all stationary points of f and determine the nature of each.",
+        "options": null,
+        "answer": "Horizontal point of inflection at (0, 0); local minimum at (3, -27)",
+        "steps": [
+          "Solving f'(x) = 4x[[sup:3]] - 12x[[sup:2]] = 4x[[sup:2]](x - 3) = 0 gives x = 0 (a double root) or x = 3. [1M]",
+          "f''(x) = 12x[[sup:2]] - 24x = 12x(x - 2) and f''(3) = 36 > 0, so (3, f(3)) = (3, -27) is a local minimum. [1M]",
+          "f''(0) = 0, so the second derivative test is inconclusive; examining f' near x = 0, (x - 3) < 0 and x[[sup:2]] ≥ 0 on both sides, hence f' does not change sign at x = 0. [1M]",
+          "Therefore (0, f(0)) = (0, 0) is a horizontal point of inflection, while (3, -27) is a local minimum. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.1-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.1",
+      "tags": [
+        "M2A2.1"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - 3x[[sup:2]] - 9x + 5，定義域為 -2 ≤ x ≤ 4。先求所有平穩點並用二階導數檢驗判別其性質，再求 f 在閉區間上的全域極大值與全域極小值。",
+        "options": null,
+        "answer": "Local maximum at (-1, 10); local minimum at (3, -22); global maximum = 10 at x = -1; global minimum = -22 at x = 3",
+        "steps": [
+          "由 f'(x) = 3x[[sup:2]] - 6x - 9 = 3(x - 3)(x + 1) = 0 得 x = -1 或 x = 3，兩者均在 [-2, 4] 內。[1M]",
+          "f''(x) = 6x - 6，f''(-1) = -12 < 0，故 (-1, f(-1)) = (-1, 10) 為極大值點。[1M]",
+          "f''(3) = 12 > 0，故 (3, f(3)) = (3, -22) 為極小值點。[1M]",
+          "計算端點值：f(-2) = 3，f(4) = -15。[1A]",
+          "比較所有候選值 {f(-1), f(3), f(-2), f(4)} = {10, -22, 3, -15}，最大者為 10，最小者為 -22。[1M]",
+          "故全域極大值為 10（在 x = -1），全域極小值為 -22（在 x = 3）。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 3x[[sup:2]] - 9x + 5 on the closed interval -2 ≤ x ≤ 4. First find all stationary points and determine their nature using the second derivative test, then determine the global maximum and global minimum of f on the closed interval.",
+        "options": null,
+        "answer": "Local maximum at (-1, 10); local minimum at (3, -22); global maximum = 10 at x = -1; global minimum = -22 at x = 3",
+        "steps": [
+          "Solving f'(x) = 3x[[sup:2]] - 6x - 9 = 3(x - 3)(x + 1) = 0 gives x = -1 or x = 3, both lying in [-2, 4]. [1M]",
+          "f''(x) = 6x - 6 and f''(-1) = -12 < 0, so (-1, f(-1)) = (-1, 10) is a local maximum. [1M]",
+          "f''(3) = 12 > 0, so (3, f(3)) = (3, -22) is a local minimum. [1M]",
+          "Evaluate the endpoints: f(-2) = 3 and f(4) = -15. [1A]",
+          "Comparing all candidates {f(-1), f(3), f(-2), f(4)} = {10, -22, 3, -15}, the largest is 10 and the smallest is -22. [1M]",
+          "Hence the global maximum is 10 at x = -1, and the global minimum is -22 at x = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.2-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.2",
+      "tags": [
+        "M2A2.2"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = x[[sup:3]] - 3x[[sup:2]] + 4，求拐點的 x 坐標。",
+        "options": {
+          "A": "x = 1",
+          "B": "x = 2",
+          "C": "x = -1",
+          "D": "x = 0"
+        },
+        "answer": "A",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 6x，故 f''(x) = 6x - 6。[1M]",
+          "解 f''(x) = 0 得 6x - 6 = 0，即 x = 1；檢驗 f''(0) = -6 < 0、f''(2) = 6 > 0，凹凸性改變，故 x = 1 為拐點，選 A。[1A]"
+        ],
+        "common_trap": "B：誤將 f'(x) = 0 之臨界點當作拐點；C：符號寫反；D：誤取常數項為坐標",
+        "distractor_notes": {
+          "B": "誤將 f'(x) = 0 之臨界點當作拐點",
+          "C": "符號寫反",
+          "D": "誤取常數項為坐標"
+        }
+      },
+      "emi": {
+        "stem": "Given f(x) = x[[sup:3]] - 3x[[sup:2]] + 4, find the x-coordinate of the point of inflection.",
+        "options": {
+          "A": "x = 1",
+          "B": "x = 2",
+          "C": "x = -1",
+          "D": "x = 0"
+        },
+        "answer": "A",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 6x, so f''(x) = 6x - 6. [1M]",
+          "Solving f''(x) = 0 gives 6x - 6 = 0, i.e. x = 1; checking f''(0) = -6 < 0 and f''(2) = 6 > 0 shows the concavity changes, hence x = 1 is the inflection point, so A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.2-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.2",
+      "tags": [
+        "M2A2.2"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = 2x[[sup:3]] - 9x[[sup:2]] + 12x + 5，解 f''(x) = 0 所得 x 之值為何？",
+        "options": {
+          "A": "x = 2",
+          "B": "x = 3",
+          "C": "x = [[f:3¦2]]",
+          "D": "x = 1"
+        },
+        "answer": "C",
+        "steps": [
+          "f'(x) = 6x[[sup:2]] - 18x + 12，故 f''(x) = 12x - 18。[1M]",
+          "12x - 18 = 0 得 x = [[f:18¦12]] = [[f:3¦2]]，故選 C。[1A]"
+        ],
+        "common_trap": "A：漏除係數 12，誤得 x = 2；B：誤用 f'(x) = 0 之根；D：漏乘 2 致根減半",
+        "distractor_notes": {
+          "A": "漏除係數 12，誤得 x = 2",
+          "B": "誤用 f'(x) = 0 之根",
+          "D": "漏乘 2 致根減半"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = 2x[[sup:3]] - 9x[[sup:2]] + 12x + 5. Solve f''(x) = 0 for x.",
+        "options": {
+          "A": "x = 2",
+          "B": "x = 3",
+          "C": "x = [[f:3¦2]]",
+          "D": "x = 1"
+        },
+        "answer": "C",
+        "steps": [
+          "f'(x) = 6x[[sup:2]] - 18x + 12, so f''(x) = 12x - 18. [1M]",
+          "12x - 18 = 0 gives x = [[f:18¦12]] = [[f:3¦2]], hence C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.2-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.2",
+      "tags": [
+        "M2A2.2"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - 6x[[sup:2]] + 12x - 8，曲線 y = f(x) 的拐點數目為何？",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "3"
+        },
+        "answer": "B",
+        "steps": [
+          "f''(x) = 6x - 12；令 f''(x) = 0 得 x = 2。[1M]",
+          "檢驗 f''(0) = -12 < 0、f''(3) = 6 > 0，凹凸性在 x = 2 處由下轉上，故拐點數目為 1，選 B。[1A]"
+        ],
+        "common_trap": "A：誤判 f'' 不變號而認為無拐點；C：誤以為 f''(x) 為二次式而有兩根；D：把 f'(x) = 0 之臨界點亦當作拐點",
+        "distractor_notes": {
+          "A": "誤判 f'' 不變號而認為無拐點",
+          "C": "誤以為 f''(x) 為二次式而有兩根",
+          "D": "把 f'(x) = 0 之臨界點亦當作拐點"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 6x[[sup:2]] + 12x - 8. How many points of inflection does the curve y = f(x) have?",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "3"
+        },
+        "answer": "B",
+        "steps": [
+          "f''(x) = 6x - 12; setting f''(x) = 0 gives x = 2. [1M]",
+          "Since f''(0) = -12 < 0 and f''(3) = 6 > 0, the concavity changes at x = 2, so there is 1 inflection point, hence B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.2-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.2",
+      "tags": [
+        "M2A2.2"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = x[[sup:3]] - 3x[[sup:2]] - 9x + 5。求曲線 y = f(x) 的拐點坐標，並說明判斷依據。",
+        "options": null,
+        "answer": "(1, -6)",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 6x - 9，故 f''(x) = 6x - 6。[1M]",
+          "令 f''(x) = 0：6x - 6 = 0，得 x = 1。[1M]",
+          "檢驗：f''(0) = -6 < 0（凹向下），f''(2) = 6 > 0（凹向上），凹凸性在 x = 1 處改變，故 x = 1 為拐點。[1M]",
+          "f(1) = 1 - 3 - 9 + 5 = -6，故拐點為 (1, -6)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = x[[sup:3]] - 3x[[sup:2]] - 9x + 5, determine the coordinates of the point of inflection of y = f(x) and justify your answer.",
+        "options": null,
+        "answer": "(1, -6)",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 6x - 9, so f''(x) = 6x - 6. [1M]",
+          "Set f''(x) = 0: 6x - 6 = 0, giving x = 1. [1M]",
+          "Check: f''(0) = -6 < 0 (concave down) and f''(2) = 6 > 0 (concave up), so the concavity changes at x = 1, confirming an inflection point. [1M]",
+          "f(1) = 1 - 3 - 9 + 5 = -6, hence the inflection point is (1, -6). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.2-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.2",
+      "tags": [
+        "M2A2.2"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = x[[sup:4]] - 8x[[sup:3]] + 18x[[sup:2]] - 8。求 f''(x) = 0 之所有實根，並據此判斷凹向上與凹向下的區間，以及所有拐點的坐標。",
+        "options": null,
+        "answer": "Concave up on (-∞, 1) ∪ (3, ∞); concave down on (1, 3); inflection points (1, 3) and (3, 19)",
+        "steps": [
+          "f'(x) = 4x[[sup:3]] - 24x[[sup:2]] + 36x，故 f''(x) = 12x[[sup:2]] - 48x + 36 = 12(x - 1)(x - 3)。[1M]",
+          "令 f''(x) = 0 得 x = 1 或 x = 3。[1M]",
+          "檢驗凹凸性：f''(0) = 36 > 0（凹向上）；f''(2) = -12 < 0（凹向下）；f''(4) = 36 > 0（凹向上）。[1M]",
+          "故凹向上區間為 (-∞, 1) ∪ (3, ∞)，凹向下區間為 (1, 3)。[1A]",
+          "f(1) = 1 - 8 + 18 - 8 = 3，f(3) = 81 - 216 + 162 - 8 = 19，故拐點為 (1, 3) 及 (3, 19)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = x[[sup:4]] - 8x[[sup:3]] + 18x[[sup:2]] - 8, find all real roots of f''(x) = 0, state the intervals of concavity, and give the coordinates of all points of inflection.",
+        "options": null,
+        "answer": "Concave up on (-∞, 1) ∪ (3, ∞); concave down on (1, 3); inflection points (1, 3) and (3, 19)",
+        "steps": [
+          "f'(x) = 4x[[sup:3]] - 24x[[sup:2]] + 36x, so f''(x) = 12x[[sup:2]] - 48x + 36 = 12(x - 1)(x - 3). [1M]",
+          "Setting f''(x) = 0 gives x = 1 or x = 3. [1M]",
+          "Test concavity: f''(0) = 36 > 0 (concave up); f''(2) = -12 < 0 (concave down); f''(4) = 36 > 0 (concave up). [1M]",
+          "Hence concave up on (-∞, 1) ∪ (3, ∞) and concave down on (1, 3). [1A]",
+          "f(1) = 1 - 8 + 18 - 8 = 3 and f(3) = 81 - 216 + 162 - 8 = 19, so the inflection points are (1, 3) and (3, 19). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.2-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.2",
+      "tags": [
+        "M2A2.2"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 6,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = 3x[[sup:5]] - 20x[[sup:3]] + 10。先求 f''(x) 並解 f''(x) = 0，再檢驗各根左右凹凸性是否改變，最後列出所有拐點的坐標。",
+        "options": null,
+        "answer": "Inflection points: (-[[r:2]], 28[[r:2]]+10), (0, 10), ([[r:2]], -28[[r:2]]+10)",
+        "steps": [
+          "f'(x) = 15x[[sup:4]] - 60x[[sup:2]]，故 f''(x) = 60x[[sup:3]] - 120x = 60x(x[[sup:2]] - 2)。[1M]",
+          "令 f''(x) = 0 得 x = 0 或 x = ±[[r:2]]。[1M]",
+          "檢驗四區間：取 x = -2，f''(-2) = -240 < 0（凹向下）；取 x = -1，f''(-1) = 60 > 0（凹向上）；取 x = 1，f''(1) = -60 < 0（凹向下）；取 x = 2，f''(2) = 240 > 0（凹向上）。[1M]",
+          "三個根處凹凸性均改變，故 x = -[[r:2]]、x = 0、x = [[r:2]] 皆為拐點。[1A]",
+          "f(-[[r:2]]) = 3(-4[[r:2]]) - 20(-2[[r:2]]) + 10 = -12[[r:2]] + 40[[r:2]] + 10 = 28[[r:2]] + 10；f(0) = 10。[1M]",
+          "f([[r:2]]) = 12[[r:2]] - 40[[r:2]] + 10 = -28[[r:2]] + 10，故拐點為 (-[[r:2]], 28[[r:2]] + 10)、(0, 10)、([[r:2]], -28[[r:2]] + 10)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = 3x[[sup:5]] - 20x[[sup:3]] + 10, compute f''(x), solve f''(x) = 0, check whether concavity changes at each root, and list the coordinates of all points of inflection.",
+        "options": null,
+        "answer": "Inflection points: (-[[r:2]], 28[[r:2]]+10), (0, 10), ([[r:2]], -28[[r:2]]+10)",
+        "steps": [
+          "f'(x) = 15x[[sup:4]] - 60x[[sup:2]], so f''(x) = 60x[[sup:3]] - 120x = 60x(x[[sup:2]] - 2). [1M]",
+          "Setting f''(x) = 0 gives x = 0 or x = ±[[r:2]]. [1M]",
+          "Test four regions: at x = -2, f''(-2) = -240 < 0 (concave down); at x = -1, f''(-1) = 60 > 0 (concave up); at x = 1, f''(1) = -60 < 0 (concave down); at x = 2, f''(2) = 240 > 0 (concave up). [1M]",
+          "The concavity changes at all three roots, so x = -[[r:2]], x = 0 and x = [[r:2]] are all inflection points. [1A]",
+          "f(-[[r:2]]) = 3(-4[[r:2]]) - 20(-2[[r:2]]) + 10 = -12[[r:2]] + 40[[r:2]] + 10 = 28[[r:2]] + 10; and f(0) = 10. [1M]",
+          "f([[r:2]]) = 12[[r:2]] - 40[[r:2]] + 10 = -28[[r:2]] + 10, hence the inflection points are (-[[r:2]], 28[[r:2]] + 10), (0, 10) and ([[r:2]], -28[[r:2]] + 10). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.2-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.2",
+      "tags": [
+        "M2A2.2"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - ax[[sup:2]] + bx + c，其中 a、b、c 為實常數。已知曲線 y = f(x) 在 x = 1 處有水平切線，且在 x = 2 處有拐點。求 a 與 b 之值，並驗證 x = 2 處凹凸性確實改變。",
+        "options": null,
+        "answer": "a = 6, b = 9",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 2ax + b，f''(x) = 6x - 2a。[1M]",
+          "在 x = 2 處有拐點，故 f''(2) = 0：12 - 2a = 0，得 a = 6。[1A]",
+          "在 x = 1 處有水平切線，故 f'(1) = 0：3 - 2a + b = 0。[1M]",
+          "代入 a = 6：3 - 12 + b = 0，得 b = 9。[1A]",
+          "驗證凹凸性：f''(x) = 6x - 12；f''(0) = -12 < 0（凹向下），f''(3) = 6 > 0（凹向上）。[1M]",
+          "凹凸性在 x = 2 處由下轉上，故確為拐點；結論 a = 6、b = 9。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - ax[[sup:2]] + bx + c, where a, b and c are real constants. The curve y = f(x) has a horizontal tangent at x = 1 and a point of inflection at x = 2. Find the values of a and b, and verify that the concavity changes at x = 2.",
+        "options": null,
+        "answer": "a = 6, b = 9",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 2ax + b and f''(x) = 6x - 2a. [1M]",
+          "An inflection point at x = 2 gives f''(2) = 0: 12 - 2a = 0, so a = 6. [1A]",
+          "A horizontal tangent at x = 1 gives f'(1) = 0: 3 - 2a + b = 0. [1M]",
+          "Substituting a = 6: 3 - 12 + b = 0, so b = 9. [1A]",
+          "Verify concavity: f''(x) = 6x - 12; f''(0) = -12 < 0 (concave down) and f''(3) = 6 > 0 (concave up). [1M]",
+          "The concavity changes at x = 2, confirming the inflection point; hence a = 6 and b = 9. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.3-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.3",
+      "tags": [
+        "M2A2.3"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 g(x) = x - ln(1+x)，其中 x > -1。求 g'(x)。",
+        "options": {
+          "A": "[[f:x¦1+x]]",
+          "B": "[[f:1¦1+x]]",
+          "C": "[[f:-x¦1+x]]",
+          "D": "[[f:1+x¦x]]"
+        },
+        "answer": "A",
+        "steps": [
+          "微分得 g'(x) = 1 - [[f:1¦1+x]] = [[f:x¦1+x]]。[1M]",
+          "故選 A。[1A]"
+        ],
+        "common_trap": "B：漏減常數項 1，只取負號誤算；C：分子符號寫反；D：分子分母倒置",
+        "distractor_notes": {
+          "B": "漏減常數項 1，只取負號誤算",
+          "C": "分子符號寫反",
+          "D": "分子分母倒置"
+        }
+      },
+      "emi": {
+        "stem": "Let g(x) = x - ln(1+x) where x > -1. Find g'(x).",
+        "options": {
+          "A": "[[f:x¦1+x]]",
+          "B": "[[f:1¦1+x]]",
+          "C": "[[f:-x¦1+x]]",
+          "D": "[[f:1+x¦x]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Differentiating, g'(x) = 1 - [[f:1¦1+x]] = [[f:x¦1+x]]. [1M]",
+          "Hence A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A2.3-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.3",
+      "tags": [
+        "M2A2.3"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "為證 e[[sup:x]] ≥ 1 + x 對所有實數 x 成立，設 h(x) = e[[sup:x]] - 1 - x。求 h'(x)。",
+        "options": {
+          "A": "e[[sup:x]] + 1",
+          "B": "e[[sup:x]] - 1",
+          "C": "e[[sup:x]] - x",
+          "D": "1 - e[[sup:x]]"
+        },
+        "answer": "B",
+        "steps": [
+          "微分得 h'(x) = e[[sup:x]] - 1。[1M]",
+          "故選 B。[1A]"
+        ],
+        "common_trap": "A：常數項符號誤算為 +1；C：誤對 -x 微分後保留 x；D：整體符號反轉",
+        "distractor_notes": {
+          "A": "常數項符號誤算為 +1",
+          "C": "誤對 -x 微分後保留 x",
+          "D": "整體符號反轉"
+        }
+      },
+      "emi": {
+        "stem": "To prove e[[sup:x]] ≥ 1 + x for all real x, let h(x) = e[[sup:x]] - 1 - x. Find h'(x).",
+        "options": {
+          "A": "e[[sup:x]] + 1",
+          "B": "e[[sup:x]] - 1",
+          "C": "e[[sup:x]] - x",
+          "D": "1 - e[[sup:x]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Differentiating, h'(x) = e[[sup:x]] - 1. [1M]",
+          "Hence B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2A2.3-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.3",
+      "tags": [
+        "M2A2.3"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 g(x) = x - sin x，其中 x ≥ 0。求 g'(x)。",
+        "options": {
+          "A": "cos x - 1",
+          "B": "sin x - 1",
+          "C": "1 - cos x",
+          "D": "1 - sin x"
+        },
+        "answer": "C",
+        "steps": [
+          "微分得 g'(x) = 1 - cos x。[1M]",
+          "故選 C。[1A]"
+        ],
+        "common_trap": "A：兩項符號對調；B：誤以為 [[f:d¦dx]](x) = sin x；D：誤對 sin x 微分為 sin x 再變號",
+        "distractor_notes": {
+          "A": "兩項符號對調",
+          "B": "誤以為 [[f:d¦dx]](x) = sin x",
+          "D": "誤對 sin x 微分為 sin x 再變號"
+        }
+      },
+      "emi": {
+        "stem": "Let g(x) = x - sin x where x ≥ 0. Find g'(x).",
+        "options": {
+          "A": "cos x - 1",
+          "B": "sin x - 1",
+          "C": "1 - cos x",
+          "D": "1 - sin x"
+        },
+        "answer": "C",
+        "steps": [
+          "Differentiating, g'(x) = 1 - cos x. [1M]",
+          "Hence C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2A2.3-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.3",
+      "tags": [
+        "M2A2.3"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 g(x) = x - sin x，其中 x ≥ 0。證明 sin x ≤ x。",
+        "options": null,
+        "answer": "sin x ≤ x for x ≥ 0",
+        "steps": [
+          "微分得 g'(x) = 1 - cos x。因 0 ≤ cos x ≤ 1，故 g'(x) ≥ 0，即 g(x) 在 x ≥ 0 上遞增。[1M]",
+          "又 g(0) = 0 - sin 0 = 0。[1M]",
+          "故對 x ≥ 0 有 g(x) ≥ g(0) = 0，即 x - sin x ≥ 0，亦即 sin x ≤ x。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let g(x) = x - sin x where x ≥ 0. Prove that sin x ≤ x.",
+        "options": null,
+        "answer": "sin x ≤ x for x ≥ 0",
+        "steps": [
+          "Differentiating, g'(x) = 1 - cos x. Since 0 ≤ cos x ≤ 1, we have g'(x) ≥ 0, so g(x) is increasing on x ≥ 0. [1M]",
+          "Also g(0) = 0 - sin 0 = 0. [1M]",
+          "Hence for x ≥ 0, g(x) ≥ g(0) = 0, i.e. x - sin x ≥ 0, so sin x ≤ x. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2A2.3-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.3",
+      "tags": [
+        "M2A2.3"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 g(x) = e[[sup:x]] - ex，其中 x 為實數。證明 e[[sup:x]] ≥ ex 對所有實數 x 成立。",
+        "options": null,
+        "answer": "e[[sup:x]] ≥ ex for all real x",
+        "steps": [
+          "微分得 g'(x) = e[[sup:x]] - e。[1M]",
+          "令 g'(x) = 0 得 e[[sup:x]] = e，即 x = 1。當 x < 1 時 g'(x) < 0；當 x > 1 時 g'(x) > 0，故 x = 1 為極小點。[1M]",
+          "計算 g(1) = e - e · 1 = 0。[1M]",
+          "故 g(x) ≥ g(1) = 0，即 e[[sup:x]] ≥ ex 對所有實數 x 成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let g(x) = e[[sup:x]] - ex where x is real. Prove that e[[sup:x]] ≥ ex for all real x.",
+        "options": null,
+        "answer": "e[[sup:x]] ≥ ex for all real x",
+        "steps": [
+          "Differentiating, g'(x) = e[[sup:x]] - e. [1M]",
+          "Setting g'(x) = 0 gives e[[sup:x]] = e, i.e. x = 1. For x < 1, g'(x) < 0; for x > 1, g'(x) > 0, so x = 1 is a minimum point. [1M]",
+          "Compute g(1) = e - e · 1 = 0. [1M]",
+          "Hence g(x) ≥ g(1) = 0, i.e. e[[sup:x]] ≥ ex for all real x. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2A2.3-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.3",
+      "tags": [
+        "M2A2.3"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 g(x) = tan x - x，其中 0 ≤ x < [[f:π¦2]]。證明 tan x ≥ x。",
+        "options": null,
+        "answer": "tan x ≥ x for 0 ≤ x < [[f:π¦2]]",
+        "steps": [
+          "微分得 g'(x) = sec[[sup:2]] x - 1。[1M]",
+          "由恆等式 sec[[sup:2]] x - 1 = tan[[sup:2]] x，而 tan[[sup:2]] x ≥ 0，故 g'(x) ≥ 0。[1M]",
+          "故 g(x) 在 0 ≤ x < [[f:π¦2]] 上遞增。[1M]",
+          "又 g(0) = tan 0 - 0 = 0。[1M]",
+          "故對 0 ≤ x < [[f:π¦2]] 有 g(x) ≥ g(0) = 0，即 tan x ≥ x。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let g(x) = tan x - x where 0 ≤ x < [[f:π¦2]]. Prove that tan x ≥ x.",
+        "options": null,
+        "answer": "tan x ≥ x for 0 ≤ x < [[f:π¦2]]",
+        "steps": [
+          "Differentiating, g'(x) = sec[[sup:2]] x - 1. [1M]",
+          "Using the identity sec[[sup:2]] x - 1 = tan[[sup:2]] x and tan[[sup:2]] x ≥ 0, we have g'(x) ≥ 0. [1M]",
+          "Hence g(x) is increasing on 0 ≤ x < [[f:π¦2]]. [1M]",
+          "Also g(0) = tan 0 - 0 = 0. [1M]",
+          "Therefore for 0 ≤ x < [[f:π¦2]], g(x) ≥ g(0) = 0, i.e. tan x ≥ x. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2A2.3-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A2.3",
+      "tags": [
+        "M2A2.3"
+      ],
+      "l3_tab_id": "M2APP-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "證明對任意 x > 0，[[f:x¦1+x]] < ln(1+x) < x。",
+        "options": null,
+        "answer": "[[f:x¦1+x]] < ln(1+x) < x for x > 0",
+        "steps": [
+          "設 g[[sub:1]](x) = x - ln(1+x)，則 g[[sub:1]]'(x) = 1 - [[f:1¦1+x]] = [[f:x¦1+x]] > 0 對 x > 0 成立，故 g[[sub:1]] 在 x > 0 上遞增。[1M]",
+          "又 g[[sub:1]](0) = 0，故對 x > 0 有 g[[sub:1]](x) > 0，即 ln(1+x) < x。[1A]",
+          "設 g[[sub:2]](x) = ln(1+x) - [[f:x¦1+x]]，則 g[[sub:2]]'(x) = [[f:1¦1+x]] - [[f:1¦(1+x)[[sup:2]]]] = [[f:x¦(1+x)[[sup:2]]]] > 0 對 x > 0 成立，故 g[[sub:2]] 在 x > 0 上遞增。[1M]",
+          "又 g[[sub:2]](0) = 0，故對 x > 0 有 g[[sub:2]](x) > 0，即 ln(1+x) > [[f:x¦1+x]]。[1A]",
+          "綜合 (2) 及 (4)，對任意 x > 0 有 [[f:x¦1+x]] < ln(1+x) < x。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove that for all x > 0, [[f:x¦1+x]] < ln(1+x) < x.",
+        "options": null,
+        "answer": "[[f:x¦1+x]] < ln(1+x) < x for x > 0",
+        "steps": [
+          "Let g[[sub:1]](x) = x - ln(1+x). Then g[[sub:1]]'(x) = 1 - [[f:1¦1+x]] = [[f:x¦1+x]] > 0 for x > 0, so g[[sub:1]] is increasing on x > 0. [1M]",
+          "Also g[[sub:1]](0) = 0, hence for x > 0, g[[sub:1]](x) > 0, i.e. ln(1+x) < x. [1A]",
+          "Let g[[sub:2]](x) = ln(1+x) - [[f:x¦1+x]]. Then g[[sub:2]]'(x) = [[f:1¦1+x]] - [[f:1¦(1+x)[[sup:2]]]] = [[f:x¦(1+x)[[sup:2]]]] > 0 for x > 0, so g[[sub:2]] is increasing on x > 0. [1M]",
+          "Also g[[sub:2]](0) = 0, hence for x > 0, g[[sub:2]](x) > 0, i.e. ln(1+x) > [[f:x¦1+x]]. [1A]",
+          "Combining (2) and (4), for all x > 0, [[f:x¦1+x]] < ln(1+x) < x. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2A3.1-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.1",
+      "tags": [
+        "M2A3.1"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "函數 y = [[f:2x + 1¦x - 3]] 的垂直漸近線方程為何？",
+        "options": {
+          "A": "x = 3",
+          "B": "x = -3",
+          "C": "x = -[[f:1¦2]]",
+          "D": "y = 3"
+        },
+        "answer": "A",
+        "steps": [
+          "令分母 x - 3 = 0，解得 x = 3。[1M]",
+          "故垂直漸近線為 x = 3，選 A。[1A]"
+        ],
+        "common_trap": "B：誤把分母常數變號；C：錯誤地以分子為零求漸近線；D：混淆水平與垂直漸近線",
+        "distractor_notes": {
+          "B": "誤把分母常數變號",
+          "C": "錯誤地以分子為零求漸近線",
+          "D": "混淆水平與垂直漸近線"
+        }
+      },
+      "emi": {
+        "stem": "What is the equation of the vertical asymptote of y = [[f:2x + 1¦x - 3]]?",
+        "options": {
+          "A": "x = 3",
+          "B": "x = -3",
+          "C": "x = -[[f:1¦2]]",
+          "D": "y = 3"
+        },
+        "answer": "A",
+        "steps": [
+          "Set the denominator x - 3 = 0, giving x = 3. [1M]",
+          "Hence the vertical asymptote is x = 3, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.1-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.1",
+      "tags": [
+        "M2A3.1"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "對有理函數 y = [[f:3x + 2¦x + 4]]，其水平漸近線為何？",
+        "options": {
+          "A": "y = 2",
+          "B": "y = 3",
+          "C": "y = 0",
+          "D": "y = 4"
+        },
+        "answer": "B",
+        "steps": [
+          "分子與分母同為一次，水平漸近線為首項係數之比 y = [[f:3¦1]] = 3。[1M]",
+          "故水平漸近線為 y = 3，選 B。[1A]"
+        ],
+        "common_trap": "A：誤取分子常數項；C：誤認為零次數比而有零漸近線；D：誤取分母常數項",
+        "distractor_notes": {
+          "A": "誤取分子常數項",
+          "C": "誤認為零次數比而有零漸近線",
+          "D": "誤取分母常數項"
+        }
+      },
+      "emi": {
+        "stem": "Determine the horizontal asymptote of the rational function y = [[f:3x + 2¦x + 4]].",
+        "options": {
+          "A": "y = 2",
+          "B": "y = 3",
+          "C": "y = 0",
+          "D": "y = 4"
+        },
+        "answer": "B",
+        "steps": [
+          "Both numerator and denominator are linear, so the horizontal asymptote is the ratio of leading coefficients y = [[f:3¦1]] = 3. [1M]",
+          "Hence the horizontal asymptote is y = 3, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.1-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.1",
+      "tags": [
+        "M2A3.1"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "將 y = [[f:x[[sup:2]] - 1¦x + 2]] 化為 y = ax + b + [[f:r¦x + 2]] 之形式後，其斜漸近線方程為何？",
+        "options": {
+          "A": "y = x + 2",
+          "B": "y = x - 1",
+          "C": "y = x - 2",
+          "D": "y = x + 1"
+        },
+        "answer": "C",
+        "steps": [
+          "以長除法得 x[[sup:2]] - 1 = (x + 2)(x - 2) + 3，故 y = x - 2 + [[f:3¦x + 2]]。[1M]",
+          "斜漸近線為 y = x - 2，選 C。[1A]"
+        ],
+        "common_trap": "A：誤把分母常數直接加入商；B：商的常數項符號出錯；D：餘數誤併入商的常數項",
+        "distractor_notes": {
+          "A": "誤把分母常數直接加入商",
+          "B": "商的常數項符號出錯",
+          "D": "餘數誤併入商的常數項"
+        }
+      },
+      "emi": {
+        "stem": "After rewriting y = [[f:x[[sup:2]] - 1¦x + 2]] in the form y = ax + b + [[f:r¦x + 2]], what is its oblique asymptote?",
+        "options": {
+          "A": "y = x + 2",
+          "B": "y = x - 1",
+          "C": "y = x - 2",
+          "D": "y = x + 1"
+        },
+        "answer": "C",
+        "steps": [
+          "Long division gives x[[sup:2]] - 1 = (x + 2)(x - 2) + 3, so y = x - 2 + [[f:3¦x + 2]]. [1M]",
+          "The oblique asymptote is y = x - 2, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.1-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.1",
+      "tags": [
+        "M2A3.1"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "把 y = [[f:2x[[sup:2]] + 5x + 4¦x + 2]] 表成 y = ax + b + [[f:r¦x + 2]] 之形式，並寫出所有漸近線方程。",
+        "options": null,
+        "answer": "x = -2; y = 2x + 1",
+        "steps": [
+          "以長除法：2x[[sup:2]] + 5x + 4 = (x + 2)(2x + 1) + 2。[1M]",
+          "故 y = 2x + 1 + [[f:2¦x + 2]]。[1M]",
+          "令分母 x + 2 = 0 得垂直漸近線 x = -2。[1M]",
+          "斜漸近線為 y = 2x + 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Express y = [[f:2x[[sup:2]] + 5x + 4¦x + 2]] in the form y = ax + b + [[f:r¦x + 2]] and state all asymptotes.",
+        "options": null,
+        "answer": "x = -2; y = 2x + 1",
+        "steps": [
+          "By long division, 2x[[sup:2]] + 5x + 4 = (x + 2)(2x + 1) + 2. [1M]",
+          "Hence y = 2x + 1 + [[f:2¦x + 2]]. [1M]",
+          "Setting the denominator x + 2 = 0 gives the vertical asymptote x = -2. [1M]",
+          "The oblique asymptote is y = 2x + 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.1-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.1",
+      "tags": [
+        "M2A3.1"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 y = [[f:x[[sup:3]] - 2x[[sup:2]] + 3¦x[[sup:2]] - 1]] 為 y = ax + b + [[f:r(x)¦x[[sup:2]] - 1]] 之形式，並列出全部漸近線方程。",
+        "options": null,
+        "answer": "x = 1; y = x - 2",
+        "steps": [
+          "以長除法：x[[sup:3]] - 2x[[sup:2]] + 3 = (x[[sup:2]] - 1)(x - 2) + (x + 1)。[1M]",
+          "故 y = x - 2 + [[f:x + 1¦x[[sup:2]] - 1]] = x - 2 + [[f:1¦x - 1]]（x ≠ -1）。[1M]",
+          "分子之 x[[sup:3]] - 2x[[sup:2]] + 3 = (x + 1)(x[[sup:2]] - 3x + 3) 含因式 (x + 1)，與分母之 (x + 1) 可約去，故 x = -1 為可去不連續點（洞），其極限為 -1 - 2 + [[f:1¦-2]] = -[[f:7¦2]]，並非垂直漸近線。[1M]",
+          "垂直漸近線僅 x = 1；因分子次數較分母高一次，斜漸近線為 y = x - 2。[1M]",
+          "全部漸近線：x = 1、y = x - 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Rewrite y = [[f:x[[sup:3]] - 2x[[sup:2]] + 3¦x[[sup:2]] - 1]] as y = ax + b + [[f:r(x)¦x[[sup:2]] - 1]] and list every asymptote.",
+        "options": null,
+        "answer": "x = 1; y = x - 2",
+        "steps": [
+          "By long division, x[[sup:3]] - 2x[[sup:2]] + 3 = (x[[sup:2]] - 1)(x - 2) + (x + 1). [1M]",
+          "Hence y = x - 2 + [[f:x + 1¦x[[sup:2]] - 1]] = x - 2 + [[f:1¦x - 1]] (x ≠ -1). [1M]",
+          "The numerator x[[sup:3]] - 2x[[sup:2]] + 3 = (x + 1)(x[[sup:2]] - 3x + 3) shares the factor (x + 1) with the denominator, so x = -1 is a removable discontinuity (hole) with limit -1 - 2 + [[f:1¦-2]] = -[[f:7¦2]], not a vertical asymptote. [1M]",
+          "The only vertical asymptote is x = 1; since the numerator is one degree higher than the denominator, the oblique asymptote is y = x - 2. [1M]",
+          "All asymptotes: x = 1, y = x - 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.1-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.1",
+      "tags": [
+        "M2A3.1"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 y = [[f:3x[[sup:2]] - 2x + 5¦x[[sup:2]] + x - 2]] 的所有漸近線方程。",
+        "options": null,
+        "answer": "x = -2; x = 1; y = 3",
+        "steps": [
+          "分解分母 x[[sup:2]] + x - 2 = (x + 2)(x - 1) = 0。[1M]",
+          "故垂直漸近線為 x = -2 及 x = 1。[1M]",
+          "分子分母同為二次，水平漸近線為首項係數之比 y = [[f:3¦1]] = 3。[1M]",
+          "全部漸近線：x = -2、x = 1、y = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find all asymptotes of y = [[f:3x[[sup:2]] - 2x + 5¦x[[sup:2]] + x - 2]].",
+        "options": null,
+        "answer": "x = -2; x = 1; y = 3",
+        "steps": [
+          "Factorise the denominator x[[sup:2]] + x - 2 = (x + 2)(x - 1) = 0. [1M]",
+          "Hence the vertical asymptotes are x = -2 and x = 1. [1M]",
+          "Both numerator and denominator are quadratic, so the horizontal asymptote is the ratio of leading coefficients y = [[f:3¦1]] = 3. [1M]",
+          "All asymptotes: x = -2, x = 1, y = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.1-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.1",
+      "tags": [
+        "M2A3.1"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = [[f:x[[sup:2]] + 2x¦x - 1]]。將其化為 y = ax + b + [[f:r¦x - 1]] 之形式，寫出所有漸近線方程，並判斷曲線是否與斜漸近線相交。",
+        "options": null,
+        "answer": "x = 1; y = x + 3; no intersection",
+        "steps": [
+          "以長除法：x[[sup:2]] + 2x = (x - 1)(x + 3) + 3。[1M]",
+          "故 y = x + 3 + [[f:3¦x - 1]]。[1M]",
+          "令分母 x - 1 = 0 得垂直漸近線 x = 1。[1M]",
+          "斜漸近線為 y = x + 3。[1M]",
+          "求與斜漸近線之交點：令 [[f:3¦x - 1]] = 0，此方程無實數解。[1M]",
+          "故曲線不與斜漸近線相交；全部漸近線為 x = 1 及 y = x + 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given y = [[f:x[[sup:2]] + 2x¦x - 1]], rewrite it as y = ax + b + [[f:r¦x - 1]], state all asymptotes, and determine whether the curve intersects its oblique asymptote.",
+        "options": null,
+        "answer": "x = 1; y = x + 3; no intersection",
+        "steps": [
+          "By long division, x[[sup:2]] + 2x = (x - 1)(x + 3) + 3. [1M]",
+          "Hence y = x + 3 + [[f:3¦x - 1]]. [1M]",
+          "Setting the denominator x - 1 = 0 gives the vertical asymptote x = 1. [1M]",
+          "The oblique asymptote is y = x + 3. [1M]",
+          "For intersection with the oblique asymptote, set [[f:3¦x - 1]] = 0, which has no real solution. [1M]",
+          "Thus the curve does not intersect its oblique asymptote; all asymptotes are x = 1 and y = x + 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.2-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.2",
+      "tags": [
+        "M2A3.2"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:2x - 1¦x[[sup:2]] - 9]]。求 f(x) 的垂直漸近線。",
+        "options": {
+          "A": "x = 3 及 x = -3",
+          "B": "x = 3 及 x = 9",
+          "C": "x = -3 及 x = 9",
+          "D": "x = 9 及 x = -9"
+        },
+        "answer": "A",
+        "steps": [
+          "令分母為零：x[[sup:2]] - 9 = 0，即 (x - 3)(x + 3) = 0。[1M]",
+          "故 x = 3 或 x = -3，選 A。[1A]"
+        ],
+        "common_trap": "B：把 -3 誤算為 9；C：把 3 誤算為 9；D：直接取 x[[sup:2]] 項係數 9 開平方得 ± 9",
+        "distractor_notes": {
+          "B": "把 -3 誤算為 9",
+          "C": "把 3 誤算為 9",
+          "D": "直接取 x[[sup:2]] 項係數 9 開平方得 ± 9"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:2x - 1¦x[[sup:2]] - 9]]. Find the vertical asymptotes of f(x).",
+        "options": {
+          "A": "x = 3 and x = -3",
+          "B": "x = 3 and x = 9",
+          "C": "x = -3 and x = 9",
+          "D": "x = 9 and x = -9"
+        },
+        "answer": "A",
+        "steps": [
+          "Set the denominator to zero: x[[sup:2]] - 9 = 0, i.e. (x - 3)(x + 3) = 0. [1M]",
+          "Hence x = 3 or x = -3, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.2-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.2",
+      "tags": [
+        "M2A3.2"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:3x[[sup:2]] + x + 1¦x[[sup:2]] + 2]]。求 f(x) 的水平漸近線。",
+        "options": {
+          "A": "y = 1",
+          "B": "y = 0",
+          "C": "y = 3",
+          "D": "y = [[f:1¦2]]"
+        },
+        "answer": "C",
+        "steps": [
+          "分子與分母最高次同為 x[[sup:2]]，水平漸近線為最高次係數之比 y = [[f:3¦1]] = 3。[1M]",
+          "故 y = 3，選 C。[1A]"
+        ],
+        "common_trap": "A：誤取常數項之比 [[f:1¦2]] 後再約分；B：誤認分子次數低於分母；D：誤取常數項與最高次係數之比 [[f:1¦2]]",
+        "distractor_notes": {
+          "A": "誤取常數項之比 [[f:1¦2]] 後再約分",
+          "B": "誤認分子次數低於分母",
+          "D": "誤取常數項與最高次係數之比 [[f:1¦2]]"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:3x[[sup:2]] + x + 1¦x[[sup:2]] + 2]]. Find the horizontal asymptote of f(x).",
+        "options": {
+          "A": "y = 1",
+          "B": "y = 0",
+          "C": "y = 3",
+          "D": "y = [[f:1¦2]]"
+        },
+        "answer": "C",
+        "steps": [
+          "The leading terms of numerator and denominator are both x[[sup:2]], so the horizontal asymptote is y = [[f:3¦1]] = 3. [1M]",
+          "Hence y = 3, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.2-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.2",
+      "tags": [
+        "M2A3.2"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = 2x[[sup:2]] - 8x + 5。求 f(x) 的極小點。",
+        "options": {
+          "A": "(2, 5)",
+          "B": "(2, -3)",
+          "C": "(-2, -3)",
+          "D": "(-2, 5)"
+        },
+        "answer": "B",
+        "steps": [
+          "極小點的 x 坐標為 x = -[[f:-8¦2(2)]] = 2。[1M]",
+          "代入得 f(2) = 8 - 16 + 5 = -3，故極小點為 (2, -3)，選 B。[1A]"
+        ],
+        "common_trap": "A：求得 x = 2 後未計算 y 而誤取常數項 5；C：x 坐標符號寫反；D：x 坐標符號寫反且未計算 y",
+        "distractor_notes": {
+          "A": "求得 x = 2 後未計算 y 而誤取常數項 5",
+          "C": "x 坐標符號寫反",
+          "D": "x 坐標符號寫反且未計算 y"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = 2x[[sup:2]] - 8x + 5. Find the minimum point of f(x).",
+        "options": {
+          "A": "(2, 5)",
+          "B": "(2, -3)",
+          "C": "(-2, -3)",
+          "D": "(-2, 5)"
+        },
+        "answer": "B",
+        "steps": [
+          "The x-coordinate of the minimum point is x = -[[f:-8¦2(2)]] = 2. [1M]",
+          "Substituting gives f(2) = 8 - 16 + 5 = -3, so the minimum point is (2, -3), hence B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.2-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.2",
+      "tags": [
+        "M2A3.2"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:x - 1¦x + 2]]。求 f(x) 的定義域、截距及漸近線。",
+        "options": null,
+        "answer": "定義域 x ≠ -2；x 截距 (1, 0)；y 截距 (0, -[[f:1¦2]])；垂直漸近線 x = -2；水平漸近線 y = 1",
+        "steps": [
+          "定義域：分母 x + 2 ≠ 0，故 x ≠ -2。[1M]",
+          "x 截距：令 x - 1 = 0 得 x = 1，即 (1, 0)；y 截距：f(0) = [[f:-1¦2]] = -[[f:1¦2]]，即 (0, -[[f:1¦2]])。[1M]",
+          "垂直漸近線：x = -2；水平漸近線：y = [[f:1¦1]] = 1。[1M]",
+          "綜上，定義域 x ≠ -2，截距為 (1, 0) 及 (0, -[[f:1¦2]])，漸近線為 x = -2 及 y = 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:x - 1¦x + 2]]. Find the domain, intercepts and asymptotes of f(x).",
+        "options": null,
+        "answer": "定義域 x ≠ -2；x 截距 (1, 0)；y 截距 (0, -[[f:1¦2]])；垂直漸近線 x = -2；水平漸近線 y = 1",
+        "steps": [
+          "Domain: the denominator x + 2 ≠ 0, so x ≠ -2. [1M]",
+          "x-intercept: set x - 1 = 0 giving x = 1, i.e. (1, 0); y-intercept: f(0) = [[f:-1¦2]] = -[[f:1¦2]], i.e. (0, -[[f:1¦2]]). [1M]",
+          "Vertical asymptote: x = -2; horizontal asymptote: y = [[f:1¦1]] = 1. [1M]",
+          "In summary, the domain is x ≠ -2, the intercepts are (1, 0) and (0, -[[f:1¦2]]), and the asymptotes are x = -2 and y = 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.2-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.2",
+      "tags": [
+        "M2A3.2"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:x¦x[[sup:2]] - 1]]。求 f(x) 的垂直漸近線及水平漸近線，並判斷當 x → 1[[sup:+]] 時 f(x) 的趨向。",
+        "options": null,
+        "answer": "垂直漸近線 x = 1 及 x = -1；水平漸近線 y = 0；當 x → 1[[sup:+]] 時 f(x) → +∞",
+        "steps": [
+          "令分母 x[[sup:2]] - 1 = 0 得 (x - 1)(x + 1) = 0，故垂直漸近線為 x = 1 及 x = -1。[1M]",
+          "分子次數低於分母，故水平漸近線為 y = 0。[1M]",
+          "當 x → 1[[sup:+]] 時，分子 x → 1 為正，分母 (x - 1)(x + 1) → 0[[sup:+]] · 2 = 0[[sup:+]]，故 f(x) → +∞。[1M]",
+          "綜上，垂直漸近線 x = ± 1，水平漸近線 y = 0，且 x → 1[[sup:+]] 時 f(x) → +∞。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:x¦x[[sup:2]] - 1]]. Find the vertical and horizontal asymptotes of f(x), and determine the behaviour of f(x) as x → 1[[sup:+]].",
+        "options": null,
+        "answer": "垂直漸近線 x = 1 及 x = -1；水平漸近線 y = 0；當 x → 1[[sup:+]] 時 f(x) → +∞",
+        "steps": [
+          "Setting the denominator x[[sup:2]] - 1 = 0 gives (x - 1)(x + 1) = 0, so the vertical asymptotes are x = 1 and x = -1. [1M]",
+          "The degree of the numerator is less than that of the denominator, so the horizontal asymptote is y = 0. [1M]",
+          "As x → 1[[sup:+]], the numerator x → 1 is positive and the denominator (x - 1)(x + 1) → 0[[sup:+]] · 2 = 0[[sup:+]], so f(x) → +∞. [1M]",
+          "In summary, the vertical asymptotes are x = ± 1, the horizontal asymptote is y = 0, and f(x) → +∞ as x → 1[[sup:+]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.2-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.2",
+      "tags": [
+        "M2A3.2"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 6,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:x[[sup:2]] - 4¦x[[sup:2]] + 2x]]。求 f(x) 的定義域、可去間斷點（如有）、截距及漸近線，並描述曲線在垂直漸近線兩側的趨向。",
+        "options": null,
+        "answer": "定義域 x ≠ 0 且 x ≠ -2；可去間斷點 (-2, 2)；x 截距 (2, 0)；無 y 截距；垂直漸近線 x = 0；水平漸近線 y = 1；x → 0[[sup:+]] 時 f(x) → -∞，x → 0[[sup:-]] 時 f(x) → +∞",
+        "steps": [
+          "因式分解得 f(x) = [[f:(x - 2)(x + 2)¦x(x + 2)]]。定義域為 x ≠ 0 且 x ≠ -2。[1M]",
+          "x = -2 時分子分母同時為零，約分後 f(x) = [[f:x - 2¦x]]，故 x = -2 為可去間斷點，對應 y = [[f:-2 - 2¦-2]] = 2，即 (-2, 2)。[1M]",
+          "x 截距：令 x - 2 = 0 得 (2, 0)；y 截距不存在（x = 0 時無定義）。[1M]",
+          "垂直漸近線為 x = 0；水平漸近線為 y = [[f:1¦1]] = 1。[1M]",
+          "當 x → 0[[sup:+]] 時 [[f:x - 2¦x]] → -∞；當 x → 0[[sup:-]] 時 [[f:x - 2¦x]] → +∞。[1M]",
+          "綜上，定義域 x ≠ 0, -2，可去間斷點 (-2, 2)，x 截距 (2, 0)，無 y 截距，漸近線 x = 0 及 y = 1，且 x → 0[[sup:+]] 時 f(x) → -∞、x → 0[[sup:-]] 時 f(x) → +∞。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:x[[sup:2]] - 4¦x[[sup:2]] + 2x]]. Find the domain, removable discontinuity (if any), intercepts and asymptotes of f(x), and describe the behaviour of the curve on both sides of the vertical asymptote.",
+        "options": null,
+        "answer": "定義域 x ≠ 0 且 x ≠ -2；可去間斷點 (-2, 2)；x 截距 (2, 0)；無 y 截距；垂直漸近線 x = 0；水平漸近線 y = 1；x → 0[[sup:+]] 時 f(x) → -∞，x → 0[[sup:-]] 時 f(x) → +∞",
+        "steps": [
+          "Factorising gives f(x) = [[f:(x - 2)(x + 2)¦x(x + 2)]]. The domain is x ≠ 0 and x ≠ -2. [1M]",
+          "At x = -2 both numerator and denominator vanish; after cancellation f(x) = [[f:x - 2¦x]], so x = -2 is a removable discontinuity with y = [[f:-2 - 2¦-2]] = 2, i.e. (-2, 2). [1M]",
+          "x-intercept: set x - 2 = 0 giving (2, 0); there is no y-intercept (f is undefined at x = 0). [1M]",
+          "The vertical asymptote is x = 0; the horizontal asymptote is y = [[f:1¦1]] = 1. [1M]",
+          "As x → 0[[sup:+]], [[f:x - 2¦x]] → -∞; as x → 0[[sup:-]], [[f:x - 2¦x]] → +∞. [1M]",
+          "In summary, the domain is x ≠ 0, -2, the removable discontinuity is (-2, 2), the x-intercept is (2, 0) with no y-intercept, the asymptotes are x = 0 and y = 1, and f(x) → -∞ as x → 0[[sup:+]] while f(x) → +∞ as x → 0[[sup:-]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.2-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.2",
+      "tags": [
+        "M2A3.2"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:2x¦x[[sup:2]] + 1]]。求 f(x) 的定義域及對稱性，並求其極值與漸近線，描述曲線在無窮遠的趨向。",
+        "options": null,
+        "answer": "定義域為一切實數；奇函數，對稱於原點；極大點 (1, 1)、極小點 (-1, -1)；水平漸近線 y = 0；x → +∞ 時 f(x) → 0[[sup:+]]，x → -∞ 時 f(x) → 0[[sup:-]]",
+        "steps": [
+          "定義域：分母 x[[sup:2]] + 1 ≠ 0 恆成立，故定義域為一切實數。[1M]",
+          "對稱性：f(-x) = [[f:-2x¦x[[sup:2]] + 1]] = -f(x)，故 f 為奇函數，圖形對稱於原點。[1M]",
+          "f'(x) = [[f:2(x[[sup:2]] + 1) - 2x · 2x¦(x[[sup:2]] + 1)[[sup:2]]]] = [[f:2(1 - x[[sup:2]])¦(x[[sup:2]] + 1)[[sup:2]]]]；令 f'(x) = 0 得 x = ± 1。[1M]",
+          "f(1) = 1 為極大值，f(-1) = -1 為極小值，故極大點 (1, 1)、極小點 (-1, -1)。[1M]",
+          "分子次數低於分母，水平漸近線為 y = 0；當 x → +∞ 時 f(x) → 0[[sup:+]]，當 x → -∞ 時 f(x) → 0[[sup:-]]。[1M]",
+          "綜上，定義域為一切實數，f 為奇函數，極大點 (1, 1)、極小點 (-1, -1)，水平漸近線 y = 0，且 x → +∞ 時 f(x) → 0[[sup:+]]、x → -∞ 時 f(x) → 0[[sup:-]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:2x¦x[[sup:2]] + 1]]. Find the domain and symmetry of f(x), determine its extrema and asymptotes, and describe the behaviour of the curve at infinity.",
+        "options": null,
+        "answer": "定義域為一切實數；奇函數，對稱於原點；極大點 (1, 1)、極小點 (-1, -1)；水平漸近線 y = 0；x → +∞ 時 f(x) → 0[[sup:+]]，x → -∞ 時 f(x) → 0[[sup:-]]",
+        "steps": [
+          "Domain: the denominator x[[sup:2]] + 1 ≠ 0 for all real x, so the domain is all real numbers. [1M]",
+          "Symmetry: f(-x) = [[f:-2x¦x[[sup:2]] + 1]] = -f(x), so f is an odd function and the graph is symmetric about the origin. [1M]",
+          "f'(x) = [[f:2(x[[sup:2]] + 1) - 2x · 2x¦(x[[sup:2]] + 1)[[sup:2]]]] = [[f:2(1 - x[[sup:2]])¦(x[[sup:2]] + 1)[[sup:2]]]]; setting f'(x) = 0 gives x = ± 1. [1M]",
+          "f(1) = 1 is a maximum and f(-1) = -1 is a minimum, giving the maximum point (1, 1) and the minimum point (-1, -1). [1M]",
+          "The degree of the numerator is less than that of the denominator, so the horizontal asymptote is y = 0; as x → +∞, f(x) → 0[[sup:+]], and as x → -∞, f(x) → 0[[sup:-]]. [1M]",
+          "In summary, the domain is all real numbers, f is odd, the maximum point is (1, 1) and the minimum point is (-1, -1), the horizontal asymptote is y = 0, with f(x) → 0[[sup:+]] as x → +∞ and f(x) → 0[[sup:-]] as x → -∞. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.3-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.3",
+      "tags": [
+        "M2A3.3"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = [[f:x[[sup:2]]+1¦x[[sup:2]]+2]]，方程 f(x) = 1 的實根個數為何？",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "3"
+        },
+        "answer": "A",
+        "steps": [
+          "水平漸近線為 y = 1，且 [[f:x[[sup:2]]+1¦x[[sup:2]]+2]] = 1 - [[f:1¦x[[sup:2]]+2]] < 1 對所有實數 x 成立。[1M]",
+          "故方程 f(x) = 1 無實根，實根個數為 0。[1A]"
+        ],
+        "common_trap": "B：誤以為 x=0 時 f(x)=1；C：誤認漸近線為可達之值；D：混淆重根與相異實根",
+        "distractor_notes": {
+          "B": "誤以為 x=0 時 f(x)=1",
+          "C": "誤認漸近線為可達之值",
+          "D": "混淆重根與相異實根"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:x[[sup:2]]+1¦x[[sup:2]]+2]]. How many real roots does the equation f(x) = 1 have?",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "3"
+        },
+        "answer": "A",
+        "steps": [
+          "The horizontal asymptote is y = 1, and [[f:x[[sup:2]]+1¦x[[sup:2]]+2]] = 1 - [[f:1¦x[[sup:2]]+2]] < 1 for all real x. [1M]",
+          "Hence f(x) = 1 has no real root, so the number of real roots is 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.3-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.3",
+      "tags": [
+        "M2A3.3"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 x > 0，方程 x + [[f:4¦x]] = 4 的正實根個數為何？",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "3"
+        },
+        "answer": "B",
+        "steps": [
+          "設 f(x) = x + [[f:4¦x]]，則 f'(x) = 1 - [[f:4¦x[[sup:2]]]]；令 f'(x)=0 得 x=2，f(2)=4 為極小值。[1M]",
+          "因 k=4 恰等於極小值，方程恰有一個正實根 x=2，故個數為 1。[1A]"
+        ],
+        "common_trap": "A：誤判極小值嚴格大於 4；C：誤將極小值處視為兩根；D：混淆判別式與根個數",
+        "distractor_notes": {
+          "A": "誤判極小值嚴格大於 4",
+          "C": "誤將極小值處視為兩根",
+          "D": "混淆判別式與根個數"
+        }
+      },
+      "emi": {
+        "stem": "For x > 0, how many positive real roots does x + [[f:4¦x]] = 4 have?",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "3"
+        },
+        "answer": "B",
+        "steps": [
+          "Let f(x) = x + [[f:4¦x]]; then f'(x) = 1 - [[f:4¦x[[sup:2]]]], giving x = 2 with f(2) = 4 as the minimum. [1M]",
+          "Since k = 4 equals the minimum, the equation has exactly one positive real root (x = 2), so the answer is 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.3-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.3",
+      "tags": [
+        "M2A3.3"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - 3x。(a) 求 f 的所有駐點及對應函數值。(b) 由此確定 k 的取值範圍，使方程 f(x) = k 恰有三個相異實根。",
+        "options": null,
+        "answer": "-2 < k < 2",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 3 = 3(x-1)(x+1)；令 f'(x)=0 得 x=1 或 x=-1。[1M]",
+          "f(1) = -2 為極小值，f(-1) = 2 為極大值。[1M]",
+          "當 x → -∞ 時 f(x) → -∞，當 x → +∞ 時 f(x) → +∞；在極大值與極小值之間曲線穿越水平線 y=k 三次。[1M]",
+          "故 f(x)=k 恰有三個相異實根當且僅當 -2 < k < 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 3x. (a) Find all stationary points of f and the corresponding function values. (b) Hence determine the range of k for which f(x) = k has exactly three distinct real roots.",
+        "options": null,
+        "answer": "-2 < k < 2",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 3 = 3(x-1)(x+1); setting f'(x) = 0 gives x = 1 or x = -1. [1M]",
+          "f(1) = -2 is a local minimum and f(-1) = 2 is a local maximum. [1M]",
+          "As x → -∞, f(x) → -∞; as x → +∞, f(x) → +∞. Between the maximum and minimum the curve crosses a horizontal line three times. [1M]",
+          "Hence f(x) = k has exactly three distinct real roots if and only if -2 < k < 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.3-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.3",
+      "tags": [
+        "M2A3.3"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "方程 x + [[f:1¦x]] = k（x ≠ 0）沒有實根的條件是",
+        "options": {
+          "A": "k ≤ -2",
+          "B": "k ≥ 2",
+          "C": "-2 < k < 2",
+          "D": "k = 0"
+        },
+        "answer": "C",
+        "steps": [
+          "化簡得 x[[sup:2]] - kx + 1 = 0，判別式 Δ = k[[sup:2]] - 4。[1M]",
+          "無實根當 Δ < 0，即 -2 < k < 2，選 C。[1A]"
+        ],
+        "common_trap": "A：取判別式非負之反向區間；B：混淆有實根與無實根；D：僅考慮單一特殊值",
+        "distractor_notes": {
+          "A": "取判別式非負之反向區間",
+          "B": "混淆有實根與無實根",
+          "D": "僅考慮單一特殊值"
+        }
+      },
+      "emi": {
+        "stem": "The equation x + [[f:1¦x]] = k (x ≠ 0) has no real root when",
+        "options": {
+          "A": "k ≤ -2",
+          "B": "k ≥ 2",
+          "C": "-2 < k < 2",
+          "D": "k = 0"
+        },
+        "answer": "C",
+        "steps": [
+          "Rearranging gives x[[sup:2]] - kx + 1 = 0 with discriminant Δ = k[[sup:2]] - 4. [1M]",
+          "No real root when Δ < 0, i.e. -2 < k < 2, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.3-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.3",
+      "tags": [
+        "M2A3.3"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x + [[f:2¦x]]（x ≠ 0）。(a) 求 f 的所有駐點。(b) 由此確定 k 的取值範圍，使方程 f(x) = k 沒有實根。",
+        "options": null,
+        "answer": "-2√2 < k < 2√2",
+        "steps": [
+          "f'(x) = 1 - [[f:2¦x[[sup:2]]]]；令 f'(x)=0 得 x = [[r:2]] 或 x = -[[r:2]]。[1M]",
+          "f([[r:2]]) = 2[[r:2]] 為極小值，f(-[[r:2]]) = -2[[r:2]] 為極大值；函數值域為 (-∞, -2[[r:2]]] ∪ [2[[r:2]], +∞)。[1M]",
+          "亦可化為 x[[sup:2]] - kx + 2 = 0，判別式 Δ = k[[sup:2]] - 8，無實根當 Δ < 0。[1M]",
+          "故 f(x)=k 無實根當且僅當 -2[[r:2]] < k < 2[[r:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x + [[f:2¦x]] (x ≠ 0). (a) Find all stationary points of f. (b) Hence determine the range of k for which f(x) = k has no real root.",
+        "options": null,
+        "answer": "-2√2 < k < 2√2",
+        "steps": [
+          "f'(x) = 1 - [[f:2¦x[[sup:2]]]]; setting f'(x) = 0 gives x = [[r:2]] or x = -[[r:2]]. [1M]",
+          "f([[r:2]]) = 2[[r:2]] is a local minimum and f(-[[r:2]]) = -2[[r:2]] is a local maximum; the range of f is (-∞, -2[[r:2]]] ∪ [2[[r:2]], +∞). [1M]",
+          "Equivalently, x[[sup:2]] - kx + 2 = 0 has discriminant Δ = k[[sup:2]] - 8, which is negative when -2[[r:2]] < k < 2[[r:2]]. [1M]",
+          "Therefore f(x) = k has no real root if and only if -2[[r:2]] < k < 2[[r:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.3-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.3",
+      "tags": [
+        "M2A3.3"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:x[[sup:2]] - 4¦x - 1]]（x ≠ 1）。(a) 求 f 的斜漸近線。(b) 證明 f 沒有駐點。(c) 由此推斷：對任意實數 k，方程 f(x) = k 恰有兩個相異實根。",
+        "options": null,
+        "answer": "2 distinct real roots for all real k",
+        "steps": [
+          "長除法得 [[f:x[[sup:2]]-4¦x-1]] = x + 1 - [[f:3¦x-1]]，斜漸近線為 y = x+1；另有垂直漸近線 x = 1。[1M]",
+          "f'(x) = [[f:(2x)(x-1) - (x[[sup:2]]-4)¦(x-1)[[sup:2]]]] = [[f:x[[sup:2]] - 2x + 4¦(x-1)[[sup:2]]]]。[1M]",
+          "分子 x[[sup:2]]-2x+4 之判別式 = 4 - 16 = -12 < 0，故 f'(x) > 0 恆成立，f 無駐點且在 (-∞, 1) 及 (1, +∞) 上皆嚴格遞增。[1M]",
+          "在 (-∞, 1) 上 f 由 -∞ 遞增至 +∞；在 (1, +∞) 上 f 亦由 -∞ 遞增至 +∞，故每段恰有一實根。[1M]",
+          "綜上，對任意實數 k，方程 f(x)=k 恰有兩個相異實根。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:x[[sup:2]] - 4¦x - 1]] (x ≠ 1). (a) Find the oblique asymptote of f. (b) Show that f has no stationary point. (c) Hence deduce that f(x) = k has exactly two distinct real roots for every real number k.",
+        "options": null,
+        "answer": "2 distinct real roots for all real k",
+        "steps": [
+          "Long division gives [[f:x[[sup:2]]-4¦x-1]] = x + 1 - [[f:3¦x-1]], so the oblique asymptote is y = x + 1; there is also a vertical asymptote x = 1. [1M]",
+          "f'(x) = [[f:(2x)(x-1) - (x[[sup:2]]-4)¦(x-1)[[sup:2]]]] = [[f:x[[sup:2]] - 2x + 4¦(x-1)[[sup:2]]]]. [1M]",
+          "The discriminant of x[[sup:2]] - 2x + 4 is 4 - 16 = -12 < 0, so f'(x) > 0 always; f has no stationary point and is strictly increasing on (-∞, 1) and (1, +∞). [1M]",
+          "On (-∞, 1), f increases from -∞ to +∞; on (1, +∞), f also increases from -∞ to +∞, so each interval contributes exactly one root. [1M]",
+          "Therefore, for every real k, the equation f(x) = k has exactly two distinct real roots. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A3.3-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A3.3",
+      "tags": [
+        "M2A3.3"
+      ],
+      "l3_tab_id": "M2APP-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:2x[[sup:2]] + 3¦x[[sup:2]] - 1]]（x ≠ ± 1）。(a) 求所有漸近線。(b) 求 f 的駐點並判別其性質。(c) 確定 k 的各取值範圍使方程 f(x) = k 分別有零個、一個、兩個實根。",
+        "options": null,
+        "answer": "0 roots: -3 < k <= 2; 1 root: k = -3; 2 roots: k < -3 or k > 2",
+        "steps": [
+          "分母為零時 x = ± 1，為垂直漸近線；最高次項比 [[f:2x[[sup:2]]¦x[[sup:2]]]] = 2，水平漸近線為 y = 2。[1M]",
+          "f'(x) = [[f:4x(x[[sup:2]]-1) - (2x[[sup:2]]+3)(2x)¦(x[[sup:2]]-1)[[sup:2]]]] = [[f:-10x¦(x[[sup:2]]-1)[[sup:2]]]]；令 f'(x)=0 得 x=0，f(0) = -3。[1M]",
+          "x<0 時 f'(x)>0，x>0 時 f'(x)<0（不計 x=± 1），故 (0, -3) 為極大點。[1M]",
+          "方程 f(x)=k 化為 (2-k)x[[sup:2]] + (k+3) = 0；當 k ≠ 2 時 x[[sup:2]] = [[f:k+3¦k-2]]，需比值為非負方有實根。[1M]",
+          "討論：k>2 或 k<-3 時比值為正，有兩實根；k=-3 時 x=0 為唯一實根；-3<k<2 時比值為負，無實根；k=2 時化為 5=0，亦無實根。[1M]",
+          "故：零實根當 -3 < k ≤ 2；一實根當 k = -3；兩實根當 k < -3 或 k > 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:2x[[sup:2]] + 3¦x[[sup:2]] - 1]] (x ≠ ± 1). (a) Find all asymptotes. (b) Find the stationary point of f and determine its nature. (c) Determine the ranges of k for which f(x) = k has zero, one, or two real roots respectively.",
+        "options": null,
+        "answer": "0 roots: -3 < k <= 2; 1 root: k = -3; 2 roots: k < -3 or k > 2",
+        "steps": [
+          "The denominator vanishes at x = ± 1, giving vertical asymptotes; the ratio of leading coefficients gives the horizontal asymptote y = 2. [1M]",
+          "f'(x) = [[f:4x(x[[sup:2]]-1) - (2x[[sup:2]]+3)(2x)¦(x[[sup:2]]-1)[[sup:2]]]] = [[f:-10x¦(x[[sup:2]]-1)[[sup:2]]]]; setting f'(x) = 0 gives x = 0 with f(0) = -3. [1M]",
+          "Since f'(x) > 0 for x < 0 and f'(x) < 0 for x > 0 (excluding x = ± 1), (0, -3) is a local maximum. [1M]",
+          "The equation f(x) = k becomes (2-k)x[[sup:2]] + (k+3) = 0; for k ≠ 2, x[[sup:2]] = [[f:k+3¦k-2]], which requires the ratio to be non-negative. [1M]",
+          "Analysis: k > 2 or k < -3 gives a positive ratio (two roots); k = -3 gives x = 0 (one root); -3 < k < 2 gives a negative ratio (no roots); k = 2 reduces to 5 = 0 (no roots). [1M]",
+          "Hence: zero roots when -3 < k ≤ 2; one root when k = -3; two roots when k < -3 or k > 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.1-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.1",
+      "tags": [
+        "M2A4.1"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一個長方形的周界為 40 cm。求該長方形面積的最大值。",
+        "options": {
+          "A": "100 cm[[sup:2]]",
+          "B": "96 cm[[sup:2]]",
+          "C": "80 cm[[sup:2]]",
+          "D": "64 cm[[sup:2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "設長方形的長為 x cm，則寬為 (20 - x) cm，面積 A = x(20 - x) = 20x - x[[sup:2]]。[1M]",
+          "由 [[f:dA¦dx]] = 20 - 2x = 0 得 x = 10；又 [[f:d[[sup:2]]A¦dx[[sup:2]]]] = -2 < 0，故最大面積為 10 × 10 = 100 cm[[sup:2]]，選 A。[1A]"
+        ],
+        "common_trap": "B：取邊長 8 cm 與 12 cm 的非正方形長方形面積；C：誤把周長 40 cm 除以 5 後再乘 10 得 80；D：取邊長 4 cm 與 16 cm 的長方形面積",
+        "distractor_notes": {
+          "B": "取邊長 8 cm 與 12 cm 的非正方形長方形面積",
+          "C": "誤把周長 40 cm 除以 5 後再乘 10 得 80",
+          "D": "取邊長 4 cm 與 16 cm 的長方形面積"
+        }
+      },
+      "emi": {
+        "stem": "A rectangle has perimeter 40 cm. Find the maximum area of the rectangle.",
+        "options": {
+          "A": "100 cm[[sup:2]]",
+          "B": "96 cm[[sup:2]]",
+          "C": "80 cm[[sup:2]]",
+          "D": "64 cm[[sup:2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Let the length be x cm; then the width is (20 - x) cm and the area is A = x(20 - x) = 20x - x[[sup:2]]. [1M]",
+          "Solving [[f:dA¦dx]] = 20 - 2x = 0 gives x = 10; also [[f:d[[sup:2]]A¦dx[[sup:2]]]] = -2 < 0, so the maximum area is 10 × 10 = 100 cm[[sup:2]], hence A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.1-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.1",
+      "tags": [
+        "M2A4.1"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一張邊長為 24 cm 的正方形紙片，從四角各剪去一個邊長為 x cm 的小正方形，然後摺成一個無蓋長方體盒子。求 x 的值使該盒子的體積最大。",
+        "options": {
+          "A": "12",
+          "B": "6",
+          "C": "8",
+          "D": "4"
+        },
+        "answer": "D",
+        "steps": [
+          "盒子體積 V = x(24 - 2x)[[sup:2]]；微分得 [[f:dV¦dx]] = (24 - 2x)(24 - 6x)。[1M]",
+          "令 [[f:dV¦dx]] = 0 得 x = 12（捨去，此時體積為 0）或 x = 4，故選 D。[1A]"
+        ],
+        "common_trap": "A：只解 24 - 2x = 0 得 x = 12，未檢驗此時體積為 0；B：誤取邊長四分之一 [[f:24¦4]] = 6；C：誤取邊長三分之一 [[f:24¦3]] = 8",
+        "distractor_notes": {
+          "A": "只解 24 - 2x = 0 得 x = 12，未檢驗此時體積為 0",
+          "B": "誤取邊長四分之一 [[f:24¦4]] = 6",
+          "C": "誤取邊長三分之一 [[f:24¦3]] = 8"
+        }
+      },
+      "emi": {
+        "stem": "A square sheet of side 24 cm has a square of side x cm cut from each corner, and the sheet is then folded to form an open rectangular box. Find the value of x that maximises the volume of the box.",
+        "options": {
+          "A": "12",
+          "B": "6",
+          "C": "8",
+          "D": "4"
+        },
+        "answer": "D",
+        "steps": [
+          "The volume is V = x(24 - 2x)[[sup:2]]; differentiating gives [[f:dV¦dx]] = (24 - 2x)(24 - 6x). [1M]",
+          "Setting [[f:dV¦dx]] = 0 gives x = 12 (rejected, as the volume is then 0) or x = 4, hence D. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.1-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.1",
+      "tags": [
+        "M2A4.1"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "農夫有 100 m 的圍欄，用以圍出一個一邊靠直牆的長方形場地（靠牆一邊不需圍欄）。求該場地的最大面積。",
+        "options": null,
+        "answer": "1250 m[[sup:2]] (x = 50, y = 25)",
+        "steps": [
+          "設靠牆的一邊長為 x m，垂直於牆的兩邊各為 y m，則 x + 2y = 100，故 x = 100 - 2y，面積 A = (100 - 2y)y = 100y - 2y[[sup:2]]。[1M]",
+          "由 [[f:dA¦dy]] = 100 - 4y = 0 得 y = 25，此時 x = 100 - 2(25) = 50。[1M]",
+          "最大面積 A = 50 × 25 = 1250 m[[sup:2]]；又 [[f:d[[sup:2]]A¦dy[[sup:2]]]] = -4 < 0，確認為極大值。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A farmer has 100 m of fencing to enclose a rectangular field bounded on one side by a straight wall (no fencing is needed along the wall). Find the maximum area of the field.",
+        "options": null,
+        "answer": "1250 m[[sup:2]] (x = 50, y = 25)",
+        "steps": [
+          "Let the side along the wall be x m and each perpendicular side be y m; then x + 2y = 100, so x = 100 - 2y and the area is A = (100 - 2y)y = 100y - 2y[[sup:2]]. [1M]",
+          "Solving [[f:dA¦dy]] = 100 - 4y = 0 gives y = 25, and then x = 100 - 2(25) = 50. [1M]",
+          "The maximum area is A = 50 × 25 = 1250 m[[sup:2]]; also [[f:d[[sup:2]]A¦dy[[sup:2]]]] = -4 < 0, confirming a maximum. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.1-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.1",
+      "tags": [
+        "M2A4.1"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一個有蓋圓柱體的體積固定為 54π cm[[sup:3]]。當表面積最小時，求該圓柱體的底半徑。",
+        "options": {
+          "A": "2 cm",
+          "B": "3 cm",
+          "C": "6 cm",
+          "D": "9 cm"
+        },
+        "answer": "B",
+        "steps": [
+          "由 π r[[sup:2]] h = 54π 得 h = [[f:54¦r[[sup:2]]]]；表面積 S = 2π r[[sup:2]] + 2π rh = 2π r[[sup:2]] + [[f:108π¦r]]，故 [[f:dS¦dr]] = 4π r - [[f:108π¦r[[sup:2]]]]。[1M]",
+          "令 [[f:dS¦dr]] = 0 得 4r[[sup:3]] = 108，即 r = 3；又 [[f:d[[sup:2]]S¦dr[[sup:2]]]] > 0 確認為極小值，故選 B。[1A]"
+        ],
+        "common_trap": "A：解方程時誤得 r[[sup:3]] = 8 而推出 r = 2；C：把高的值 h = 6 cm 誤當作底半徑；D：誤從 r[[sup:2]] = 9 直接取 r = 9",
+        "distractor_notes": {
+          "A": "解方程時誤得 r[[sup:3]] = 8 而推出 r = 2",
+          "C": "把高的值 h = 6 cm 誤當作底半徑",
+          "D": "誤從 r[[sup:2]] = 9 直接取 r = 9"
+        }
+      },
+      "emi": {
+        "stem": "A closed cylinder has a fixed volume of 54π cm[[sup:3]]. Find the base radius of the cylinder when its surface area is minimised.",
+        "options": {
+          "A": "2 cm",
+          "B": "3 cm",
+          "C": "6 cm",
+          "D": "9 cm"
+        },
+        "answer": "B",
+        "steps": [
+          "From π r[[sup:2]] h = 54π we have h = [[f:54¦r[[sup:2]]]]; the surface area is S = 2π r[[sup:2]] + 2π rh = 2π r[[sup:2]] + [[f:108π¦r]], so [[f:dS¦dr]] = 4π r - [[f:108π¦r[[sup:2]]]]. [1M]",
+          "Setting [[f:dS¦dr]] = 0 gives 4r[[sup:3]] = 108, i.e. r = 3; also [[f:d[[sup:2]]S¦dr[[sup:2]]]] > 0, confirming a minimum, hence B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.1-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.1",
+      "tags": [
+        "M2A4.1"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一個無蓋長方體盒子具有正方形底，其體積為 32 cm[[sup:3]]。求該盒子的最小表面積。",
+        "options": null,
+        "answer": "48 cm[[sup:2]] (x = 4, h = 2)",
+        "steps": [
+          "設正方形底的邊長為 x cm，高為 h cm；由 x[[sup:2]] h = 32 得 h = [[f:32¦x[[sup:2]]]]。表面積 S = x[[sup:2]] + 4xh = x[[sup:2]] + [[f:128¦x]]。[1M]",
+          "微分得 [[f:dS¦dx]] = 2x - [[f:128¦x[[sup:2]]]]；令其為 0 得 2x[[sup:3]] = 128，即 x = 4。[1M]",
+          "代入得 h = [[f:32¦16]] = 2；又 [[f:d[[sup:2]]S¦dx[[sup:2]]]] = 2 + [[f:256¦x[[sup:3]]]] > 0，確認為極小值。[1M]",
+          "故最小表面積 S = 4[[sup:2]] + [[f:128¦4]] = 16 + 32 = 48 cm[[sup:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "An open rectangular box with a square base has volume 32 cm[[sup:3]]. Find the minimum surface area of the box.",
+        "options": null,
+        "answer": "48 cm[[sup:2]] (x = 4, h = 2)",
+        "steps": [
+          "Let the square base have side x cm and the height be h cm; from x[[sup:2]] h = 32 we get h = [[f:32¦x[[sup:2]]]]. The surface area is S = x[[sup:2]] + 4xh = x[[sup:2]] + [[f:128¦x]]. [1M]",
+          "Differentiating, [[f:dS¦dx]] = 2x - [[f:128¦x[[sup:2]]]]; setting it to 0 gives 2x[[sup:3]] = 128, so x = 4. [1M]",
+          "Then h = [[f:32¦16]] = 2; also [[f:d[[sup:2]]S¦dx[[sup:2]]]] = 2 + [[f:256¦x[[sup:3]]]] > 0, confirming a minimum. [1M]",
+          "Hence the minimum surface area is S = 4[[sup:2]] + [[f:128¦4]] = 16 + 32 = 48 cm[[sup:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.1-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.1",
+      "tags": [
+        "M2A4.1"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一個等腰三角形的底為 8 cm、高為 6 cm。一個長方形內接於該三角形，其底邊落在三角形的底上。求該長方形的最大面積。",
+        "options": null,
+        "answer": "12 cm[[sup:2]] (width = 4, height = 3)",
+        "steps": [
+          "設長方形的底邊長為 2x cm（0 < x < 4），高為 y cm。由相似三角形得 [[f:y¦6]] = [[f:4 - x¦4]]，即 y = [[f:3¦2]](4 - x)。[1M]",
+          "面積 A = 2x · y = 2x · [[f:3¦2]](4 - x) = 3x(4 - x) = 12x - 3x[[sup:2]]。[1M]",
+          "由 [[f:dA¦dx]] = 12 - 6x = 0 得 x = 2；又 [[f:d[[sup:2]]A¦dx[[sup:2]]]] = -6 < 0，故為極大值。[1M]",
+          "此時寬 = 2(2) = 4 cm，高 = [[f:3¦2]](4 - 2) = 3 cm，最大面積 = 4 × 3 = 12 cm[[sup:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "An isosceles triangle has base 8 cm and height 6 cm. A rectangle is inscribed in the triangle with its base on the base of the triangle. Find the maximum area of the rectangle.",
+        "options": null,
+        "answer": "12 cm[[sup:2]] (width = 4, height = 3)",
+        "steps": [
+          "Let the base of the rectangle be 2x cm (0 < x < 4) and its height be y cm. By similar triangles, [[f:y¦6]] = [[f:4 - x¦4]], i.e. y = [[f:3¦2]](4 - x). [1M]",
+          "The area is A = 2x · y = 2x · [[f:3¦2]](4 - x) = 3x(4 - x) = 12x - 3x[[sup:2]]. [1M]",
+          "Solving [[f:dA¦dx]] = 12 - 6x = 0 gives x = 2; also [[f:d[[sup:2]]A¦dx[[sup:2]]]] = -6 < 0, so this is a maximum. [1M]",
+          "Hence the width is 2(2) = 4 cm, the height is [[f:3¦2]](4 - 2) = 3 cm, and the maximum area is 4 × 3 = 12 cm[[sup:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.1-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.1",
+      "tags": [
+        "M2A4.1"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一個圓錐體的高為 12 cm，底半徑為 6 cm。一個圓柱體內接於該圓錐體，其軸與圓錐體的軸重合。求該圓柱體的最大體積。",
+        "options": null,
+        "answer": "64π cm[[sup:3]] (r = 4, h = 4)",
+        "steps": [
+          "設圓柱體的底半徑為 r cm，高為 h cm。考慮圓錐體過軸的縱截面，由相似三角形得 [[f:r¦6]] = [[f:12 - h¦12]]，故 h = 12 - 2r。[1M]",
+          "圓柱體體積 V = π r[[sup:2]] h = π r[[sup:2]](12 - 2r) = π(12r[[sup:2]] - 2r[[sup:3]])。[1M]",
+          "微分得 [[f:dV¦dr]] = π(24r - 6r[[sup:2]]) = 6π r(4 - r)。[1M]",
+          "令 [[f:dV¦dr]] = 0 得 r = 0（捨去）或 r = 4。[1M]",
+          "又 [[f:d[[sup:2]]V¦dr[[sup:2]]]] = π(24 - 12r)；當 r = 4 時 [[f:d[[sup:2]]V¦dr[[sup:2]]]] = -24π < 0，故為極大值。[1M]",
+          "此時 h = 12 - 2(4) = 4，最大體積 V = π(4)[[sup:2]](4) = 64π cm[[sup:3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A cone has height 12 cm and base radius 6 cm. A cylinder is inscribed in the cone with its axis coinciding with the axis of the cone. Find the maximum volume of the cylinder.",
+        "options": null,
+        "answer": "64π cm[[sup:3]] (r = 4, h = 4)",
+        "steps": [
+          "Let the cylinder have base radius r cm and height h cm. Considering the axial cross-section of the cone, similar triangles give [[f:r¦6]] = [[f:12 - h¦12]], so h = 12 - 2r. [1M]",
+          "The volume of the cylinder is V = π r[[sup:2]] h = π r[[sup:2]](12 - 2r) = π(12r[[sup:2]] - 2r[[sup:3]]). [1M]",
+          "Differentiating, [[f:dV¦dr]] = π(24r - 6r[[sup:2]]) = 6π r(4 - r). [1M]",
+          "Setting [[f:dV¦dr]] = 0 gives r = 0 (rejected) or r = 4. [1M]",
+          "Also [[f:d[[sup:2]]V¦dr[[sup:2]]]] = π(24 - 12r); at r = 4, [[f:d[[sup:2]]V¦dr[[sup:2]]]] = -24π < 0, so this is a maximum. [1M]",
+          "Then h = 12 - 2(4) = 4, and the maximum volume is V = π(4)[[sup:2]](4) = 64π cm[[sup:3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.2-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.2",
+      "tags": [
+        "M2A4.2"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 L(θ) = 4 sinθ + 3 cosθ，其中 0 < θ < [[f:π¦2]]。求滿足 [[f:dL¦dθ]] = 0 的 tanθ 之值。",
+        "options": {
+          "A": "tanθ = [[f:4¦3]]",
+          "B": "tanθ = [[f:3¦4]]",
+          "C": "tanθ = -[[f:3¦4]]",
+          "D": "tanθ = -[[f:4¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "微分得 [[f:dL¦dθ]] = 4 cosθ - 3 sinθ。[1M]",
+          "令 [[f:dL¦dθ]] = 0 得 4 cosθ = 3 sinθ，故 tanθ = [[f:4¦3]]，選 A。[1A]"
+        ],
+        "common_trap": "B：把分子與分母倒置；C：既倒置又誤加負號；D：誤加負號",
+        "distractor_notes": {
+          "B": "把分子與分母倒置",
+          "C": "既倒置又誤加負號",
+          "D": "誤加負號"
+        }
+      },
+      "emi": {
+        "stem": "Let L(θ) = 4 sinθ + 3 cosθ, where 0 < θ < [[f:π¦2]]. Find the value of tanθ satisfying [[f:dL¦dθ]] = 0.",
+        "options": {
+          "A": "tanθ = [[f:4¦3]]",
+          "B": "tanθ = [[f:3¦4]]",
+          "C": "tanθ = -[[f:3¦4]]",
+          "D": "tanθ = -[[f:4¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Differentiating gives [[f:dL¦dθ]] = 4 cosθ - 3 sinθ. [1M]",
+          "Setting [[f:dL¦dθ]] = 0 gives 4 cosθ = 3 sinθ, hence tanθ = [[f:4¦3]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.2-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.2",
+      "tags": [
+        "M2A4.2"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(θ) = sinθ cosθ，其中 0 < θ < [[f:π¦2]]。求 A 的最大值。",
+        "options": {
+          "A": "[[f:1¦4]]",
+          "B": "[[f:1¦2]]",
+          "C": "[[f:[[r:2]]¦2]]",
+          "D": "1"
+        },
+        "answer": "B",
+        "steps": [
+          "化簡 A(θ) = sinθ cosθ = [[f:1¦2]]sin 2θ。[1M]",
+          "故最大值為 [[f:1¦2]]，選 B。[1A]"
+        ],
+        "common_trap": "A：誤把 sin 2θ 的振幅當作 [[f:1¦4]]；C：誤取 sinθ 或 cosθ 的最大值 [[f:[[r:2]]¦2]]；D：誤認乘積的最大值為 1",
+        "distractor_notes": {
+          "A": "誤把 sin 2θ 的振幅當作 [[f:1¦4]]",
+          "C": "誤取 sinθ 或 cosθ 的最大值 [[f:[[r:2]]¦2]]",
+          "D": "誤認乘積的最大值為 1"
+        }
+      },
+      "emi": {
+        "stem": "Given A(θ) = sinθ cosθ on 0 < θ < [[f:π¦2]], determine the greatest value of A.",
+        "options": {
+          "A": "[[f:1¦4]]",
+          "B": "[[f:1¦2]]",
+          "C": "[[f:[[r:2]]¦2]]",
+          "D": "1"
+        },
+        "answer": "B",
+        "steps": [
+          "Rewrite A(θ) = sinθ cosθ = [[f:1¦2]]sin 2θ. [1M]",
+          "Hence the greatest value is [[f:1¦2]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.2-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.2",
+      "tags": [
+        "M2A4.2"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一段路徑的長度模型為 D(θ) = 3 sinθ + 4 cosθ，其中 0 < θ < [[f:π¦2]]。求 D 的最大值。",
+        "options": {
+          "A": "7",
+          "B": "[[r:7]]",
+          "C": "5",
+          "D": "1"
+        },
+        "answer": "C",
+        "steps": [
+          "D 的最大值為 [[r:3[[sup:2]] + 4[[sup:2]]]] = 5。[1M]",
+          "故最大值為 5，選 C。[1A]"
+        ],
+        "common_trap": "A：把兩係數直接相加；B：誤取係數平方和開方但漏一項；D：誤取兩係數之差",
+        "distractor_notes": {
+          "A": "把兩係數直接相加",
+          "B": "誤取係數平方和開方但漏一項",
+          "D": "誤取兩係數之差"
+        }
+      },
+      "emi": {
+        "stem": "The length of a path is modelled by D(θ) = 3 sinθ + 4 cosθ, where 0 < θ < [[f:π¦2]]. Find the greatest value of D.",
+        "options": {
+          "A": "7",
+          "B": "[[r:7]]",
+          "C": "5",
+          "D": "1"
+        },
+        "answer": "C",
+        "steps": [
+          "The greatest value of D is [[r:3[[sup:2]] + 4[[sup:2]]]] = 5. [1M]",
+          "Hence the greatest value is 5, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.2-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.2",
+      "tags": [
+        "M2A4.2"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一矩形內接於半徑為 2 的半圓中，兩上頂點在弧上，底邊在直徑上。設 θ 為連接圓心與一上頂點的半徑與直徑所成的角。以 θ 表達矩形面積 A，求 [[f:dA¦dθ]] = 0 的 θ，驗證面積為最大，並求 A[[sub:max]]。",
+        "options": null,
+        "answer": "A_max = 4 (at θ = π/4)",
+        "steps": [
+          "矩形寬為 4 cosθ，高為 2 sinθ，故 A(θ) = 8 sinθ cosθ = 4 sin 2θ。[1M]",
+          "[[f:dA¦dθ]] = 8 cos 2θ = 0 得 2θ = [[f:π¦2]]，即 θ = [[f:π¦4]]；又 [[f:d[[sup:2]]A¦dθ[[sup:2]]]] = -16 sin 2θ < 0，故為最大。[1M]",
+          "A[[sub:max]] = 4 sin[[f:π¦2]] = 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A rectangle is inscribed in a semicircle of radius 2, with its two upper vertices on the arc and its base on the diameter. Let θ be the angle between the diameter and the radius joining the centre to an upper vertex. Express the area A in terms of θ, solve [[f:dA¦dθ]] = 0, verify that the area is greatest, and state A[[sub:max]].",
+        "options": null,
+        "answer": "A_max = 4 (at θ = π/4)",
+        "steps": [
+          "The width is 4 cosθ and the height is 2 sinθ, so A(θ) = 8 sinθ cosθ = 4 sin 2θ. [1M]",
+          "[[f:dA¦dθ]] = 8 cos 2θ = 0 gives 2θ = [[f:π¦2]], i.e. θ = [[f:π¦4]]; also [[f:d[[sup:2]]A¦dθ[[sup:2]]]] = -16 sin 2θ < 0, so it is a maximum. [1M]",
+          "A[[sub:max]] = 4 sin[[f:π¦2]] = 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.2-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.2",
+      "tags": [
+        "M2A4.2"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一把長為 L 的梯子跨過高 1 m 的圍欄，靠在離圍欄 1 m 的直立牆上。設 θ 為梯子與水平地面所成的角。證明 L = cscθ + secθ，求 [[f:dL¦dθ]] = 0 的 θ，驗證 L 為最小，並求 L[[sub:min]]。",
+        "options": null,
+        "answer": "L_min = 2√2 (at θ = π/4)",
+        "steps": [
+          "梯長分兩段：地面至圍欄頂為 [[f:1¦sinθ]] = cscθ，圍欄頂至牆為 [[f:1¦cosθ]] = secθ，故 L(θ) = cscθ + secθ。[1M]",
+          "[[f:dL¦dθ]] = -cscθ cotθ + secθ tanθ = 0 得 sin[[sup:3]]θ = cos[[sup:3]]θ，即 tanθ = 1，故 θ = [[f:π¦4]]。[1M]",
+          "[[f:d[[sup:2]]L¦dθ[[sup:2]]]]|[[sub:θ=[[f:π¦4]]]] > 0（一階導數由負轉正），故為最小。[1M]",
+          "L[[sub:min]] = csc[[f:π¦4]] + sec[[f:π¦4]] = [[r:2]] + [[r:2]] = 2[[r:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A ladder of length L leans over a fence of height 1 m, resting against a vertical wall 1 m from the fence. Let θ be the angle the ladder makes with the horizontal ground. Show that L = cscθ + secθ, solve [[f:dL¦dθ]] = 0, verify that L is least, and state L[[sub:min]].",
+        "options": null,
+        "answer": "L_min = 2√2 (at θ = π/4)",
+        "steps": [
+          "The ladder splits into two parts: from ground to fence top [[f:1¦sinθ]] = cscθ, and from fence top to wall [[f:1¦cosθ]] = secθ, so L(θ) = cscθ + secθ. [1M]",
+          "[[f:dL¦dθ]] = -cscθ cotθ + secθ tanθ = 0 gives sin[[sup:3]]θ = cos[[sup:3]]θ, i.e. tanθ = 1, so θ = [[f:π¦4]]. [1M]",
+          "[[f:d[[sup:2]]L¦dθ[[sup:2]]]]|[[sub:θ=[[f:π¦4]]]] > 0 (the first derivative changes from negative to positive), so it is a minimum. [1M]",
+          "L[[sub:min]] = csc[[f:π¦4]] + sec[[f:π¦4]] = [[r:2]] + [[r:2]] = 2[[r:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.2-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.2",
+      "tags": [
+        "M2A4.2"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一正圓柱內接於半徑為 R 的球體。設 θ 為球心連接圓柱底面邊緣一點的半徑與圓柱中軸所成的角。以 θ 與 R 表達圓柱體積 V，求 [[f:dV¦dθ]] = 0 的 tanθ，驗證 V 為最大，並以 R 表達 V[[sub:max]]。",
+        "options": null,
+        "answer": "V_max = 4√3 π R[[sup:3]] / 9 (at tan θ = √2)",
+        "steps": [
+          "圓柱高 h = 2R cosθ，底半徑 r = R sinθ，故 V(θ) = π r[[sup:2]] h = 2π R[[sup:3]]sin[[sup:2]]θ cosθ。[1M]",
+          "[[f:dV¦dθ]] = 2π R[[sup:3]]sinθ(2 cos[[sup:2]]θ - sin[[sup:2]]θ)；令其為 0，因 sinθ ≠ 0，得 2 cos[[sup:2]]θ = sin[[sup:2]]θ，即 tan[[sup:2]]θ = 2，故 tanθ = [[r:2]]。[1M]",
+          "tanθ 由小於 [[r:2]] 變為大於 [[r:2]] 時 [[f:dV¦dθ]] 由正轉負，故 V 取最大。[1M]",
+          "代入 sin[[sup:2]]θ = [[f:2¦3]]、cosθ = [[f:1¦[[r:3]]]]，得 V[[sub:max]] = 2π R[[sup:3]]·[[f:2¦3]]·[[f:1¦[[r:3]]]] = [[f:4π R[[sup:3]]¦3[[r:3]]]] = [[f:4[[r:3]]π R[[sup:3]]¦9]]。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A right circular cylinder is inscribed in a sphere of radius R. Let θ be the angle between the cylinder's axis and the radius joining the centre of the sphere to a point on the rim of the cylinder's base. Express the volume V in terms of θ and R, solve [[f:dV¦dθ]] = 0 for tanθ, verify that V is greatest, and state V[[sub:max]] in terms of R.",
+        "options": null,
+        "answer": "V_max = 4√3 π R[[sup:3]] / 9 (at tan θ = √2)",
+        "steps": [
+          "The height is h = 2R cosθ and the base radius is r = R sinθ, so V(θ) = π r[[sup:2]] h = 2π R[[sup:3]]sin[[sup:2]]θ cosθ. [1M]",
+          "[[f:dV¦dθ]] = 2π R[[sup:3]]sinθ(2 cos[[sup:2]]θ - sin[[sup:2]]θ); setting it to 0 and using sinθ ≠ 0 gives 2 cos[[sup:2]]θ = sin[[sup:2]]θ, i.e. tan[[sup:2]]θ = 2, so tanθ = [[r:2]]. [1M]",
+          "As tanθ passes through [[r:2]] from below, [[f:dV¦dθ]] changes from positive to negative, so V is greatest. [1M]",
+          "Using sin[[sup:2]]θ = [[f:2¦3]] and cosθ = [[f:1¦[[r:3]]]], V[[sub:max]] = 2π R[[sup:3]]·[[f:2¦3]]·[[f:1¦[[r:3]]]] = [[f:4π R[[sup:3]]¦3[[r:3]]]] = [[f:4[[r:3]]π R[[sup:3]]¦9]]. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.2-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.2",
+      "tags": [
+        "M2A4.2"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "雕像立於水平地面上，基座高 1 m，其上雕像高 4 m（總高 5 m）。觀察者眼睛在地面，離基座底的水平距離為 x。設 θ 為由觀察者眼睛望向雕像頂的仰角。以 θ 表達觀察者觀看雕像（上部 4 m 部分）所張的角 φ，求 [[f:dφ¦dθ]] = 0 的 tanθ，驗證 φ 為最大，並求對應的 x 與 φ[[sub:max]]。",
+        "options": null,
+        "answer": "x = √5 m; φ_max = arctan(2/√5) (at tan θ = √5)",
+        "steps": [
+          "設 α 為望向雕像底（基座頂）的仰角。由 tanθ = [[f:5¦x]] 得 x = 5 cotθ；又 tanα = [[f:1¦x]] = [[f:tanθ¦5]]，故 φ(θ) = θ - arctan([[f:tanθ¦5]])。[1M]",
+          "設 u = tanθ，則 [[f:dφ¦dθ]] = 1 - [[f:5(1+u[[sup:2]])¦25+u[[sup:2]]]] = [[f:20-4u[[sup:2]]¦25+u[[sup:2]]]]。[1M]",
+          "令 [[f:dφ¦dθ]] = 0 得 u[[sup:2]] = 5，即 tanθ = [[r:5]]。[1M]",
+          "u 由小於 [[r:5]] 變為大於 [[r:5]] 時 [[f:dφ¦dθ]] 由正轉負，故 φ 取最大。[1M]",
+          "此時 x = [[f:5¦tanθ]] = [[f:5¦[[r:5]]]] = [[r:5]]。[1A]",
+          "φ[[sub:max]] = arctan[[r:5]] - arctan[[f:1¦[[r:5]]]] = arctan[[f:2¦[[r:5]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A statue stands on level ground; the pedestal is 1 m tall and the statue above it is 4 m tall (total height 5 m). An observer's eye is at ground level at horizontal distance x from the base. Let θ be the angle of elevation of the top of the statue from the observer's eye. Express the angle φ subtended by the statue (the upper 4 m portion) in terms of θ, solve [[f:dφ¦dθ]] = 0 for tanθ, verify that φ is greatest, and state the corresponding x and φ[[sub:max]].",
+        "options": null,
+        "answer": "x = √5 m; φ_max = arctan(2/√5) (at tan θ = √5)",
+        "steps": [
+          "Let α be the elevation angle to the bottom of the statue (top of the pedestal). From tanθ = [[f:5¦x]], x = 5 cotθ; also tanα = [[f:1¦x]] = [[f:tanθ¦5]], so φ(θ) = θ - arctan([[f:tanθ¦5]]). [1M]",
+          "Let u = tanθ. Then [[f:dφ¦dθ]] = 1 - [[f:5(1+u[[sup:2]])¦25+u[[sup:2]]]] = [[f:20-4u[[sup:2]]¦25+u[[sup:2]]]]. [1M]",
+          "Setting [[f:dφ¦dθ]] = 0 gives u[[sup:2]] = 5, i.e. tanθ = [[r:5]]. [1M]",
+          "As u passes through [[r:5]] from below, [[f:dφ¦dθ]] changes from positive to negative, so φ is greatest. [1M]",
+          "Then x = [[f:5¦tanθ]] = [[f:5¦[[r:5]]]] = [[r:5]]. [1A]",
+          "φ[[sub:max]] = arctan[[r:5]] - arctan[[f:1¦[[r:5]]]] = arctan[[f:2¦[[r:5]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.3-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.3",
+      "tags": [
+        "M2A4.3"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "點 P(1,2) 與拋物線 y=x[[sup:2]]。設 Q(x, x[[sup:2]]) 為曲線上一點，下列何者等於平方距離 PQ[[sup:2]]？",
+        "options": {
+          "A": "(x+1)[[sup:2]]+(x[[sup:2]]+2)[[sup:2]]",
+          "B": "(x-1)[[sup:2]]+(x[[sup:2]]-2)[[sup:2]]",
+          "C": "(x-1)[[sup:2]]+(x[[sup:2]]+2)[[sup:2]]",
+          "D": "(x-1)[[sup:2]]+(x-2)[[sup:2]]"
+        },
+        "answer": "B",
+        "steps": [
+          "PQ[[sup:2]] 由橫坐標差與縱坐標差的平方和構成，即 (x-1)[[sup:2]]+(x[[sup:2]]-2)[[sup:2]]。[1M]",
+          "展開驗算為 x[[sup:4]]-3x[[sup:2]]-2x+5，與選項 B 一致，故選 B。[1A]"
+        ],
+        "common_trap": "A：誤把 P 寫成 (-1,-2)，橫縱坐標差同時變號；C：縱坐標差誤用 x[[sup:2]]+2，相當於錯認 P 的縱坐標為 -2；D：縱坐標誤取 x 而非 x[[sup:2]]，未代入曲線 y=x[[sup:2]]",
+        "distractor_notes": {
+          "A": "誤把 P 寫成 (-1,-2)，橫縱坐標差同時變號",
+          "C": "縱坐標差誤用 x[[sup:2]]+2，相當於錯認 P 的縱坐標為 -2",
+          "D": "縱坐標誤取 x 而非 x[[sup:2]]，未代入曲線 y=x[[sup:2]]"
+        }
+      },
+      "emi": {
+        "stem": "A point P(1,2) is given together with the parabola y=x[[sup:2]]. Taking Q(x, x[[sup:2]]) on the curve, which expression equals the squared distance PQ[[sup:2]]?",
+        "options": {
+          "A": "(x+1)[[sup:2]]+(x[[sup:2]]+2)[[sup:2]]",
+          "B": "(x-1)[[sup:2]]+(x[[sup:2]]-2)[[sup:2]]",
+          "C": "(x-1)[[sup:2]]+(x[[sup:2]]+2)[[sup:2]]",
+          "D": "(x-1)[[sup:2]]+(x-2)[[sup:2]]"
+        },
+        "answer": "B",
+        "steps": [
+          "PQ[[sup:2]] is the sum of the squared differences in the x- and y-coordinates, namely (x-1)[[sup:2]]+(x[[sup:2]]-2)[[sup:2]]. [1M]",
+          "Expanding gives x[[sup:4]]-3x[[sup:2]]-2x+5, matching option B, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.3-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.3",
+      "tags": [
+        "M2A4.3"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "承上題，平方距離 D(x)=(x-1)[[sup:2]]+(x[[sup:2]]-2)[[sup:2]]。求 D'(x)。",
+        "options": {
+          "A": "4x[[sup:3]]-6x-2",
+          "B": "4x[[sup:3]]+6x-2",
+          "C": "4x[[sup:3]]-6x+2",
+          "D": "2x[[sup:3]]-3x-1"
+        },
+        "answer": "A",
+        "steps": [
+          "展開 D(x)=x[[sup:4]]-3x[[sup:2]]-2x+5，逐項求導得 D'(x)=4x[[sup:3]]-6x-2。[1M]",
+          "與選項 A 相符，故選 A。[1A]"
+        ],
+        "common_trap": "B：-6x 一項符號寫反；C：常數項 -2 符號寫反；D：整個導數除以 2，遺漏鏈式法則的係數 2",
+        "distractor_notes": {
+          "B": "-6x 一項符號寫反",
+          "C": "常數項 -2 符號寫反",
+          "D": "整個導數除以 2，遺漏鏈式法則的係數 2"
+        }
+      },
+      "emi": {
+        "stem": "For the squared distance D(x)=(x-1)[[sup:2]]+(x[[sup:2]]-2)[[sup:2]] between P(1,2) and the parabola y=x[[sup:2]], compute D'(x).",
+        "options": {
+          "A": "4x[[sup:3]]-6x-2",
+          "B": "4x[[sup:3]]+6x-2",
+          "C": "4x[[sup:3]]-6x+2",
+          "D": "2x[[sup:3]]-3x-1"
+        },
+        "answer": "A",
+        "steps": [
+          "Expanding D(x)=x[[sup:4]]-3x[[sup:2]]-2x+5 and differentiating term by term gives D'(x)=4x[[sup:3]]-6x-2. [1M]",
+          "This matches option A, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.3-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.3",
+      "tags": [
+        "M2A4.3"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "點 A(0,4) 與曲線 y=x[[sup:2]]。設 P(x, x[[sup:2]]) 在曲線上，記 D(x)=AP[[sup:2]]。\n(a) 以展開形式表示 D(x)。\n(b) 求 D'(x)。\n(c) 驗證 x=0 為 D(x) 的臨界點。",
+        "options": null,
+        "answer": "(a) D(x)=x[[sup:4]]-7x[[sup:2]]+16; (b) D'(x)=4x[[sup:3]]-14x; (c) D'(0)=0",
+        "steps": [
+          "D(x)=x[[sup:2]]+(x[[sup:2]]-4)[[sup:2]]=x[[sup:4]]-7x[[sup:2]]+16。[1M]",
+          "D'(x)=4x[[sup:3]]-14x=2x(2x[[sup:2]]-7)。[1M]",
+          "代 x=0 得 D'(0)=0，故 x=0 為臨界點。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A(0,4) and the curve y=x[[sup:2]]. For P(x, x[[sup:2]]) on the curve, write D(x)=AP[[sup:2]].\n(a) Express D(x) in expanded form.\n(b) Find D'(x).\n(c) Verify that x=0 is a critical point of D(x).",
+        "options": null,
+        "answer": "(a) D(x)=x[[sup:4]]-7x[[sup:2]]+16; (b) D'(x)=4x[[sup:3]]-14x; (c) D'(0)=0",
+        "steps": [
+          "D(x)=x[[sup:2]]+(x[[sup:2]]-4)[[sup:2]]=x[[sup:4]]-7x[[sup:2]]+16. [1M]",
+          "D'(x)=4x[[sup:3]]-14x=2x(2x[[sup:2]]-7). [1M]",
+          "Substituting x=0 gives D'(0)=0, so x=0 is a critical point. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.3-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.3",
+      "tags": [
+        "M2A4.3"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "曲線 y=x[[sup:2]] 在點 (1,1) 處的法線方程為何？",
+        "options": {
+          "A": "2x-y-1=0",
+          "B": "x-2y+1=0",
+          "C": "x+2y-3=0",
+          "D": "x+2y+3=0"
+        },
+        "answer": "C",
+        "steps": [
+          "在 y=x[[sup:2]] 上 [[f:dy¦dx]]=2x，於 (1,1) 處切線斜率為 2，故法線斜率為 -[[f:1¦2]]。[1M]",
+          "法線方程 y-1=-[[f:1¦2]](x-1)，化簡得 x+2y-3=0，故選 C。[1A]"
+        ],
+        "common_trap": "A：誤以切線斜率 2 當作法線斜率，所得為切線方程；B：法線斜率倒數變號時，y 項係數符號錯誤；D：常數項符號寫反，未正確移項",
+        "distractor_notes": {
+          "A": "誤以切線斜率 2 當作法線斜率，所得為切線方程",
+          "B": "法線斜率倒數變號時，y 項係數符號錯誤",
+          "D": "常數項符號寫反，未正確移項"
+        }
+      },
+      "emi": {
+        "stem": "Which of the following is the equation of the normal to the curve y=x[[sup:2]] at the point (1,1)?",
+        "options": {
+          "A": "2x-y-1=0",
+          "B": "x-2y+1=0",
+          "C": "x+2y-3=0",
+          "D": "x+2y+3=0"
+        },
+        "answer": "C",
+        "steps": [
+          "For y=x[[sup:2]], [[f:dy¦dx]]=2x, so the tangent slope at (1,1) is 2 and the normal slope is -[[f:1¦2]]. [1M]",
+          "The normal is y-1=-[[f:1¦2]](x-1), which simplifies to x+2y-3=0, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2A4.3-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.3",
+      "tags": [
+        "M2A4.3"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知點 P(0,2)。求拋物線 y=x[[sup:2]] 上最接近 P 的點，並以法線幾何意義驗證。",
+        "options": null,
+        "answer": "Closest points: (sqrt(3/2), 3/2) and (-sqrt(3/2), 3/2)",
+        "steps": [
+          "D(x)=x[[sup:2]]+(x[[sup:2]]-2)[[sup:2]]=x[[sup:4]]-3x[[sup:2]]+4，求導得 D'(x)=4x[[sup:3]]-6x=2x(2x[[sup:2]]-3)。[1M]",
+          "由 D'(x)=0 得 x=0 或 x=±[[r:[[f:3¦2]]]]；由 D''=12x[[sup:2]]-6 知 x=0 處為極大，x=±[[r:[[f:3¦2]]]] 處為極小。[1M]",
+          "故最接近點為 (±[[r:[[f:3¦2]]]], [[f:3¦2]])。[1A]",
+          "驗證：在 (x[[sub:0]], x[[sub:0]][[sup:2]]) 處法線斜率為 -[[f:1¦2x[[sub:0]]]]，而 P 至該點的斜率為 [[f:x[[sub:0]][[sup:2]]-2¦x[[sub:0]]]]；兩者相等得 x[[sub:0]][[sup:2]]=[[f:3¦2]]，與上吻合。[1M]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A point P(0,2) is given. Locate the point(s) on the parabola y=x[[sup:2]] nearest to P, and confirm the answer via the normal-line condition.",
+        "options": null,
+        "answer": "Closest points: (sqrt(3/2), 3/2) and (-sqrt(3/2), 3/2)",
+        "steps": [
+          "D(x)=x[[sup:2]]+(x[[sup:2]]-2)[[sup:2]]=x[[sup:4]]-3x[[sup:2]]+4, and D'(x)=4x[[sup:3]]-6x=2x(2x[[sup:2]]-3). [1M]",
+          "D'(x)=0 gives x=0 or x=±[[r:[[f:3¦2]]]]; with D''=12x[[sup:2]]-6, x=0 yields a maximum while x=±[[r:[[f:3¦2]]]] yield minima. [1M]",
+          "Hence the closest points are (±[[r:[[f:3¦2]]]], [[f:3¦2]]). [1A]",
+          "Verification: at (x[[sub:0]], x[[sub:0]][[sup:2]]) the normal slope is -[[f:1¦2x[[sub:0]]]] and the slope from P to the point is [[f:x[[sub:0]][[sup:2]]-2¦x[[sub:0]]]]; equating them gives x[[sub:0]][[sup:2]]=[[f:3¦2]], matching the result above. [1M]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.3-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.3",
+      "tags": [
+        "M2A4.3"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求曲線 y=x[[sup:2]]-1 上最接近原點 O(0,0) 的點，並計算最短距離，再以法線幾何意義驗證。",
+        "options": null,
+        "answer": "Closest points: (1/sqrt(2), -1/2) and (-1/sqrt(2), -1/2); minimum distance = sqrt(3)/2",
+        "steps": [
+          "D(x)=x[[sup:2]]+(x[[sup:2]]-1)[[sup:2]]=x[[sup:4]]-x[[sup:2]]+1。[1M]",
+          "D'(x)=4x[[sup:3]]-2x=2x(2x[[sup:2]]-1)=0，得 x=0 或 x=±[[f:1¦[[r:2]]]]。[1M]",
+          "D''=12x[[sup:2]]-2；於 x=±[[f:1¦[[r:2]]]] 處 D''=4>0 為極小，於 x=0 處 D''=-2<0 為極大。[1M]",
+          "最接近點為 (±[[f:1¦[[r:2]]]], -[[f:1¦2]])，最短距離 =[[r:[[f:3¦4]]]]=[[f:[[r:3]]¦2]]。[1A]",
+          "驗證：在 (x[[sub:0]], x[[sub:0]][[sup:2]]-1) 處法線斜率 -[[f:1¦2x[[sub:0]]]] 等於 O 至該點的斜率 [[f:x[[sub:0]][[sup:2]]-1¦x[[sub:0]]]]，得 x[[sub:0]][[sup:2]]=[[f:1¦2]]，與上吻合。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the point(s) on the curve y=x[[sup:2]]-1 nearest to the origin O(0,0), compute the minimum distance, and justify the result using normal-line geometry.",
+        "options": null,
+        "answer": "Closest points: (1/sqrt(2), -1/2) and (-1/sqrt(2), -1/2); minimum distance = sqrt(3)/2",
+        "steps": [
+          "D(x)=x[[sup:2]]+(x[[sup:2]]-1)[[sup:2]]=x[[sup:4]]-x[[sup:2]]+1. [1M]",
+          "D'(x)=4x[[sup:3]]-2x=2x(2x[[sup:2]]-1)=0 gives x=0 or x=±[[f:1¦[[r:2]]]]. [1M]",
+          "D''=12x[[sup:2]]-2; at x=±[[f:1¦[[r:2]]]], D''=4>0 (minima), while at x=0, D''=-2<0 (maximum). [1M]",
+          "The closest points are (±[[f:1¦[[r:2]]]], -[[f:1¦2]]) and the minimum distance is [[r:[[f:3¦4]]]]=[[f:[[r:3]]¦2]]. [1A]",
+          "Verification: at (x[[sub:0]], x[[sub:0]][[sup:2]]-1) the normal slope -[[f:1¦2x[[sub:0]]]] equals the slope from O, namely [[f:x[[sub:0]][[sup:2]]-1¦x[[sub:0]]]], giving x[[sub:0]][[sup:2]]=[[f:1¦2]], which agrees with the result above. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2A4.3-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2A4.3",
+      "tags": [
+        "M2A4.3"
+      ],
+      "l3_tab_id": "M2APP-T4",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 P(a,0) 為 x 軸上一點，C 為曲線 y=x[[sup:2]]。若 C 上最接近 P 的點為 Q(1,1)，求 a 的值，並求此時的最短距離 PQ。",
+        "options": null,
+        "answer": "a = 3; minimum distance PQ = sqrt(5)",
+        "steps": [
+          "在 y=x[[sup:2]] 上 [[f:dy¦dx]]=2x，於 Q(1,1) 處切線斜率為 2，法線斜率為 -[[f:1¦2]]。[1M]",
+          "法線方程為 y-1=-[[f:1¦2]](x-1)，即 x+2y-3=0；代入 P(a,0) 得 a=3。[1M]",
+          "故 P=(3,0)，D(x)=(x-3)[[sup:2]]+x[[sup:4]]=x[[sup:4]]+x[[sup:2]]-6x+9，求導得 D'(x)=4x[[sup:3]]+2x-6=2(2x[[sup:3]]+x-3)。[1M]",
+          "2x[[sup:3]]+x-3=(x-1)(2x[[sup:2]]+2x+3)，後者判別式 4-24=-20<0，故唯一實根為 x=1；又 D''=12x[[sup:2]]+2>0，故為極小。[1M]",
+          "最接近點為 (1,1)，D(1)=(-2)[[sup:2]]+1=5。[1A]",
+          "故最短距離 PQ=[[r:5]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let P(a,0) be a point on the x-axis and C the curve y=x[[sup:2]]. Determine the value of a for which the point on C nearest to P is Q(1,1), and find the corresponding minimum distance PQ.",
+        "options": null,
+        "answer": "a = 3; minimum distance PQ = sqrt(5)",
+        "steps": [
+          "For y=x[[sup:2]], [[f:dy¦dx]]=2x, so the tangent slope at Q(1,1) is 2 and the normal slope is -[[f:1¦2]]. [1M]",
+          "The normal is y-1=-[[f:1¦2]](x-1), i.e. x+2y-3=0; substituting P(a,0) gives a=3. [1M]",
+          "Thus P=(3,0), D(x)=(x-3)[[sup:2]]+x[[sup:4]]=x[[sup:4]]+x[[sup:2]]-6x+9, and D'(x)=4x[[sup:3]]+2x-6=2(2x[[sup:3]]+x-3). [1M]",
+          "2x[[sup:3]]+x-3=(x-1)(2x[[sup:2]]+2x+3), whose quadratic factor has discriminant 4-24=-20<0, so the only real root is x=1; also D''=12x[[sup:2]]+2>0, confirming a minimum. [1M]",
+          "The closest point is (1,1), with D(1)=(-2)[[sup:2]]+1=5. [1A]",
+          "Hence the minimum distance is PQ=[[r:5]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2APP-INT-1",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T1",
+      "tags": [
+        "M2APP-T1",
+        "M2APP-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求曲線 y = x[[sup:3]] - 6x[[sup:2]] + 9x + 1 之所有駐點的 x 坐標。",
+        "options": {
+          "A": "x = 1 或 x = 3",
+          "B": "x = -1 或 x = -3",
+          "C": "x = 1 或 x = -3",
+          "D": "x = -1 或 x = 3"
+        },
+        "answer": "A",
+        "steps": [
+          "微分得 y' = 3x[[sup:2]] - 12x + 9 = 3(x - 1)(x - 3)。[1M]",
+          "令 y' = 0 得 x = 1 或 x = 3，故選 A。[1A]"
+        ],
+        "common_trap": "B：將方程兩根符號同時取反；C：僅將其中一根符號取反；D：僅將另一根符號取反",
+        "distractor_notes": {
+          "B": "將方程兩根符號同時取反",
+          "C": "僅將其中一根符號取反",
+          "D": "僅將另一根符號取反"
+        }
+      },
+      "emi": {
+        "stem": "Find the x-coordinates of all stationary points of the curve y = x[[sup:3]] - 6x[[sup:2]] + 9x + 1.",
+        "options": {
+          "A": "x = 1 or x = 3",
+          "B": "x = -1 or x = -3",
+          "C": "x = 1 or x = -3",
+          "D": "x = -1 or x = 3"
+        },
+        "answer": "A",
+        "steps": [
+          "Differentiate: y' = 3x[[sup:2]] - 12x + 9 = 3(x - 1)(x - 3). [1M]",
+          "Set y' = 0: x = 1 or x = 3, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2APP-INT-2",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T2",
+      "tags": [
+        "M2APP-T2",
+        "M2APP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一質點沿直線運動，其位移函數為 s(t) = t[[sup:2]] - 6t + 8。求速度為零的時刻 t。",
+        "options": {
+          "A": "t = 2",
+          "B": "t = 4",
+          "C": "t = 3",
+          "D": "t = 6"
+        },
+        "answer": "C",
+        "steps": [
+          "速度 v = [[f:ds¦dt]] = 2t - 6；令 v = 0 得 2t = 6。[1M]",
+          "故 t = 3，選 C。[1A]"
+        ],
+        "common_trap": "A：誤將位移為零的時刻 t = 2 當作速度為零；B：誤將位移為零的時刻 t = 4 當作速度為零；D：直接取一次項係數 6 而未正確求解",
+        "distractor_notes": {
+          "A": "誤將位移為零的時刻 t = 2 當作速度為零",
+          "B": "誤將位移為零的時刻 t = 4 當作速度為零",
+          "D": "直接取一次項係數 6 而未正確求解"
+        }
+      },
+      "emi": {
+        "stem": "A particle moves along a straight line with displacement function s(t) = t[[sup:2]] - 6t + 8. Find the time t at which the velocity is zero.",
+        "options": {
+          "A": "t = 2",
+          "B": "t = 4",
+          "C": "t = 3",
+          "D": "t = 6"
+        },
+        "answer": "C",
+        "steps": [
+          "Velocity v = [[f:ds¦dt]] = 2t - 6; set v = 0 so 2t = 6. [1M]",
+          "Hence t = 3, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2APP-INT-3",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T1",
+      "tags": [
+        "M2APP-T1",
+        "M2APP-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "曲線 y = x[[sup:3]] - 3x + 1。求所有駐點之坐標並判別其性質（極大或極小）。",
+        "options": null,
+        "answer": "Local maximum at (-1, 3); local minimum at (1, -1)",
+        "steps": [
+          "y' = 3x[[sup:2]] - 3 = 3(x - 1)(x + 1)；令 y' = 0 得 x = 1 或 x = -1。[1M]",
+          "代回得 y(-1) = 3、y(1) = -1；又 y'' = 6x，y''(-1) = -6 < 0（極大），y''(1) = 6 > 0（極小）。[1M]",
+          "故極大值點為 (-1, 3)，極小值點為 (1, -1)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For the curve y = x[[sup:3]] - 3x + 1, find the coordinates of all stationary points and determine whether each is a maximum or a minimum.",
+        "options": null,
+        "answer": "Local maximum at (-1, 3); local minimum at (1, -1)",
+        "steps": [
+          "y' = 3x[[sup:2]] - 3 = 3(x - 1)(x + 1); setting y' = 0 gives x = 1 or x = -1. [1M]",
+          "Substituting back: y(-1) = 3, y(1) = -1; also y'' = 6x, y''(-1) = -6 < 0 (maximum), y''(1) = 6 > 0 (minimum). [1M]",
+          "Hence the maximum point is (-1, 3) and the minimum point is (1, -1). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2APP-INT-4",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T2",
+      "tags": [
+        "M2APP-T2",
+        "M2APP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一個有蓋長方體盒子的底面為正方形，體積為 64 cm[[sup:3]]。求其最小表面積。",
+        "options": null,
+        "answer": "96 cm[[sup:2]]",
+        "steps": [
+          "設底邊長為 x、高為 h；由 V = x[[sup:2]] h = 64 得 h = [[f:64¦x[[sup:2]]]]。[1M]",
+          "表面積 S = 2x[[sup:2]] + 4xh = 2x[[sup:2]] + [[f:256¦x]]。[1M]",
+          "S' = 4x - [[f:256¦x[[sup:2]]]]；令 S' = 0 得 x[[sup:3]] = 64，即 x = 4，此時 h = 4。[1M]",
+          "最小表面積 S = 2(4)[[sup:2]] + 4(4)(4) = 96 cm[[sup:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A closed rectangular box with a square base has volume 64 cm[[sup:3]]. Find its minimum surface area.",
+        "options": null,
+        "answer": "96 cm[[sup:2]]",
+        "steps": [
+          "Let the base side be x and the height be h; from V = x[[sup:2]] h = 64 we have h = [[f:64¦x[[sup:2]]]]. [1M]",
+          "Surface area S = 2x[[sup:2]] + 4xh = 2x[[sup:2]] + [[f:256¦x]]. [1M]",
+          "S' = 4x - [[f:256¦x[[sup:2]]]]; setting S' = 0 gives x[[sup:3]] = 64, so x = 4 and then h = 4. [1M]",
+          "The minimum surface area is S = 2(4)[[sup:2]] + 4(4)(4) = 96 cm[[sup:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2APP-INT-5",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T1",
+      "tags": [
+        "M2APP-T1",
+        "M2APP-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮曲線 y = [[f:x[[sup:3]]¦3]] - x[[sup:2]] - 3x + 5。\n(a) 求曲線於 x = 2 處之切線方程；\n(b) 求所有駐點並判別其性質。",
+        "options": null,
+        "answer": "(a) y = -3x + [[f:11¦3]]; (b) local maximum (-1, [[f:20¦3]]), local minimum (3, -4)",
+        "steps": [
+          "(a) y' = x[[sup:2]] - 2x - 3；y'(2) = 4 - 4 - 3 = -3，又 y(2) = [[f:8¦3]] - 4 - 6 + 5 = -[[f:7¦3]]。[1M]",
+          "(a) 切線方程 y + [[f:7¦3]] = -3(x - 2)，即 y = -3x + [[f:11¦3]]。[1M]",
+          "(a) 故切線為 y = -3x + [[f:11¦3]]。[1A]",
+          "(b) 令 y' = (x - 3)(x + 1) = 0 得 x = 3 或 x = -1；y(-1) = [[f:20¦3]]，y(3) = -4。[1M]",
+          "(b) y'' = 2x - 2；y''(-1) = -4 < 0（極大），y''(3) = 4 > 0（極小），故極大點 (-1, [[f:20¦3]])、極小點 (3, -4)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the curve y = [[f:x[[sup:3]]¦3]] - x[[sup:2]] - 3x + 5.\n(a) Find the equation of the tangent to the curve at x = 2.\n(b) Find all stationary points and determine their nature.",
+        "options": null,
+        "answer": "(a) y = -3x + [[f:11¦3]]; (b) local maximum (-1, [[f:20¦3]]), local minimum (3, -4)",
+        "steps": [
+          "(a) y' = x[[sup:2]] - 2x - 3; y'(2) = 4 - 4 - 3 = -3 and y(2) = [[f:8¦3]] - 4 - 6 + 5 = -[[f:7¦3]]. [1M]",
+          "(a) The tangent is y + [[f:7¦3]] = -3(x - 2), i.e. y = -3x + [[f:11¦3]]. [1M]",
+          "(a) Hence the tangent equation is y = -3x + [[f:11¦3]]. [1A]",
+          "(b) Set y' = (x - 3)(x + 1) = 0, so x = 3 or x = -1; y(-1) = [[f:20¦3]], y(3) = -4. [1M]",
+          "(b) y'' = 2x - 2; y''(-1) = -4 < 0 (maximum), y''(3) = 4 > 0 (minimum), so the maximum point is (-1, [[f:20¦3]]) and the minimum point is (3, -4). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2APP-INT-6",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T2",
+      "tags": [
+        "M2APP-T2",
+        "M2APP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一個球形氣球被充氣，空氣注入速率為常數 [[f:dV¦dt]] = 36π cm[[sup:3]]/s（V = [[f:4¦3]]π r[[sup:3]]，A = 4π r[[sup:2]]）。\n(a) 求當半徑 r = 3 cm 時 [[f:dr¦dt]] 之值；\n(b) 求此時氣球表面積的變化率 [[f:dA¦dt]]。",
+        "options": null,
+        "answer": "(a) [[f:dr¦dt]] = 1 cm/s; (b) [[f:dA¦dt]] = 24π cm[[sup:2]]/s",
+        "steps": [
+          "(a) [[f:dV¦dr]] = 4π r[[sup:2]]；由連鎖律 [[f:dV¦dt]] = [[f:dV¦dr]]·[[f:dr¦dt]]。[1M]",
+          "(a) 代入 r = 3：36π = 4π(9)[[f:dr¦dt]]，故 [[f:dr¦dt]] = 1 cm/s。[1M]",
+          "(a) 即 [[f:dr¦dt]] = 1 cm/s。[1A]",
+          "(b) [[f:dA¦dr]] = 8π r；[[f:dA¦dt]] = [[f:dA¦dr]]·[[f:dr¦dt]] = 8π(3)(1) = 24π。[1M]",
+          "(b) 故 [[f:dA¦dt]] = 24π cm[[sup:2]]/s。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A spherical balloon is being inflated with air pumped in at a constant rate [[f:dV¦dt]] = 36π cm[[sup:3]]/s (V = [[f:4¦3]]π r[[sup:3]], A = 4π r[[sup:2]]).\n(a) Find [[f:dr¦dt]] when the radius r = 3 cm.\n(b) Find the rate of change of the surface area [[f:dA¦dt]] at this instant.",
+        "options": null,
+        "answer": "(a) [[f:dr¦dt]] = 1 cm/s; (b) [[f:dA¦dt]] = 24π cm[[sup:2]]/s",
+        "steps": [
+          "(a) [[f:dV¦dr]] = 4π r[[sup:2]]; by the chain rule [[f:dV¦dt]] = [[f:dV¦dr]]·[[f:dr¦dt]]. [1M]",
+          "(a) Substituting r = 3: 36π = 4π(9)[[f:dr¦dt]], so [[f:dr¦dt]] = 1 cm/s. [1M]",
+          "(a) Hence [[f:dr¦dt]] = 1 cm/s. [1A]",
+          "(b) [[f:dA¦dr]] = 8π r; [[f:dA¦dt]] = [[f:dA¦dr]]·[[f:dr¦dt]] = 8π(3)(1) = 24π. [1M]",
+          "(b) Therefore [[f:dA¦dt]] = 24π cm[[sup:2]]/s. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2APP-INT-7",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T3",
+      "tags": [
+        "M2APP-T3",
+        "M2APP-T4"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮曲線 y = x[[sup:3]] - 3x[[sup:2]] + 4。\n(a) 求所有駐點並判別其性質；\n(b) 寫出 y 截距，並說明當 x → +∞ 及 x → -∞ 時 y 之變化趨勢；\n(c) 求曲線於 x = 1 處之法線方程。",
+        "options": null,
+        "answer": "(a) local maximum (0, 4), local minimum (2, 0); (b) y-intercept = 4, as x → +∞, y → +∞, as x → -∞, y → -∞; (c) x - 3y + 5 = 0",
+        "steps": [
+          "(a) y' = 3x[[sup:2]] - 6x = 3x(x - 2)；令 y' = 0 得 x = 0 或 x = 2。[1M]",
+          "(a) y(0) = 4、y(2) = 0；y'' = 6x - 6，y''(0) = -6 < 0（極大），y''(2) = 6 > 0（極小），故極大點 (0, 4)、極小點 (2, 0)。[1A]",
+          "(b) y 截距為 4；當 x → +∞，y → +∞；當 x → -∞，y → -∞。[1M]",
+          "(c) y(1) = 1 - 3 + 4 = 2，y'(1) = 3 - 6 = -3，故切線斜率為 -3。[1M]",
+          "(c) 法線斜率為 [[f:1¦3]]，方程為 y - 2 = [[f:1¦3]](x - 1)。[1M]",
+          "(c) 化簡得 x - 3y + 5 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the curve y = x[[sup:3]] - 3x[[sup:2]] + 4.\n(a) Find all stationary points and determine their nature.\n(b) State the y-intercept, and describe the behaviour of y as x → +∞ and as x → -∞.\n(c) Find the equation of the normal to the curve at x = 1.",
+        "options": null,
+        "answer": "(a) local maximum (0, 4), local minimum (2, 0); (b) y-intercept = 4, as x → +∞, y → +∞, as x → -∞, y → -∞; (c) x - 3y + 5 = 0",
+        "steps": [
+          "(a) y' = 3x[[sup:2]] - 6x = 3x(x - 2); setting y' = 0 gives x = 0 or x = 2. [1M]",
+          "(a) y(0) = 4, y(2) = 0; y'' = 6x - 6, y''(0) = -6 < 0 (maximum), y''(2) = 6 > 0 (minimum), so the maximum point is (0, 4) and the minimum point is (2, 0). [1A]",
+          "(b) The y-intercept is 4; as x → +∞, y → +∞, and as x → -∞, y → -∞. [1M]",
+          "(c) y(1) = 1 - 3 + 4 = 2 and y'(1) = 3 - 6 = -3, so the tangent slope is -3. [1M]",
+          "(c) The normal slope is [[f:1¦3]], so its equation is y - 2 = [[f:1¦3]](x - 1). [1M]",
+          "(c) Simplifying gives x - 3y + 5 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2APP-INT-8",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T3",
+      "tags": [
+        "M2APP-T3",
+        "M2APP-T4"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "challenge",
+      "marks": 8,
+      "est_minutes": 12,
+      "grade_hint": "S6-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮曲線 C: y = [[f:x[[sup:3]]¦3]] - x[[sup:2]] - 8x + 5。\n(a) 求所有駐點並判別其性質；\n(b) 求曲線於 x = 0 處之切線方程；\n(c) 此切線與兩坐標軸圍成一個三角形，求該三角形之面積。",
+        "options": null,
+        "answer": "(a) local maximum (-2, [[f:43¦3]]), local minimum (4, -[[f:65¦3]]); (b) y = -8x + 5; (c) [[f:25¦16]]",
+        "steps": [
+          "(a) y' = x[[sup:2]] - 2x - 8 = (x - 4)(x + 2)；令 y' = 0 得 x = 4 或 x = -2。[1M]",
+          "(a) 代回得 y(-2) = [[f:43¦3]]、y(4) = -[[f:65¦3]]；y'' = 2x - 2，y''(-2) = -6 < 0（極大），y''(4) = 6 > 0（極小）。[1M]",
+          "(a) 故極大點為 (-2, [[f:43¦3]])，極小點為 (4, -[[f:65¦3]])。[1A]",
+          "(b) y(0) = 5，y'(0) = -8。[1M]",
+          "(b) 切線方程為 y - 5 = -8(x - 0)，即 y = -8x + 5。[1A]",
+          "(c) 令 y = 0 得 x 截距 [[f:5¦8]]；令 x = 0 得 y 截距 5。[1M]",
+          "(c) 三角形面積 = [[f:1¦2]] × [[f:5¦8]] × 5。[1M]",
+          "(c) 故面積 = [[f:25¦16]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the curve C: y = [[f:x[[sup:3]]¦3]] - x[[sup:2]] - 8x + 5.\n(a) Find all stationary points and determine their nature.\n(b) Find the equation of the tangent to the curve at x = 0.\n(c) This tangent and the two coordinate axes form a triangle. Find the area of this triangle.",
+        "options": null,
+        "answer": "(a) local maximum (-2, [[f:43¦3]]), local minimum (4, -[[f:65¦3]]); (b) y = -8x + 5; (c) [[f:25¦16]]",
+        "steps": [
+          "(a) y' = x[[sup:2]] - 2x - 8 = (x - 4)(x + 2); setting y' = 0 gives x = 4 or x = -2. [1M]",
+          "(a) Substituting back: y(-2) = [[f:43¦3]], y(4) = -[[f:65¦3]]; y'' = 2x - 2, y''(-2) = -6 < 0 (maximum), y''(4) = 6 > 0 (minimum). [1M]",
+          "(a) Hence the maximum point is (-2, [[f:43¦3]]) and the minimum point is (4, -[[f:65¦3]]). [1A]",
+          "(b) y(0) = 5 and y'(0) = -8. [1M]",
+          "(b) The tangent equation is y - 5 = -8(x - 0), i.e. y = -8x + 5. [1A]",
+          "(c) Setting y = 0 gives the x-intercept [[f:5¦8]]; setting x = 0 gives the y-intercept 5. [1M]",
+          "(c) The triangle area is [[f:1¦2]] × [[f:5¦8]] × 5. [1M]",
+          "(c) Therefore the area is [[f:25¦16]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2APP-INT-9",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T1",
+      "tags": [
+        "M2APP-T1",
+        "M2APP-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "曲線 y = x[[sup:2]] - 4x + 1 在 x = 3 處的切線方程為何？",
+        "options": {
+          "A": "y = 2x - 8",
+          "B": "y = 2x - 4",
+          "C": "y = 2x + 8",
+          "D": "y = 2x - 2"
+        },
+        "answer": "A",
+        "steps": [
+          "求導得 [[f:dy¦dx]] = 2x - 4，於 x = 3 處斜率為 2；又 y(3) = -2，故切線為 y + 2 = 2(x - 3)。 [1M]",
+          "化簡得 y = 2x - 8，選 A。 [1A]"
+        ],
+        "common_trap": "B：誤以為切點 y 值為 0，漏扣常數 -2。；C：切點 y 值符號取反，誤得 +8。；D：以 x = 1 處斜率代入而非 x = 3。",
+        "distractor_notes": {
+          "B": "誤以為切點 y 值為 0，漏扣常數 -2。",
+          "C": "切點 y 值符號取反，誤得 +8。",
+          "D": "以 x = 1 處斜率代入而非 x = 3。"
+        }
+      },
+      "emi": {
+        "stem": "Find the equation of the tangent to the curve y = x[[sup:2]] - 4x + 1 at x = 3.",
+        "options": {
+          "A": "y = 2x - 8",
+          "B": "y = 2x - 4",
+          "C": "y = 2x + 8",
+          "D": "y = 2x - 2"
+        },
+        "answer": "A",
+        "steps": [
+          "Differentiate: [[f:dy¦dx]] = 2x - 4; at x = 3 the slope is 2 and y(3) = -2, so the tangent is y + 2 = 2(x - 3). [1M]",
+          "Simplifying gives y = 2x - 8, hence A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2APP-INT-10",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T2",
+      "tags": [
+        "M2APP-T2",
+        "M2APP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知函數 f(x) = x[[sup:2]] - 6x + 10。求 f 的最小值及其對應的 x 值。",
+        "options": null,
+        "answer": "Minimum value = 1 at x = 3",
+        "steps": [
+          "求導 f'(x) = 2x - 6，令 f'(x) = 0 得 x = 3。 [1M]",
+          "代入 f(3) = 9 - 18 + 10 = 1。 [1M]",
+          "因 f''(x) = 2 > 0，故最小值為 1，於 x = 3 處取得。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = x[[sup:2]] - 6x + 10, find the minimum value of f and the corresponding value of x.",
+        "options": null,
+        "answer": "Minimum value = 1 at x = 3",
+        "steps": [
+          "Differentiate: f'(x) = 2x - 6; setting f'(x) = 0 gives x = 3. [1M]",
+          "Substitute: f(3) = 9 - 18 + 10 = 1. [1M]",
+          "Since f''(x) = 2 > 0, the minimum value is 1, attained at x = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2APP-INT-11",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T1",
+      "tags": [
+        "M2APP-T1",
+        "M2APP-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "曲線 y = x[[sup:2]] 上一點 P(2, 4)。求曲線於 P 處的切線方程及法線方程。",
+        "options": null,
+        "answer": "Tangent: y = 4x - 4; Normal: x + 4y = 18",
+        "steps": [
+          "求導 [[f:dy¦dx]] = 2x，於 x = 2 處斜率為 4。 [1M]",
+          "切線方程：y - 4 = 4(x - 2)，即 y = 4x - 4。 [1M]",
+          "法線斜率為 -[[f:1¦4]]，方程為 y - 4 = -[[f:1¦4]](x - 2)。 [1M]",
+          "化簡得 x + 4y = 18。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For the curve y = x[[sup:2]] at the point P(2, 4), find the equations of the tangent and the normal at P.",
+        "options": null,
+        "answer": "Tangent: y = 4x - 4; Normal: x + 4y = 18",
+        "steps": [
+          "Differentiate: [[f:dy¦dx]] = 2x; at x = 2 the slope is 4. [1M]",
+          "Tangent: y - 4 = 4(x - 2), i.e. y = 4x - 4. [1M]",
+          "The normal has slope -[[f:1¦4]], so y - 4 = -[[f:1¦4]](x - 2). [1M]",
+          "Simplifying gives x + 4y = 18. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2APP-INT-12",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T2",
+      "tags": [
+        "M2APP-T2",
+        "M2APP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一長方形的周界為 24，設其寬為 w。（a）求面積 A 關於 w 的表達式並求出最大面積。（b）若某時刻 w = 4 且 [[f:dw¦dt]] = 2，求該時刻 [[f:dA¦dt]] 的值。",
+        "options": null,
+        "answer": "Max area = 36 m[[sup:2]]; dA/dt = 8 m[[sup:2]]/s",
+        "steps": [
+          "長 = 12 - w，故 A = w(12 - w) = 12w - w[[sup:2]]。 [1M]",
+          "求導 [[f:dA¦dw]] = 12 - 2w = 0 得 w = 6，最大面積 = 36。 [1M]",
+          "故最大面積為 36 平方單位。 [1A]",
+          "由鏈式法則 [[f:dA¦dt]] = [[f:dA¦dw]] · [[f:dw¦dt]] = (12 - 2w) · [[f:dw¦dt]]。 [1M]",
+          "代入 w = 4、[[f:dw¦dt]] = 2 得 [[f:dA¦dt]] = (12 - 8) × 2 = 8。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A rectangle has perimeter 24 and width w. (a) Express the area A in terms of w and find the maximum area. (b) At an instant when w = 4 and [[f:dw¦dt]] = 2, find [[f:dA¦dt]] at that instant.",
+        "options": null,
+        "answer": "Max area = 36 m[[sup:2]]; dA/dt = 8 m[[sup:2]]/s",
+        "steps": [
+          "Length = 12 - w, so A = w(12 - w) = 12w - w[[sup:2]]. [1M]",
+          "Differentiate: [[f:dA¦dw]] = 12 - 2w = 0 gives w = 6, maximum area = 36. [1M]",
+          "Hence the maximum area is 36 square units. [1A]",
+          "By the chain rule [[f:dA¦dt]] = [[f:dA¦dw]] · [[f:dw¦dt]] = (12 - 2w) · [[f:dw¦dt]]. [1M]",
+          "Substituting w = 4 and [[f:dw¦dt]] = 2 gives [[f:dA¦dt]] = (12 - 8) × 2 = 8. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2APP-INT-13",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T3",
+      "tags": [
+        "M2APP-T3",
+        "M2APP-T4"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S6-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - 3x[[sup:2]] + 2。（a）求所有逗留點並判別其性質。（b）一質點沿曲線移動，已知 [[f:dx¦dt]] = 3，求 x = 1 時 [[f:df¦dt]] 的值。",
+        "options": null,
+        "answer": "Max (0, 2), Min (2, -2); df/dt = -9",
+        "steps": [
+          "求導 f'(x) = 3x[[sup:2]] - 6x = 3x(x - 2)。 [1M]",
+          "令 f'(x) = 0 得 x = 0 或 x = 2；f(0) = 2，f(2) = -2。 [1M]",
+          "由 f''(x) = 6x - 6，f''(0) = -6 < 0 故 (0, 2) 為極大點；f''(2) = 6 > 0 故 (2, -2) 為極小點。 [1A]",
+          "由鏈式法則 [[f:df¦dt]] = f'(x) · [[f:dx¦dt]]。 [1M]",
+          "代入 x = 1 得 f'(1) = 3 - 6 = -3。 [1M]",
+          "故 [[f:df¦dt]] = (-3) × 3 = -9。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 3x[[sup:2]] + 2. (a) Find all stationary points and classify them. (b) A particle moves along the curve with [[f:dx¦dt]] = 3; find [[f:df¦dt]] when x = 1.",
+        "options": null,
+        "answer": "Max (0, 2), Min (2, -2); df/dt = -9",
+        "steps": [
+          "Differentiate: f'(x) = 3x[[sup:2]] - 6x = 3x(x - 2). [1M]",
+          "Set f'(x) = 0: x = 0 or x = 2; f(0) = 2, f(2) = -2. [1M]",
+          "Since f''(x) = 6x - 6, f''(0) = -6 < 0 so (0, 2) is a maximum; f''(2) = 6 > 0 so (2, -2) is a minimum. [1A]",
+          "By the chain rule [[f:df¦dt]] = f'(x) · [[f:dx¦dt]]. [1M]",
+          "At x = 1, f'(1) = 3 - 6 = -3. [1M]",
+          "Hence [[f:df¦dt]] = (-3) × 3 = -9. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2APP-INT-14",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T1",
+      "tags": [
+        "M2APP-T1",
+        "M2APP-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 7,
+      "est_minutes": 9,
+      "grade_hint": "S6-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設曲線 y = x[[sup:3]] - 3x + 1。（a）求曲線上所有切線斜率為 9 的點。（b）求曲線的所有極值點。",
+        "options": null,
+        "answer": "Tangent points: (2, 3) and (-2, -1); Max (-1, 3), Min (1, -1)",
+        "steps": [
+          "求導 [[f:dy¦dx]] = 3x[[sup:2]] - 3。 [1M]",
+          "令 3x[[sup:2]] - 3 = 9 得 x[[sup:2]] = 4，故 x = 2 或 x = -2。 [1M]",
+          "代入得 y(2) = 3，y(-2) = -1，故所求點為 (2, 3) 及 (-2, -1)。 [1A]",
+          "求極值令 [[f:dy¦dx]] = 0 得 3(x[[sup:2]] - 1) = 0，即 x = ± 1。 [1M]",
+          "由 [[f:d[[sup:2]]y¦dx[[sup:2]]]] = 6x 判別：x = -1 時為 -6 < 0，x = 1 時為 6 > 0。 [1M]",
+          "故 (-1, 3) 為極大點。 [1A]",
+          "而 (1, -1) 為極小點。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the curve y = x[[sup:3]] - 3x + 1. (a) Find all points on the curve where the tangent has slope 9. (b) Find all extremum points of the curve.",
+        "options": null,
+        "answer": "Tangent points: (2, 3) and (-2, -1); Max (-1, 3), Min (1, -1)",
+        "steps": [
+          "Differentiate: [[f:dy¦dx]] = 3x[[sup:2]] - 3. [1M]",
+          "Set 3x[[sup:2]] - 3 = 9: x[[sup:2]] = 4, so x = 2 or x = -2. [1M]",
+          "Substituting: y(2) = 3, y(-2) = -1; the required points are (2, 3) and (-2, -1). [1A]",
+          "For extrema set [[f:dy¦dx]] = 0: 3(x[[sup:2]] - 1) = 0, so x = ± 1. [1M]",
+          "Using [[f:d[[sup:2]]y¦dx[[sup:2]]]] = 6x: at x = -1 this is -6 < 0, at x = 1 this is 6 > 0. [1M]",
+          "Hence (-1, 3) is a maximum point. [1A]",
+          "And (1, -1) is a minimum point. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2APP-INT-15",
+      "unit_code": "M2_05_DIFF_APPS_CURVE",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2APP-T3",
+      "tags": [
+        "M2APP-T3",
+        "M2APP-T4"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 8,
+      "est_minutes": 11,
+      "grade_hint": "S6-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一質點沿曲線 y = x[[sup:4]] - 2x[[sup:2]] 移動，且 [[f:dx¦dt]] = 2。（a）求曲線的所有逗留點並判別其性質。（b）求 x = 1 時 [[f:dy¦dt]] 的值。（c）在區間 0 ≤ x ≤ 1 上，求使 | [[f:dy¦dt]] | 達到最大的 x 值。",
+        "options": null,
+        "answer": "Max (0, 0), Min (1, -1) and (-1, -1); dy/dt at x = 1 equals 0; |dy/dt| maximised at x = 1/sqrt(3)",
+        "steps": [
+          "求導 [[f:dy¦dx]] = 4x[[sup:3]] - 4x = 4x(x - 1)(x + 1)。 [1M]",
+          "令 [[f:dy¦dx]] = 0 得 x = 0, 1, -1；對應 y 值為 0, -1, -1。 [1M]",
+          "由 [[f:d[[sup:2]]y¦dx[[sup:2]]]] = 12x[[sup:2]] - 8：x = 0 時為 -8 < 0 故 (0, 0) 為極大點；x = ± 1 時為 4 > 0 故 (± 1, -1) 為極小點。 [1A]",
+          "由鏈式法則 [[f:dy¦dt]] = [[f:dy¦dx]] · [[f:dx¦dt]] = 2(4x[[sup:3]] - 4x) = 8x[[sup:3]] - 8x。 [1M]",
+          "代入 x = 1 得 [[f:dy¦dt]] = 8 - 8 = 0。 [1A]",
+          "在 0 ≤ x ≤ 1 上 8x[[sup:3]] - 8x ≤ 0，故 | [[f:dy¦dt]] | = 8x - 8x[[sup:3]]。 [1M]",
+          "令 [[f:d¦dx]](8x - 8x[[sup:3]]) = 8 - 24x[[sup:2]] = 0 得 x[[sup:2]] = [[f:1¦3]]。 [1M]",
+          "故 x = [[f:1¦[[r:3]]]] 時 | [[f:dy¦dt]] | 達到最大。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A particle moves along the curve y = x[[sup:4]] - 2x[[sup:2]] with [[f:dx¦dt]] = 2. (a) Find all stationary points of the curve and classify them. (b) Find [[f:dy¦dt]] when x = 1. (c) On the interval 0 ≤ x ≤ 1, find the value of x at which | [[f:dy¦dt]] | is maximised.",
+        "options": null,
+        "answer": "Max (0, 0), Min (1, -1) and (-1, -1); dy/dt at x = 1 equals 0; |dy/dt| maximised at x = 1/sqrt(3)",
+        "steps": [
+          "Differentiate: [[f:dy¦dx]] = 4x[[sup:3]] - 4x = 4x(x - 1)(x + 1). [1M]",
+          "Set [[f:dy¦dx]] = 0: x = 0, 1, -1; the corresponding y-values are 0, -1, -1. [1M]",
+          "Using [[f:d[[sup:2]]y¦dx[[sup:2]]]] = 12x[[sup:2]] - 8: at x = 0 this is -8 < 0 so (0, 0) is a maximum; at x = ± 1 this is 4 > 0 so (± 1, -1) are minima. [1A]",
+          "By the chain rule [[f:dy¦dt]] = [[f:dy¦dx]] · [[f:dx¦dt]] = 2(4x[[sup:3]] - 4x) = 8x[[sup:3]] - 8x. [1M]",
+          "At x = 1, [[f:dy¦dt]] = 8 - 8 = 0. [1A]",
+          "On 0 ≤ x ≤ 1, 8x[[sup:3]] - 8x ≤ 0, so | [[f:dy¦dt]] | = 8x - 8x[[sup:3]]. [1M]",
+          "Set [[f:d¦dx]](8x - 8x[[sup:3]]) = 8 - 24x[[sup:2]] = 0, giving x[[sup:2]] = [[f:1¦3]]. [1M]",
+          "Hence | [[f:dy¦dt]] | is maximised at x = [[f:1¦[[r:3]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    }
+  ]
+}

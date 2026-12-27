@@ -1,0 +1,3950 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "S4_MATH_STR_LINE",
+  "track": "Core",
+  "domain_zh": "度量、圖形與空間",
+  "domain_en": "Measures, Shape and Space",
+  "title_zh": "直線方程與坐標幾何",
+  "title_en": "Equations of Straight Lines",
+  "grade_range": [
+    "S4",
+    "S5"
+  ],
+  "status": "ready",
+  "question_count": 78,
+  "stats": {
+    "question_count": 78,
+    "cmi_count": 78,
+    "emi_count": 78,
+    "bilingual_count": 78,
+    "mc_count": 31,
+    "short_count": 35,
+    "long_count": 12,
+    "structured_count": 0,
+    "steps_cmi_count": 78,
+    "steps_emi_count": 78,
+    "trap_cmi_count": 31,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 27,
+      "challenge": 3,
+      "integrated": 14,
+      "standard": 34
+    }
+  },
+  "questions": [
+    {
+      "id": "SL1.1-1",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.1",
+      "tags": [
+        "SL1.1"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知直線的斜率為 2 且通過點 (2, 3)，求該直線的一般式。",
+        "options": {
+          "A": "2x - y - 1 = 0",
+          "B": "2x - y + 1 = 0",
+          "C": "2x + y - 1 = 0",
+          "D": "x - 2y + 4 = 0"
+        },
+        "answer": "A",
+        "steps": [
+          "由點斜式得 y - 3 = 2(x - 2)。[1M]",
+          "展開移項得 2x - y - 1 = 0，故選 A。[1A]"
+        ],
+        "common_trap": "B：常數項符號錯誤，展開時 -4 + 3 誤算為 +1；C：y 的係數符號錯誤；D：斜率與變數係數對調",
+        "distractor_notes": {
+          "B": "常數項符號錯誤，展開時 -4 + 3 誤算為 +1",
+          "C": "y 的係數符號錯誤",
+          "D": "斜率與變數係數對調"
+        }
+      },
+      "emi": {
+        "stem": "A straight line has slope 2 and passes through the point (2, 3). Find its equation in the general form.",
+        "options": {
+          "A": "2x - y - 1 = 0",
+          "B": "2x - y + 1 = 0",
+          "C": "2x + y - 1 = 0",
+          "D": "x - 2y + 4 = 0"
+        },
+        "answer": "A",
+        "steps": [
+          "Using the point-slope form, y - 3 = 2(x - 2). [1M]",
+          "Expanding and rearranging gives 2x - y - 1 = 0, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.1-2",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.1",
+      "tags": [
+        "SL1.1"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "將斜截式 y = -3x + 5 改寫為一般式 Ax + By + C = 0，其中 A、B、C 為整數。",
+        "options": null,
+        "answer": "3x + y - 5 = 0",
+        "steps": [
+          "將 3x 移至左方：3x + y = 5。[1M]",
+          "再移項得 3x + y - 5 = 0。[1M]",
+          "故一般式為 3x + y - 5 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Rewrite the slope-intercept form y = -3x + 5 in the general form Ax + By + C = 0, where A, B and C are integers.",
+        "options": null,
+        "answer": "3x + y - 5 = 0",
+        "steps": [
+          "Move 3x to the left-hand side: 3x + y = 5. [1M]",
+          "Rearrange to obtain 3x + y - 5 = 0. [1M]",
+          "Hence the general form is 3x + y - 5 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.1-3",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.1",
+      "tags": [
+        "SL1.1"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一條直線的 x 截距為 4，y 截距為 2。下列哪項是該直線的一般式？",
+        "options": {
+          "A": "x + 2y + 4 = 0",
+          "B": "x + 2y - 4 = 0",
+          "C": "2x + y - 4 = 0",
+          "D": "x - 2y - 4 = 0"
+        },
+        "answer": "B",
+        "steps": [
+          "由截距式得 [[f:x¦4]] + [[f:y¦2]] = 1。[1M]",
+          "通分移項得 x + 2y - 4 = 0，故選 B。[1A]"
+        ],
+        "common_trap": "A：常數項符號錯誤；C：x 與 y 的係數對調；D：y 的係數符號錯誤",
+        "distractor_notes": {
+          "A": "常數項符號錯誤",
+          "C": "x 與 y 的係數對調",
+          "D": "y 的係數符號錯誤"
+        }
+      },
+      "emi": {
+        "stem": "A straight line has an x-intercept of 4 and a y-intercept of 2. Which of the following is its equation in the general form?",
+        "options": {
+          "A": "x + 2y + 4 = 0",
+          "B": "x + 2y - 4 = 0",
+          "C": "2x + y - 4 = 0",
+          "D": "x - 2y - 4 = 0"
+        },
+        "answer": "B",
+        "steps": [
+          "Using the intercept form, [[f:x¦4]] + [[f:y¦2]] = 1. [1M]",
+          "Clearing fractions and rearranging gives x + 2y - 4 = 0, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.1-4",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.1",
+      "tags": [
+        "SL1.1"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知直線通過兩點 (1, 3) 及 (5, 11)。試以兩點式求該直線的一般式。",
+        "options": null,
+        "answer": "2x - y + 1 = 0",
+        "steps": [
+          "斜率 m = [[f:11 - 3¦5 - 1]] = 2。[1M]",
+          "由兩點式得 [[f:y - 3¦x - 1]] = 2，即 y - 3 = 2(x - 1)。[1M]",
+          "展開得 y - 3 = 2x - 2。[1M]",
+          "移項得 2x - y + 1 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A straight line passes through the points (1, 3) and (5, 11). Using the two-point form, find its equation in the general form.",
+        "options": null,
+        "answer": "2x - y + 1 = 0",
+        "steps": [
+          "The slope is m = [[f:11 - 3¦5 - 1]] = 2. [1M]",
+          "Using the two-point form, [[f:y - 3¦x - 1]] = 2, i.e. y - 3 = 2(x - 1). [1M]",
+          "Expanding gives y - 3 = 2x - 2. [1M]",
+          "Rearranging gives 2x - y + 1 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.1-5",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.1",
+      "tags": [
+        "SL1.1"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 L 通過點 (-2, 4) 且與直線 2x - 3y = 6 平行。求 L 的一般式。",
+        "options": {
+          "A": "2x - 3y - 16 = 0",
+          "B": "2x + 3y + 16 = 0",
+          "C": "2x - 3y + 16 = 0",
+          "D": "3x - 2y + 16 = 0"
+        },
+        "answer": "C",
+        "steps": [
+          "平行直線的 x、y 係數相同，設 L 為 2x - 3y + C = 0。[1M]",
+          "代入 (-2, 4) 得 -4 - 12 + C = 0，故 C = 16，即 2x - 3y + 16 = 0，故選 C。[1A]"
+        ],
+        "common_trap": "A：常數項 C 符號錯誤；B：y 的係數符號錯誤；D：x 與 y 的係數對調",
+        "distractor_notes": {
+          "A": "常數項 C 符號錯誤",
+          "B": "y 的係數符號錯誤",
+          "D": "x 與 y 的係數對調"
+        }
+      },
+      "emi": {
+        "stem": "The line L passes through (-2, 4) and is parallel to the line 2x - 3y = 6. Find the general form of L.",
+        "options": {
+          "A": "2x - 3y - 16 = 0",
+          "B": "2x + 3y + 16 = 0",
+          "C": "2x - 3y + 16 = 0",
+          "D": "3x - 2y + 16 = 0"
+        },
+        "answer": "C",
+        "steps": [
+          "Parallel lines share the same coefficients of x and y, so let L be 2x - 3y + C = 0. [1M]",
+          "Substituting (-2, 4) gives -4 - 12 + C = 0, hence C = 16, i.e. 2x - 3y + 16 = 0, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.1-6",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.1",
+      "tags": [
+        "SL1.1"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線的斜率為 -[[f:1¦2]] 且通過點 (6, -1)。求該直線的一般式 Ax + By + C = 0，其中 A 為正整數。",
+        "options": null,
+        "answer": "x + 2y - 4 = 0",
+        "steps": [
+          "由點斜式得 y + 1 = -[[f:1¦2]](x - 6)。[1M]",
+          "兩邊乘以 2 得 2(y + 1) = -(x - 6)。[1M]",
+          "展開得 2y + 2 = -x + 6。[1M]",
+          "移項得 x + 2y - 4 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A straight line has slope -[[f:1¦2]] and passes through the point (6, -1). Find its general form Ax + By + C = 0, where A is a positive integer.",
+        "options": null,
+        "answer": "x + 2y - 4 = 0",
+        "steps": [
+          "Using the point-slope form, y + 1 = -[[f:1¦2]](x - 6). [1M]",
+          "Multiplying both sides by 2 gives 2(y + 1) = -(x - 6). [1M]",
+          "Expanding gives 2y + 2 = -x + 6. [1M]",
+          "Rearranging gives x + 2y - 4 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.1-7",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.1",
+      "tags": [
+        "SL1.1"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 L 通過點 P(3, 7)，其斜率與連接 Q(0, 0) 及 R(4, 6) 的直線斜率相同。\n(a) 求 L 的斜率。\n(b) 由此寫出 L 的一般式。",
+        "options": null,
+        "answer": "(a) m = 3/2; (b) 3x - 2y + 5 = 0",
+        "steps": [
+          "(a) 斜率 m = [[f:6 - 0¦4 - 0]] = [[f:3¦2]]。[1M]",
+          "故 L 的斜率為 [[f:3¦2]]。[1A]",
+          "(b) 由點斜式得 y - 7 = [[f:3¦2]](x - 3)。[1M]",
+          "兩邊乘以 2 並展開：2(y - 7) = 3(x - 3)，即 2y - 14 = 3x - 9。[2M]",
+          "移項得 3x - 2y + 5 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The line L passes through P(3, 7) and has the same slope as the line joining Q(0, 0) and R(4, 6).\n(a) Find the slope of L.\n(b) Hence write down the general form of L.",
+        "options": null,
+        "answer": "(a) m = 3/2; (b) 3x - 2y + 5 = 0",
+        "steps": [
+          "(a) The slope is m = [[f:6 - 0¦4 - 0]] = [[f:3¦2]]. [1M]",
+          "Hence the slope of L is [[f:3¦2]]. [1A]",
+          "(b) Using the point-slope form, y - 7 = [[f:3¦2]](x - 3). [1M]",
+          "Multiplying both sides by 2 and expanding: 2(y - 7) = 3(x - 3), i.e. 2y - 14 = 3x - 9. [2M]",
+          "Rearranging gives 3x - 2y + 5 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.2-1",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.2",
+      "tags": [
+        "SL1.2"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求直線 3x - 4y + 12 = 0 的斜率。",
+        "options": {
+          "A": "[[f:3¦4]]",
+          "B": "-[[f:3¦4]]",
+          "C": "[[f:4¦3]]",
+          "D": "-[[f:4¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由一般式 Ax + By + C = 0，斜率 m = -[[f:A¦B]]。[1M]",
+          "此處 A = 3、B = -4，故 m = -[[f:3¦-4]] = [[f:3¦4]]，選 A。[1A]"
+        ],
+        "common_trap": "B：誤用 m = [[f:A¦B]]（漏去負號）；C：誤用 m = -[[f:B¦A]]（A、B 對調）；D：誤用 m = [[f:B¦A]]（A、B 對調且漏去負號）",
+        "distractor_notes": {
+          "B": "誤用 m = [[f:A¦B]]（漏去負號）",
+          "C": "誤用 m = -[[f:B¦A]]（A、B 對調）",
+          "D": "誤用 m = [[f:B¦A]]（A、B 對調且漏去負號）"
+        }
+      },
+      "emi": {
+        "stem": "Find the slope of the line 3x - 4y + 12 = 0.",
+        "options": {
+          "A": "[[f:3¦4]]",
+          "B": "-[[f:3¦4]]",
+          "C": "[[f:4¦3]]",
+          "D": "-[[f:4¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "For the general form Ax + By + C = 0, the slope is m = -[[f:A¦B]]. [1M]",
+          "Here A = 3 and B = -4, so m = -[[f:3¦-4]] = [[f:3¦4]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.2-2",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.2",
+      "tags": [
+        "SL1.2"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求直線 2x + 5y - 10 = 0 的 x 截距。",
+        "options": {
+          "A": "2",
+          "B": "-5",
+          "C": "5",
+          "D": "-2"
+        },
+        "answer": "C",
+        "steps": [
+          "由一般式 Ax + By + C = 0，x 截距 = -[[f:C¦A]]。[1M]",
+          "此處 A = 2、C = -10，故 x 截距 = -[[f:-10¦2]] = 5，選 C。[1A]"
+        ],
+        "common_trap": "A：誤取 y 截距 -[[f:C¦B]] = 2；B：誤用 [[f:C¦A]]（漏去負號）；D：誤用 [[f:C¦B]]（混淆 x、y 截距公式）",
+        "distractor_notes": {
+          "A": "誤取 y 截距 -[[f:C¦B]] = 2",
+          "B": "誤用 [[f:C¦A]]（漏去負號）",
+          "D": "誤用 [[f:C¦B]]（混淆 x、y 截距公式）"
+        }
+      },
+      "emi": {
+        "stem": "Find the x-intercept of the line 2x + 5y - 10 = 0.",
+        "options": {
+          "A": "2",
+          "B": "-5",
+          "C": "5",
+          "D": "-2"
+        },
+        "answer": "C",
+        "steps": [
+          "For the general form Ax + By + C = 0, the x-intercept is -[[f:C¦A]]. [1M]",
+          "Here A = 2 and C = -10, so the x-intercept = -[[f:-10¦2]] = 5, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.2-3",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.2",
+      "tags": [
+        "SL1.2"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求直線 4x - 7y + 14 = 0 的 y 截距。",
+        "options": {
+          "A": "-2",
+          "B": "-[[f:7¦2]]",
+          "C": "[[f:4¦7]]",
+          "D": "2"
+        },
+        "answer": "D",
+        "steps": [
+          "由一般式 Ax + By + C = 0，y 截距 = -[[f:C¦B]]。[1M]",
+          "此處 B = -7、C = 14，故 y 截距 = -[[f:14¦-7]] = 2，選 D。[1A]"
+        ],
+        "common_trap": "A：誤用 [[f:C¦B]]（漏去負號）；B：誤用 x 截距公式 -[[f:C¦A]]；C：誤用斜率公式 -[[f:A¦B]]",
+        "distractor_notes": {
+          "A": "誤用 [[f:C¦B]]（漏去負號）",
+          "B": "誤用 x 截距公式 -[[f:C¦A]]",
+          "C": "誤用斜率公式 -[[f:A¦B]]"
+        }
+      },
+      "emi": {
+        "stem": "Find the y-intercept of the line 4x - 7y + 14 = 0.",
+        "options": {
+          "A": "-2",
+          "B": "-[[f:7¦2]]",
+          "C": "[[f:4¦7]]",
+          "D": "2"
+        },
+        "answer": "D",
+        "steps": [
+          "For the general form Ax + By + C = 0, the y-intercept is -[[f:C¦B]]. [1M]",
+          "Here B = -7 and C = 14, so the y-intercept = -[[f:14¦-7]] = 2, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.2-4",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.2",
+      "tags": [
+        "SL1.2"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知直線 2x - 3y - 6 = 0，求其斜率、x 截距及 y 截距。",
+        "options": null,
+        "answer": "m = 2/3, x-intercept = 3, y-intercept = -2",
+        "steps": [
+          "由一般式 Ax + By + C = 0，斜率 m = -[[f:A¦B]] = -[[f:2¦-3]] = [[f:2¦3]]。[1M]",
+          "x 截距 = -[[f:C¦A]] = -[[f:-6¦2]] = 3。[1M]",
+          "y 截距 = -[[f:C¦B]] = -[[f:-6¦-3]] = -2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For the line 2x - 3y - 6 = 0, find its slope, x-intercept and y-intercept.",
+        "options": null,
+        "answer": "m = 2/3, x-intercept = 3, y-intercept = -2",
+        "steps": [
+          "From the general form Ax + By + C = 0, the slope m = -[[f:A¦B]] = -[[f:2¦-3]] = [[f:2¦3]]. [1M]",
+          "The x-intercept = -[[f:C¦A]] = -[[f:-6¦2]] = 3. [1M]",
+          "The y-intercept = -[[f:C¦B]] = -[[f:-6¦-3]] = -2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.2-5",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.2",
+      "tags": [
+        "SL1.2"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 3x + 4y + C = 0 通過點 (2, -1)。求 C 的值，並由此求該直線的斜率及 x 截距。",
+        "options": null,
+        "answer": "C = -2, m = -3/4, x-intercept = 2/3",
+        "steps": [
+          "將 (2, -1) 代入 3x + 4y + C = 0，得 3(2) + 4(-1) + C = 0，故 C = -2。[1M]",
+          "方程為 3x + 4y - 2 = 0，斜率 m = -[[f:A¦B]] = -[[f:3¦4]]。[1M]",
+          "x 截距 = -[[f:C¦A]] = -[[f:-2¦3]] = [[f:2¦3]]。[1M]",
+          "故 C = -2、m = -[[f:3¦4]]、x 截距 = [[f:2¦3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The line 3x + 4y + C = 0 passes through the point (2, -1). Find the value of C, and hence find the slope and x-intercept of the line.",
+        "options": null,
+        "answer": "C = -2, m = -3/4, x-intercept = 2/3",
+        "steps": [
+          "Substituting (2, -1) into 3x + 4y + C = 0 gives 3(2) + 4(-1) + C = 0, so C = -2. [1M]",
+          "The equation is 3x + 4y - 2 = 0, and the slope m = -[[f:A¦B]] = -[[f:3¦4]]. [1M]",
+          "The x-intercept = -[[f:C¦A]] = -[[f:-2¦3]] = [[f:2¦3]]. [1M]",
+          "Hence C = -2, m = -[[f:3¦4]], and the x-intercept = [[f:2¦3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.2-6",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.2",
+      "tags": [
+        "SL1.2"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 L 的方程為 [[r:3]] x - y + 4 = 0。求 L 的斜率、傾角 θ 及 y 截距。",
+        "options": null,
+        "answer": "m = sqrt(3), θ = 60°, y-intercept = 4",
+        "steps": [
+          "由一般式，斜率 m = -[[f:A¦B]] = -[[f:[[r:3]]¦-1]] = [[r:3]]。[1M]",
+          "由 m = tanθ，得 tanθ = [[r:3]]，故傾角 θ = 60°。[1M]",
+          "y 截距 = -[[f:C¦B]] = -[[f:4¦-1]] = 4。[1M]",
+          "故 m = [[r:3]]、θ = 60°、y 截距 = 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The equation of a line L is [[r:3]] x - y + 4 = 0. Find the slope of L, the inclination angle θ, and the y-intercept.",
+        "options": null,
+        "answer": "m = sqrt(3), θ = 60°, y-intercept = 4",
+        "steps": [
+          "From the general form, the slope m = -[[f:A¦B]] = -[[f:[[r:3]]¦-1]] = [[r:3]]. [1M]",
+          "Since m = tanθ, we have tanθ = [[r:3]], so the inclination θ = 60°. [1M]",
+          "The y-intercept = -[[f:C¦B]] = -[[f:4¦-1]] = 4. [1M]",
+          "Hence m = [[r:3]], θ = 60°, and the y-intercept = 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.2-7",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.2",
+      "tags": [
+        "SL1.2"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 L 通過點 (1, 3) 且 x 截距為 -2。(a) 求 L 的方程（以一般式 Ax + By + C = 0 表示）。(b) 由此求 L 的斜率、y 截距及傾角 θ。",
+        "options": null,
+        "answer": "(a) x - y + 2 = 0; (b) m = 1, y-intercept = 2, θ = 45°",
+        "steps": [
+          "(a) x 截距為 -2，即 L 通過 (-2, 0)，斜率 = [[f:3 - 0¦1 - (-2)]] = 1。[1M]",
+          "由點斜式 y - 3 = 1(x - 1)，化為一般式 x - y + 2 = 0。[1M]",
+          "故 L 的方程為 x - y + 2 = 0。[1A]",
+          "(b) 由一般式，斜率 m = -[[f:A¦B]] = -[[f:1¦-1]] = 1。[1M]",
+          "y 截距 = -[[f:C¦B]] = -[[f:2¦-1]] = 2。[1M]",
+          "由 m = tanθ = 1，得傾角 θ = 45°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A line L passes through the point (1, 3) and has x-intercept -2. (a) Find the equation of L in the general form Ax + By + C = 0. (b) Hence find the slope, the y-intercept and the inclination angle θ of L.",
+        "options": null,
+        "answer": "(a) x - y + 2 = 0; (b) m = 1, y-intercept = 2, θ = 45°",
+        "steps": [
+          "(a) The x-intercept is -2, so L passes through (-2, 0), and the slope = [[f:3 - 0¦1 - (-2)]] = 1. [1M]",
+          "Using the point-slope form y - 3 = 1(x - 1), the general form is x - y + 2 = 0. [1M]",
+          "Hence the equation of L is x - y + 2 = 0. [1A]",
+          "(b) From the general form, the slope m = -[[f:A¦B]] = -[[f:1¦-1]] = 1. [1M]",
+          "The y-intercept = -[[f:C¦B]] = -[[f:2¦-1]] = 2. [1M]",
+          "Since m = tanθ = 1, the inclination θ = 45°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.3-1",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.3",
+      "tags": [
+        "SL1.3"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(2, 3) 與 B(8, 7)，求 AB 的中點坐標。",
+        "options": {
+          "A": "(5, 5)",
+          "B": "(10, 10)",
+          "C": "(3, 4)",
+          "D": "(5, 4)"
+        },
+        "answer": "A",
+        "steps": [
+          "中點 M = ([[f:2 + 8¦2]], [[f:3 + 7¦2]]) = (5, 5)。[1M]",
+          "故答案為 (5, 5)，選 A。[1A]"
+        ],
+        "common_trap": "B：漏除以 2，直接取兩端點座標之和；C：誤用其中一端點座標或僅對單一軸平均；D：y 座標分子計算錯誤",
+        "distractor_notes": {
+          "B": "漏除以 2，直接取兩端點座標之和",
+          "C": "誤用其中一端點座標或僅對單一軸平均",
+          "D": "y 座標分子計算錯誤"
+        }
+      },
+      "emi": {
+        "stem": "Given A(2, 3) and B(8, 7), find the midpoint of AB.",
+        "options": {
+          "A": "(5, 5)",
+          "B": "(10, 10)",
+          "C": "(3, 4)",
+          "D": "(5, 4)"
+        },
+        "answer": "A",
+        "steps": [
+          "The midpoint is M = ([[f:2 + 8¦2]], [[f:3 + 7¦2]]) = (5, 5). [1M]",
+          "Hence the answer is (5, 5), so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.3-2",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.3",
+      "tags": [
+        "SL1.3"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "點 P 內分 AB，其中 A(1, 2)、B(7, 8)，且 AP : PB = 1 : 2。求 P 的坐標。",
+        "options": {
+          "A": "(5, 6)",
+          "B": "(3, 4)",
+          "C": "(4, 3)",
+          "D": "(3, 5)"
+        },
+        "answer": "B",
+        "steps": [
+          "由定比分點公式，P = ([[f:1 · 7 + 2 · 1¦1 + 2]], [[f:1 · 8 + 2 · 2¦1 + 2]]) = (3, 4)。[1M]",
+          "故 P = (3, 4)，選 B。[1A]"
+        ],
+        "common_trap": "A：將比例 m : n 寫反為 2 : 1，致分子順序顛倒；C：x、y 座標對調；D：y 座標分子計算錯誤",
+        "distractor_notes": {
+          "A": "將比例 m : n 寫反為 2 : 1，致分子順序顛倒",
+          "C": "x、y 座標對調",
+          "D": "y 座標分子計算錯誤"
+        }
+      },
+      "emi": {
+        "stem": "Point P divides the segment AB internally, where A(1, 2) and B(7, 8), with AP : PB = 1 : 2. Find the coordinates of P.",
+        "options": {
+          "A": "(5, 6)",
+          "B": "(3, 4)",
+          "C": "(4, 3)",
+          "D": "(3, 5)"
+        },
+        "answer": "B",
+        "steps": [
+          "By the section formula, P = ([[f:1 · 7 + 2 · 1¦1 + 2]], [[f:1 · 8 + 2 · 2¦1 + 2]]) = (3, 4). [1M]",
+          "Hence P = (3, 4), so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.3-3",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.3",
+      "tags": [
+        "SL1.3"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(-2, 1) 與 B(6, 9)。求 AB 的中點 M，並判斷 M 是否位於直線 y = 2x + 1 上。",
+        "options": null,
+        "answer": "M = (2, 5); yes, M lies on y = 2x + 1",
+        "steps": [
+          "中點 M = ([[f:-2 + 6¦2]], [[f:1 + 9¦2]]) = (2, 5)。[1M]",
+          "代入 y = 2x + 1：當 x = 2，y = 2(2) + 1 = 5。[1M]",
+          "故 M(2, 5) 滿足方程，M 位於直線 y = 2x + 1 上。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A(-2, 1) and B(6, 9). Find the midpoint M of AB and determine whether M lies on the line y = 2x + 1.",
+        "options": null,
+        "answer": "M = (2, 5); yes, M lies on y = 2x + 1",
+        "steps": [
+          "The midpoint is M = ([[f:-2 + 6¦2]], [[f:1 + 9¦2]]) = (2, 5). [1M]",
+          "Substituting into y = 2x + 1: when x = 2, y = 2(2) + 1 = 5. [1M]",
+          "Thus M(2, 5) satisfies the equation, so M lies on the line y = 2x + 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.3-4",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.3",
+      "tags": [
+        "SL1.3"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(0, 6) 與 B(9, 0)，點 P 在 AB 上且 AP : PB = 1 : 2。求 P 的坐標。",
+        "options": {
+          "A": "(6, 2)",
+          "B": "(4, 3)",
+          "C": "(3, 4)",
+          "D": "(3, 2)"
+        },
+        "answer": "C",
+        "steps": [
+          "由定比分點公式，P = ([[f:1 · 9 + 2 · 0¦3]], [[f:1 · 0 + 2 · 6¦3]]) = (3, 4)。[1M]",
+          "故 P = (3, 4)，選 C。[1A]"
+        ],
+        "common_trap": "A：將比例 m : n 寫反為 2 : 1；B：x、y 座標對調後再誤算；D：誤用中點公式或 y 座標分子漏乘",
+        "distractor_notes": {
+          "A": "將比例 m : n 寫反為 2 : 1",
+          "B": "x、y 座標對調後再誤算",
+          "D": "誤用中點公式或 y 座標分子漏乘"
+        }
+      },
+      "emi": {
+        "stem": "Given A(0, 6) and B(9, 0), point P lies on AB with AP : PB = 1 : 2. Find the coordinates of P.",
+        "options": {
+          "A": "(6, 2)",
+          "B": "(4, 3)",
+          "C": "(3, 4)",
+          "D": "(3, 2)"
+        },
+        "answer": "C",
+        "steps": [
+          "By the section formula, P = ([[f:1 · 9 + 2 · 0¦3]], [[f:1 · 0 + 2 · 6¦3]]) = (3, 4). [1M]",
+          "Hence P = (3, 4), so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.3-5",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.3",
+      "tags": [
+        "SL1.3"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(2, 1) 與 B(10, 9)。設 M 為 AB 的中點，求過 M 且垂直於 AB 的直線方程。",
+        "options": null,
+        "answer": "y = -x + 11",
+        "steps": [
+          "中點 M = ([[f:2 + 10¦2]], [[f:1 + 9¦2]]) = (6, 5)。[1M]",
+          "斜率 m[[sub:AB]] = [[f:9 - 1¦10 - 2]] = 1。[1M]",
+          "垂直線斜率為 -1，方程為 y - 5 = -(x - 6)。[1M]",
+          "化簡得 y = -x + 11。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A(2, 1) and B(10, 9). Let M be the midpoint of AB. Find the equation of the line passing through M and perpendicular to AB.",
+        "options": null,
+        "answer": "y = -x + 11",
+        "steps": [
+          "The midpoint is M = ([[f:2 + 10¦2]], [[f:1 + 9¦2]]) = (6, 5). [1M]",
+          "The slope is m[[sub:AB]] = [[f:9 - 1¦10 - 2]] = 1. [1M]",
+          "The perpendicular slope is -1, so the equation is y - 5 = -(x - 6). [1M]",
+          "Simplifying gives y = -x + 11. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.3-6",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.3",
+      "tags": [
+        "SL1.3"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形 OAB 的頂點為 O(0, 0)、A(6, 0)、B(0, 6)。點 P 內分 OA 且 OP : PA = 1 : 2。求 P 的坐標，並求三角形 OBP 與三角形 OAB 的面積之比。",
+        "options": null,
+        "answer": "P = (2, 0); area ratio = 1 : 3",
+        "steps": [
+          "由定比分點公式，P = ([[f:1 · 6 + 2 · 0¦3]], 0) = (2, 0)。[1M]",
+          "三角形 OBP 面積 = [[f:1¦2]] · OP · OB = [[f:1¦2]] · 2 · 6 = 6。[1M]",
+          "三角形 OAB 面積 = [[f:1¦2]] · 6 · 6 = 18。[1M]",
+          "面積比 = [[f:6¦18]] = [[f:1¦3]]。[1M]",
+          "故 P = (2, 0)，所求面積比為 1 : 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Triangle OAB has vertices O(0, 0), A(6, 0) and B(0, 6). Point P divides OA internally with OP : PA = 1 : 2. Find the coordinates of P, and find the ratio of the area of triangle OBP to the area of triangle OAB.",
+        "options": null,
+        "answer": "P = (2, 0); area ratio = 1 : 3",
+        "steps": [
+          "By the section formula, P = ([[f:1 · 6 + 2 · 0¦3]], 0) = (2, 0). [1M]",
+          "The area of triangle OBP is [[f:1¦2]] · OP · OB = [[f:1¦2]] · 2 · 6 = 6. [1M]",
+          "The area of triangle OAB is [[f:1¦2]] · 6 · 6 = 18. [1M]",
+          "The area ratio is [[f:6¦18]] = [[f:1¦3]]. [1M]",
+          "Hence P = (2, 0) and the required area ratio is 1 : 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL1.3-7",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL1.3",
+      "tags": [
+        "SL1.3"
+      ],
+      "l3_tab_id": "CPSL-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(-2, 4) 與 B(10, -2)。點 P 內分 AB 且 AP : PB = 2 : 1。求 P 的坐標，並求過 P 且垂直於 AB 的直線方程。若該直線與 y 軸交於 Q，求由 P、Q 及原點 O 所圍成的三角形面積。",
+        "options": null,
+        "answer": "P = (6, 0); line y = 2x - 12; area = 36",
+        "steps": [
+          "由定比分點公式，P = ([[f:2 · 10 + 1 · (-2)¦3]], [[f:2 · (-2) + 1 · 4¦3]]) = (6, 0)。[1M]",
+          "斜率 m[[sub:AB]] = [[f:-2 - 4¦10 - (-2)]] = [[f:-6¦12]] = -[[f:1¦2]]。[1M]",
+          "垂直線斜率為 2，過 P(6, 0) 的方程為 y = 2(x - 6) = 2x - 12。[1M]",
+          "令 x = 0，得 Q = (0, -12)。[1M]",
+          "三角形頂點為 O(0, 0)、P(6, 0)、Q(0, -12)，面積 = [[f:1¦2]] · 6 · 12 = 36。[1M]",
+          "故 P = (6, 0)，直線方程為 y = 2x - 12，三角形面積為 36。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A(-2, 4) and B(10, -2). Point P divides AB internally with AP : PB = 2 : 1. Find the coordinates of P and the equation of the line through P perpendicular to AB. If this line meets the y-axis at Q, find the area of the triangle formed by P, Q and the origin O.",
+        "options": null,
+        "answer": "P = (6, 0); line y = 2x - 12; area = 36",
+        "steps": [
+          "By the section formula, P = ([[f:2 · 10 + 1 · (-2)¦3]], [[f:2 · (-2) + 1 · 4¦3]]) = (6, 0). [1M]",
+          "The slope is m[[sub:AB]] = [[f:-2 - 4¦10 - (-2)]] = [[f:-6¦12]] = -[[f:1¦2]]. [1M]",
+          "The perpendicular slope is 2, so the line through P(6, 0) is y = 2(x - 6) = 2x - 12. [1M]",
+          "Setting x = 0 gives Q = (0, -12). [1M]",
+          "The triangle has vertices O(0, 0), P(6, 0) and Q(0, -12), so its area is [[f:1¦2]] · 6 · 12 = 36. [1M]",
+          "Hence P = (6, 0), the line is y = 2x - 12, and the area is 36. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.1-1",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.1",
+      "tags": [
+        "SL2.1"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 L 的方程為 y = 2x + 1。求經過點 (3, 4) 且與 L 平行的直線方程。",
+        "options": {
+          "A": "y = 2x - 2",
+          "B": "y = 2x + 1",
+          "C": "y = -[[f:1¦2]]x + [[f:11¦2]]",
+          "D": "y = 2x + 4"
+        },
+        "answer": "A",
+        "steps": [
+          "與 L 平行的直線斜率為 2。[1M]",
+          "代入點 (3, 4)：y - 4 = 2(x - 3)，即 y = 2x - 2，故選 A。[1A]"
+        ],
+        "common_trap": "B：直接抄寫原直線方程，未代入已知定點；C：誤用垂直斜率 -[[f:1¦2]] 取代平行斜率；D：代入定點時計算錯誤，誤將縱坐標當作截距",
+        "distractor_notes": {
+          "B": "直接抄寫原直線方程，未代入已知定點",
+          "C": "誤用垂直斜率 -[[f:1¦2]] 取代平行斜率",
+          "D": "代入定點時計算錯誤，誤將縱坐標當作截距"
+        }
+      },
+      "emi": {
+        "stem": "The equation of line L is y = 2x + 1. Find the equation of the line passing through (3, 4) and parallel to L.",
+        "options": {
+          "A": "y = 2x - 2",
+          "B": "y = 2x + 1",
+          "C": "y = -[[f:1¦2]]x + [[f:11¦2]]",
+          "D": "y = 2x + 4"
+        },
+        "answer": "A",
+        "steps": [
+          "A line parallel to L has slope 2. [1M]",
+          "Substituting (3, 4): y - 4 = 2(x - 3), giving y = 2x - 2, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.1-2",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.1",
+      "tags": [
+        "SL2.1"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 3x + 4y = 12 的斜率為 m。求與該直線垂直的直線斜率。",
+        "options": {
+          "A": "-[[f:4¦3]]",
+          "B": "[[f:4¦3]]",
+          "C": "[[f:3¦4]]",
+          "D": "-[[f:3¦4]]"
+        },
+        "answer": "B",
+        "steps": [
+          "將 3x + 4y = 12 改寫為 y = -[[f:3¦4]]x + 3，斜率為 -[[f:3¦4]]。[1M]",
+          "垂直條件 m[[sub:1]] m[[sub:2]] = -1，故垂線斜率為 [[f:4¦3]]，選 B。[1A]"
+        ],
+        "common_trap": "A：垂直斜率的符號取反；C：只改變符號而未取倒數；D：未作任何變換，直接取原斜率",
+        "distractor_notes": {
+          "A": "垂直斜率的符號取反",
+          "C": "只改變符號而未取倒數",
+          "D": "未作任何變換，直接取原斜率"
+        }
+      },
+      "emi": {
+        "stem": "The slope of the line 3x + 4y = 12 is m. Find the slope of a line perpendicular to this line.",
+        "options": {
+          "A": "-[[f:4¦3]]",
+          "B": "[[f:4¦3]]",
+          "C": "[[f:3¦4]]",
+          "D": "-[[f:3¦4]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Rewriting 3x + 4y = 12 as y = -[[f:3¦4]]x + 3, the slope is -[[f:3¦4]]. [1M]",
+          "Using m[[sub:1]] m[[sub:2]] = -1, the perpendicular slope is [[f:4¦3]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.1-3",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.1",
+      "tags": [
+        "SL2.1"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 L 的方程為 y = -x + 2。求經過點 (3, 1) 且垂直於 L 的直線方程。",
+        "options": {
+          "A": "y = x + 2",
+          "B": "y = -x + 4",
+          "C": "y = x - 2",
+          "D": "y = -x - 2"
+        },
+        "answer": "C",
+        "steps": [
+          "直線 L 的斜率為 -1，故垂線斜率為 1。[1M]",
+          "代入 (3, 1)：y - 1 = 1 · (x - 3)，即 y = x - 2，選 C。[1A]"
+        ],
+        "common_trap": "A：正確斜率但代入定點時符號出錯；B：誤用平行斜率 -1 而非垂直斜率；D：斜率與代點皆有錯誤",
+        "distractor_notes": {
+          "A": "正確斜率但代入定點時符號出錯",
+          "B": "誤用平行斜率 -1 而非垂直斜率",
+          "D": "斜率與代點皆有錯誤"
+        }
+      },
+      "emi": {
+        "stem": "Line L has equation y = -x + 2. Find the equation of the line through (3, 1) perpendicular to L.",
+        "options": {
+          "A": "y = x + 2",
+          "B": "y = -x + 4",
+          "C": "y = x - 2",
+          "D": "y = -x - 2"
+        },
+        "answer": "C",
+        "steps": [
+          "The slope of L is -1, so the perpendicular slope is 1. [1M]",
+          "Substituting (3, 1): y - 1 = 1 · (x - 3), giving y = x - 2, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.1-4",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.1",
+      "tags": [
+        "SL2.1"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知點 A(1, -1) 及 B(4, 5)。求經過點 P(-1, 2) 且與 AB 平行的直線方程。",
+        "options": null,
+        "answer": "2x - y + 4 = 0",
+        "steps": [
+          "直線 AB 的斜率 m[[sub:AB]] = [[f:5 - (-1)¦4 - 1]] = 2。[1M]",
+          "過 P(-1, 2) 且斜率為 2：y - 2 = 2(x + 1)。[1M]",
+          "化簡得 2x - y + 4 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A(1, -1) and B(4, 5), find the equation of the line through P(-1, 2) parallel to AB.",
+        "options": null,
+        "answer": "2x - y + 4 = 0",
+        "steps": [
+          "The slope of AB is m[[sub:AB]] = [[f:5 - (-1)¦4 - 1]] = 2. [1M]",
+          "Through P(-1, 2) with slope 2: y - 2 = 2(x + 1). [1M]",
+          "Simplifying gives 2x - y + 4 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.1-5",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.1",
+      "tags": [
+        "SL2.1"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知點 A(-1, 3) 及 B(5, -1)。求線段 AB 的垂直平分線方程。",
+        "options": null,
+        "answer": "3x - 2y - 4 = 0",
+        "steps": [
+          "線段 AB 的中點為 M = ([[f:-1 + 5¦2]], [[f:3 + (-1)¦2]]) = (2, 1)。[1M]",
+          "斜率 m[[sub:AB]] = [[f:-1 - 3¦5 - (-1)]] = -[[f:2¦3]]，故垂直平分線的斜率為 [[f:3¦2]]。[1M]",
+          "過中點 M(2, 1)：y - 1 = [[f:3¦2]](x - 2)。[1M]",
+          "化簡得 3x - 2y - 4 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A(-1, 3) and B(5, -1), find the equation of the perpendicular bisector of segment AB.",
+        "options": null,
+        "answer": "3x - 2y - 4 = 0",
+        "steps": [
+          "The midpoint of AB is M = ([[f:-1 + 5¦2]], [[f:3 + (-1)¦2]]) = (2, 1). [1M]",
+          "The slope m[[sub:AB]] = [[f:-1 - 3¦5 - (-1)]] = -[[f:2¦3]], so the perpendicular bisector has slope [[f:3¦2]]. [1M]",
+          "Through M(2, 1): y - 1 = [[f:3¦2]](x - 2). [1M]",
+          "Simplifying gives 3x - 2y - 4 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.1-6",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.1",
+      "tags": [
+        "SL2.1"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 L 的方程為 x + 2y = 6，點 P 為 (2, 4)。求由 P 向 L 所作垂線的垂足坐標。",
+        "options": null,
+        "answer": "(6/5, 12/5)",
+        "steps": [
+          "直線 L: x + 2y = 6 的斜率為 -[[f:1¦2]]，故垂線斜率為 2。[1M]",
+          "過 P(2, 4) 的垂線方程：y - 4 = 2(x - 2)，即 y = 2x。[1M]",
+          "代入 L 中：x + 2(2x) = 6，得 5x = 6，故 x = [[f:6¦5]]。[1M]",
+          "y = 2 · [[f:6¦5]] = [[f:12¦5]]，垂足為 ([[f:6¦5]], [[f:12¦5]])。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Line L has equation x + 2y = 6. Given point P(2, 4), find the coordinates of the foot of the perpendicular from P to L.",
+        "options": null,
+        "answer": "(6/5, 12/5)",
+        "steps": [
+          "The slope of L: x + 2y = 6 is -[[f:1¦2]], so the perpendicular slope is 2. [1M]",
+          "The perpendicular through P(2, 4): y - 4 = 2(x - 2), i.e. y = 2x. [1M]",
+          "Substituting into L: x + 2(2x) = 6, giving 5x = 6 and x = [[f:6¦5]]. [1M]",
+          "y = 2 · [[f:6¦5]] = [[f:12¦5]], so the foot is ([[f:6¦5]], [[f:12¦5]]). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.1-7",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.1",
+      "tags": [
+        "SL2.1"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知直線 L: 3x - 4y + 8 = 0 及點 P(-2, 1)。(a) 求經過 P 且垂直於 L 的直線方程。(b) 求由 P 向 L 所作垂線的垂足 Q 的坐標。",
+        "options": null,
+        "answer": "(a) 4x + 3y + 5 = 0; (b) Q = (-44/25, 17/25)",
+        "steps": [
+          "直線 L: 3x - 4y + 8 = 0 的斜率為 [[f:3¦4]]，故垂線斜率為 -[[f:4¦3]]。[1M]",
+          "(a) 過 P(-2, 1)：y - 1 = -[[f:4¦3]](x + 2)，化簡得 4x + 3y + 5 = 0。[1A]",
+          "(b) 解聯立方程 3x - 4y = -8 與 4x + 3y = -5：第一式乘 3、第二式乘 4 後相加，得 25x = -44，故 x = -[[f:44¦25]]。[2M]",
+          "代入得 y = [[f:17¦25]]，垂足 Q = (-[[f:44¦25]], [[f:17¦25]])。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given line L: 3x - 4y + 8 = 0 and point P(-2, 1). (a) Find the equation of the line through P perpendicular to L. (b) Find the coordinates of the foot of the perpendicular Q from P to L.",
+        "options": null,
+        "answer": "(a) 4x + 3y + 5 = 0; (b) Q = (-44/25, 17/25)",
+        "steps": [
+          "The slope of L: 3x - 4y + 8 = 0 is [[f:3¦4]], so the perpendicular slope is -[[f:4¦3]]. [1M]",
+          "(a) Through P(-2, 1): y - 1 = -[[f:4¦3]](x + 2), simplifying to 4x + 3y + 5 = 0. [1A]",
+          "(b) Solving 3x - 4y = -8 and 4x + 3y = -5 simultaneously: multiply the first by 3 and the second by 4, then add to obtain 25x = -44, so x = -[[f:44¦25]]. [2M]",
+          "Substituting gives y = [[f:17¦25]], hence Q = (-[[f:44¦25]], [[f:17¦25]]). [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.2-1",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.2",
+      "tags": [
+        "SL2.2"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知點 A(0, 0) 及 B(4, 2)，求線段 AB 的垂直平分線方程。",
+        "options": {
+          "A": "y = 2x - 3",
+          "B": "y = -2x + 5",
+          "C": "y = -2x + 1",
+          "D": "y = [[f:1¦2]]x"
+        },
+        "answer": "B",
+        "steps": [
+          "中點為 (2, 1)，斜率 m[[sub:AB]] = [[f:2-0¦4-0]] = [[f:1¦2]]。[1M]",
+          "垂直斜率為 -2，方程 y - 1 = -2(x - 2)，即 y = -2x + 5，選 B。[1A]"
+        ],
+        "common_trap": "A：斜率取倒數但漏取負號，並正確通過中點算出截距；C：斜率正確但 y 截距誤填為中點的 y 坐標；D：直接沿用 AB 的斜率而未取垂直斜率",
+        "distractor_notes": {
+          "A": "斜率取倒數但漏取負號，並正確通過中點算出截距",
+          "C": "斜率正確但 y 截距誤填為中點的 y 坐標",
+          "D": "直接沿用 AB 的斜率而未取垂直斜率"
+        }
+      },
+      "emi": {
+        "stem": "Given A(0, 0) and B(4, 2), find the equation of the perpendicular bisector of segment AB.",
+        "options": {
+          "A": "y = 2x - 3",
+          "B": "y = -2x + 5",
+          "C": "y = -2x + 1",
+          "D": "y = [[f:1¦2]]x"
+        },
+        "answer": "B",
+        "steps": [
+          "The midpoint is (2, 1) and m[[sub:AB]] = [[f:2-0¦4-0]] = [[f:1¦2]]. [1M]",
+          "The perpendicular slope is -2, so y - 1 = -2(x - 2), giving y = -2x + 5; B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.2-2",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.2",
+      "tags": [
+        "SL2.2"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形 ABC 中，A(1, 1)、B(5, 1)、C(3, 5)。求由頂點 C 引向 AB 的高線方程。",
+        "options": {
+          "A": "y = 3",
+          "B": "x = 1",
+          "C": "y = -3",
+          "D": "x = 3"
+        },
+        "answer": "D",
+        "steps": [
+          "AB 為水平線（y = 1），故高線為鉛垂線。[1M]",
+          "過 C(3, 5) 的鉛垂線為 x = 3，選 D。[1A]"
+        ],
+        "common_trap": "A：混淆水平線與鉛垂線的形式；B：誤取頂點 A 的 x 坐標；C：混淆並取負值",
+        "distractor_notes": {
+          "A": "混淆水平線與鉛垂線的形式",
+          "B": "誤取頂點 A 的 x 坐標",
+          "C": "混淆並取負值"
+        }
+      },
+      "emi": {
+        "stem": "In triangle ABC, A(1, 1), B(5, 1), C(3, 5). Find the equation of the altitude from C to AB.",
+        "options": {
+          "A": "y = 3",
+          "B": "x = 1",
+          "C": "y = -3",
+          "D": "x = 3"
+        },
+        "answer": "D",
+        "steps": [
+          "AB is horizontal (y = 1), so the altitude is a vertical line. [1M]",
+          "The vertical line through C(3, 5) is x = 3; D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "SL2.2-3",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.2",
+      "tags": [
+        "SL2.2"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形三頂點為 A(-2, 0)、B(4, 0)、C(1, 6)，求其重心坐標。",
+        "options": {
+          "A": "(1, 0)",
+          "B": "(3, 2)",
+          "C": "(1, 2)",
+          "D": "(2, 1)"
+        },
+        "answer": "C",
+        "steps": [
+          "重心 = ([[f:-2+4+1¦3]], [[f:0+0+6¦3]]) = (1, 2)。[1M]",
+          "故重心為 (1, 2)，選 C。[1A]"
+        ],
+        "common_trap": "A：y 坐標誤取 AB 的 y 值 0；B：x 坐標遺漏除以 3，直接取三量和；D：x 與 y 坐標互相調換",
+        "distractor_notes": {
+          "A": "y 坐標誤取 AB 的 y 值 0",
+          "B": "x 坐標遺漏除以 3，直接取三量和",
+          "D": "x 與 y 坐標互相調換"
+        }
+      },
+      "emi": {
+        "stem": "The vertices of a triangle are A(-2, 0), B(4, 0), C(1, 6). Find the centroid.",
+        "options": {
+          "A": "(1, 0)",
+          "B": "(3, 2)",
+          "C": "(1, 2)",
+          "D": "(2, 1)"
+        },
+        "answer": "C",
+        "steps": [
+          "The centroid is ([[f:-2+4+1¦3]], [[f:0+0+6¦3]]) = (1, 2). [1M]",
+          "Hence the centroid is (1, 2); C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.2-4",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.2",
+      "tags": [
+        "SL2.2"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形 ABC 的頂點為 A(0, 0)、B(6, 0)、C(0, 8)。求其外心坐標。",
+        "options": null,
+        "answer": "(3, 4)",
+        "steps": [
+          "AB 中點為 (3, 0)，AB 為水平線，垂直平分線為 x = 3。[1M]",
+          "AC 中點為 (0, 4)，AC 為鉛垂線，垂直平分線為 y = 4。[1M]",
+          "外心為兩垂直平分線交點 (3, 4)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Triangle ABC has vertices A(0, 0), B(6, 0), C(0, 8). Determine the circumcenter.",
+        "options": null,
+        "answer": "(3, 4)",
+        "steps": [
+          "The midpoint of AB is (3, 0); since AB is horizontal, its perpendicular bisector is x = 3. [1M]",
+          "The midpoint of AC is (0, 4); since AC is vertical, its perpendicular bisector is y = 4. [1M]",
+          "The circumcenter is the intersection (3, 4). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.2-5",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.2",
+      "tags": [
+        "SL2.2"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形 ABC 中，A(0, 4)、B(2, 6)、C(6, 0)。求邊 AC 的垂直平分線方程，並判斷點 P(1, -1) 是否在此垂直平分線上。",
+        "options": null,
+        "answer": "y = (3/2)x - 5/2; P(1, -1) lies on the perpendicular bisector",
+        "steps": [
+          "AC 中點為 (3, 2)，斜率 m[[sub:AC]] = [[f:0-4¦6-0]] = -[[f:2¦3]]。[1M]",
+          "垂直平分線斜率為 [[f:3¦2]]。[1M]",
+          "垂直平分線方程：y - 2 = [[f:3¦2]](x - 3)，即 y = [[f:3¦2]]x - [[f:5¦2]]。[1M]",
+          "代入 P(1, -1)：[[f:3¦2]](1) - [[f:5¦2]] = -1，故 P 在垂直平分線上。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "In triangle ABC, A(0, 4), B(2, 6), C(6, 0). Find the equation of the perpendicular bisector of side AC, and determine whether the point P(1, -1) lies on it.",
+        "options": null,
+        "answer": "y = (3/2)x - 5/2; P(1, -1) lies on the perpendicular bisector",
+        "steps": [
+          "The midpoint of AC is (3, 2) and m[[sub:AC]] = [[f:0-4¦6-0]] = -[[f:2¦3]]. [1M]",
+          "The slope of the perpendicular bisector is [[f:3¦2]]. [1M]",
+          "The perpendicular bisector is y - 2 = [[f:3¦2]](x - 3), i.e. y = [[f:3¦2]]x - [[f:5¦2]]. [1M]",
+          "Substituting P(1, -1): [[f:3¦2]](1) - [[f:5¦2]] = -1, so P lies on the perpendicular bisector. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.2-6",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.2",
+      "tags": [
+        "SL2.2"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形 ABC 中 A(0, 0)、B(8, 0)、C(2, 6)。求由頂點 C 引出的中線方程，並判斷點 G([[f:10¦3]], 2) 是否為此三角形的重心。",
+        "options": null,
+        "answer": "Median: y = -3x + 12; G(10/3, 2) is the centroid",
+        "steps": [
+          "AB 中點為 ([[f:0+8¦2]], 0) = (4, 0)。[1M]",
+          "中線斜率 = [[f:0-6¦4-2]] = -3。[1M]",
+          "中線方程：y - 6 = -3(x - 2)，即 y = -3x + 12。[1M]",
+          "重心 = ([[f:0+8+2¦3]], [[f:0+0+6¦3]]) = ([[f:10¦3]], 2)。[1M]",
+          "驗證：-3 × [[f:10¦3]] + 12 = -10 + 12 = 2，故 G 在中線上且等於重心坐標。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Triangle ABC has A(0, 0), B(8, 0), C(2, 6). Find the equation of the median from C and determine whether G([[f:10¦3]], 2) is the centroid.",
+        "options": null,
+        "answer": "Median: y = -3x + 12; G(10/3, 2) is the centroid",
+        "steps": [
+          "The midpoint of AB is ([[f:0+8¦2]], 0) = (4, 0). [1M]",
+          "The slope of the median is [[f:0-6¦4-2]] = -3. [1M]",
+          "The median equation is y - 6 = -3(x - 2), i.e. y = -3x + 12. [1M]",
+          "The centroid is ([[f:0+8+2¦3]], [[f:0+0+6¦3]]) = ([[f:10¦3]], 2). [1M]",
+          "Check: -3 × [[f:10¦3]] + 12 = -10 + 12 = 2, so G lies on the median and equals the centroid. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.2-7",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.2",
+      "tags": [
+        "SL2.2"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形 ABC 的頂點為 A(1, 1)、B(5, 1)、C(3, 5)。(a) 求 AB 的垂直平分線方程；(b) 求 AC 的垂直平分線方程；(c) 由此求外心坐標；(d) 驗證外心至 A 與 B 的距離相等。",
+        "options": null,
+        "answer": "(a) x = 3; (b) y = -x/2 + 4; (c) (3, 5/2); (d) both distances = 5/2",
+        "steps": [
+          "AB 中點為 (3, 1)，AB 為水平線，垂直平分線為 x = 3。[1M]",
+          "AC 中點為 (2, 3)，斜率 m[[sub:AC]] = [[f:5-1¦3-1]] = 2，垂直平分線斜率為 -[[f:1¦2]]。[1M]",
+          "AC 垂直平分線：y - 3 = -[[f:1¦2]](x - 2)，即 y = -[[f:x¦2]] + 4。[1M]",
+          "代 x = 3 得 y = -[[f:3¦2]] + 4 = [[f:5¦2]]，外心為 (3, [[f:5¦2]])。[1M]",
+          "外心至 A 距離 = [[r:(3-1)[[sup:2]] + ([[f:5¦2]]-1)[[sup:2]]]] = [[r:4 + [[f:9¦4]]]] = [[f:5¦2]]。[1A]",
+          "外心至 B 距離 = [[r:(3-5)[[sup:2]] + ([[f:5¦2]]-1)[[sup:2]]]] = [[f:5¦2]]，兩者相等。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Triangle ABC has vertices A(1, 1), B(5, 1), C(3, 5). (a) Find the perpendicular bisector of AB; (b) find the perpendicular bisector of AC; (c) hence find the circumcenter; (d) verify that the circumcenter is equidistant from A and B.",
+        "options": null,
+        "answer": "(a) x = 3; (b) y = -x/2 + 4; (c) (3, 5/2); (d) both distances = 5/2",
+        "steps": [
+          "The midpoint of AB is (3, 1); since AB is horizontal, its perpendicular bisector is x = 3. [1M]",
+          "The midpoint of AC is (2, 3) and m[[sub:AC]] = [[f:5-1¦3-1]] = 2, so the perpendicular bisector has slope -[[f:1¦2]]. [1M]",
+          "The perpendicular bisector of AC is y - 3 = -[[f:1¦2]](x - 2), i.e. y = -[[f:x¦2]] + 4. [1M]",
+          "Substituting x = 3 gives y = -[[f:3¦2]] + 4 = [[f:5¦2]], so the circumcenter is (3, [[f:5¦2]]). [1M]",
+          "Distance to A: [[r:(3-1)[[sup:2]] + ([[f:5¦2]]-1)[[sup:2]]]] = [[r:4 + [[f:9¦4]]]] = [[f:5¦2]]. [1A]",
+          "Distance to B: [[r:(3-5)[[sup:2]] + ([[f:5¦2]]-1)[[sup:2]]]] = [[f:5¦2]]; the two distances are equal. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.3-1",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.3",
+      "tags": [
+        "SL2.3"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = mx + 2 與 y = 3x + 2 兩直線有無限多個交點，求 m 的值。",
+        "options": {
+          "A": "m = 3",
+          "B": "m = -3",
+          "C": "m = 2",
+          "D": "m = [[f:1¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "兩直線重合則斜率與 y 截距皆相等，故 m = 3。[1M]",
+          "選 A。[1A]"
+        ],
+        "common_trap": "B：誤取負倒數（垂直條件）；C：誤以 y 截距為斜率；D：將斜率取倒數",
+        "distractor_notes": {
+          "B": "誤取負倒數（垂直條件）",
+          "C": "誤以 y 截距為斜率",
+          "D": "將斜率取倒數"
+        }
+      },
+      "emi": {
+        "stem": "The two lines y = mx + 2 and y = 3x + 2 have infinitely many points of intersection. Find the value of m.",
+        "options": {
+          "A": "m = 3",
+          "B": "m = -3",
+          "C": "m = 2",
+          "D": "m = [[f:1¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Coincident lines share both slope and y-intercept, so m = 3. [1M]",
+          "Choose A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.3-2",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.3",
+      "tags": [
+        "SL2.3"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 y = 2x + 1 與 y = 2x - 4 的交點數目是多少？",
+        "options": {
+          "A": "1 個",
+          "B": "0 個",
+          "C": "2 個",
+          "D": "無限多個"
+        },
+        "answer": "B",
+        "steps": [
+          "兩直線斜率同為 2 但 y 截距分別為 1 與 -4，故平行而相異。[1M]",
+          "交點數目為 0，選 B。[1A]"
+        ],
+        "common_trap": "A：誤以為兩直線必相交；C：誤以交點數等於直線數；D：誤判為重合",
+        "distractor_notes": {
+          "A": "誤以為兩直線必相交",
+          "C": "誤以交點數等於直線數",
+          "D": "誤判為重合"
+        }
+      },
+      "emi": {
+        "stem": "How many points of intersection do the lines y = 2x + 1 and y = 2x - 4 have?",
+        "options": {
+          "A": "1",
+          "B": "0",
+          "C": "2",
+          "D": "infinitely many"
+        },
+        "answer": "B",
+        "steps": [
+          "Both lines have slope 2 but y-intercepts 1 and -4 respectively, so they are parallel and distinct. [1M]",
+          "The number of intersections is 0, so choose B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "SL2.3-3",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.3",
+      "tags": [
+        "SL2.3"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 2x + 3y = 7 與 kx + 6y = 15 無解，求 k。",
+        "options": {
+          "A": "k = 3",
+          "B": "k = 6",
+          "C": "k = 4",
+          "D": "k = 8"
+        },
+        "answer": "C",
+        "steps": [
+          "無解時兩線斜率相等，[[f:2¦k]] = [[f:3¦6]] = [[f:1¦2]]，解得 k = 4。[1M]",
+          "選 C。[1A]"
+        ],
+        "common_trap": "A：混淆 a 與 b 係數位置；B：誤取 y 項係數 6 為答案；D：將常數差誤代入計算",
+        "distractor_notes": {
+          "A": "混淆 a 與 b 係數位置",
+          "B": "誤取 y 項係數 6 為答案",
+          "D": "將常數差誤代入計算"
+        }
+      },
+      "emi": {
+        "stem": "The equations 2x + 3y = 7 and kx + 6y = 15 have no solution. Find k.",
+        "options": {
+          "A": "k = 3",
+          "B": "k = 6",
+          "C": "k = 4",
+          "D": "k = 8"
+        },
+        "answer": "C",
+        "steps": [
+          "For no solution the slopes must be equal, [[f:2¦k]] = [[f:3¦6]] = [[f:1¦2]], giving k = 4. [1M]",
+          "Choose C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.3-4",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.3",
+      "tags": [
+        "SL2.3"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 L[[sub:1]]: 3x + 4y = 10 與 L[[sub:2]]: 6x + ky = 22 沒有交點，求 k 的值。",
+        "options": null,
+        "answer": "k = 8",
+        "steps": [
+          "無交點即兩線平行而相異，斜率相等：[[f:3¦6]] = [[f:4¦k]]。[1M]",
+          "解得 k = 8。[1M]",
+          "驗證 [[f:10¦22]] ≠ [[f:1¦2]]，兩線相異，故 k = 8。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given that L[[sub:1]]: 3x + 4y = 10 and L[[sub:2]]: 6x + ky = 22 have no intersection, find the value of k.",
+        "options": null,
+        "answer": "k = 8",
+        "steps": [
+          "No intersection means the lines are parallel and distinct, so [[f:3¦6]] = [[f:4¦k]]. [1M]",
+          "Solving gives k = 8. [1M]",
+          "Check [[f:10¦22]] ≠ [[f:1¦2]], so the lines are distinct; hence k = 8. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.3-5",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.3",
+      "tags": [
+        "SL2.3"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 L[[sub:1]]: y = mx + 2 與 L[[sub:2]]: 2x + 4y = 8 有無限多個交點，求 m。",
+        "options": null,
+        "answer": "m = -1/2",
+        "steps": [
+          "將 L[[sub:2]] 化為 y = -[[f:1¦2]]x + 2。[1M]",
+          "重合則斜率與截距皆相等，故 m = -[[f:1¦2]]。[1M]",
+          "截距同為 2，檢驗相符，故 m = -[[f:1¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given that L[[sub:1]]: y = mx + 2 and L[[sub:2]]: 2x + 4y = 8 have infinitely many intersections, find m.",
+        "options": null,
+        "answer": "m = -1/2",
+        "steps": [
+          "Rewrite L[[sub:2]] as y = -[[f:1¦2]]x + 2. [1M]",
+          "Coincident lines share slope and intercept, so m = -[[f:1¦2]]. [1M]",
+          "The intercept is also 2, which matches; hence m = -[[f:1¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.3-6",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.3",
+      "tags": [
+        "SL2.3"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 L[[sub:1]]: kx + ky = 6 與 L[[sub:2]]: 3x + 3y = 9，其中 k ≠ 0。求 k 的值（如存在）使兩線 (a) 有唯一解；(b) 無解；(c) 有無限多解。",
+        "options": null,
+        "answer": "(a) no value of k; (b) k ≠ 2; (c) k = 2",
+        "steps": [
+          "(a) L[[sub:1]] 化為 x + y = [[f:6¦k]]，L[[sub:2]] 化為 x + y = 3，兩線斜率恆相等，故沒有 k 使兩線有唯一解。[1A]",
+          "(b) 兩線平行而相異時無解，即 [[f:6¦k]] ≠ 3。[1M]",
+          "故 k ≠ 2（且 k ≠ 0）時無解。[1A]",
+          "(c) 重合時 [[f:6¦k]] = 3，解得 k = 2。[1M]",
+          "此時兩線重合，有無限多解。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let L[[sub:1]]: kx + ky = 6 and L[[sub:2]]: 3x + 3y = 9, where k ≠ 0. Find the value(s) of k (if any) for which the two lines have (a) a unique solution; (b) no solution; (c) infinitely many solutions.",
+        "options": null,
+        "answer": "(a) no value of k; (b) k ≠ 2; (c) k = 2",
+        "steps": [
+          "(a) L[[sub:1]] becomes x + y = [[f:6¦k]] and L[[sub:2]] becomes x + y = 3; their slopes are always equal, so no value of k gives a unique solution. [1A]",
+          "(b) No solution occurs when the lines are parallel and distinct, i.e. [[f:6¦k]] ≠ 3. [1M]",
+          "Hence there is no solution when k ≠ 2 (and k ≠ 0). [1A]",
+          "(c) Coincidence requires [[f:6¦k]] = 3, giving k = 2. [1M]",
+          "The lines then coincide with infinitely many solutions. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL2.3-7",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL2.3",
+      "tags": [
+        "SL2.3"
+      ],
+      "l3_tab_id": "CPSL-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A(1, 3) 與 B(4, 5) 為平面上兩點，L[[sub:1]] 為通過 A、B 的直線。(a) 求 L[[sub:1]] 的方程；(b) 直線 L[[sub:2]]: y = [[f:2¦3]]x + c 與 L[[sub:1]] 有無限多個交點，求 c；(c) 若 c = 4，判斷 L[[sub:1]] 與 L[[sub:2]] 的交點數目並說明理由。",
+        "options": null,
+        "answer": "(a) y = (2/3)x + 7/3; (b) c = 7/3; (c) 0",
+        "steps": [
+          "(a) 斜率 = [[f:5 - 3¦4 - 1]] = [[f:2¦3]]，點斜式 y - 3 = [[f:2¦3]](x - 1)。[1M]",
+          "化簡得 y = [[f:2¦3]]x + [[f:7¦3]]。[1M]",
+          "(b) L[[sub:1]] 與 L[[sub:2]] 斜率同為 [[f:2¦3]]，重合則截距相等。[1M]",
+          "故 c = [[f:7¦3]]。[1M]",
+          "(c) c = 4 ≠ [[f:7¦3]]，兩線平行而相異。[1M]",
+          "故交點數目為 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A(1, 3) and B(4, 5) be two points on the plane, and L[[sub:1]] be the line through A and B. (a) Find the equation of L[[sub:1]]; (b) the line L[[sub:2]]: y = [[f:2¦3]]x + c has infinitely many intersections with L[[sub:1]]; find c; (c) if c = 4, determine the number of intersections between L[[sub:1]] and L[[sub:2]] with reasoning.",
+        "options": null,
+        "answer": "(a) y = (2/3)x + 7/3; (b) c = 7/3; (c) 0",
+        "steps": [
+          "(a) Slope = [[f:5 - 3¦4 - 1]] = [[f:2¦3]]; point-slope form y - 3 = [[f:2¦3]](x - 1). [1M]",
+          "Simplifying gives y = [[f:2¦3]]x + [[f:7¦3]]. [1M]",
+          "(b) L[[sub:1]] and L[[sub:2]] share slope [[f:2¦3]]; coincidence requires equal intercepts. [1M]",
+          "Hence c = [[f:7¦3]]. [1M]",
+          "(c) Since c = 4 ≠ [[f:7¦3]], the lines are parallel and distinct. [1M]",
+          "The number of intersections is 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.1-1",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.1",
+      "tags": [
+        "SL3.1"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知直線 ax + by + c = 0 的斜率為負、x 截距為正且 y 截距為正。下列何者必定成立？",
+        "options": {
+          "A": "ab > 0 且 ac < 0",
+          "B": "ab > 0 且 ac > 0",
+          "C": "ab < 0 且 ac < 0",
+          "D": "ab < 0 且 ac > 0"
+        },
+        "answer": "A",
+        "steps": [
+          "斜率 m = -[[f:a¦b]] < 0，故 [[f:a¦b]] > 0，從而 ab > 0。[1M]",
+          "x 截距 = -[[f:c¦a]] > 0，故 ac < 0，選 A。[1A]"
+        ],
+        "common_trap": "B：誤判 x 截距符號，誤以為 ac > 0；C：誤判斜率符號，誤以為 ab < 0；D：同時誤判斜率與 x 截距符號",
+        "distractor_notes": {
+          "B": "誤判 x 截距符號，誤以為 ac > 0",
+          "C": "誤判斜率符號，誤以為 ab < 0",
+          "D": "同時誤判斜率與 x 截距符號"
+        }
+      },
+      "emi": {
+        "stem": "Given that the line ax + by + c = 0 has a negative slope, a positive x-intercept, and a positive y-intercept, which of the following statements about the coefficients must hold?",
+        "options": {
+          "A": "ab > 0 and ac < 0",
+          "B": "ab > 0 and ac > 0",
+          "C": "ab < 0 and ac < 0",
+          "D": "ab < 0 and ac > 0"
+        },
+        "answer": "A",
+        "steps": [
+          "The slope m = -[[f:a¦b]] < 0, so [[f:a¦b]] > 0 and hence ab > 0. [1M]",
+          "The x-intercept = -[[f:c¦a]] > 0, so ac < 0. The answer is A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "SL3.1-2",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.1",
+      "tags": [
+        "SL3.1"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 L 的方程為 ax + by + c = 0，其斜率為正、x 截距為正且 y 截距為負。下列何者正確描述 ab 與 bc 的符號？",
+        "options": {
+          "A": "ab < 0 且 bc < 0",
+          "B": "ab < 0 且 bc > 0",
+          "C": "ab > 0 且 bc < 0",
+          "D": "ab > 0 且 bc > 0"
+        },
+        "answer": "B",
+        "steps": [
+          "斜率 m = -[[f:a¦b]] > 0，故 [[f:a¦b]] < 0，從而 ab < 0。[1M]",
+          "y 截距 = -[[f:c¦b]] < 0，故 bc > 0，選 B。[1A]"
+        ],
+        "common_trap": "A：誤判 y 截距符號，誤以為 bc < 0；C：誤判斜率符號，誤以為 ab > 0；D：同時誤判斜率與 y 截距符號",
+        "distractor_notes": {
+          "A": "誤判 y 截距符號，誤以為 bc < 0",
+          "C": "誤判斜率符號，誤以為 ab > 0",
+          "D": "同時誤判斜率與 y 截距符號"
+        }
+      },
+      "emi": {
+        "stem": "The straight line L defined by ax + by + c = 0 has a positive slope, a positive x-intercept, and a negative y-intercept. Which option correctly describes the signs of ab and bc?",
+        "options": {
+          "A": "ab < 0 and bc < 0",
+          "B": "ab < 0 and bc > 0",
+          "C": "ab > 0 and bc < 0",
+          "D": "ab > 0 and bc > 0"
+        },
+        "answer": "B",
+        "steps": [
+          "The slope m = -[[f:a¦b]] > 0, so [[f:a¦b]] < 0 and hence ab < 0. [1M]",
+          "The y-intercept = -[[f:c¦b]] < 0, so bc > 0. The answer is B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "SL3.1-3",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.1",
+      "tags": [
+        "SL3.1"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一條方程為 ax + by + c = 0 的直線具有正斜率、負 x 截距及正 y 截距。判斷下列四項陳述的真偽：\n(i) ab < 0\n(ii) ac > 0\n(iii) bc < 0\n(iv) a > 0",
+        "options": null,
+        "answer": "(i) T, (ii) T, (iii) T, (iv) F",
+        "steps": [
+          "斜率 m = -[[f:a¦b]] > 0，故 ab < 0，陳述 (i) 正確。x 截距 = -[[f:c¦a]] < 0，故 ac > 0，陳述 (ii) 正確。[1M]",
+          "y 截距 = -[[f:c¦b]] > 0，故 bc < 0，陳述 (iii) 正確。[1M]",
+          "ab < 0 僅表示 a 與 b 異號，a 的正負無法唯一確定（a > 0 或 a < 0 皆可能），故陳述 (iv) 不必定成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A line whose equation is ax + by + c = 0 has a positive slope, a negative x-intercept, and a positive y-intercept. Determine whether each of the following four statements is true or false:\n(i) ab < 0\n(ii) ac > 0\n(iii) bc < 0\n(iv) a > 0",
+        "options": null,
+        "answer": "(i) T, (ii) T, (iii) T, (iv) F",
+        "steps": [
+          "The slope m = -[[f:a¦b]] > 0, so ab < 0; statement (i) is true. The x-intercept = -[[f:c¦a]] < 0, so ac > 0; statement (ii) is true. [1M]",
+          "The y-intercept = -[[f:c¦b]] > 0, so bc < 0; statement (iii) is true. [1M]",
+          "The condition ab < 0 only shows that a and b have opposite signs; the sign of a alone cannot be uniquely determined, so statement (iv) is not necessarily true. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "SL3.1-4",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.1",
+      "tags": [
+        "SL3.1"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 ax + by + c = 0 通過 (2, 0) 及 (0, -3)。下列何者正確描述 ab 與 bc 的符號？",
+        "options": {
+          "A": "ab > 0 且 bc > 0",
+          "B": "ab > 0 且 bc < 0",
+          "C": "ab < 0 且 bc > 0",
+          "D": "ab < 0 且 bc < 0"
+        },
+        "answer": "C",
+        "steps": [
+          "斜率 m = [[f:-3 - 0¦0 - 2]] = [[f:3¦2]] > 0，故 ab < 0；y 截距 = -3 < 0，故 bc > 0。[1M]",
+          "綜合得 ab < 0 且 bc > 0，選 C。[1A]"
+        ],
+        "common_trap": "A：誤判斜率符號，誤以為負斜率；B：同時誤判斜率與 y 截距符號；D：誤判 y 截距符號，誤以為 bc < 0",
+        "distractor_notes": {
+          "A": "誤判斜率符號，誤以為負斜率",
+          "B": "同時誤判斜率與 y 截距符號",
+          "D": "誤判 y 截距符號，誤以為 bc < 0"
+        }
+      },
+      "emi": {
+        "stem": "The line ax + by + c = 0 passes through the points (2, 0) and (0, -3). Which option correctly describes the signs of ab and bc?",
+        "options": {
+          "A": "ab > 0 and bc > 0",
+          "B": "ab > 0 and bc < 0",
+          "C": "ab < 0 and bc > 0",
+          "D": "ab < 0 and bc < 0"
+        },
+        "answer": "C",
+        "steps": [
+          "The slope m = [[f:-3 - 0¦0 - 2]] = [[f:3¦2]] > 0, so ab < 0; the y-intercept is -3 < 0, so bc > 0. [1M]",
+          "Hence ab < 0 and bc > 0; the answer is C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.1-5",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.1",
+      "tags": [
+        "SL3.1"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 L 通過 (-3, 0) 及 (0, 4)，其方程可寫成 ax + by + c = 0，其中 a、b、c 為整數且 a > 0。\n(a) 求 a、b、c 的值。\n(b) 由此確定 ab、ac、bc 及 [[f:a¦b]] 的符號。",
+        "options": null,
+        "answer": "(a) a=4, b=-3, c=12; (b) ab<0, ac>0, bc<0, a/b<0",
+        "steps": [
+          "斜率 m = [[f:4 - 0¦0 - (-3)]] = [[f:4¦3]]，方程為 y = [[f:4¦3]](x + 3)，即 4x - 3y + 12 = 0，故 a = 4、b = -3、c = 12。[1M]",
+          "ab = 4 × (-3) = -12 < 0；ac = 4 × 12 = 48 > 0。[1M]",
+          "bc = (-3) × 12 = -36 < 0。[1M]",
+          "[[f:a¦b]] = [[f:4¦-3]] = -[[f:4¦3]] < 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A straight line L passes through (-3, 0) and (0, 4). Its equation can be written as ax + by + c = 0 where a, b, c are integers and a > 0.\n(a) Find the values of a, b, and c.\n(b) Hence state the signs of ab, ac, bc, and [[f:a¦b]].",
+        "options": null,
+        "answer": "(a) a=4, b=-3, c=12; (b) ab<0, ac>0, bc<0, a/b<0",
+        "steps": [
+          "The slope m = [[f:4 - 0¦0 - (-3)]] = [[f:4¦3]], so the equation is y = [[f:4¦3]](x + 3), i.e. 4x - 3y + 12 = 0; hence a = 4, b = -3, c = 12. [1M]",
+          "ab = 4 × (-3) = -12 < 0; ac = 4 × 12 = 48 > 0. [1M]",
+          "bc = (-3) × 12 = -36 < 0. [1M]",
+          "[[f:a¦b]] = [[f:4¦-3]] = -[[f:4¦3]] < 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.1-6",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.1",
+      "tags": [
+        "SL3.1"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮直線 L: 2x + 5y - 10 = 0。\n(a) 寫出 L 的斜率、x 截距及 y 截距的符號。\n(b) 由此判斷下列四項陳述的真偽：\n(i) ab < 0\n(ii) ac < 0\n(iii) bc < 0\n(iv) |a| < |c|",
+        "options": null,
+        "answer": "(a) slope<0, x-int>0, y-int>0; (b) (i)F, (ii)T, (iii)T, (iv)T",
+        "steps": [
+          "斜率 m = -[[f:a¦b]] = -[[f:2¦5]] < 0。[1M]",
+          "x 截距 = -[[f:c¦a]] = [[f:10¦2]] = 5 > 0；y 截距 = -[[f:c¦b]] = [[f:10¦5]] = 2 > 0。[1M]",
+          "ab = 2 × 5 = 10 > 0，陳述 (i) 錯誤；ac = 2 × (-10) = -20 < 0，陳述 (ii) 正確。[1M]",
+          "bc = 5 × (-10) = -50 < 0，陳述 (iii) 正確。[1M]",
+          "|a| = 2、|c| = 10，|a| < |c|，陳述 (iv) 正確。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the line L: 2x + 5y - 10 = 0.\n(a) State the sign of each of the following: the slope, the x-intercept, and the y-intercept of L.\n(b) Hence, or otherwise, determine whether each of the following four statements is true or false:\n(i) ab < 0\n(ii) ac < 0\n(iii) bc < 0\n(iv) |a| < |c|",
+        "options": null,
+        "answer": "(a) slope<0, x-int>0, y-int>0; (b) (i)F, (ii)T, (iii)T, (iv)T",
+        "steps": [
+          "The slope m = -[[f:a¦b]] = -[[f:2¦5]] < 0. [1M]",
+          "The x-intercept = -[[f:c¦a]] = [[f:10¦2]] = 5 > 0; the y-intercept = -[[f:c¦b]] = [[f:10¦5]] = 2 > 0. [1M]",
+          "ab = 2 × 5 = 10 > 0, so statement (i) is false; ac = 2 × (-10) = -20 < 0, so statement (ii) is true. [1M]",
+          "bc = 5 × (-10) = -50 < 0, so statement (iii) is true. [1M]",
+          "|a| = 2 and |c| = 10, so |a| < |c|; statement (iv) is true. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.1-7",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.1",
+      "tags": [
+        "SL3.1"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 L: ax + by + c = 0 的斜率為負、x 截距為負且 y 截距為負。\n(a) 確定 ab、ac 及 bc 的符號。\n(b) 已知 a = -2，L 的斜率為 -[[f:1¦3]]，且 y 截距為 -3，求 b 及 c。\n(c) 由此判斷下列四項陳述的真偽：\n(i) bc < 0\n(ii) a + c < 0\n(iii) a[[sup:2]] b > 0\n(iv) |c| > |b|",
+        "options": null,
+        "answer": "(a) ab>0, ac>0, bc>0; (b) b=-6, c=-18; (c) (i)F, (ii)T, (iii)F, (iv)T",
+        "steps": [
+          "斜率 m = -[[f:a¦b]] < 0，故 [[f:a¦b]] > 0，從而 ab > 0。[1M]",
+          "x 截距 = -[[f:c¦a]] < 0，故 ac > 0；y 截距 = -[[f:c¦b]] < 0，故 bc > 0。[1M]",
+          "由 -[[f:a¦b]] = -[[f:1¦3]] 得 [[f:a¦b]] = [[f:1¦3]]，故 b = 3a = 3 × (-2) = -6。[1M]",
+          "由 -[[f:c¦b]] = -3 得 c = 3b = 3 × (-6) = -18。[1M]",
+          "bc = (-6) × (-18) = 108 > 0，陳述 (i) 錯誤；a + c = -2 + (-18) = -20 < 0，陳述 (ii) 正確。[1M]",
+          "a[[sup:2]] b = (-2)[[sup:2]] × (-6) = -24 < 0，陳述 (iii) 錯誤；|c| = 18 > |b| = 6，陳述 (iv) 正確。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The line L: ax + by + c = 0 has a negative slope, a negative x-intercept, and a negative y-intercept.\n(a) Determine the signs of ab, ac, and bc.\n(b) Given that a = -2, the slope of L is -[[f:1¦3]], and the y-intercept is -3, find b and c.\n(c) Hence determine whether each of the following four statements is true or false:\n(i) bc < 0\n(ii) a + c < 0\n(iii) a[[sup:2]] b > 0\n(iv) |c| > |b|",
+        "options": null,
+        "answer": "(a) ab>0, ac>0, bc>0; (b) b=-6, c=-18; (c) (i)F, (ii)T, (iii)F, (iv)T",
+        "steps": [
+          "The slope m = -[[f:a¦b]] < 0, so [[f:a¦b]] > 0 and hence ab > 0. [1M]",
+          "The x-intercept = -[[f:c¦a]] < 0, so ac > 0; the y-intercept = -[[f:c¦b]] < 0, so bc > 0. [1M]",
+          "From -[[f:a¦b]] = -[[f:1¦3]] we get [[f:a¦b]] = [[f:1¦3]], so b = 3a = 3 × (-2) = -6. [1M]",
+          "From -[[f:c¦b]] = -3 we get c = 3b = 3 × (-6) = -18. [1M]",
+          "bc = (-6) × (-18) = 108 > 0, so statement (i) is false; a + c = -2 + (-18) = -20 < 0, so statement (ii) is true. [1M]",
+          "a[[sup:2]] b = (-2)[[sup:2]] × (-6) = -24 < 0, so statement (iii) is false; |c| = 18 > |b| = 6, so statement (iv) is true. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.2-1",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.2",
+      "tags": [
+        "SL3.2"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "兩點 A(1, 2) 與 B(4, 6) 之間的距離為何？",
+        "options": {
+          "A": "5",
+          "B": "7",
+          "C": "[[r:7]]",
+          "D": "25"
+        },
+        "answer": "A",
+        "steps": [
+          "套用距離公式 [[r:(x[[sub:2]] - x[[sub:1]])[[sup:2]] + (y[[sub:2]] - y[[sub:1]])[[sup:2]]]]。[1M]",
+          "代入得 [[r:(4-1)[[sup:2]] + (6-2)[[sup:2]]]] = [[r:9 + 16]] = 5，選 A。[1A]"
+        ],
+        "common_trap": "B：誤用 |x[[sub:2]] - x[[sub:1]]| + |y[[sub:2]] - y[[sub:1]]| = 3 + 4 = 7；C：先相加再開方，得 [[r:3 + 4]] = [[r:7]]；D：漏開方，直接得 (4-1)[[sup:2]] + (6-2)[[sup:2]] = 25",
+        "distractor_notes": {
+          "B": "誤用 |x[[sub:2]] - x[[sub:1]]| + |y[[sub:2]] - y[[sub:1]]| = 3 + 4 = 7",
+          "C": "先相加再開方，得 [[r:3 + 4]] = [[r:7]]",
+          "D": "漏開方，直接得 (4-1)[[sup:2]] + (6-2)[[sup:2]] = 25"
+        }
+      },
+      "emi": {
+        "stem": "What is the distance between the two points A(1, 2) and B(4, 6)?",
+        "options": {
+          "A": "5",
+          "B": "7",
+          "C": "[[r:7]]",
+          "D": "25"
+        },
+        "answer": "A",
+        "steps": [
+          "Apply the distance formula [[r:(x[[sub:2]] - x[[sub:1]])[[sup:2]] + (y[[sub:2]] - y[[sub:1]])[[sup:2]]]]. [1M]",
+          "Substitute: [[r:(4-1)[[sup:2]] + (6-2)[[sup:2]]]] = [[r:9 + 16]] = 5, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.2-2",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.2",
+      "tags": [
+        "SL3.2"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "點 P(-2, 7) 關於 y 軸的對稱點為何？",
+        "options": {
+          "A": "(-2, 7)",
+          "B": "(2, -7)",
+          "C": "(2, 7)",
+          "D": "(-2, -7)"
+        },
+        "answer": "C",
+        "steps": [
+          "關於 y 軸對稱，x 坐標變號而 y 坐標不變。[1M]",
+          "故對稱點為 (2, 7)，選 C。[1A]"
+        ],
+        "common_trap": "A：混淆為關於 x 軸對稱，誤留 x 坐標；B：同時改變兩坐標符號；D：誤作關於原點對稱",
+        "distractor_notes": {
+          "A": "混淆為關於 x 軸對稱，誤留 x 坐標",
+          "B": "同時改變兩坐標符號",
+          "D": "誤作關於原點對稱"
+        }
+      },
+      "emi": {
+        "stem": "Find the coordinates of the point symmetric to P(-2, 7) about the y-axis.",
+        "options": {
+          "A": "(-2, 7)",
+          "B": "(2, -7)",
+          "C": "(2, 7)",
+          "D": "(-2, -7)"
+        },
+        "answer": "C",
+        "steps": [
+          "Reflection across the y-axis reverses the x-coordinate and keeps the y-coordinate. [1M]",
+          "Hence the image is (2, 7), so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.2-3",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.2",
+      "tags": [
+        "SL3.2"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求點 P(3, 4) 到直線 3x + 4y - 5 = 0 的距離。",
+        "options": {
+          "A": "4",
+          "B": "5",
+          "C": "20",
+          "D": "[[f:20¦7]]"
+        },
+        "answer": "A",
+        "steps": [
+          "套用點到直線距離公式 [[f:|ax[[sub:0]] + by[[sub:0]] + c|¦[[r:a[[sup:2]] + b[[sup:2]]]]]]。[1M]",
+          "代入得 [[f:|3 × 3 + 4 × 4 - 5|¦[[r:3[[sup:2]] + 4[[sup:2]]]]]] = [[f:20¦5]] = 4，選 A。[1A]"
+        ],
+        "common_trap": "B：只計算分母 [[r:3[[sup:2]] + 4[[sup:2]]]] = 5，漏除分子；C：只取分子 |3 × 3 + 4 × 4 - 5| = 20，漏除分母；D：誤以分母為 a + b = 7，得 [[f:20¦7]]",
+        "distractor_notes": {
+          "B": "只計算分母 [[r:3[[sup:2]] + 4[[sup:2]]]] = 5，漏除分子",
+          "C": "只取分子 |3 × 3 + 4 × 4 - 5| = 20，漏除分母",
+          "D": "誤以分母為 a + b = 7，得 [[f:20¦7]]"
+        }
+      },
+      "emi": {
+        "stem": "Find the distance from the point P(3, 4) to the line 3x + 4y - 5 = 0.",
+        "options": {
+          "A": "4",
+          "B": "5",
+          "C": "20",
+          "D": "[[f:20¦7]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Apply the point-to-line distance formula [[f:|ax[[sub:0]] + by[[sub:0]] + c|¦[[r:a[[sup:2]] + b[[sup:2]]]]]]. [1M]",
+          "Substitute: [[f:|3 × 3 + 4 × 4 - 5|¦[[r:3[[sup:2]] + 4[[sup:2]]]]]] = [[f:20¦5]] = 4, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.2-4",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.2",
+      "tags": [
+        "SL3.2"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形的三頂點為 A(2, 1)、B(5, 4)、C(3, 7)，求其面積。",
+        "options": null,
+        "answer": "[[f:15¦2]]",
+        "steps": [
+          "套用坐標三角形面積公式 [[f:1¦2]]|x[[sub:A]](y[[sub:B]] - y[[sub:C]]) + x[[sub:B]](y[[sub:C]] - y[[sub:A]]) + x[[sub:C]](y[[sub:A]] - y[[sub:B]])|。[1M]",
+          "代入得 [[f:1¦2]]|2(4 - 7) + 5(7 - 1) + 3(1 - 4)| = [[f:1¦2]] × 15。[1M]",
+          "故面積 = [[f:15¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The vertices of a triangle are A(2, 1), B(5, 4) and C(3, 7). Find its area.",
+        "options": null,
+        "answer": "[[f:15¦2]]",
+        "steps": [
+          "Apply the coordinate triangle area formula [[f:1¦2]]|x[[sub:A]](y[[sub:B]] - y[[sub:C]]) + x[[sub:B]](y[[sub:C]] - y[[sub:A]]) + x[[sub:C]](y[[sub:A]] - y[[sub:B]])|. [1M]",
+          "Substitute: [[f:1¦2]]|2(4 - 7) + 5(7 - 1) + 3(1 - 4)| = [[f:1¦2]] × 15. [1M]",
+          "Hence the area is [[f:15¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.2-5",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.2",
+      "tags": [
+        "SL3.2"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求點 P(3, -2) 關於直線 y = 4 的對稱點 P' 的坐標。",
+        "options": null,
+        "answer": "(3, 10)",
+        "steps": [
+          "直線 y = 4 為水平線，反射時 x 坐標不變。[1M]",
+          "點 P 至直線的垂直距離 = 4 - (-2) = 6。[1M]",
+          "對稱點的 y 坐標 = 4 + 6 = 10。[1M]",
+          "故 P'(3, 10)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the coordinates of P', the reflection of P(3, -2) across the line y = 4.",
+        "options": null,
+        "answer": "(3, 10)",
+        "steps": [
+          "The line y = 4 is horizontal, so the x-coordinate is unchanged. [1M]",
+          "The perpendicular distance from P to the line is 4 - (-2) = 6. [1M]",
+          "The reflected y-coordinate is 4 + 6 = 10. [1M]",
+          "Hence P'(3, 10). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.2-6",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.2",
+      "tags": [
+        "SL3.2"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求點 P(2, 1) 關於直線 y = x + 2 的對稱點 P' 的坐標。",
+        "options": null,
+        "answer": "(-1, 4)",
+        "steps": [
+          "將直線改寫為 x - y + 2 = 0，得 a = 1、b = -1、c = 2。[1M]",
+          "套用反射公式 x' = x[[sub:0]] - [[f:2a(ax[[sub:0]] + by[[sub:0]] + c)¦a[[sup:2]] + b[[sup:2]]]]，y' = y[[sub:0]] - [[f:2b(ax[[sub:0]] + by[[sub:0]] + c)¦a[[sup:2]] + b[[sup:2]]]]。[1M]",
+          "計算 ax[[sub:0]] + by[[sub:0]] + c = 2 - 1 + 2 = 3，a[[sup:2]] + b[[sup:2]] = 2。[1M]",
+          "代入得 x' = 2 - [[f:2 × 1 × 3¦2]] = -1，y' = 1 - [[f:2 × (-1) × 3¦2]] = 4。[1A]",
+          "故 P'(-1, 4)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Determine the coordinates of the image of P(2, 1) after reflection in the line y = x + 2.",
+        "options": null,
+        "answer": "(-1, 4)",
+        "steps": [
+          "Rewrite the line as x - y + 2 = 0, giving a = 1, b = -1, c = 2. [1M]",
+          "Apply the reflection formula x' = x[[sub:0]] - [[f:2a(ax[[sub:0]] + by[[sub:0]] + c)¦a[[sup:2]] + b[[sup:2]]]], y' = y[[sub:0]] - [[f:2b(ax[[sub:0]] + by[[sub:0]] + c)¦a[[sup:2]] + b[[sup:2]]]]. [1M]",
+          "Compute ax[[sub:0]] + by[[sub:0]] + c = 2 - 1 + 2 = 3 and a[[sup:2]] + b[[sup:2]] = 2. [1M]",
+          "Substitute: x' = 2 - [[f:2 × 1 × 3¦2]] = -1, y' = 1 - [[f:2 × (-1) × 3¦2]] = 4. [1A]",
+          "Hence P'(-1, 4). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.2-7",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.2",
+      "tags": [
+        "SL3.2"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設三角形 ABC 的三頂點為 A(-1, 2)、B(3, 0)、C(1, 6)。\n(a) 求 △ ABC 的面積。\n(b) 求點 C 關於直線 AB 的對稱點 D 的坐標。",
+        "options": null,
+        "answer": "(a) 10; (b) (-3, -2)",
+        "steps": [
+          "(a) 代入面積公式 [[f:1¦2]]|(-1)(0 - 6) + 3(6 - 2) + 1(2 - 0)|。[1M]",
+          "(a) 計算 [[f:1¦2]]|6 + 12 + 2| = 10。[1A]",
+          "(b) 直線 AB 斜率 = [[f:0 - 2¦3 - (-1)]] = -[[f:1¦2]]，方程為 x + 2y - 3 = 0，得 a = 1、b = 2、c = -3。[1M]",
+          "(b) 計算 ax[[sub:0]] + by[[sub:0]] + c = 1 + 12 - 3 = 10，a[[sup:2]] + b[[sup:2]] = 5。[1M]",
+          "(b) 代入反射公式得 x' = 1 - [[f:2 × 1 × 10¦5]] = -3，y' = 6 - [[f:2 × 2 × 10¦5]] = -2。[1A]",
+          "(b) 故 D(-3, -2)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let the vertices of △ ABC be A(-1, 2), B(3, 0) and C(1, 6).\n(a) Find the area of △ ABC.\n(b) Find the coordinates of D, the reflection of C across the line AB.",
+        "options": null,
+        "answer": "(a) 10; (b) (-3, -2)",
+        "steps": [
+          "(a) Apply the area formula [[f:1¦2]]|(-1)(0 - 6) + 3(6 - 2) + 1(2 - 0)|. [1M]",
+          "(a) Compute [[f:1¦2]]|6 + 12 + 2| = 10. [1A]",
+          "(b) The slope of AB is [[f:0 - 2¦3 - (-1)]] = -[[f:1¦2]], so the equation is x + 2y - 3 = 0 with a = 1, b = 2, c = -3. [1M]",
+          "(b) Compute ax[[sub:0]] + by[[sub:0]] + c = 1 + 12 - 3 = 10 and a[[sup:2]] + b[[sup:2]] = 5. [1M]",
+          "(b) Apply the reflection formula: x' = 1 - [[f:2 × 1 × 10¦5]] = -3, y' = 6 - [[f:2 × 2 × 10¦5]] = -2. [1A]",
+          "(b) Hence D(-3, -2). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.3-1",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.3",
+      "tags": [
+        "SL3.3"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形三頂點為 A(0, 0)、B(9, 0)、C(0, 6)，求重心的坐標。",
+        "options": {
+          "A": "(3, 2)",
+          "B": "(4.5, 3)",
+          "C": "(9, 6)",
+          "D": "(3, 3)"
+        },
+        "answer": "A",
+        "steps": [
+          "重心為三頂點坐標的平均：([[f:0+9+0¦3]], [[f:0+0+6¦3]])。[1M]",
+          "故重心為 (3, 2)，選 A。[1A]"
+        ],
+        "common_trap": "B：誤取 BC 中點 (4.5, 3) 為重心；C：未除以 3，直接取坐標和 (9, 6)；D：y 坐標誤算為 3",
+        "distractor_notes": {
+          "B": "誤取 BC 中點 (4.5, 3) 為重心",
+          "C": "未除以 3，直接取坐標和 (9, 6)",
+          "D": "y 坐標誤算為 3"
+        }
+      },
+      "emi": {
+        "stem": "The vertices of a triangle are A(0, 0), B(9, 0) and C(0, 6). Find the coordinates of the centroid.",
+        "options": {
+          "A": "(3, 2)",
+          "B": "(4.5, 3)",
+          "C": "(9, 6)",
+          "D": "(3, 3)"
+        },
+        "answer": "A",
+        "steps": [
+          "The centroid is the average of the three vertices: ([[f:0+9+0¦3]], [[f:0+0+6¦3]]). [1M]",
+          "Hence the centroid is (3, 2), so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.3-2",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.3",
+      "tags": [
+        "SL3.3"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形 ABC 中 A(0, 0)、B(5, 0)、C(0, 12)，且 ∠ A = 90°，求垂心的坐標。",
+        "options": {
+          "A": "(2.5, 6)",
+          "B": "(0, 0)",
+          "C": "(5, 12)",
+          "D": "(2.5, 0)"
+        },
+        "answer": "B",
+        "steps": [
+          "因 ∠ A = 90°，垂心即直角頂點 A(0, 0)。[1M]",
+          "故垂心為 (0, 0)，選 B。[1A]"
+        ],
+        "common_trap": "A：誤以斜邊中點（外心）為垂心；C：誤用兩頂點坐標和 (5, 12)；D：誤取 AB 中點 (2.5, 0)",
+        "distractor_notes": {
+          "A": "誤以斜邊中點（外心）為垂心",
+          "C": "誤用兩頂點坐標和 (5, 12)",
+          "D": "誤取 AB 中點 (2.5, 0)"
+        }
+      },
+      "emi": {
+        "stem": "Triangle ABC has A(0, 0), B(5, 0) and C(0, 12), with the right angle at A. Determine the orthocentre.",
+        "options": {
+          "A": "(2.5, 6)",
+          "B": "(0, 0)",
+          "C": "(5, 12)",
+          "D": "(2.5, 0)"
+        },
+        "answer": "B",
+        "steps": [
+          "Since ∠ A = 90°, the orthocentre coincides with the right-angle vertex A(0, 0). [1M]",
+          "Hence the orthocentre is (0, 0), so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.3-3",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.3",
+      "tags": [
+        "SL3.3"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形 ABC 中 A(0, 0)、B(10, 0)、C(0, 10)，求外心的坐標。",
+        "options": {
+          "A": "(0, 0)",
+          "B": "(10, 10)",
+          "C": "(5, 5)",
+          "D": "(2.5, 2.5)"
+        },
+        "answer": "C",
+        "steps": [
+          "直角三角形的外心為斜邊 BC 的中點：([[f:10+0¦2]], [[f:0+10¦2]]) = (5, 5)。[1M]",
+          "故外心為 (5, 5)，選 C。[1A]"
+        ],
+        "common_trap": "A：誤以垂心（直角頂點）為外心；B：誤取兩頂點坐標和 (10, 10)；D：誤除以 4 得 (2.5, 2.5)",
+        "distractor_notes": {
+          "A": "誤以垂心（直角頂點）為外心",
+          "B": "誤取兩頂點坐標和 (10, 10)",
+          "D": "誤除以 4 得 (2.5, 2.5)"
+        }
+      },
+      "emi": {
+        "stem": "In triangle ABC, A(0, 0), B(10, 0) and C(0, 10). Find the circumcentre.",
+        "options": {
+          "A": "(0, 0)",
+          "B": "(10, 10)",
+          "C": "(5, 5)",
+          "D": "(2.5, 2.5)"
+        },
+        "answer": "C",
+        "steps": [
+          "The circumcentre of a right-angled triangle is the midpoint of the hypotenuse BC: ([[f:10+0¦2]], [[f:0+10¦2]]) = (5, 5). [1M]",
+          "Hence the circumcentre is (5, 5), so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.3-4",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.3",
+      "tags": [
+        "SL3.3"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知三角形 ABC 的頂點為 A(0, 0)、B(6, 0)、C(2, 4)，求垂心 H 的坐標。",
+        "options": null,
+        "answer": "(2, 2)",
+        "steps": [
+          "斜率 m[[sub:BC]] = [[f:4 - 0¦2 - 6]] = -1，故由 A 引出的高斜率為 1，方程為 y = x。[1M]",
+          "斜率 m[[sub:AC]] = [[f:4 - 0¦2 - 0]] = 2，故由 B 引出的高斜率為 -[[f:1¦2]]，方程為 y = -[[f:1¦2]](x - 6)。[1M]",
+          "代入 y = x：x = -[[f:1¦2]](x - 6)，得 3x = 6，故 x = 2。[1M]",
+          "y = 2，所以垂心 H = (2, 2)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A(0, 0), B(6, 0) and C(2, 4), find the orthocentre H of triangle ABC.",
+        "options": null,
+        "answer": "(2, 2)",
+        "steps": [
+          "Slope m[[sub:BC]] = [[f:4 - 0¦2 - 6]] = -1, so the altitude from A has slope 1 and equation y = x. [1M]",
+          "Slope m[[sub:AC]] = [[f:4 - 0¦2 - 0]] = 2, so the altitude from B has slope -[[f:1¦2]] and equation y = -[[f:1¦2]](x - 6). [1M]",
+          "Substituting y = x: x = -[[f:1¦2]](x - 6), giving 3x = 6, so x = 2. [1M]",
+          "y = 2, hence the orthocentre is H = (2, 2). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.3-5",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.3",
+      "tags": [
+        "SL3.3"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形 ABC 的頂點為 A(0, 0)、B(8, 0)、C(2, 6)，求外心 O 的坐標。",
+        "options": null,
+        "answer": "(4, 2)",
+        "steps": [
+          "AB 的垂直平分線為 x = 4。[1M]",
+          "m[[sub:AC]] = [[f:6 - 0¦2 - 0]] = 3，AC 中點為 (1, 3)，其垂直平分線斜率為 -[[f:1¦3]]，方程為 y - 3 = -[[f:1¦3]](x - 1)。[1M]",
+          "代入 x = 4：y - 3 = -[[f:1¦3]](3) = -1，故 y = 2。[1M]",
+          "所以外心 O = (4, 2)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Triangle ABC has A(0, 0), B(8, 0) and C(2, 6). Determine the circumcentre O.",
+        "options": null,
+        "answer": "(4, 2)",
+        "steps": [
+          "The perpendicular bisector of AB is x = 4. [1M]",
+          "m[[sub:AC]] = [[f:6 - 0¦2 - 0]] = 3; the midpoint of AC is (1, 3), so its perpendicular bisector has slope -[[f:1¦3]] and equation y - 3 = -[[f:1¦3]](x - 1). [1M]",
+          "Substituting x = 4: y - 3 = -[[f:1¦3]](3) = -1, so y = 2. [1M]",
+          "Hence the circumcentre is O = (4, 2). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.3-6",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.3",
+      "tags": [
+        "SL3.3"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三角形 ABC 的頂點為 A(0, 0)、B(6, 0)、C(0, 8)，求內心 I 的坐標。",
+        "options": null,
+        "answer": "(2, 2)",
+        "steps": [
+          "三邊長：a = BC = [[r:6[[sup:2]] + 8[[sup:2]]]] = 10，b = CA = 8，c = AB = 6。[1M]",
+          "內心公式：I = [[f:aA + bB + cC¦a + b + c]]。[1M]",
+          "x[[sub:I]] = [[f:10 · 0 + 8 · 6 + 6 · 0¦10 + 8 + 6]] = [[f:48¦24]] = 2。[1M]",
+          "y[[sub:I]] = [[f:10 · 0 + 8 · 0 + 6 · 8¦24]] = [[f:48¦24]] = 2。[1M]",
+          "所以內心 I = (2, 2)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For triangle ABC with A(0, 0), B(6, 0) and C(0, 8), find the incentre I.",
+        "options": null,
+        "answer": "(2, 2)",
+        "steps": [
+          "Side lengths: a = BC = [[r:6[[sup:2]] + 8[[sup:2]]]] = 10, b = CA = 8, c = AB = 6. [1M]",
+          "Incentre formula: I = [[f:aA + bB + cC¦a + b + c]]. [1M]",
+          "x[[sub:I]] = [[f:10 · 0 + 8 · 6 + 6 · 0¦10 + 8 + 6]] = [[f:48¦24]] = 2. [1M]",
+          "y[[sub:I]] = [[f:10 · 0 + 8 · 0 + 6 · 8¦24]] = [[f:48¦24]] = 2. [1M]",
+          "Hence the incentre is I = (2, 2). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "SL3.3-7",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "SL3.3",
+      "tags": [
+        "SL3.3"
+      ],
+      "l3_tab_id": "CPSL-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮三角形 ABC，其中 A(0, 0)、B(6, 0)、C(2, 4)。分別求重心 G、外心 O 與垂心 H 的坐標，並證明 O、G、H 三點共線，求 OG : GH 之比。",
+        "options": null,
+        "answer": "G = (8/3, 4/3), O = (3, 1), H = (2, 2); O, G, H collinear; OG : GH = 1 : 2",
+        "steps": [
+          "重心 G = ([[f:0+6+2¦3]], [[f:0+0+4¦3]]) = ([[f:8¦3]], [[f:4¦3]])。[1M]",
+          "AB 垂直平分線 x = 3；m[[sub:AC]] = 2，AC 中點 (1, 2)，其垂直平分線 y - 2 = -[[f:1¦2]](x - 1)，代入 x = 3 得 y = 1，故 O = (3, 1)。[1M]",
+          "m[[sub:BC]] = -1，由 A 的高 y = x；m[[sub:AC]] = 2，由 B 的高 y = -[[f:1¦2]](x - 6)，聯立解得 H = (2, 2)。[1M]",
+          "m[[sub:OG]] = [[f:[[f:4¦3]] - 1¦[[f:8¦3]] - 3]] = [[f:[[f:1¦3]]¦-[[f:1¦3]]]] = -1，m[[sub:GH]] = [[f:2 - [[f:4¦3]]¦2 - [[f:8¦3]]]] = [[f:[[f:2¦3]]¦-[[f:2¦3]]]] = -1。[1M]",
+          "兩斜率相等，故 O、G、H 三點共線。[1M]",
+          "OG = [[f:[[r:2]]¦3]]，GH = [[f:2[[r:2]]¦3]]，故 OG : GH = 1 : 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider triangle ABC with A(0, 0), B(6, 0) and C(2, 4). Find the centroid G, the circumcentre O and the orthocentre H, then show that O, G and H are collinear and state the ratio OG : GH.",
+        "options": null,
+        "answer": "G = (8/3, 4/3), O = (3, 1), H = (2, 2); O, G, H collinear; OG : GH = 1 : 2",
+        "steps": [
+          "Centroid G = ([[f:0+6+2¦3]], [[f:0+0+4¦3]]) = ([[f:8¦3]], [[f:4¦3]]). [1M]",
+          "Perpendicular bisector of AB is x = 3; m[[sub:AC]] = 2, midpoint of AC is (1, 2), so its perpendicular bisector is y - 2 = -[[f:1¦2]](x - 1). Substituting x = 3 gives y = 1, hence O = (3, 1). [1M]",
+          "m[[sub:BC]] = -1, so the altitude from A is y = x; m[[sub:AC]] = 2, so the altitude from B is y = -[[f:1¦2]](x - 6). Solving simultaneously gives H = (2, 2). [1M]",
+          "m[[sub:OG]] = [[f:[[f:4¦3]] - 1¦[[f:8¦3]] - 3]] = [[f:[[f:1¦3]]¦-[[f:1¦3]]]] = -1 and m[[sub:GH]] = [[f:2 - [[f:4¦3]]¦2 - [[f:8¦3]]]] = [[f:[[f:2¦3]]¦-[[f:2¦3]]]] = -1. [1M]",
+          "The slopes are equal, so O, G and H are collinear. [1M]",
+          "OG = [[f:[[r:2]]¦3]] and GH = [[f:2[[r:2]]¦3]], hence OG : GH = 1 : 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPSL-INT-1",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T1",
+      "tags": [
+        "CPSL-T1",
+        "CPSL-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(3, -2) 及 B(-1, 6) 兩點在直線 L 上。求 L 的斜率。",
+        "options": {
+          "A": "-2",
+          "B": "2",
+          "C": "-[[f:1¦2]]",
+          "D": "[[f:1¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "斜率 = [[f:6 - (-2)¦-1 - 3]] = [[f:8¦-4]] = -2。[1M]",
+          "故選 A。[1A]"
+        ],
+        "common_trap": "B：斜率符號取反；C：誤將 Δ y 與 Δ x 倒置；D：倒置並同時取錯符號",
+        "distractor_notes": {
+          "B": "斜率符號取反",
+          "C": "誤將 Δ y 與 Δ x 倒置",
+          "D": "倒置並同時取錯符號"
+        }
+      },
+      "emi": {
+        "stem": "Points A(3, -2) and B(-1, 6) lie on line L. Find the slope of L.",
+        "options": {
+          "A": "-2",
+          "B": "2",
+          "C": "-[[f:1¦2]]",
+          "D": "[[f:1¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Slope = [[f:6 - (-2)¦-1 - 3]] = [[f:8¦-4]] = -2. [1M]",
+          "Hence A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPSL-INT-2",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T2",
+      "tags": [
+        "CPSL-T2",
+        "CPSL-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T3",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 L 的方程為 2x - 5y + 10 = 0。求與 L 垂直的直線的斜率。",
+        "options": {
+          "A": "[[f:5¦2]]",
+          "B": "-[[f:5¦2]]",
+          "C": "-[[f:2¦5]]",
+          "D": "[[f:2¦5]]"
+        },
+        "answer": "B",
+        "steps": [
+          "由 2x - 5y + 10 = 0 得 y = [[f:2¦5]]x + 2，故 L 的斜率為 [[f:2¦5]]。[1M]",
+          "垂直線的斜率為 -[[f:5¦2]]，故選 B。[1A]"
+        ],
+        "common_trap": "A：漏取垂直所需的負號；C：取倒數但漏負號；D：誤用原斜率",
+        "distractor_notes": {
+          "A": "漏取垂直所需的負號",
+          "C": "取倒數但漏負號",
+          "D": "誤用原斜率"
+        }
+      },
+      "emi": {
+        "stem": "The equation of line L is 2x - 5y + 10 = 0. Find the slope of a line perpendicular to L.",
+        "options": {
+          "A": "[[f:5¦2]]",
+          "B": "-[[f:5¦2]]",
+          "C": "-[[f:2¦5]]",
+          "D": "[[f:2¦5]]"
+        },
+        "answer": "B",
+        "steps": [
+          "From 2x - 5y + 10 = 0, y = [[f:2¦5]]x + 2, so the slope of L is [[f:2¦5]]. [1M]",
+          "The perpendicular slope is -[[f:5¦2]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPSL-INT-3",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T1",
+      "tags": [
+        "CPSL-T1",
+        "CPSL-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 P(-3, 1) 與 Q(5, -5) 兩點間的距離。",
+        "options": {
+          "A": "8",
+          "B": "[[r:14]]",
+          "C": "10",
+          "D": "100"
+        },
+        "answer": "C",
+        "steps": [
+          "距離 = [[r:(5 - (-3))[[sup:2]] + (-5 - 1)[[sup:2]]]] = [[r:64 + 36]] = [[r:100]]。[1M]",
+          "故距離為 10，選 C。[1A]"
+        ],
+        "common_trap": "A：只取 x 方向差距 [[r:64]]；B：平方和誤算為 4 + 10；D：未開方直接取平方和",
+        "distractor_notes": {
+          "A": "只取 x 方向差距 [[r:64]]",
+          "B": "平方和誤算為 4 + 10",
+          "D": "未開方直接取平方和"
+        }
+      },
+      "emi": {
+        "stem": "Find the distance between points P(-3, 1) and Q(5, -5).",
+        "options": {
+          "A": "8",
+          "B": "[[r:14]]",
+          "C": "10",
+          "D": "100"
+        },
+        "answer": "C",
+        "steps": [
+          "Distance = [[r:(5 - (-3))[[sup:2]] + (-5 - 1)[[sup:2]]]] = [[r:64 + 36]] = [[r:100]]. [1M]",
+          "Hence the distance is 10, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPSL-INT-4",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T2",
+      "tags": [
+        "CPSL-T2",
+        "CPSL-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T3",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知直線 L：3x - 4y - 12 = 0。\n(a) 求 L 的斜率。\n(b) 求與 L 垂直的直線的斜率。\n(c) 求 L 與 x 軸交點的坐標。",
+        "options": null,
+        "answer": "slope = 3/4; perpendicular slope = -4/3; x-intercept (4, 0)",
+        "steps": [
+          "(a) 由 3x - 4y - 12 = 0 得 y = [[f:3¦4]]x - 3，故斜率為 [[f:3¦4]]。[1M]",
+          "(b) 垂直斜率 = -[[f:4¦3]]。[1M]",
+          "(c) 設 y = 0：3x = 12，故 x = 4，交點為 (4, 0)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given line L: 3x - 4y - 12 = 0.\n(a) Find the slope of L.\n(b) Find the slope of a line perpendicular to L.\n(c) Find the coordinates of the point where L meets the x-axis.",
+        "options": null,
+        "answer": "slope = 3/4; perpendicular slope = -4/3; x-intercept (4, 0)",
+        "steps": [
+          "(a) From 3x - 4y - 12 = 0, y = [[f:3¦4]]x - 3, so the slope is [[f:3¦4]]. [1M]",
+          "(b) The perpendicular slope is -[[f:4¦3]]. [1M]",
+          "(c) Set y = 0: 3x = 12, so x = 4; the point is (4, 0). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPSL-INT-5",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T1",
+      "tags": [
+        "CPSL-T1",
+        "CPSL-T2",
+        "CPSL-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T3",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(0, 4) 及 B(6, 0)。\n(a) 求 AB 的中點 M。\n(b) 求垂直平分 AB 的直線方程。\n(c) 求此垂直平分線與 x 軸的交點。",
+        "options": null,
+        "answer": "M = (3, 2); perpendicular bisector 3x - 2y - 5 = 0; x-intercept (5/3, 0)",
+        "steps": [
+          "(a) M = ([[f:0+6¦2]], [[f:4+0¦2]]) = (3, 2)。[1M]",
+          "(b) AB 斜率 = [[f:0-4¦6-0]] = -[[f:2¦3]]，故垂直斜率 = [[f:3¦2]]。[1M]",
+          "垂直平分線：y - 2 = [[f:3¦2]](x - 3)，即 3x - 2y - 5 = 0。[1M]",
+          "(c) 設 y = 0：3x = 5，x = [[f:5¦3]]，交點為 ([[f:5¦3]], 0)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A(0, 4) and B(6, 0).\n(a) Find the midpoint M of AB.\n(b) Find the equation of the perpendicular bisector of AB.\n(c) Find the point where this perpendicular bisector meets the x-axis.",
+        "options": null,
+        "answer": "M = (3, 2); perpendicular bisector 3x - 2y - 5 = 0; x-intercept (5/3, 0)",
+        "steps": [
+          "(a) M = ([[f:0+6¦2]], [[f:4+0¦2]]) = (3, 2). [1M]",
+          "(b) Slope of AB = [[f:0-4¦6-0]] = -[[f:2¦3]], so the perpendicular slope = [[f:3¦2]]. [1M]",
+          "Perpendicular bisector: y - 2 = [[f:3¦2]](x - 3), i.e. 3x - 2y - 5 = 0. [1M]",
+          "(c) Set y = 0: 3x = 5, x = [[f:5¦3]]; the point is ([[f:5¦3]], 0). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPSL-INT-6",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T2",
+      "tags": [
+        "CPSL-T2",
+        "CPSL-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S4-T3",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知兩直線 L[[sub:1]]：3x + 2y - 12 = 0 及 L[[sub:2]]：2x - y - 1 = 0。\n(a) 求 L[[sub:1]] 與 L[[sub:2]] 的交點 P。\n(b) 判斷 L[[sub:1]] 是否垂直於 L[[sub:2]]。\n(c) 求過 P 且與 x 軸平行的直線方程。",
+        "options": null,
+        "answer": "P = (2, 3); L1 not perpendicular to L2; y = 3",
+        "steps": [
+          "(a) 由 L[[sub:2]] 得 y = 2x - 1。[1M]",
+          "代入 L[[sub:1]]：3x + 2(2x - 1) - 12 = 0，即 7x = 14，故 x = 2，y = 3。[1M]",
+          "故 P = (2, 3)。[1A]",
+          "(b) L[[sub:1]] 斜率 = -[[f:3¦2]]，L[[sub:2]] 斜率 = 2，乘積 = -3 ≠ -1，故不垂直。[1M]",
+          "(c) 與 x 軸平行即 y 為常數，過 P(2, 3) 故方程為 y = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given two lines L[[sub:1]]: 3x + 2y - 12 = 0 and L[[sub:2]]: 2x - y - 1 = 0.\n(a) Find the intersection point P of L[[sub:1]] and L[[sub:2]].\n(b) Determine whether L[[sub:1]] is perpendicular to L[[sub:2]].\n(c) Find the equation of the line through P parallel to the x-axis.",
+        "options": null,
+        "answer": "P = (2, 3); L1 not perpendicular to L2; y = 3",
+        "steps": [
+          "(a) From L[[sub:2]], y = 2x - 1. [1M]",
+          "Substitute into L[[sub:1]]: 3x + 2(2x - 1) - 12 = 0, i.e. 7x = 14, so x = 2, y = 3. [1M]",
+          "Hence P = (2, 3). [1A]",
+          "(b) Slope of L[[sub:1]] = -[[f:3¦2]], slope of L[[sub:2]] = 2; product = -3 ≠ -1, so not perpendicular. [1M]",
+          "(c) Parallel to the x-axis means y is constant; through P(2, 3) gives y = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPSL-INT-7",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T1",
+      "tags": [
+        "CPSL-T1",
+        "CPSL-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S4-T3",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(1, 1)、B(3, 5) 及 C(5, -1)。\n(a) 證明 AB ⊥ AC。\n(b) 由此求三角形 ABC 的面積。",
+        "options": null,
+        "answer": "AB perpendicular to AC; area = 10",
+        "steps": [
+          "(a) AB 斜率 = [[f:5-1¦3-1]] = 2。[1M]",
+          "AC 斜率 = [[f:-1-1¦5-1]] = -[[f:1¦2]]，乘積 = 2 × (-[[f:1¦2]]) = -1，故 AB ⊥ AC。[1A]",
+          "(b) AB = [[r:(3-1)[[sup:2]] + (5-1)[[sup:2]]]] = [[r:20]] = 2[[r:5]]。[1M]",
+          "AC = [[r:(5-1)[[sup:2]] + (-1-1)[[sup:2]]]] = [[r:20]] = 2[[r:5]]。[1M]",
+          "面積 = [[f:1¦2]] × 2[[r:5]] × 2[[r:5]] = 10。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A(1, 1), B(3, 5) and C(5, -1).\n(a) Show that AB ⊥ AC.\n(b) Hence find the area of triangle ABC.",
+        "options": null,
+        "answer": "AB perpendicular to AC; area = 10",
+        "steps": [
+          "(a) Slope of AB = [[f:5-1¦3-1]] = 2. [1M]",
+          "Slope of AC = [[f:-1-1¦5-1]] = -[[f:1¦2]]; product = 2 × (-[[f:1¦2]]) = -1, so AB ⊥ AC. [1A]",
+          "(b) AB = [[r:(3-1)[[sup:2]] + (5-1)[[sup:2]]]] = [[r:20]] = 2[[r:5]]. [1M]",
+          "AC = [[r:(5-1)[[sup:2]] + (-1-1)[[sup:2]]]] = [[r:20]] = 2[[r:5]]. [1M]",
+          "Area = [[f:1¦2]] × 2[[r:5]] × 2[[r:5]] = 10. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPSL-INT-8",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T1",
+      "tags": [
+        "CPSL-T1",
+        "CPSL-T2",
+        "CPSL-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 7,
+      "est_minutes": 8,
+      "grade_hint": "S4-T3",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(-2, 0) 及 B(4, 6)。\n(a) 求 AB 的中點 M 及 AB 的斜率。\n(b) 求 AB 的垂直平分線 L 的方程。\n(c) 直線 L' 過 P(2, 3) 且與 L 平行，求 L' 的方程。\n(d) 求 L' 與 x 軸及 y 軸的交點，並求 L' 在兩軸間所截線段的長度。",
+        "options": null,
+        "answer": "M = (1, 3), slope AB = 1; L: x + y - 4 = 0; L': x + y - 5 = 0; intercepts (5, 0) and (0, 5); length 5*sqrt(2)",
+        "steps": [
+          "(a) M = ([[f:-2+4¦2]], [[f:0+6¦2]]) = (1, 3)。[1M]",
+          "AB 斜率 = [[f:6-0¦4-(-2)]] = [[f:6¦6]] = 1。[1M]",
+          "(b) 垂直斜率 = -1，L：y - 3 = -(x - 1)，即 x + y - 4 = 0。[1M]",
+          "(c) L' 斜率 = -1，過 P(2, 3)：y - 3 = -(x - 2)，即 x + y - 5 = 0。[1A]",
+          "(d) x 軸交點：設 y = 0，x = 5，即 (5, 0)。[1M]",
+          "y 軸交點：設 x = 0，y = 5，即 (0, 5)。[1M]",
+          "所截線段長度 = [[r:(5-0)[[sup:2]] + (0-5)[[sup:2]]]] = [[r:50]] = 5[[r:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A(-2, 0) and B(4, 6).\n(a) Find the midpoint M of AB and the slope of AB.\n(b) Find the equation of the perpendicular bisector L of AB.\n(c) Line L' passes through P(2, 3) and is parallel to L; find the equation of L'.\n(d) Find the points where L' meets the x-axis and the y-axis, and find the length of the segment intercepted between the two axes.",
+        "options": null,
+        "answer": "M = (1, 3), slope AB = 1; L: x + y - 4 = 0; L': x + y - 5 = 0; intercepts (5, 0) and (0, 5); length 5*sqrt(2)",
+        "steps": [
+          "(a) M = ([[f:-2+4¦2]], [[f:0+6¦2]]) = (1, 3). [1M]",
+          "Slope of AB = [[f:6-0¦4-(-2)]] = [[f:6¦6]] = 1. [1M]",
+          "(b) Perpendicular slope = -1; L: y - 3 = -(x - 1), i.e. x + y - 4 = 0. [1M]",
+          "(c) Slope of L' = -1, through P(2, 3): y - 3 = -(x - 2), i.e. x + y - 5 = 0. [1A]",
+          "(d) x-intercept: set y = 0, x = 5, i.e. (5, 0). [1M]",
+          "y-intercept: set x = 0, y = 5, i.e. (0, 5). [1M]",
+          "Length of intercepted segment = [[r:(5-0)[[sup:2]] + (0-5)[[sup:2]]]] = [[r:50]] = 5[[r:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPSL-INT-9",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T2",
+      "tags": [
+        "CPSL-T2",
+        "CPSL-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡並解方程 2x[[sup:2]] - 5x - 3 = 0。",
+        "options": {
+          "A": "x = -[[f:1¦2]] 或 x = 3",
+          "B": "x = [[f:1¦2]] 或 x = -3",
+          "C": "x = -[[f:1¦2]] 或 x = -3",
+          "D": "x = [[f:1¦2]] 或 x = 3"
+        },
+        "answer": "A",
+        "steps": [
+          "因式分解：2x[[sup:2]] - 5x - 3 = (2x + 1)(x - 3) = 0。[1M]",
+          "故 x = -[[f:1¦2]] 或 x = 3，選 A。[1A]"
+        ],
+        "common_trap": "B：兩根符號皆取反；C：僅 -[[f:1¦2]] 正確，3 誤取相反符號；D：僅 3 正確，-[[f:1¦2]] 誤取相反符號",
+        "distractor_notes": {
+          "B": "兩根符號皆取反",
+          "C": "僅 -[[f:1¦2]] 正確，3 誤取相反符號",
+          "D": "僅 3 正確，-[[f:1¦2]] 誤取相反符號"
+        }
+      },
+      "emi": {
+        "stem": "Simplify and solve the equation 2x[[sup:2]] - 5x - 3 = 0.",
+        "options": {
+          "A": "x = -[[f:1¦2]] or x = 3",
+          "B": "x = [[f:1¦2]] or x = -3",
+          "C": "x = -[[f:1¦2]] or x = -3",
+          "D": "x = [[f:1¦2]] or x = 3"
+        },
+        "answer": "A",
+        "steps": [
+          "Factorising: 2x[[sup:2]] - 5x - 3 = (2x + 1)(x - 3) = 0. [1M]",
+          "Hence x = -[[f:1¦2]] or x = 3, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPSL-INT-10",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T1",
+      "tags": [
+        "CPSL-T1",
+        "CPSL-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知點 A(-1, 2) 與 B(5, 8)。\n(a) 求線段 AB 的中點 M 的坐標。\n(b) 求直線 AB 的方程（以一般式表示）。",
+        "options": null,
+        "answer": "M = (2, 5), equation: x - y + 3 = 0",
+        "steps": [
+          "M = ([[f:-1+5¦2]], [[f:2+8¦2]]) = (2, 5)。[1M]",
+          "故中點 M = (2, 5)。[1A]",
+          "斜率 m = [[f:8-2¦5-(-1)]] = 1。[1M]",
+          "代入點斜式 y - 2 = 1(x + 1)，化簡得 x - y + 3 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given points A(-1, 2) and B(5, 8).\n(a) Find the coordinates of the midpoint M of segment AB.\n(b) Find the equation of line AB in general form.",
+        "options": null,
+        "answer": "M = (2, 5), equation: x - y + 3 = 0",
+        "steps": [
+          "M = ([[f:-1+5¦2]], [[f:2+8¦2]]) = (2, 5). [1M]",
+          "Hence the midpoint M = (2, 5). [1A]",
+          "Slope m = [[f:8-2¦5-(-1)]] = 1. [1M]",
+          "Using point-slope form y - 2 = 1(x + 1), simplifying gives x - y + 3 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPSL-INT-11",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T2",
+      "tags": [
+        "CPSL-T2",
+        "CPSL-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一直線通過點 (2, -3)，其斜率為 2。求該直線的方程（以一般式表示）。",
+        "options": null,
+        "answer": "2x - y - 7 = 0",
+        "steps": [
+          "代入點斜式 y - (-3) = 2(x - 2)，即 y + 3 = 2x - 4。[1M]",
+          "移項整理得 2x - y - 7 = 0。[1M]",
+          "故方程為 2x - y - 7 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A straight line passes through the point (2, -3) with slope 2. Find the equation of the line in general form.",
+        "options": null,
+        "answer": "2x - y - 7 = 0",
+        "steps": [
+          "Substitute into point-slope form y - (-3) = 2(x - 2), giving y + 3 = 2x - 4. [1M]",
+          "Rearranging gives 2x - y - 7 = 0. [1M]",
+          "Hence the equation is 2x - y - 7 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPSL-INT-12",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T1",
+      "tags": [
+        "CPSL-T1",
+        "CPSL-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知點 A(1, 2) 與 B(5, 8)。\n(a) 求直線 AB 的斜率。\n(b) 求線段 AB 的中點 M 的坐標。\n(c) 求 AB 的長度（以根式表示）。",
+        "options": null,
+        "answer": "slope = 3/2, M = (3, 5), AB = 2√13",
+        "steps": [
+          "斜率 m[[sub:AB]] = [[f:8-2¦5-1]] = [[f:6¦4]] = [[f:3¦2]]。[1M]",
+          "故斜率為 [[f:3¦2]]。[1A]",
+          "M = ([[f:1+5¦2]], [[f:2+8¦2]]) = (3, 5)。[1M]",
+          "故中點 M = (3, 5)。[1A]",
+          "AB = [[r:(5-1)[[sup:2]] + (8-2)[[sup:2]]]] = [[r:52]] = 2[[r:13]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given points A(1, 2) and B(5, 8).\n(a) Find the slope of line AB.\n(b) Find the coordinates of the midpoint M of segment AB.\n(c) Find the length of AB in surd form.",
+        "options": null,
+        "answer": "slope = 3/2, M = (3, 5), AB = 2√13",
+        "steps": [
+          "Slope m[[sub:AB]] = [[f:8-2¦5-1]] = [[f:6¦4]] = [[f:3¦2]]. [1M]",
+          "Hence the slope is [[f:3¦2]]. [1A]",
+          "M = ([[f:1+5¦2]], [[f:2+8¦2]]) = (3, 5). [1M]",
+          "Hence the midpoint M = (3, 5). [1A]",
+          "AB = [[r:(5-1)[[sup:2]] + (8-2)[[sup:2]]]] = [[r:52]] = 2[[r:13]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPSL-INT-13",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T2",
+      "tags": [
+        "CPSL-T2",
+        "CPSL-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 M 的方程為 y = 2x + 4。另一直線 L 通過點 (3, -1) 且與 M 垂直。\n(a) 求 L 的斜率。\n(b) 求 L 的方程（以一般式表示）。\n(c) 求 L 的 x 截距。",
+        "options": null,
+        "answer": "slope = -1/2, equation: x + 2y - 1 = 0, x-intercept = 1",
+        "steps": [
+          "直線 M 的斜率為 2。[1M]",
+          "L ⊥ M，故 L 的斜率為 -[[f:1¦2]]。[1A]",
+          "代入點斜式 y + 1 = -[[f:1¦2]](x - 3)。[1M]",
+          "化簡得 x + 2y - 1 = 0。[1A]",
+          "令 y = 0，得 x = 1，故 x 截距為 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Line M has equation y = 2x + 4. Another line L passes through (3, -1) and is perpendicular to M.\n(a) Find the slope of L.\n(b) Find the equation of L in general form.\n(c) Find the x-intercept of L.",
+        "options": null,
+        "answer": "slope = -1/2, equation: x + 2y - 1 = 0, x-intercept = 1",
+        "steps": [
+          "The slope of line M is 2. [1M]",
+          "Since L ⊥ M, the slope of L is -[[f:1¦2]]. [1A]",
+          "Substitute into point-slope form y + 1 = -[[f:1¦2]](x - 3). [1M]",
+          "Simplifying gives x + 2y - 1 = 0. [1A]",
+          "Setting y = 0 gives x = 1, so the x-intercept is 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPSL-INT-14",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T1",
+      "tags": [
+        "CPSL-T1",
+        "CPSL-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知點 A(2, 3) 與 B(8, -3)。點 P 內分 AB 且 AP : PB = 1 : 2。\n(a) 求 P 的坐標。\n(b) 求穿過 P 且與 AB 垂直的直線方程（以一般式表示）。",
+        "options": null,
+        "answer": "P = (4, 1), equation: x - y - 3 = 0",
+        "steps": [
+          "由分點公式 P = ([[f:1 × 8 + 2 × 2¦1+2]], [[f:1 × (-3) + 2 × 3¦1+2]]) = (4, 1)。[1M]",
+          "故 P = (4, 1)。[1A]",
+          "m[[sub:AB]] = [[f:-3-3¦8-2]] = [[f:-6¦6]] = -1。[1M]",
+          "與 AB 垂直的直線斜率為 1。[1A]",
+          "代入點斜式 y - 1 = 1 · (x - 4)。[1M]",
+          "化簡得 x - y - 3 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given points A(2, 3) and B(8, -3). Point P divides AB internally such that AP : PB = 1 : 2.\n(a) Find the coordinates of P.\n(b) Find the equation of the line passing through P and perpendicular to AB in general form.",
+        "options": null,
+        "answer": "P = (4, 1), equation: x - y - 3 = 0",
+        "steps": [
+          "By section formula P = ([[f:1 × 8 + 2 × 2¦1+2]], [[f:1 × (-3) + 2 × 3¦1+2]]) = (4, 1). [1M]",
+          "Hence P = (4, 1). [1A]",
+          "m[[sub:AB]] = [[f:-3-3¦8-2]] = [[f:-6¦6]] = -1. [1M]",
+          "The slope of the line perpendicular to AB is 1. [1A]",
+          "Substitute into point-slope form y - 1 = 1 · (x - 4). [1M]",
+          "Simplifying gives x - y - 3 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPSL-INT-15",
+      "unit_code": "S4_MATH_STR_LINE",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPSL-T2",
+      "tags": [
+        "CPSL-T2",
+        "CPSL-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 7,
+      "est_minutes": 8,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知三點 A(0, 4)、B(3, 2)、C(6, 0)。\n(a) 證明 A、B、C 三點共線。\n(b) 求直線 ABC 的方程（以一般式表示）。\n(c) 求直線 ABC 與兩坐標軸所圍成的三角形面積。",
+        "options": null,
+        "answer": "collinear, equation: 2x + 3y - 12 = 0, area = 12",
+        "steps": [
+          "m[[sub:AB]] = [[f:2-4¦3-0]] = -[[f:2¦3]]。[1M]",
+          "m[[sub:BC]] = [[f:0-2¦6-3]] = -[[f:2¦3]]。[1M]",
+          "m[[sub:AB]] = m[[sub:BC]]，故 A、B、C 三點共線。[1A]",
+          "代入點斜式 y - 4 = -[[f:2¦3]](x - 0)。[1M]",
+          "化簡得 2x + 3y - 12 = 0。[1A]",
+          "令 y = 0 得 x = 6，令 x = 0 得 y = 4。[1M]",
+          "面積 = [[f:1¦2]] × 6 × 4 = 12。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given three points A(0, 4), B(3, 2), C(6, 0).\n(a) Show that A, B, C are collinear.\n(b) Find the equation of line ABC in general form.\n(c) Find the area of the triangle formed by line ABC and the coordinate axes.",
+        "options": null,
+        "answer": "collinear, equation: 2x + 3y - 12 = 0, area = 12",
+        "steps": [
+          "m[[sub:AB]] = [[f:2-4¦3-0]] = -[[f:2¦3]]. [1M]",
+          "m[[sub:BC]] = [[f:0-2¦6-3]] = -[[f:2¦3]]. [1M]",
+          "Since m[[sub:AB]] = m[[sub:BC]], points A, B, C are collinear. [1A]",
+          "Substitute into point-slope form y - 4 = -[[f:2¦3]](x - 0). [1M]",
+          "Simplifying gives 2x + 3y - 12 = 0. [1A]",
+          "Setting y = 0 gives x = 6; setting x = 0 gives y = 4. [1M]",
+          "Area = [[f:1¦2]] × 6 × 4 = 12. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    }
+  ]
+}

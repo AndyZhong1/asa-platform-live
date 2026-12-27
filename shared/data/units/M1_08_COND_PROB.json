@@ -1,0 +1,3926 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "M1_08_COND_PROB",
+  "track": "M1",
+  "domain_zh": "統計",
+  "domain_en": "Statistics",
+  "title_zh": "條件概率、獨立事件與貝葉斯定理",
+  "title_en": "Conditional Probability, Independence and Bayes' Theorem",
+  "grade_range": [
+    "S4",
+    "S5"
+  ],
+  "status": "ready",
+  "question_count": 78,
+  "stats": {
+    "question_count": 78,
+    "cmi_count": 78,
+    "emi_count": 78,
+    "bilingual_count": 78,
+    "mc_count": 30,
+    "short_count": 33,
+    "long_count": 15,
+    "structured_count": 0,
+    "steps_cmi_count": 78,
+    "steps_emi_count": 78,
+    "trap_cmi_count": 30,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 27,
+      "challenge": 3,
+      "integrated": 14,
+      "standard": 34
+    }
+  },
+  "questions": [
+    {
+      "id": "M1P1.1-1",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.1",
+      "tags": [
+        "M1P1.1"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 P(A) = [[f:3¦5]]，P(B) = [[f:1¦2]]，P(A ∩ B) = [[f:3¦10]]。求 P(A ∣ B)。",
+        "options": {
+          "A": "[[f:3¦5]]",
+          "B": "[[f:3¦10]]",
+          "C": "[[f:5¦3]]",
+          "D": "[[f:4¦5]]"
+        },
+        "answer": "A",
+        "steps": [
+          "P(A ∣ B) = [[f:P(A ∩ B)¦P(B)]] = [[f:[[f:3¦10]]¦[[f:1¦2]]]] = [[f:3¦5]]。[1M]",
+          "故答案為 [[f:3¦5]]，選 A。[1A]"
+        ],
+        "common_trap": "B：只取 P(A ∩ B) 而未除以 P(B)；C：將分子分母倒置；D：誤以 P(A ∪ B) 作答",
+        "distractor_notes": {
+          "B": "只取 P(A ∩ B) 而未除以 P(B)",
+          "C": "將分子分母倒置",
+          "D": "誤以 P(A ∪ B) 作答"
+        }
+      },
+      "emi": {
+        "stem": "Given P(A) = [[f:3¦5]], P(B) = [[f:1¦2]] and P(A ∩ B) = [[f:3¦10]], find P(A ∣ B).",
+        "options": {
+          "A": "[[f:3¦5]]",
+          "B": "[[f:3¦10]]",
+          "C": "[[f:5¦3]]",
+          "D": "[[f:4¦5]]"
+        },
+        "answer": "A",
+        "steps": [
+          "P(A ∣ B) = [[f:P(A ∩ B)¦P(B)]] = [[f:[[f:3¦10]]¦[[f:1¦2]]]] = [[f:3¦5]]. [1M]",
+          "Hence the answer is [[f:3¦5]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.1-2",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.1",
+      "tags": [
+        "M1P1.1"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(A) = [[f:7¦10]]，P(B) = [[f:2¦5]]，P(A ∪ B) = [[f:4¦5]]。求 P(A ∣ B)。",
+        "options": {
+          "A": "[[f:3¦7]]",
+          "B": "[[f:4¦3]]",
+          "C": "[[f:3¦4]]",
+          "D": "[[f:1¦4]]"
+        },
+        "answer": "C",
+        "steps": [
+          "P(A ∩ B) = P(A) + P(B) - P(A ∪ B) = [[f:7¦10]] + [[f:2¦5]] - [[f:4¦5]] = [[f:3¦10]]。[1M]",
+          "P(A ∣ B) = [[f:[[f:3¦10]]¦[[f:2¦5]]]] = [[f:3¦4]]，選 C。[1A]"
+        ],
+        "common_trap": "A：將 P(A ∩ B) 除以 P(A) 而非 P(B)；B：將分子分母倒置；D：誤取補集 1 - P(A ∣ B)",
+        "distractor_notes": {
+          "A": "將 P(A ∩ B) 除以 P(A) 而非 P(B)",
+          "B": "將分子分母倒置",
+          "D": "誤取補集 1 - P(A ∣ B)"
+        }
+      },
+      "emi": {
+        "stem": "If P(A) = [[f:7¦10]], P(B) = [[f:2¦5]] and P(A ∪ B) = [[f:4¦5]], determine P(A ∣ B).",
+        "options": {
+          "A": "[[f:3¦7]]",
+          "B": "[[f:4¦3]]",
+          "C": "[[f:3¦4]]",
+          "D": "[[f:1¦4]]"
+        },
+        "answer": "C",
+        "steps": [
+          "P(A ∩ B) = P(A) + P(B) - P(A ∪ B) = [[f:7¦10]] + [[f:2¦5]] - [[f:4¦5]] = [[f:3¦10]]. [1M]",
+          "P(A ∣ B) = [[f:[[f:3¦10]]¦[[f:2¦5]]]] = [[f:3¦4]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.1-3",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.1",
+      "tags": [
+        "M1P1.1"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某班有 40 名學生，其中 18 人修讀物理，25 人修讀化學，10 人同時修讀兩科。隨機抽取一名學生，求該學生修讀化學的前提下亦修讀物理的概率。",
+        "options": null,
+        "answer": "2/5",
+        "steps": [
+          "P(Phy ∩ Chem) = [[f:10¦40]]，P(Chem) = [[f:25¦40]]。[1M]",
+          "P(Phy ∣ Chem) = [[f:[[f:10¦40]]¦[[f:25¦40]]]] = [[f:10¦25]]。[1M]",
+          "化簡得 [[f:2¦5]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "In a class of 40 students, 18 study Physics and 25 study Chemistry. If 10 students study both subjects and a student is chosen at random, find the probability that the chosen student studies Physics given that the student studies Chemistry.",
+        "options": null,
+        "answer": "2/5",
+        "steps": [
+          "P(Phy ∩ Chem) = [[f:10¦40]] and P(Chem) = [[f:25¦40]]. [1M]",
+          "P(Phy ∣ Chem) = [[f:[[f:10¦40]]¦[[f:25¦40]]]] = [[f:10¦25]]. [1M]",
+          "Simplifying gives [[f:2¦5]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.1-4",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.1",
+      "tags": [
+        "M1P1.1"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設事件 A 與 B 獨立，且 P(A) = [[f:1¦3]]，P(B) = [[f:1¦2]]。求 P(A' ∣ B)。",
+        "options": {
+          "A": "[[f:1¦6]]",
+          "B": "[[f:1¦3]]",
+          "C": "[[f:5¦6]]",
+          "D": "[[f:2¦3]]"
+        },
+        "answer": "D",
+        "steps": [
+          "因 A、B 獨立，P(A ∩ B) = P(A) · P(B) = [[f:1¦3]] · [[f:1¦2]] = [[f:1¦6]]。[1M]",
+          "P(A' ∩ B) = P(B) - P(A ∩ B) = [[f:1¦2]] - [[f:1¦6]] = [[f:1¦3]]，故 P(A' ∣ B) = [[f:[[f:1¦3]]¦[[f:1¦2]]]] = [[f:2¦3]]，選 D。[1A]"
+        ],
+        "common_trap": "A：誤取 P(A ∩ B) 而非 P(A' ∩ B)；B：未除以 P(B)；C：誤以 1 - P(A ∩ B) 作答",
+        "distractor_notes": {
+          "A": "誤取 P(A ∩ B) 而非 P(A' ∩ B)",
+          "B": "未除以 P(B)",
+          "C": "誤以 1 - P(A ∩ B) 作答"
+        }
+      },
+      "emi": {
+        "stem": "Let A and B be independent events with P(A) = [[f:1¦3]] and P(B) = [[f:1¦2]]. Find P(A' ∣ B).",
+        "options": {
+          "A": "[[f:1¦6]]",
+          "B": "[[f:1¦3]]",
+          "C": "[[f:5¦6]]",
+          "D": "[[f:2¦3]]"
+        },
+        "answer": "D",
+        "steps": [
+          "Since A and B are independent, P(A ∩ B) = P(A) · P(B) = [[f:1¦3]] · [[f:1¦2]] = [[f:1¦6]]. [1M]",
+          "P(A' ∩ B) = P(B) - P(A ∩ B) = [[f:1¦2]] - [[f:1¦6]] = [[f:1¦3]], so P(A' ∣ B) = [[f:[[f:1¦3]]¦[[f:1¦2]]]] = [[f:2¦3]], hence D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.1-5",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.1",
+      "tags": [
+        "M1P1.1"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設兩事件 A、B 滿足 P(A) = [[f:3¦8]]，P(B) = [[f:1¦2]]，P(A ∩ B) = [[f:1¦8]]。求 P(A' ∣ B')。",
+        "options": null,
+        "answer": "1/2",
+        "steps": [
+          "P(A ∪ B) = P(A) + P(B) - P(A ∩ B) = [[f:3¦8]] + [[f:1¦2]] - [[f:1¦8]] = [[f:3¦4]]。[1M]",
+          "由德摩根定律，P(A' ∩ B') = 1 - P(A ∪ B) = [[f:1¦4]]。[1M]",
+          "P(B') = 1 - [[f:1¦2]] = [[f:1¦2]]。[1M]",
+          "P(A' ∣ B') = [[f:[[f:1¦4]]¦[[f:1¦2]]]] = [[f:1¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For two events A and B with P(A) = [[f:3¦8]], P(B) = [[f:1¦2]] and P(A ∩ B) = [[f:1¦8]], calculate P(A' ∣ B').",
+        "options": null,
+        "answer": "1/2",
+        "steps": [
+          "P(A ∪ B) = P(A) + P(B) - P(A ∩ B) = [[f:3¦8]] + [[f:1¦2]] - [[f:1¦8]] = [[f:3¦4]]. [1M]",
+          "By De Morgan's law, P(A' ∩ B') = 1 - P(A ∪ B) = [[f:1¦4]]. [1M]",
+          "P(B') = 1 - [[f:1¦2]] = [[f:1¦2]]. [1M]",
+          "P(A' ∣ B') = [[f:[[f:1¦4]]¦[[f:1¦2]]]] = [[f:1¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.1-6",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.1",
+      "tags": [
+        "M1P1.1"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(A) = [[f:1¦2]]，P(B ∣ A) = [[f:3¦5]]，P(B ∣ A') = [[f:1¦5]]。求 P(A ∣ B)。",
+        "options": null,
+        "answer": "3/4",
+        "steps": [
+          "P(A ∩ B) = P(B ∣ A) · P(A) = [[f:3¦5]] · [[f:1¦2]] = [[f:3¦10]]。[1M]",
+          "P(A' ∩ B) = P(B ∣ A') · P(A') = [[f:1¦5]] · [[f:1¦2]] = [[f:1¦10]]。[1M]",
+          "P(B) = P(A ∩ B) + P(A' ∩ B) = [[f:3¦10]] + [[f:1¦10]] = [[f:2¦5]]。[1M]",
+          "P(A ∣ B) = [[f:[[f:3¦10]]¦[[f:2¦5]]]] = [[f:3¦4]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "It is known that P(A) = [[f:1¦2]], P(B ∣ A) = [[f:3¦5]] and P(B ∣ A') = [[f:1¦5]]. Evaluate P(A ∣ B).",
+        "options": null,
+        "answer": "3/4",
+        "steps": [
+          "P(A ∩ B) = P(B ∣ A) · P(A) = [[f:3¦5]] · [[f:1¦2]] = [[f:3¦10]]. [1M]",
+          "P(A' ∩ B) = P(B ∣ A') · P(A') = [[f:1¦5]] · [[f:1¦2]] = [[f:1¦10]]. [1M]",
+          "P(B) = P(A ∩ B) + P(A' ∩ B) = [[f:3¦10]] + [[f:1¦10]] = [[f:2¦5]]. [1M]",
+          "P(A ∣ B) = [[f:[[f:3¦10]]¦[[f:2¦5]]]] = [[f:3¦4]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.1-7",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.1",
+      "tags": [
+        "M1P1.1"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一項調查訪問了 60 人，其中 25 人飲茶，30 人飲咖啡，12 人同時飲茶及咖啡。設 T 為飲茶的事件，C 為飲咖啡的事件。求 (a) P(T ∣ C)；(b) P(T' ∣ C')；(c) 判斷 T 與 C 是否獨立。",
+        "options": null,
+        "answer": "(a) 2/5; (b) 17/30; (c) not independent",
+        "steps": [
+          "(a) P(T ∩ C) = [[f:12¦60]]，P(C) = [[f:30¦60]]。[1M]",
+          "(a) P(T ∣ C) = [[f:[[f:12¦60]]¦[[f:30¦60]]]] = [[f:2¦5]]。[1A]",
+          "(b) P(T ∪ C) = [[f:25¦60]] + [[f:30¦60]] - [[f:12¦60]] = [[f:43¦60]]，故 P(T' ∩ C') = 1 - [[f:43¦60]] = [[f:17¦60]]。[1M]",
+          "(b) P(C') = [[f:30¦60]]，P(T' ∣ C') = [[f:[[f:17¦60]]¦[[f:30¦60]]]] = [[f:17¦30]]。[1A]",
+          "(c) P(T) · P(C) = [[f:25¦60]] · [[f:30¦60]] = [[f:5¦24]]，而 P(T ∩ C) = [[f:12¦60]] = [[f:1¦5]]。[1M]",
+          "(c) 由於 [[f:5¦24]] ≠ [[f:1¦5]]，T 與 C 不獨立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "In a survey of 60 people, 25 drink tea and 30 drink coffee, while 12 drink both. Let T be the event of drinking tea and C be the event of drinking coffee. Find (a) P(T ∣ C), (b) P(T' ∣ C'), and (c) determine whether T and C are independent.",
+        "options": null,
+        "answer": "(a) 2/5; (b) 17/30; (c) not independent",
+        "steps": [
+          "(a) P(T ∩ C) = [[f:12¦60]] and P(C) = [[f:30¦60]]. [1M]",
+          "(a) P(T ∣ C) = [[f:[[f:12¦60]]¦[[f:30¦60]]]] = [[f:2¦5]]. [1A]",
+          "(b) P(T ∪ C) = [[f:25¦60]] + [[f:30¦60]] - [[f:12¦60]] = [[f:43¦60]], so P(T' ∩ C') = 1 - [[f:43¦60]] = [[f:17¦60]]. [1M]",
+          "(b) P(C') = [[f:30¦60]], hence P(T' ∣ C') = [[f:[[f:17¦60]]¦[[f:30¦60]]]] = [[f:17¦30]]. [1A]",
+          "(c) P(T) · P(C) = [[f:25¦60]] · [[f:30¦60]] = [[f:5¦24]], while P(T ∩ C) = [[f:12¦60]] = [[f:1¦5]]. [1M]",
+          "(c) Since [[f:5¦24]] ≠ [[f:1¦5]], T and C are not independent. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1P1.2-1",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.2",
+      "tags": [
+        "M1P1.2"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某班有 60 名學生，其中男生 30 人（24 人及格、6 人不及格），女生 30 人（18 人及格、12 人不及格）。求從男生中隨機抽取一人，該生及格的概率。",
+        "options": {
+          "A": "[[f:4¦5]]",
+          "B": "[[f:4¦7]]",
+          "C": "[[f:2¦5]]",
+          "D": "[[f:1¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "樣本空間縮小為男生 30 人，其中及格 24 人，故 ＄P(及格 ∣ 男生) = [[f:24¦30]]。[1M]",
+          "化簡得 [[f:4¦5]]，故選 A。[1A]"
+        ],
+        "common_trap": "B：條件反轉，誤求 ＄P(男生 ∣ 及格) = [[f:24¦42]]；C：以全班 60 人為分母 [[f:24¦60]]；D：誤用不及格數據 [[f:6¦18]]",
+        "distractor_notes": {
+          "B": "條件反轉，誤求 ＄P(男生 ∣ 及格) = [[f:24¦42]]",
+          "C": "以全班 60 人為分母 [[f:24¦60]]",
+          "D": "誤用不及格數據 [[f:6¦18]]"
+        }
+      },
+      "emi": {
+        "stem": "A class of 60 students has 30 boys (24 pass, 6 fail) and 30 girls (18 pass, 12 fail). Find the probability that a randomly chosen boy passes.",
+        "options": {
+          "A": "[[f:4¦5]]",
+          "B": "[[f:4¦7]]",
+          "C": "[[f:2¦5]]",
+          "D": "[[f:1¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "The sample space narrows to 30 boys, of whom 24 pass, so P(pass ∣ boy) = [[f:24¦30]]. [1M]",
+          "This simplifies to [[f:4¦5]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.2-2",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.2",
+      "tags": [
+        "M1P1.2"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "50 人接受調查，喝茶者共 30 人（其中 14 人同時喝咖啡），喝咖啡者共 26 人。求在喝咖啡者中同時喝茶的概率。",
+        "options": {
+          "A": "[[f:7¦25]]",
+          "B": "[[f:7¦13]]",
+          "C": "[[f:13¦25]]",
+          "D": "[[f:8¦25]]"
+        },
+        "answer": "B",
+        "steps": [
+          "喝咖啡者 26 人，其中同時喝茶者 14 人，故 ＄P(茶 ∣ 咖啡) = [[f:14¦26]]。[1M]",
+          "化簡得 [[f:7¦13]]，故選 B。[1A]"
+        ],
+        "common_trap": "A：以總人數 50 為分母 [[f:14¦50]]；C：誤以 ＄P(咖啡) = [[f:26¦50]] 為答案；D：誤用只喝茶人數 [[f:16¦50]]",
+        "distractor_notes": {
+          "A": "以總人數 50 為分母 [[f:14¦50]]",
+          "C": "誤以 ＄P(咖啡) = [[f:26¦50]] 為答案",
+          "D": "誤用只喝茶人數 [[f:16¦50]]"
+        }
+      },
+      "emi": {
+        "stem": "In a survey of 50 people, 30 drink tea (14 of whom also drink coffee) and 26 drink coffee. Find the probability that a coffee drinker also drinks tea.",
+        "options": {
+          "A": "[[f:7¦25]]",
+          "B": "[[f:7¦13]]",
+          "C": "[[f:13¦25]]",
+          "D": "[[f:8¦25]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Among 26 coffee drinkers, 14 also drink tea, so P(tea ∣ coffee) = [[f:14¦26]]. [1M]",
+          "This simplifies to [[f:7¦13]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.2-3",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.2",
+      "tags": [
+        "M1P1.2"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(A) = 0.6、P(B) = 0.4、P(A ∪ B) = 0.7。求 P(A ∣ B)。",
+        "options": {
+          "A": "[[f:3¦10]]",
+          "B": "[[f:4¦3]]",
+          "C": "[[f:3¦4]]",
+          "D": "[[f:7¦10]]"
+        },
+        "answer": "C",
+        "steps": [
+          "先求 P(A ∩ B) = P(A) + P(B) - P(A ∪ B) = 0.6 + 0.4 - 0.7 = 0.3。[1M]",
+          "故 P(A ∣ B) = [[f:0.3¦0.4]] = [[f:3¦4]]，故選 C。[1A]"
+        ],
+        "common_trap": "A：誤以交集 0.3 為答案；B：分子分母倒置 [[f:0.4¦0.3]]；D：誤用並集 0.7 為答案",
+        "distractor_notes": {
+          "A": "誤以交集 0.3 為答案",
+          "B": "分子分母倒置 [[f:0.4¦0.3]]",
+          "D": "誤用並集 0.7 為答案"
+        }
+      },
+      "emi": {
+        "stem": "Given P(A) = 0.6, P(B) = 0.4 and P(A ∪ B) = 0.7, find P(A ∣ B).",
+        "options": {
+          "A": "[[f:3¦10]]",
+          "B": "[[f:4¦3]]",
+          "C": "[[f:3¦4]]",
+          "D": "[[f:7¦10]]"
+        },
+        "answer": "C",
+        "steps": [
+          "First find P(A ∩ B) = P(A) + P(B) - P(A ∪ B) = 0.6 + 0.4 - 0.7 = 0.3. [1M]",
+          "Hence P(A ∣ B) = [[f:0.3¦0.4]] = [[f:3¦4]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.2-4",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.2",
+      "tags": [
+        "M1P1.2"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "調查 100 個家庭訂閱報紙（N）及雜誌（M）的情況：兩者皆訂 20 戶、只訂報紙 35 戶、只訂雜誌 15 戶、兩者皆不訂 30 戶。求 (a) P(N ∣ M)；(b) P(M ∣ N')。",
+        "options": null,
+        "answer": "(a) 4/7; (b) 1/3",
+        "steps": [
+          "(a) 訂雜誌者共 20 + 15 = 35 戶，其中訂報紙者 20 戶，故 P(N ∣ M) = [[f:20¦35]]。[1M]",
+          "化簡得 P(N ∣ M) = [[f:4¦7]]。[1A]",
+          "(b) 不訂報紙者共 15 + 30 = 45 戶，其中訂雜誌者 15 戶，故 P(M ∣ N') = [[f:15¦45]] = [[f:1¦3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A survey of 100 households records subscriptions to a newspaper (N) and a magazine (M): 20 take both, 35 take the newspaper only, 15 take the magazine only, and 30 take neither. Find (a) P(N ∣ M); (b) P(M ∣ N').",
+        "options": null,
+        "answer": "(a) 4/7; (b) 1/3",
+        "steps": [
+          "(a) Magazine subscribers total 20 + 15 = 35, of whom 20 take the newspaper, so P(N ∣ M) = [[f:20¦35]]. [1M]",
+          "Simplifying, P(N ∣ M) = [[f:4¦7]]. [1A]",
+          "(b) Non-newspaper households total 15 + 30 = 45, of whom 15 take the magazine, so P(M ∣ N') = [[f:15¦45]] = [[f:1¦3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1P1.2-5",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.2",
+      "tags": [
+        "M1P1.2"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "兩事件 A、B 滿足 P(A) = 0.5、P(B) = 0.3、P(A ∩ B) = 0.15。求 (a) P(A ∣ B) 與 P(B ∣ A)；(b) 判斷 A 與 B 是否獨立，並說明理由。",
+        "options": null,
+        "answer": "(a) P(A|B) = 1/2, P(B|A) = 3/10; (b) independent",
+        "steps": [
+          "(a) P(A ∣ B) = [[f:0.15¦0.3]] = [[f:1¦2]]。[1M]",
+          "P(B ∣ A) = [[f:0.15¦0.5]] = [[f:3¦10]]。[1M]",
+          "(b) P(A) · P(B) = 0.5 × 0.3 = 0.15 = P(A ∩ B)。[1M]",
+          "故 A 與 B 獨立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Two events A and B satisfy P(A) = 0.5, P(B) = 0.3 and P(A ∩ B) = 0.15. Find (a) P(A ∣ B) and P(B ∣ A); (b) determine whether A and B are independent, with justification.",
+        "options": null,
+        "answer": "(a) P(A|B) = 1/2, P(B|A) = 3/10; (b) independent",
+        "steps": [
+          "(a) P(A ∣ B) = [[f:0.15¦0.3]] = [[f:1¦2]]. [1M]",
+          "P(B ∣ A) = [[f:0.15¦0.5]] = [[f:3¦10]]. [1M]",
+          "(b) P(A) · P(B) = 0.5 × 0.3 = 0.15 = P(A ∩ B). [1M]",
+          "Therefore A and B are independent. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.2-6",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.2",
+      "tags": [
+        "M1P1.2"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "120 名學生中，修物理（P）但不修化學者 45 人、修化學（C）但不修物理者 30 人、兩科皆修者 25 人、兩科皆不修者 20 人。求 (a) P(P ∣ C)；(b) P(C ∣ P')；(c) 判斷修物理與修化學是否獨立。",
+        "options": null,
+        "answer": "(a) 5/11; (b) 3/5; (c) not independent",
+        "steps": [
+          "(a) 修化學者共 30 + 25 = 55 人，其中修物理者 25 人，故 P(P ∣ C) = [[f:25¦55]]。[1M]",
+          "化簡得 P(P ∣ C) = [[f:5¦11]]。[1A]",
+          "(b) 不修物理者共 30 + 20 = 50 人，其中修化學者 30 人，故 P(C ∣ P') = [[f:30¦50]]。[1M]",
+          "化簡得 P(C ∣ P') = [[f:3¦5]]。[1A]",
+          "(c) P(P) · P(C) = [[f:70¦120]] × [[f:55¦120]] = [[f:77¦288]]，而 P(P ∩ C) = [[f:25¦120]] = [[f:60¦288]]，兩者不等，故不獨立。[1M]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Among 120 students, 45 study Physics (P) but not Chemistry (C), 30 study Chemistry but not Physics, 25 study both, and 20 study neither. Find (a) P(P ∣ C); (b) P(C ∣ P'); (c) determine whether studying Physics and Chemistry are independent.",
+        "options": null,
+        "answer": "(a) 5/11; (b) 3/5; (c) not independent",
+        "steps": [
+          "(a) Chemistry students total 30 + 25 = 55, of whom 25 study Physics, so P(P ∣ C) = [[f:25¦55]]. [1M]",
+          "Simplifying, P(P ∣ C) = [[f:5¦11]]. [1A]",
+          "(b) Non-Physics students total 30 + 20 = 50, of whom 30 study Chemistry, so P(C ∣ P') = [[f:30¦50]]. [1M]",
+          "Simplifying, P(C ∣ P') = [[f:3¦5]]. [1A]",
+          "(c) P(P) · P(C) = [[f:70¦120]] × [[f:55¦120]] = [[f:77¦288]], while P(P ∩ C) = [[f:25¦120]] = [[f:60¦288]]; since these differ, the events are not independent. [1M]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1P1.2-7",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.2",
+      "tags": [
+        "M1P1.2"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某公司 200 名員工按部門（銷售部 S、技術部 T）及培訓狀況（已培訓 R、未培訓 U）分類：銷售部已培訓 48 人、銷售部未培訓 32 人、技術部已培訓 72 人、技術部未培訓 48 人。求 (a) P(S ∣ R)；(b) P(R ∣ T)；(c) 判斷部門與培訓狀況是否獨立；(d) 驗證 P(R ∣ S) = P(R) 是否成立，並與 (c) 的結論比較。",
+        "options": null,
+        "answer": "(a) 2/5; (b) 3/5; (c) independent; (d) P(R|S) = 3/5 = P(R), consistent",
+        "steps": [
+          "(a) 已培訓者共 48 + 72 = 120 人，其中銷售部 48 人，故 P(S ∣ R) = [[f:48¦120]]。[1M]",
+          "化簡得 P(S ∣ R) = [[f:2¦5]]。[1A]",
+          "(b) 技術部共 72 + 48 = 120 人，其中已培訓 72 人，故 P(R ∣ T) = [[f:72¦120]]。[1M]",
+          "化簡得 P(R ∣ T) = [[f:3¦5]]。[1A]",
+          "(c) P(S) · P(R) = [[f:80¦200]] × [[f:120¦200]] = [[f:6¦25]]，而 P(S ∩ R) = [[f:48¦200]] = [[f:6¦25]]，兩者相等，故部門與培訓狀況獨立。[1M]",
+          "(d) P(R ∣ S) = [[f:48¦80]] = [[f:3¦5]] = P(R) = [[f:120¦200]]，與 (c) 的獨立結論一致。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A company has 200 employees classified by department (Sales S, Technical T) and training status (Trained R, Untrained U): 48 Sales-Trained, 32 Sales-Untrained, 72 Technical-Trained, 48 Technical-Untrained. Find (a) P(S ∣ R); (b) P(R ∣ T); (c) determine whether department and training status are independent; (d) verify whether P(R ∣ S) = P(R) and compare with the conclusion in (c).",
+        "options": null,
+        "answer": "(a) 2/5; (b) 3/5; (c) independent; (d) P(R|S) = 3/5 = P(R), consistent",
+        "steps": [
+          "(a) Trained employees total 48 + 72 = 120, of whom 48 are in Sales, so P(S ∣ R) = [[f:48¦120]]. [1M]",
+          "Simplifying, P(S ∣ R) = [[f:2¦5]]. [1A]",
+          "(b) Technical staff total 72 + 48 = 120, of whom 72 are trained, so P(R ∣ T) = [[f:72¦120]]. [1M]",
+          "Simplifying, P(R ∣ T) = [[f:3¦5]]. [1A]",
+          "(c) P(S) · P(R) = [[f:80¦200]] × [[f:120¦200]] = [[f:6¦25]] and P(S ∩ R) = [[f:48¦200]] = [[f:6¦25]]; since they are equal, department and training status are independent. [1M]",
+          "(d) P(R ∣ S) = [[f:48¦80]] = [[f:3¦5]] = P(R) = [[f:120¦200]], consistent with the independence conclusion in (c). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1P1.3-1",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.3",
+      "tags": [
+        "M1P1.3"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "袋中有 5 個紅球和 3 個藍球。從中不放回地依次抽出 2 個球，求兩個皆為紅球的概率。",
+        "options": {
+          "A": "[[f:5¦14]]",
+          "B": "[[f:5¦8]]",
+          "C": "[[f:25¦64]]",
+          "D": "[[f:5¦16]]"
+        },
+        "answer": "A",
+        "steps": [
+          "第一步抽紅球概率為 [[f:5¦8]]。[1M]",
+          "第二步在餘下 7 球中抽紅球概率為 [[f:4¦7]]，故 [[f:5¦8]]×[[f:4¦7]]=[[f:5¦14]]，選 A。[1A]"
+        ],
+        "common_trap": "B：只取第一次概率 [[f:5¦8]]，未乘第二步；C：誤當放回抽樣，得 ([[f:5¦8]])[[sup:2]]=[[f:25¦64]]；D：第二步總數誤作 8，得 [[f:5¦8]]×[[f:4¦8]]=[[f:5¦16]]",
+        "distractor_notes": {
+          "B": "只取第一次概率 [[f:5¦8]]，未乘第二步",
+          "C": "誤當放回抽樣，得 ([[f:5¦8]])[[sup:2]]=[[f:25¦64]]",
+          "D": "第二步總數誤作 8，得 [[f:5¦8]]×[[f:4¦8]]=[[f:5¦16]]"
+        }
+      },
+      "emi": {
+        "stem": "A bag contains 5 red and 3 blue balls. Two balls are drawn one by one without replacement. Find the probability that both are red.",
+        "options": {
+          "A": "[[f:5¦14]]",
+          "B": "[[f:5¦8]]",
+          "C": "[[f:25¦64]]",
+          "D": "[[f:5¦16]]"
+        },
+        "answer": "A",
+        "steps": [
+          "The probability of drawing a red ball first is [[f:5¦8]]. [1M]",
+          "The probability of drawing a red ball second from the remaining 7 balls is [[f:4¦7]], so [[f:5¦8]]×[[f:4¦7]]=[[f:5¦14]]; choose A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.3-2",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.3",
+      "tags": [
+        "M1P1.3"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "袋中有 4 個紅球和 6 個綠球。從中不放回地依次抽出 2 個球，求第一次抽中紅球而第二次抽中綠球的概率。",
+        "options": {
+          "A": "[[f:2¦5]]",
+          "B": "[[f:6¦25]]",
+          "C": "[[f:4¦15]]",
+          "D": "[[f:12¦35]]"
+        },
+        "answer": "C",
+        "steps": [
+          "第一次抽紅球概率 [[f:4¦10]]，餘下 9 球中抽綠球概率 [[f:6¦9]]，故 [[f:4¦10]]×[[f:6¦9]]=[[f:4¦15]]。[1M]",
+          "故選 C。[1A]"
+        ],
+        "common_trap": "A：只取第一次概率 [[f:4¦10]]=[[f:2¦5]]；B：誤當放回抽樣，得 [[f:4¦10]]×[[f:6¦10]]=[[f:6¦25]]；D：第二步總數誤作 7，得 [[f:4¦10]]×[[f:6¦7]]=[[f:12¦35]]",
+        "distractor_notes": {
+          "A": "只取第一次概率 [[f:4¦10]]=[[f:2¦5]]",
+          "B": "誤當放回抽樣，得 [[f:4¦10]]×[[f:6¦10]]=[[f:6¦25]]",
+          "D": "第二步總數誤作 7，得 [[f:4¦10]]×[[f:6¦7]]=[[f:12¦35]]"
+        }
+      },
+      "emi": {
+        "stem": "A bag contains 4 red and 6 green balls. Two balls are drawn one by one without replacement. Find the probability that the first is red and the second is green.",
+        "options": {
+          "A": "[[f:2¦5]]",
+          "B": "[[f:6¦25]]",
+          "C": "[[f:4¦15]]",
+          "D": "[[f:12¦35]]"
+        },
+        "answer": "C",
+        "steps": [
+          "The probability of a red first is [[f:4¦10]], and a green second from the remaining 9 balls is [[f:6¦9]], giving [[f:4¦10]]×[[f:6¦9]]=[[f:4¦15]]. [1M]",
+          "Hence C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.3-3",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.3",
+      "tags": [
+        "M1P1.3"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "袋中有 6 個紅球和 4 個藍球。從中不放回地抽出 2 個球，求抽得一紅一藍的概率。",
+        "options": null,
+        "answer": "[[f:8¦15]]",
+        "steps": [
+          "先紅後藍：[[f:6¦10]]×[[f:4¦9]]=[[f:4¦15]]。[1M]",
+          "先藍後紅：[[f:4¦10]]×[[f:6¦9]]=[[f:4¦15]]。[1M]",
+          "兩種情況相加：[[f:4¦15]]+[[f:4¦15]]=[[f:8¦15]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A bag contains 6 red and 4 blue balls. Two balls are drawn without replacement. Find the probability of getting one red and one blue.",
+        "options": null,
+        "answer": "[[f:8¦15]]",
+        "steps": [
+          "Red then blue: [[f:6¦10]]×[[f:4¦9]]=[[f:4¦15]]. [1M]",
+          "Blue then red: [[f:4¦10]]×[[f:6¦9]]=[[f:4¦15]]. [1M]",
+          "Adding both cases: [[f:4¦15]]+[[f:4¦15]]=[[f:8¦15]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.3-4",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.3",
+      "tags": [
+        "M1P1.3"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "袋中有 4 個紅球、3 個綠球和 2 個黃球。從中不放回地抽出 2 個球，求兩球顏色相同的概率。",
+        "options": {
+          "A": "[[f:29¦81]]",
+          "B": "[[f:1¦6]]",
+          "C": "[[f:5¦36]]",
+          "D": "[[f:5¦18]]"
+        },
+        "answer": "D",
+        "steps": [
+          "同色三類概率分別為 [[f:4¦9]]·[[f:3¦8]]=[[f:1¦6]]、[[f:3¦9]]·[[f:2¦8]]=[[f:1¦12]]、[[f:2¦9]]·[[f:1¦8]]=[[f:1¦36]]。[1M]",
+          "相加 [[f:1¦6]]+[[f:1¦12]]+[[f:1¦36]]=[[f:5¦18]]，選 D。[1A]"
+        ],
+        "common_trap": "A：誤當放回抽樣，得 ([[f:4¦9]])[[sup:2]]+([[f:3¦9]])[[sup:2]]+([[f:2¦9]])[[sup:2]]=[[f:29¦81]]；B：只計紅球同色 [[f:1¦6]]；C：三色和算錯並誤除以 2，得 [[f:5¦36]]",
+        "distractor_notes": {
+          "A": "誤當放回抽樣，得 ([[f:4¦9]])[[sup:2]]+([[f:3¦9]])[[sup:2]]+([[f:2¦9]])[[sup:2]]=[[f:29¦81]]",
+          "B": "只計紅球同色 [[f:1¦6]]",
+          "C": "三色和算錯並誤除以 2，得 [[f:5¦36]]"
+        }
+      },
+      "emi": {
+        "stem": "A bag contains 4 red, 3 green and 2 yellow balls. Two balls are drawn without replacement. Find the probability that the two balls are of the same colour.",
+        "options": {
+          "A": "[[f:29¦81]]",
+          "B": "[[f:1¦6]]",
+          "C": "[[f:5¦36]]",
+          "D": "[[f:5¦18]]"
+        },
+        "answer": "D",
+        "steps": [
+          "The three same-colour probabilities are [[f:4¦9]]·[[f:3¦8]]=[[f:1¦6]], [[f:3¦9]]·[[f:2¦8]]=[[f:1¦12]], [[f:2¦9]]·[[f:1¦8]]=[[f:1¦36]]. [1M]",
+          "Adding them: [[f:1¦6]]+[[f:1¦12]]+[[f:1¦36]]=[[f:5¦18]], so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.3-5",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.3",
+      "tags": [
+        "M1P1.3"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "箱中有 5 個白球和 3 個黑球。從中不放回地依次抽出 3 個球，求恰好抽得 2 個白球和 1 個黑球的概率。",
+        "options": null,
+        "answer": "[[f:15¦28]]",
+        "steps": [
+          "符合條件的順序有 3 種：白白黑、白黑白、黑白白。[1M]",
+          "以白白黑為例：[[f:5¦8]]×[[f:4¦7]]×[[f:3¦6]]=[[f:5¦28]]。[1M]",
+          "三種順序概率相同，總概率 3×[[f:5¦28]]=[[f:15¦28]]。[1M]",
+          "故答案為 [[f:15¦28]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A box contains 5 white and 3 black balls. Three balls are drawn one by one without replacement. Find the probability of getting exactly 2 white and 1 black ball.",
+        "options": null,
+        "answer": "[[f:15¦28]]",
+        "steps": [
+          "There are 3 valid orders: WWB, WBW and BWW. [1M]",
+          "For WWB: [[f:5¦8]]×[[f:4¦7]]×[[f:3¦6]]=[[f:5¦28]]. [1M]",
+          "The three orders have equal probability, so 3×[[f:5¦28]]=[[f:15¦28]]. [1M]",
+          "Hence the answer is [[f:15¦28]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.3-6",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.3",
+      "tags": [
+        "M1P1.3"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "箱中有 3 個不合格燈泡和 7 個合格燈泡。從中不放回地依次抽出 2 個。(a) 求兩個皆不合格的概率。(b) 求至少一個不合格的概率。(c) 若已知第一個是不合格，求第二個亦為不合格的概率。",
+        "options": null,
+        "answer": "(a) [[f:1¦15]]; (b) [[f:8¦15]]; (c) [[f:2¦9]]",
+        "steps": [
+          "(a) [[f:3¦10]]×[[f:2¦9]]=[[f:1¦15]]。[1M]",
+          "(a) 故兩個皆不合格的概率為 [[f:1¦15]]。[1A]",
+          "(b) 互補事件：兩個皆合格 [[f:7¦10]]×[[f:6¦9]]=[[f:7¦15]]。[1M]",
+          "(b) 故至少一個不合格 1-[[f:7¦15]]=[[f:8¦15]]。[1A]",
+          "(c) 第一個已取走一個不合格，餘下 9 個中有 2 個不合格，概率 [[f:2¦9]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A box contains 3 defective and 7 good bulbs. Two bulbs are drawn one by one without replacement. (a) Find the probability that both are defective. (b) Find the probability that at least one is defective. (c) Given that the first is defective, find the probability that the second is also defective.",
+        "options": null,
+        "answer": "(a) [[f:1¦15]]; (b) [[f:8¦15]]; (c) [[f:2¦9]]",
+        "steps": [
+          "(a) [[f:3¦10]]×[[f:2¦9]]=[[f:1¦15]]. [1M]",
+          "(a) Hence the probability that both are defective is [[f:1¦15]]. [1A]",
+          "(b) Complementary event: both good [[f:7¦10]]×[[f:6¦9]]=[[f:7¦15]]. [1M]",
+          "(b) So at least one defective 1-[[f:7¦15]]=[[f:8¦15]]. [1A]",
+          "(c) With one defective already removed, 2 of the remaining 9 are defective, so the probability is [[f:2¦9]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P1.3-7",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P1.3",
+      "tags": [
+        "M1P1.3"
+      ],
+      "l3_tab_id": "M1PRB-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "四人 A、B、C、D 參加單淘汰賽。準決賽為 A 對 B 及 C 對 D。已知 A 擊敗 B 的概率為 0.7，C 擊敗 D 的概率為 0.6。若 A 在決賽遇上 C，A 勝出的概率為 0.5；若 A 在決賽遇上 D，A 勝出的概率為 0.8。求 A 奪冠的概率。",
+        "options": null,
+        "answer": "0.434",
+        "steps": [
+          "A 須先在準決賽擊敗 B，概率為 0.7。[1M]",
+          "決賽對手為 C 的概率 0.6，為 D 的概率 0.4。[1M]",
+          "A 在決賽勝出的概率 =0.6× 0.5+0.4× 0.8=0.62。[1M]",
+          "故 A 奪冠概率 =0.7× 0.62=0.434。[1M]",
+          "綜合兩階段乘法公式，A 奪冠概率為 0.434。[1M]",
+          "答案為 0.434。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Four players A, B, C and D take part in a single-elimination tournament. The semifinals are A vs B and C vs D. The probability that A beats B is 0.7, and that C beats D is 0.6. If A meets C in the final, the probability that A wins is 0.5; if A meets D in the final, the probability that A wins is 0.8. Find the probability that A wins the tournament.",
+        "options": null,
+        "answer": "0.434",
+        "steps": [
+          "A must first beat B in the semifinal, with probability 0.7. [1M]",
+          "The final opponent is C with probability 0.6, and D with probability 0.4. [1M]",
+          "A's winning probability in the final is 0.6× 0.5+0.4× 0.8=0.62. [1M]",
+          "Hence A's tournament-winning probability is 0.7× 0.62=0.434. [1M]",
+          "Combining the two stages by the multiplication formula gives 0.434. [1M]",
+          "The answer is 0.434. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.1-1",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.1",
+      "tags": [
+        "M1P2.1"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知兩事件 A 與 B 滿足 P(A) = 0.6、P(B) = 0.5、P(A ∩ B) = 0.3。下列何者正確？",
+        "options": {
+          "A": "A 與 B 獨立",
+          "B": "A 與 B 互斥但不獨立",
+          "C": "A 與 B 既不獨立也不互斥",
+          "D": "A 與 B 既獨立又互斥"
+        },
+        "answer": "A",
+        "steps": [
+          "計算 P(A)P(B) = 0.6 × 0.5 = 0.3。[1M]",
+          "因 P(A ∩ B) = 0.3 = P(A)P(B)，故 A 與 B 獨立，選 A。[1A]"
+        ],
+        "common_trap": "B：誤將 P(A)P(B) 視為 0，混淆獨立與互斥；C：誤算 P(A)P(B) 為 0.8（相加）或 0.15；D：忽略獨立與互斥不可同時成立（概率為 0 除外）",
+        "distractor_notes": {
+          "B": "誤將 P(A)P(B) 視為 0，混淆獨立與互斥",
+          "C": "誤算 P(A)P(B) 為 0.8（相加）或 0.15",
+          "D": "忽略獨立與互斥不可同時成立（概率為 0 除外）"
+        }
+      },
+      "emi": {
+        "stem": "Two events A and B satisfy P(A) = 0.6, P(B) = 0.5 and P(A ∩ B) = 0.3. Which of the following is correct?",
+        "options": {
+          "A": "A and B are independent",
+          "B": "A and B are mutually exclusive but not independent",
+          "C": "A and B are neither independent nor mutually exclusive",
+          "D": "A and B are both independent and mutually exclusive"
+        },
+        "answer": "A",
+        "steps": [
+          "Compute P(A)P(B) = 0.6 × 0.5 = 0.3. [1M]",
+          "Since P(A ∩ B) = 0.3 = P(A)P(B), A and B are independent, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.1-2",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.1",
+      "tags": [
+        "M1P2.1"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "擲一枚公平骰子一次。設 A 為擲出偶數的事件，B 為擲出大於 3 的事件。下列何者正確？",
+        "options": {
+          "A": "A 與 B 互斥",
+          "B": "A 與 B 獨立",
+          "C": "A 與 B 既不獨立也不互斥",
+          "D": "A 與 B 既獨立又互斥"
+        },
+        "answer": "C",
+        "steps": [
+          "樣本空間 S = {1,2,3,4,5,6}，A = {2,4,6}，B = {4,5,6}，故 A ∩ B = {4,6}。[1M]",
+          "P(A) = [[f:3¦6]] = [[f:1¦2]]，P(B) = [[f:3¦6]] = [[f:1¦2]]，P(A ∩ B) = [[f:2¦6]] = [[f:1¦3]]；因 A ∩ B ≠ ∅，不互斥。",
+          "又 P(A)P(B) = [[f:1¦2]] × [[f:1¦2]] = [[f:1¦4]] ≠ [[f:1¦3]] = P(A ∩ B)，故不獨立，選 C。[1A]"
+        ],
+        "common_trap": "A：誤以 A 與 B 無共同元素，忽略交集 {4,6}；B：誤算 P(A)P(B) 與 P(A ∩ B) 相等；D：混淆獨立與互斥之定義",
+        "distractor_notes": {
+          "A": "誤以 A 與 B 無共同元素，忽略交集 {4,6}",
+          "B": "誤算 P(A)P(B) 與 P(A ∩ B) 相等",
+          "D": "混淆獨立與互斥之定義"
+        }
+      },
+      "emi": {
+        "stem": "A fair die is rolled once. Let A be the event of rolling an even number and B be the event of rolling a number greater than 3. Which of the following is correct?",
+        "options": {
+          "A": "A and B are mutually exclusive",
+          "B": "A and B are independent",
+          "C": "A and B are neither independent nor mutually exclusive",
+          "D": "A and B are both independent and mutually exclusive"
+        },
+        "answer": "C",
+        "steps": [
+          "Sample space S = {1,2,3,4,5,6}, A = {2,4,6}, B = {4,5,6}, so A ∩ B = {4,6}. [1M]",
+          "P(A) = [[f:3¦6]] = [[f:1¦2]], P(B) = [[f:3¦6]] = [[f:1¦2]], P(A ∩ B) = [[f:2¦6]] = [[f:1¦3]]; since A ∩ B ≠ ∅, they are not mutually exclusive.",
+          "Also P(A)P(B) = [[f:1¦2]] × [[f:1¦2]] = [[f:1¦4]] ≠ [[f:1¦3]] = P(A ∩ B), so they are not independent; C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.1-3",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.1",
+      "tags": [
+        "M1P2.1"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設事件 A 與 B 獨立，且 P(A) = 0.8、P(B) = 0.25。求 P(A ∩ B)。",
+        "options": {
+          "A": "0.55",
+          "B": "1.05",
+          "C": "0.2",
+          "D": "0.5"
+        },
+        "answer": "C",
+        "steps": [
+          "因 A 與 B 獨立，P(A ∩ B) = P(A)P(B) = 0.8 × 0.25 = 0.2。[1M]",
+          "故答案為 0.2，選 C。[1A]"
+        ],
+        "common_trap": "A：誤以 P(A) - P(B) 作答；B：誤將 P(A) + P(B) 作答；D：誤取兩者平均",
+        "distractor_notes": {
+          "A": "誤以 P(A) - P(B) 作答",
+          "B": "誤將 P(A) + P(B) 作答",
+          "D": "誤取兩者平均"
+        }
+      },
+      "emi": {
+        "stem": "Events A and B are independent with P(A) = 0.8 and P(B) = 0.25. Find P(A ∩ B).",
+        "options": {
+          "A": "0.55",
+          "B": "1.05",
+          "C": "0.2",
+          "D": "0.5"
+        },
+        "answer": "C",
+        "steps": [
+          "Since A and B are independent, P(A ∩ B) = P(A)P(B) = 0.8 × 0.25 = 0.2. [1M]",
+          "The answer is 0.2, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.1-4",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.1",
+      "tags": [
+        "M1P2.1"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某校 200 名學生的數學科與物理科及格情況如下表所示。設 A 為數學及格的事件，B 為物理及格的事件。\n| | B | B' | 合計 |\n|---|---|---|---|\n| A | 80 | 40 | 120 |\n| A' | 30 | 50 | 80 |\n| 合計 | 110 | 90 | 200 |\n(a) 判斷 A 與 B 是否獨立。\n(b) 求 P(A ∣ B)。",
+        "options": null,
+        "answer": "不獨立；P(A ∣ B) = [[f:8¦11]]",
+        "steps": [
+          "由表得 P(A) = [[f:120¦200]] = 0.6，P(B) = [[f:110¦200]] = 0.55，P(A ∩ B) = [[f:80¦200]] = 0.4。[1M]",
+          "計算 P(A)P(B) = 0.6 × 0.55 = 0.33。[1M]",
+          "因 0.33 ≠ 0.4 = P(A ∩ B)，故 A 與 B 不獨立。[1A]",
+          "又 P(A ∣ B) = [[f:P(A ∩ B)¦P(B)]] = [[f:0.4¦0.55]] = [[f:8¦11]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The table below shows the pass results of 200 students in Mathematics and Physics. Let A be the event of passing Mathematics and B be the event of passing Physics.\n| | B | B' | Total |\n|---|---|---|---|\n| A | 80 | 40 | 120 |\n| A' | 30 | 50 | 80 |\n| Total | 110 | 90 | 200 |\n(a) Determine whether A and B are independent.\n(b) Find P(A ∣ B).",
+        "options": null,
+        "answer": "不獨立；P(A ∣ B) = [[f:8¦11]]",
+        "steps": [
+          "From the table, P(A) = [[f:120¦200]] = 0.6, P(B) = [[f:110¦200]] = 0.55 and P(A ∩ B) = [[f:80¦200]] = 0.4. [1M]",
+          "Compute P(A)P(B) = 0.6 × 0.55 = 0.33. [1M]",
+          "Since 0.33 ≠ 0.4 = P(A ∩ B), A and B are not independent. [1A]",
+          "Also P(A ∣ B) = [[f:P(A ∩ B)¦P(B)]] = [[f:0.4¦0.55]] = [[f:8¦11]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.1-5",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.1",
+      "tags": [
+        "M1P2.1"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知兩事件 A 與 B 滿足 P(A) = 0.5、P(B) = 0.6、P(A ∣ B) = 0.4。\n(a) 求 P(A ∩ B)。\n(b) 判斷 A 與 B 是否獨立。",
+        "options": null,
+        "answer": "P(A ∩ B) = 0.24；A 與 B 不獨立",
+        "steps": [
+          "由 P(A ∣ B) = [[f:P(A ∩ B)¦P(B)]]，得 P(A ∩ B) = P(A ∣ B) · P(B)。[1M]",
+          "代入數值：P(A ∩ B) = 0.4 × 0.6 = 0.24。[1A]",
+          "計算 P(A)P(B) = 0.5 × 0.6 = 0.3 ≠ 0.24 = P(A ∩ B)。[1M]",
+          "故 A 與 B 不獨立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Two events A and B satisfy P(A) = 0.5, P(B) = 0.6 and P(A ∣ B) = 0.4.\n(a) Find P(A ∩ B).\n(b) Determine whether A and B are independent.",
+        "options": null,
+        "answer": "P(A ∩ B) = 0.24；A 與 B 不獨立",
+        "steps": [
+          "From P(A ∣ B) = [[f:P(A ∩ B)¦P(B)]], P(A ∩ B) = P(A ∣ B) · P(B). [1M]",
+          "Substituting: P(A ∩ B) = 0.4 × 0.6 = 0.24. [1A]",
+          "Compute P(A)P(B) = 0.5 × 0.6 = 0.3 ≠ 0.24 = P(A ∩ B). [1M]",
+          "Hence A and B are not independent. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.1-6",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.1",
+      "tags": [
+        "M1P2.1"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 6,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "袋中有 5 個紅球與 3 個藍球。從中不放回地依次抽出兩球。設 A 為第一球為紅球的事件，B 為第二球為紅球的事件。\n(a) 求 P(A ∩ B)。\n(b) 求 P(B)。\n(c) 判斷 A 與 B 是否獨立。",
+        "options": null,
+        "answer": "P(A ∩ B) = [[f:5¦14]]；P(B) = [[f:5¦8]]；不獨立",
+        "steps": [
+          "P(A ∩ B) = [[f:5¦8]] × [[f:4¦7]]。[1M]",
+          "故 P(A ∩ B) = [[f:5¦14]]。[1A]",
+          "由全概率公式，P(B) = [[f:4¦7]] · [[f:5¦8]] + [[f:5¦7]] · [[f:3¦8]]。[1M]",
+          "化簡得 P(B) = [[f:35¦56]] = [[f:5¦8]]。[1A]",
+          "計算 P(A)P(B) = [[f:5¦8]] × [[f:5¦8]] = [[f:25¦64]] ≠ [[f:5¦14]] = P(A ∩ B)。[1M]",
+          "故 A 與 B 不獨立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A bag contains 5 red balls and 3 blue balls. Two balls are drawn one by one without replacement. Let A be the event that the first ball is red and B be the event that the second ball is red.\n(a) Find P(A ∩ B).\n(b) Find P(B).\n(c) Determine whether A and B are independent.",
+        "options": null,
+        "answer": "P(A ∩ B) = [[f:5¦14]]；P(B) = [[f:5¦8]]；不獨立",
+        "steps": [
+          "P(A ∩ B) = [[f:5¦8]] × [[f:4¦7]]. [1M]",
+          "Hence P(A ∩ B) = [[f:5¦14]]. [1A]",
+          "By the law of total probability, P(B) = [[f:4¦7]] · [[f:5¦8]] + [[f:5¦7]] · [[f:3¦8]]. [1M]",
+          "Simplifying, P(B) = [[f:35¦56]] = [[f:5¦8]]. [1A]",
+          "Compute P(A)P(B) = [[f:5¦8]] × [[f:5¦8]] = [[f:25¦64]] ≠ [[f:5¦14]] = P(A ∩ B). [1M]",
+          "Hence A and B are not independent. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.1-7",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.1",
+      "tags": [
+        "M1P2.1"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某工廠有兩部機器 X 與 Y 生產同一零件。X 生產全部零件的 60%，Y 生產其餘 40%。X 的次品率為 2%，Y 的次品率為 5%。設 A 為某零件由 X 生產的事件，D 為該零件為次品的事件。\n(a) 求 P(D)。\n(b) 求 P(A ∣ D)。\n(c) 判斷 A 與 D 是否獨立。",
+        "options": null,
+        "answer": "P(D) = 0.032；P(A ∣ D) = [[f:3¦8]]；不獨立",
+        "steps": [
+          "由全概率公式，P(D) = P(D ∣ A)P(A) + P(D ∣ A')P(A') = 0.02 × 0.6 + 0.05 × 0.4。[1M]",
+          "故 P(D) = 0.012 + 0.02 = 0.032。[1A]",
+          "由貝葉斯定理，P(A ∣ D) = [[f:P(D ∣ A)P(A)¦P(D)]] = [[f:0.012¦0.032]]。[1M]",
+          "故 P(A ∣ D) = [[f:3¦8]]。[1A]",
+          "計算 P(A)P(D) = 0.6 × 0.032 = 0.0192，而 P(A ∩ D) = P(D ∣ A)P(A) = 0.012，兩者不相等。[1M]",
+          "故 A 與 D 不獨立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A factory has two machines X and Y producing the same component. X produces 60% of all items and Y produces the remaining 40%. The defective rate of X is 2% and that of Y is 5%. Let A be the event that an item is produced by X and D be the event that the item is defective.\n(a) Find P(D).\n(b) Find P(A ∣ D).\n(c) Determine whether A and D are independent.",
+        "options": null,
+        "answer": "P(D) = 0.032；P(A ∣ D) = [[f:3¦8]]；不獨立",
+        "steps": [
+          "By the law of total probability, P(D) = P(D ∣ A)P(A) + P(D ∣ A')P(A') = 0.02 × 0.6 + 0.05 × 0.4. [1M]",
+          "Hence P(D) = 0.012 + 0.02 = 0.032. [1A]",
+          "By Bayes' theorem, P(A ∣ D) = [[f:P(D ∣ A)P(A)¦P(D)]] = [[f:0.012¦0.032]]. [1M]",
+          "Hence P(A ∣ D) = [[f:3¦8]]. [1A]",
+          "Compute P(A)P(D) = 0.6 × 0.032 = 0.0192, while P(A ∩ D) = P(D ∣ A)P(A) = 0.012, which are unequal. [1M]",
+          "Hence A and D are not independent. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.2-1",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.2",
+      "tags": [
+        "M1P2.2"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A 與 B 為獨立事件，且 P(A) = 0.5，P(B) = 0.4。求 P(A ∪ B)。",
+        "options": {
+          "A": "0.7",
+          "B": "0.9",
+          "C": "0.2",
+          "D": "0.1"
+        },
+        "answer": "A",
+        "steps": [
+          "因 A、B 獨立，P(A ∩ B) = P(A) · P(B) = 0.5 × 0.4 = 0.2。[1M]",
+          "P(A ∪ B) = P(A) + P(B) - P(A ∩ B) = 0.5 + 0.4 - 0.2 = 0.7，選 A。[1A]"
+        ],
+        "common_trap": "B：誤將 P(A ∪ B) 當作 P(A) + P(B) = 0.9，漏減交集項；C：誤把交集概率 P(A ∩ B) = 0.2 當作所求；D：誤算無關差值 P(A) - P(B) = 0.5 - 0.4 = 0.1",
+        "distractor_notes": {
+          "B": "誤將 P(A ∪ B) 當作 P(A) + P(B) = 0.9，漏減交集項",
+          "C": "誤把交集概率 P(A ∩ B) = 0.2 當作所求",
+          "D": "誤算無關差值 P(A) - P(B) = 0.5 - 0.4 = 0.1"
+        }
+      },
+      "emi": {
+        "stem": "Suppose A and B are independent events where P(A) = 0.5 and P(B) = 0.4. What is P(A ∪ B)?",
+        "options": {
+          "A": "0.7",
+          "B": "0.9",
+          "C": "0.2",
+          "D": "0.1"
+        },
+        "answer": "A",
+        "steps": [
+          "Since A and B are independent, P(A ∩ B) = P(A) · P(B) = 0.5 × 0.4 = 0.2. [1M]",
+          "P(A ∪ B) = P(A) + P(B) - P(A ∩ B) = 0.5 + 0.4 - 0.2 = 0.7, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.2-2",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.2",
+      "tags": [
+        "M1P2.2"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A、B 為獨立事件，且 P(A) = 0.4，P(B) = 0.5。求：(a) P(A ∩ B)；(b) P(A ∪ B)。",
+        "options": null,
+        "answer": "P(A∩B) = 0.2, P(A∪B) = 0.7",
+        "steps": [
+          "因 A、B 獨立，P(A ∩ B) = 0.4 × 0.5 = 0.2。[1M]",
+          "P(A ∪ B) = 0.4 + 0.5 - 0.2 = 0.7。[1M]",
+          "故 P(A ∩ B) = 0.2，P(A ∪ B) = 0.7。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A and B be independent events with P(A) = 0.4 and P(B) = 0.5. Find (a) P(A ∩ B) and (b) P(A ∪ B).",
+        "options": null,
+        "answer": "P(A∩B) = 0.2, P(A∪B) = 0.7",
+        "steps": [
+          "Since A and B are independent, P(A ∩ B) = 0.4 × 0.5 = 0.2. [1M]",
+          "P(A ∪ B) = 0.4 + 0.5 - 0.2 = 0.7. [1M]",
+          "Hence P(A ∩ B) = 0.2 and P(A ∪ B) = 0.7. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.2-3",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.2",
+      "tags": [
+        "M1P2.2"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A、B 為獨立事件，且 P(A) = 0.6，P(B) = 0.4。求 P(A' ∩ B)。",
+        "options": {
+          "A": "0.24",
+          "B": "0.16",
+          "C": "0.4",
+          "D": "0.36"
+        },
+        "answer": "B",
+        "steps": [
+          "因 A、B 獨立，A' 與 B 亦獨立，P(A' ∩ B) = P(A') · P(B) = (1 - 0.6) × 0.4 = 0.4 × 0.4 = 0.16。[1M]",
+          "故選 B。[1A]"
+        ],
+        "common_trap": "A：誤算 P(A' ∩ B') = (1-0.6)(1-0.4) = 0.24，混淆「B 不發生」之情況；C：誤取 P(A') = 0.4 或 P(B) = 0.4 後未作乘積；D：誤用 P(A) · P(A) = 0.6 × 0.6 = 0.36，事件配對錯誤",
+        "distractor_notes": {
+          "A": "誤算 P(A' ∩ B') = (1-0.6)(1-0.4) = 0.24，混淆「B 不發生」之情況",
+          "C": "誤取 P(A') = 0.4 或 P(B) = 0.4 後未作乘積",
+          "D": "誤用 P(A) · P(A) = 0.6 × 0.6 = 0.36，事件配對錯誤"
+        }
+      },
+      "emi": {
+        "stem": "For two independent events A and B, P(A) = 0.6 and P(B) = 0.4. Find P(A' ∩ B).",
+        "options": {
+          "A": "0.24",
+          "B": "0.16",
+          "C": "0.4",
+          "D": "0.36"
+        },
+        "answer": "B",
+        "steps": [
+          "Since A and B are independent, so are A' and B; P(A' ∩ B) = P(A') · P(B) = (1 - 0.6) × 0.4 = 0.16. [1M]",
+          "Hence B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.2-4",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.2",
+      "tags": [
+        "M1P2.2"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A 與 B 為獨立事件，且 P(A) = 0.5，P(A ∪ B) = 0.8。求 P(B)。",
+        "options": null,
+        "answer": "P(B) = 0.6",
+        "steps": [
+          "設 P(B) = x。由獨立性，P(A ∩ B) = P(A) · P(B) = 0.5x。[1M]",
+          "由 P(A ∪ B) = P(A) + P(B) - P(A ∩ B)，得 0.8 = 0.5 + x - 0.5x = 0.5 + 0.5x。[1M]",
+          "解 0.5x = 0.3，得 x = 0.6。[1M]",
+          "故 P(B) = 0.6。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given that A and B are independent, P(A) = 0.5 and P(A ∪ B) = 0.8. Determine P(B).",
+        "options": null,
+        "answer": "P(B) = 0.6",
+        "steps": [
+          "Let P(B) = x. By independence, P(A ∩ B) = P(A) · P(B) = 0.5x. [1M]",
+          "Using P(A ∪ B) = P(A) + P(B) - P(A ∩ B) gives 0.8 = 0.5 + x - 0.5x = 0.5 + 0.5x. [1M]",
+          "Solving 0.5x = 0.3 yields x = 0.6. [1M]",
+          "Hence P(B) = 0.6. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.2-5",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.2",
+      "tags": [
+        "M1P2.2"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A、B 為獨立事件，且 P(A) = 0.7，P(B) = 0.6。求至少發生一事件的概率。",
+        "options": {
+          "A": "0.42",
+          "B": "0.82",
+          "C": "0.12",
+          "D": "0.88"
+        },
+        "answer": "D",
+        "steps": [
+          "因 A、B 獨立，A' 與 B' 亦獨立，P(A' ∩ B') = (1-0.7)(1-0.6) = 0.3 × 0.4 = 0.12。[1M]",
+          "至少發生一事件的概率 = 1 - P(A' ∩ B') = 1 - 0.12 = 0.88，選 D。[1A]"
+        ],
+        "common_trap": "A：誤取交集 P(A ∩ B) = 0.7 × 0.6 = 0.42 當作所求；B：誤用 1 - P(A') · P(B) = 1 - 0.3 × 0.6 = 0.82，補事件配對錯誤；C：誤把兩者皆不發生的概率 P(A' ∩ B') = 0.12 當作所求",
+        "distractor_notes": {
+          "A": "誤取交集 P(A ∩ B) = 0.7 × 0.6 = 0.42 當作所求",
+          "B": "誤用 1 - P(A') · P(B) = 1 - 0.3 × 0.6 = 0.82，補事件配對錯誤",
+          "C": "誤把兩者皆不發生的概率 P(A' ∩ B') = 0.12 當作所求"
+        }
+      },
+      "emi": {
+        "stem": "Events A and B are independent, with P(A) = 0.7 and P(B) = 0.6. Determine the probability that at least one of them occurs.",
+        "options": {
+          "A": "0.42",
+          "B": "0.82",
+          "C": "0.12",
+          "D": "0.88"
+        },
+        "answer": "D",
+        "steps": [
+          "Since A and B are independent, so are A' and B'; P(A' ∩ B') = (1-0.7)(1-0.6) = 0.3 × 0.4 = 0.12. [1M]",
+          "The probability that at least one occurs is 1 - P(A' ∩ B') = 1 - 0.12 = 0.88, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.2-6",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.2",
+      "tags": [
+        "M1P2.2"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A 與 B 為獨立事件，且 P(A) = 2P(B)。已知至少有一事件發生的概率為 [[f:7¦9]]。求 P(A) 與 P(B)。",
+        "options": null,
+        "answer": "P(A) = 2/3, P(B) = 1/3",
+        "steps": [
+          "設 P(B) = p，則 P(A) = 2p，P(A') = 1 - 2p，P(B') = 1 - p。[1M]",
+          "因 A、B 獨立，P(A' ∩ B') = (1-2p)(1-p)，而至少一事件發生之概率 = 1 - (1-2p)(1-p) = [[f:7¦9]]。[1M]",
+          "故 (1-2p)(1-p) = [[f:2¦9]]，展開得 1 - 3p + 2p[[sup:2]] = [[f:2¦9]]。[1M]",
+          "化簡得 18p[[sup:2]] - 27p + 7 = 0，因式分解 (3p - 1)(6p - 7) = 0，故 p = [[f:1¦3]] 或 p = [[f:7¦6]]；因 p ≤ 1，捨去 [[f:7¦6]]。[1M]",
+          "故 P(B) = [[f:1¦3]]，P(A) = [[f:2¦3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A and B be independent events. It is given that P(A) = 2P(B) and the probability that at least one of A and B occurs is [[f:7¦9]]. Find P(A) and P(B).",
+        "options": null,
+        "answer": "P(A) = 2/3, P(B) = 1/3",
+        "steps": [
+          "Let P(B) = p; then P(A) = 2p, P(A') = 1 - 2p, and P(B') = 1 - p. [1M]",
+          "By independence, P(A' ∩ B') = (1-2p)(1-p), and the probability that at least one occurs is 1 - (1-2p)(1-p) = [[f:7¦9]]. [1M]",
+          "Hence (1-2p)(1-p) = [[f:2¦9]]; expanding gives 1 - 3p + 2p[[sup:2]] = [[f:2¦9]]. [1M]",
+          "Simplifying yields 18p[[sup:2]] - 27p + 7 = 0, factorising as (3p - 1)(6p - 7) = 0, so p = [[f:1¦3]] or p = [[f:7¦6]]; since p ≤ 1, [[f:7¦6]] is rejected. [1M]",
+          "Therefore P(B) = [[f:1¦3]] and P(A) = [[f:2¦3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.2-7",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.2",
+      "tags": [
+        "M1P2.2"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A 與 B 為獨立事件，且 P(A) = 0.4，P(B) = p。已知 P(A ∩ B) = 2 · P(A' ∩ B')。求 p 的值，並由此求 P(A ∪ B)。",
+        "options": null,
+        "answer": "p = 0.75, P(A∪B) = 0.85",
+        "steps": [
+          "因 A、B 獨立，P(A ∩ B) = 0.4p，而 P(A' ∩ B') = (1-0.4)(1-p) = 0.6(1-p)。[1M]",
+          "由條件 P(A ∩ B) = 2 · P(A' ∩ B')，得 0.4p = 1.2(1-p)。[1M]",
+          "解 0.4p = 1.2 - 1.2p，得 1.6p = 1.2，故 p = [[f:3¦4]] = 0.75。[1M]",
+          "代入得 P(A' ∩ B') = 0.6 × (1 - 0.75) = 0.6 × 0.25 = 0.15。[1M]",
+          "P(A ∪ B) = 1 - P(A' ∩ B') = 1 - 0.15 = 0.85。[1M]",
+          "故 p = 0.75，P(A ∪ B) = 0.85。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A and B be independent events with P(A) = 0.4 and P(B) = p. It is given that P(A ∩ B) = 2 · P(A' ∩ B'). Find the value of p and hence P(A ∪ B).",
+        "options": null,
+        "answer": "p = 0.75, P(A∪B) = 0.85",
+        "steps": [
+          "Since A and B are independent, P(A ∩ B) = 0.4p and P(A' ∩ B') = (1-0.4)(1-p) = 0.6(1-p). [1M]",
+          "From P(A ∩ B) = 2 · P(A' ∩ B'), we get 0.4p = 1.2(1-p). [1M]",
+          "Solving 0.4p = 1.2 - 1.2p gives 1.6p = 1.2, so p = [[f:3¦4]] = 0.75. [1M]",
+          "Substituting back, P(A' ∩ B') = 0.6 × (1 - 0.75) = 0.6 × 0.25 = 0.15. [1M]",
+          "P(A ∪ B) = 1 - P(A' ∩ B') = 1 - 0.15 = 0.85. [1M]",
+          "Hence p = 0.75 and P(A ∪ B) = 0.85. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.3-1",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.3",
+      "tags": [
+        "M1P2.3"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "兩個獨立組件 A 和 B 串聯連接，系統正常運作當且僅當兩者同時正常。已知 P(A) = 0.9 及 P(B) = 0.8，求系統正常運作的概率。",
+        "options": {
+          "A": "0.72",
+          "B": "0.98",
+          "C": "0.28",
+          "D": "0.85"
+        },
+        "answer": "A",
+        "steps": [
+          "串聯系統需要兩者同時正常，故 P = 0.9 × 0.8 = 0.72。[1M]",
+          "因此答案為 0.72，選 A。[1A]"
+        ],
+        "common_trap": "B：誤用並聯公式 1 - (0.1)(0.2) = 0.98；C：誤取系統停止概率 1 - 0.72 = 0.28；D：誤取兩者平均值 [[f:0.9 + 0.8¦2]] = 0.85",
+        "distractor_notes": {
+          "B": "誤用並聯公式 1 - (0.1)(0.2) = 0.98",
+          "C": "誤取系統停止概率 1 - 0.72 = 0.28",
+          "D": "誤取兩者平均值 [[f:0.9 + 0.8¦2]] = 0.85"
+        }
+      },
+      "emi": {
+        "stem": "Two independent components A and B are connected in series; the system functions if and only if both components function. Given P(A) = 0.9 and P(B) = 0.8, find the probability that the system functions.",
+        "options": {
+          "A": "0.72",
+          "B": "0.98",
+          "C": "0.28",
+          "D": "0.85"
+        },
+        "answer": "A",
+        "steps": [
+          "A series system requires both components to function, so P = 0.9 × 0.8 = 0.72. [1M]",
+          "Hence the answer is 0.72, option A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.3-2",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.3",
+      "tags": [
+        "M1P2.3"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "兩個獨立組件 A 和 B 並聯連接，系統正常運作當且僅當至少一方正常。已知 P(A) = 0.7 及 P(B) = 0.6，求系統正常運作的概率。",
+        "options": {
+          "A": "0.42",
+          "B": "0.88",
+          "C": "0.12",
+          "D": "0.65"
+        },
+        "answer": "B",
+        "steps": [
+          "並聯系統至少一方正常，P = 1 - (1 - 0.7)(1 - 0.6) = 1 - 0.3 × 0.4 = 0.88。[1M]",
+          "因此答案為 0.88，選 B。[1A]"
+        ],
+        "common_trap": "A：誤用串聯公式 0.7 × 0.6 = 0.42；C：誤取兩者同時失效概率 0.3 × 0.4 = 0.12；D：誤取兩者平均值 [[f:0.7 + 0.6¦2]] = 0.65",
+        "distractor_notes": {
+          "A": "誤用串聯公式 0.7 × 0.6 = 0.42",
+          "C": "誤取兩者同時失效概率 0.3 × 0.4 = 0.12",
+          "D": "誤取兩者平均值 [[f:0.7 + 0.6¦2]] = 0.65"
+        }
+      },
+      "emi": {
+        "stem": "Two independent components A and B are connected in parallel; the system functions if and only if at least one component functions. Given P(A) = 0.7 and P(B) = 0.6, find the probability that the system functions.",
+        "options": {
+          "A": "0.42",
+          "B": "0.88",
+          "C": "0.12",
+          "D": "0.65"
+        },
+        "answer": "B",
+        "steps": [
+          "A parallel system functions when at least one works, P = 1 - (1 - 0.7)(1 - 0.6) = 1 - 0.3 × 0.4 = 0.88. [1M]",
+          "Hence the answer is 0.88, option B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.3-3",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.3",
+      "tags": [
+        "M1P2.3"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三個獨立組件各自正常運作的概率均為 0.9。系統需要至少兩個組件同時正常運作方可運作。求系統正常運作的概率。",
+        "options": {
+          "A": "0.999",
+          "B": "0.243",
+          "C": "0.972",
+          "D": "0.729"
+        },
+        "answer": "C",
+        "steps": [
+          "＄P(至少兩個正常) = [[ncr:3¦2]](0.9)[[sup:2]](0.1) + (0.9)[[sup:3]] = 0.243 + 0.729 = 0.972。[1M]",
+          "因此答案為 0.972，選 C。[1A]"
+        ],
+        "common_trap": "A：誤取至少一個正常 1 - (0.1)[[sup:3]] = 0.999；B：只計算恰兩個正常 0.243；D：只計算三個全正常 (0.9)[[sup:3]] = 0.729",
+        "distractor_notes": {
+          "A": "誤取至少一個正常 1 - (0.1)[[sup:3]] = 0.999",
+          "B": "只計算恰兩個正常 0.243",
+          "D": "只計算三個全正常 (0.9)[[sup:3]] = 0.729"
+        }
+      },
+      "emi": {
+        "stem": "Three independent components each function with probability 0.9. The system functions only if at least two components function. Find the probability that the system functions.",
+        "options": {
+          "A": "0.999",
+          "B": "0.243",
+          "C": "0.972",
+          "D": "0.729"
+        },
+        "answer": "C",
+        "steps": [
+          "P(at least two function) = [[ncr:3¦2]](0.9)[[sup:2]](0.1) + (0.9)[[sup:3]] = 0.243 + 0.729 = 0.972. [1M]",
+          "Hence the answer is 0.972, option C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.3-4",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.3",
+      "tags": [
+        "M1P2.3"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "組件 A 和 B 串聯連接，P(A) = 0.9，P(B) = 0.8。已知系統停止運作，求組件 A 出現故障的條件概率。",
+        "options": null,
+        "answer": "[[f:5¦14]]",
+        "steps": [
+          "系統停止概率 = 1 - 0.9 × 0.8 = 1 - 0.72 = 0.28。[1M]",
+          "串聯系統中若 A 故障則系統必停止，故 ＄P(A 失效 ∩ 系統停止) = P(A 失效) = 0.1＄，由條件概率 ＄P(A 失效 ∣ 系統停止) = [[f:0.1¦0.28]]。[1M]",
+          "化簡得 [[f:5¦14]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Components A and B are connected in series, with P(A) = 0.9 and P(B) = 0.8. Given that the system has failed, find the conditional probability that component A failed.",
+        "options": null,
+        "answer": "[[f:5¦14]]",
+        "steps": [
+          "Probability the system fails = 1 - 0.9 × 0.8 = 1 - 0.72 = 0.28. [1M]",
+          "In a series system, if A fails then the system fails, so P(A fails ∩ system fails) = P(A fails) = 0.1; hence P(A fails ∣ system fails) = [[f:0.1¦0.28]]. [1M]",
+          "This simplifies to [[f:5¦14]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.3-5",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.3",
+      "tags": [
+        "M1P2.3"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某電子設備由三個獨立組件 A、B、C 組成，各自正常運作的概率分別為 0.4、0.6、0.8。設備採用冗餘設計，只要至少兩個組件正常便能運作。已知設備正常運作，求三個組件全部正常的條件概率。",
+        "options": null,
+        "answer": "[[f:12¦41]]",
+        "steps": [
+          "三個全正常之概率 = 0.4 × 0.6 × 0.8 = 0.192。[1M]",
+          "恰兩個正常之概率 = 0.4 × 0.6 × 0.2 + 0.4 × 0.4 × 0.8 + 0.6 × 0.6 × 0.8 = 0.048 + 0.128 + 0.288 = 0.464。[1M]",
+          "設備正常運作之概率 = 0.192 + 0.464 = 0.656。[1M]",
+          "由條件概率 ＄P(全部正常 ∣ 設備正常) = [[f:0.192¦0.656]] = [[f:12¦41]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "An electronic device consists of three independent components A, B and C with functioning probabilities 0.4, 0.6 and 0.8 respectively. The device uses a redundancy design: it operates as long as at least two components function. Given that the device is operating, find the conditional probability that all three components function.",
+        "options": null,
+        "answer": "[[f:12¦41]]",
+        "steps": [
+          "Probability all three function = 0.4 × 0.6 × 0.8 = 0.192. [1M]",
+          "Probability exactly two function = 0.4 × 0.6 × 0.2 + 0.4 × 0.4 × 0.8 + 0.6 × 0.6 × 0.8 = 0.048 + 0.128 + 0.288 = 0.464. [1M]",
+          "Probability the device operates = 0.192 + 0.464 = 0.656. [1M]",
+          "By conditional probability P(all three ∣ device operates) = [[f:0.192¦0.656]] = [[f:12¦41]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.3-6",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.3",
+      "tags": [
+        "M1P2.3"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "組件 A 和 B 並聯連接，P(A) = 0.8，P(B) = 0.7。已知系統正常運作，求兩個組件同時正常的條件概率。",
+        "options": null,
+        "answer": "[[f:28¦47]]",
+        "steps": [
+          "系統正常運作概率 = 1 - (0.2)(0.3) = 1 - 0.06 = 0.94。[1M]",
+          "兩者同時正常概率 = 0.8 × 0.7 = 0.56。[1M]",
+          "由條件概率 ＄P(兩者正常 ∣ 系統正常) = [[f:0.56¦0.94]]。[1M]",
+          "化簡得 [[f:28¦47]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Components A and B are connected in parallel, with P(A) = 0.8 and P(B) = 0.7. Given that the system functions, find the conditional probability that both components function.",
+        "options": null,
+        "answer": "[[f:28¦47]]",
+        "steps": [
+          "Probability the system functions = 1 - (0.2)(0.3) = 1 - 0.06 = 0.94. [1M]",
+          "Probability both function = 0.8 × 0.7 = 0.56. [1M]",
+          "By conditional probability P(both function ∣ system functions) = [[f:0.56¦0.94]]. [1M]",
+          "This simplifies to [[f:28¦47]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P2.3-7",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P2.3",
+      "tags": [
+        "M1P2.3"
+      ],
+      "l3_tab_id": "M1PRB-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一系統由組件 A 與並聯組合 (B ∥ C) 串聯而成，其中 B 與 C 並聯連接。已知 P(A) = 0.9，P(B) = P(C) = 0.8，各組件互相獨立。(a) 求系統正常運作的概率。(b) 已知系統正常運作，求組件 B 出現故障的條件概率。",
+        "options": null,
+        "answer": "(a) 0.864; (b) [[f:1¦6]]",
+        "steps": [
+          "並聯部分 (B ∥ C) 正常概率 = 1 - (0.2)(0.2) = 1 - 0.04 = 0.96。[1M]",
+          "系統正常 = 0.9 × 0.96 = 0.864。[1M]",
+          "(a) 系統正常運作的概率為 0.864。[1A]",
+          "B 失效而系統仍正常須 A 正常且 C 正常：P = 0.2 × 0.9 × 0.8 = 0.144。[1M]",
+          "條件概率 ＄P(B 失效 ∣ 系統正常) = [[f:0.144¦0.864]]。[1M]",
+          "(b) 化簡得 [[f:1¦6]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A system consists of component A in series with the parallel block (B ∥ C), where B and C are connected in parallel. Given P(A) = 0.9 and P(B) = P(C) = 0.8, and all components are independent. (a) Find the probability that the system functions. (b) Given that the system functions, find the conditional probability that component B failed.",
+        "options": null,
+        "answer": "(a) 0.864; (b) [[f:1¦6]]",
+        "steps": [
+          "The parallel block (B ∥ C) functions with probability 1 - (0.2)(0.2) = 1 - 0.04 = 0.96. [1M]",
+          "The system functions with probability 0.9 × 0.96 = 0.864. [1M]",
+          "(a) The probability that the system functions is 0.864. [1A]",
+          "B fails while the system still functions requires A and C to function: P = 0.2 × 0.9 × 0.8 = 0.144. [1M]",
+          "Conditional probability P(B fails ∣ system functions) = [[f:0.144¦0.864]]. [1M]",
+          "(b) This simplifies to [[f:1¦6]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.1-1",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.1",
+      "tags": [
+        "M1P3.1"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 B[[sub:1]], B[[sub:2]], B[[sub:3]] 為完備事件組，且 P(B[[sub:1]])=0.4，P(B[[sub:2]])=0.35，P(B[[sub:3]])=0.25。若 P(A|B[[sub:1]])=0.1，P(A|B[[sub:2]])=0.2，P(A|B[[sub:3]])=0.4，求 P(A)。",
+        "options": {
+          "A": "0.21",
+          "B": "0.23",
+          "C": "0.19",
+          "D": "0.70"
+        },
+        "answer": "A",
+        "steps": [
+          "由全概率公式 P(A)=P(B[[sub:1]])P(A|B[[sub:1]])+P(B[[sub:2]])P(A|B[[sub:2]])+P(B[[sub:3]])P(A|B[[sub:3]])。[1M]",
+          "代入計算 P(A)=0.4(0.1)+0.35(0.2)+0.25(0.4)=0.04+0.07+0.1=0.21，故選 A。[1A]"
+        ],
+        "common_trap": "B：將三個條件概率直接相加而非乘以對應權重；C：把第二項權重誤為 0.25；D：只把權重 P(B[[sub:i]]) 相加得 1",
+        "distractor_notes": {
+          "B": "將三個條件概率直接相加而非乘以對應權重",
+          "C": "把第二項權重誤為 0.25",
+          "D": "只把權重 P(B[[sub:i]]) 相加得 1"
+        }
+      },
+      "emi": {
+        "stem": "Let B[[sub:1]], B[[sub:2]], B[[sub:3]] form a partition of the sample space with P(B[[sub:1]])=0.4, P(B[[sub:2]])=0.35 and P(B[[sub:3]])=0.25. Given P(A|B[[sub:1]])=0.1, P(A|B[[sub:2]])=0.2 and P(A|B[[sub:3]])=0.4, find P(A).",
+        "options": {
+          "A": "0.21",
+          "B": "0.23",
+          "C": "0.19",
+          "D": "0.70"
+        },
+        "answer": "A",
+        "steps": [
+          "By the law of total probability, P(A)=P(B[[sub:1]])P(A|B[[sub:1]])+P(B[[sub:2]])P(A|B[[sub:2]])+P(B[[sub:3]])P(A|B[[sub:3]]). [1M]",
+          "Substituting, P(A)=0.4(0.1)+0.35(0.2)+0.25(0.4)=0.04+0.07+0.1=0.21, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.1-2",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.1",
+      "tags": [
+        "M1P3.1"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 B[[sub:1]], B[[sub:2]], B[[sub:3]] 互斥且等可能，即 P(B[[sub:1]])=P(B[[sub:2]])=P(B[[sub:3]])=[[f:1¦3]]。若 P(A|B[[sub:1]])=[[f:1¦6]]，P(A|B[[sub:2]])=[[f:1¦4]]，P(A|B[[sub:3]])=[[f:1¦3]]，求 P(A)。",
+        "options": {
+          "A": "[[f:1¦3]]",
+          "B": "[[f:1¦4]]",
+          "C": "[[f:3¦8]]",
+          "D": "[[f:5¦12]]"
+        },
+        "answer": "B",
+        "steps": [
+          "由全概率公式 P(A)=[[f:1¦3]]·[[f:1¦6]]+[[f:1¦3]]·[[f:1¦4]]+[[f:1¦3]]·[[f:1¦3]]。[1M]",
+          "計算 P(A)=[[f:1¦3]]([[f:2¦12]]+[[f:3¦12]]+[[f:4¦12]])=[[f:1¦3]]·[[f:9¦12]]=[[f:1¦4]]，故選 B。[1A]"
+        ],
+        "common_trap": "A：漏除以 3，僅取條件概率之和；C：取三個條件概率的平均值；D：通分時把分子誤算為 5",
+        "distractor_notes": {
+          "A": "漏除以 3，僅取條件概率之和",
+          "C": "取三個條件概率的平均值",
+          "D": "通分時把分子誤算為 5"
+        }
+      },
+      "emi": {
+        "stem": "Suppose B[[sub:1]], B[[sub:2]], B[[sub:3]] are equally likely mutually exclusive events with P(B[[sub:1]])=P(B[[sub:2]])=P(B[[sub:3]])=[[f:1¦3]]. Given P(A|B[[sub:1]])=[[f:1¦6]], P(A|B[[sub:2]])=[[f:1¦4]] and P(A|B[[sub:3]])=[[f:1¦3]], find P(A).",
+        "options": {
+          "A": "[[f:1¦3]]",
+          "B": "[[f:1¦4]]",
+          "C": "[[f:3¦8]]",
+          "D": "[[f:5¦12]]"
+        },
+        "answer": "B",
+        "steps": [
+          "By the law of total probability, P(A)=[[f:1¦3]]·[[f:1¦6]]+[[f:1¦3]]·[[f:1¦4]]+[[f:1¦3]]·[[f:1¦3]]. [1M]",
+          "Computing, P(A)=[[f:1¦3]]([[f:2¦12]]+[[f:3¦12]]+[[f:4¦12]])=[[f:1¦3]]·[[f:9¦12]]=[[f:1¦4]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.1-3",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.1",
+      "tags": [
+        "M1P3.1"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 B[[sub:1]], B[[sub:2]], B[[sub:3]] 為完備事件組，P(B[[sub:1]])=0.5，P(B[[sub:2]])=0.3，P(B[[sub:3]])=0.2。若 P(A|B[[sub:1]])=0.04，P(A|B[[sub:2]])=0.05，P(A|B[[sub:3]])=0.1，求 P(A)。",
+        "options": {
+          "A": "0.05",
+          "B": "0.063",
+          "C": "0.055",
+          "D": "0.045"
+        },
+        "answer": "C",
+        "steps": [
+          "由全概率公式 P(A)=0.5(0.04)+0.3(0.05)+0.2(0.1)。[1M]",
+          "計算 P(A)=0.02+0.015+0.02=0.055，故選 C。[1A]"
+        ],
+        "common_trap": "A：把第三項 0.02 誤為 0.01；B：把權重相加得 1 再乘平均率；D：漏算第三項 0.2(0.1)",
+        "distractor_notes": {
+          "A": "把第三項 0.02 誤為 0.01",
+          "B": "把權重相加得 1 再乘平均率",
+          "D": "漏算第三項 0.2(0.1)"
+        }
+      },
+      "emi": {
+        "stem": "Let B[[sub:1]], B[[sub:2]], B[[sub:3]] form a partition with P(B[[sub:1]])=0.5, P(B[[sub:2]])=0.3 and P(B[[sub:3]])=0.2. Given P(A|B[[sub:1]])=0.04, P(A|B[[sub:2]])=0.05 and P(A|B[[sub:3]])=0.1, find P(A).",
+        "options": {
+          "A": "0.05",
+          "B": "0.063",
+          "C": "0.055",
+          "D": "0.045"
+        },
+        "answer": "C",
+        "steps": [
+          "By the law of total probability, P(A)=0.5(0.04)+0.3(0.05)+0.2(0.1). [1M]",
+          "Computing, P(A)=0.02+0.015+0.02=0.055, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.1-4",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.1",
+      "tags": [
+        "M1P3.1"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某工廠有三條生產線。第一條生產全部產品的 40%，次品率為 2%；第二條生產 35%，次品率為 3%；第三條生產 25%，次品率為 4%。現隨機抽取一件產品，求它是次品的概率。",
+        "options": null,
+        "answer": "0.0285",
+        "steps": [
+          "設 B[[sub:i]] 為產品來自第 i 條生產線，A 為產品為次品。列出 P(B[[sub:1]])=0.4，P(B[[sub:2]])=0.35，P(B[[sub:3]])=0.25，及 P(A|B[[sub:1]])=0.02，P(A|B[[sub:2]])=0.03，P(A|B[[sub:3]])=0.04。[1M]",
+          "由全概率公式 P(A)=0.4(0.02)+0.35(0.03)+0.25(0.04)。[1M]",
+          "計算 P(A)=0.008+0.0105+0.01=0.0285。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A factory has three production lines. The first produces 40% of all items with a defect rate of 2%; the second produces 35% with a defect rate of 3%; the third produces 25% with a defect rate of 4%. A randomly selected item is taken. Find the probability that it is defective.",
+        "options": null,
+        "answer": "0.0285",
+        "steps": [
+          "Let B[[sub:i]] be the event that the item is from line i, and A be the event that it is defective. State P(B[[sub:1]])=0.4, P(B[[sub:2]])=0.35, P(B[[sub:3]])=0.25 and P(A|B[[sub:1]])=0.02, P(A|B[[sub:2]])=0.03, P(A|B[[sub:3]])=0.04. [1M]",
+          "By the law of total probability, P(A)=0.4(0.02)+0.35(0.03)+0.25(0.04). [1M]",
+          "Computing, P(A)=0.008+0.0105+0.01=0.0285. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.1-5",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.1",
+      "tags": [
+        "M1P3.1"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三個盒子中裝有球。盒一有 5 個紅球 3 個白球；盒二有 4 個紅球 4 個白球；盒三有 6 個紅球 2 個白球。隨機選一盒並從中抽一球，求抽得紅球的概率。",
+        "options": null,
+        "answer": "5/8",
+        "steps": [
+          "設 B[[sub:i]] 為選中盒 i，則 P(B[[sub:1]])=P(B[[sub:2]])=P(B[[sub:3]])=[[f:1¦3]]，且 P(R|B[[sub:1]])=[[f:5¦8]]，P(R|B[[sub:2]])=[[f:4¦8]]=[[f:1¦2]]，P(R|B[[sub:3]])=[[f:6¦8]]=[[f:3¦4]]。[1M]",
+          "由全概率公式 P(R)=[[f:1¦3]]·[[f:5¦8]]+[[f:1¦3]]·[[f:1¦2]]+[[f:1¦3]]·[[f:3¦4]]。[1M]",
+          "通分 P(R)=[[f:1¦3]]([[f:5¦8]]+[[f:4¦8]]+[[f:6¦8]])=[[f:1¦3]]·[[f:15¦8]]。[1M]",
+          "故 P(R)=[[f:15¦24]]=[[f:5¦8]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Three boxes contain balls. Box I has 5 red and 3 white balls; Box II has 4 red and 4 white balls; Box III has 6 red and 2 white balls. A box is chosen at random and a ball is drawn from it. Find the probability of drawing a red ball.",
+        "options": null,
+        "answer": "5/8",
+        "steps": [
+          "Let B[[sub:i]] be the event that box i is chosen. Then P(B[[sub:1]])=P(B[[sub:2]])=P(B[[sub:3]])=[[f:1¦3]], with P(R|B[[sub:1]])=[[f:5¦8]], P(R|B[[sub:2]])=[[f:4¦8]]=[[f:1¦2]] and P(R|B[[sub:3]])=[[f:6¦8]]=[[f:3¦4]]. [1M]",
+          "By the law of total probability, P(R)=[[f:1¦3]]·[[f:5¦8]]+[[f:1¦3]]·[[f:1¦2]]+[[f:1¦3]]·[[f:3¦4]]. [1M]",
+          "Using a common denominator, P(R)=[[f:1¦3]]([[f:5¦8]]+[[f:4¦8]]+[[f:6¦8]])=[[f:1¦3]]·[[f:15¦8]]. [1M]",
+          "Hence P(R)=[[f:15¦24]]=[[f:5¦8]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.1-6",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.1",
+      "tags": [
+        "M1P3.1"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三所學校的學生參加一次考試。甲校有 100 名學生，及格率為 80%；乙校有 120 名學生，及格率為 75%；丙校有 80 名學生，及格率為 90%。現從所有學生中隨機抽取一人，求該學生及格的概率。",
+        "options": null,
+        "answer": "121/150",
+        "steps": [
+          "學生總數 =100+120+80=300。[1M]",
+          "各校所佔比例 ＄P(甲)=[[f:100¦300]]=[[f:1¦3]]＄，＄P(乙)=[[f:120¦300]]=[[f:2¦5]]＄，＄P(丙)=[[f:80¦300]]=[[f:4¦15]]。[1M]",
+          "由全概率公式 ＄P(及格)=[[f:1¦3]]·[[f:4¦5]]+[[f:2¦5]]·[[f:3¦4]]+[[f:4¦15]]·[[f:9¦10]]。[1M]",
+          "計算各項 [[f:4¦15]]+[[f:3¦10]]+[[f:6¦25]]=[[f:40¦150]]+[[f:45¦150]]+[[f:36¦150]]=[[f:121¦150]]。[1M]",
+          "故所求概率為 [[f:121¦150]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Students from three schools take an examination. School A has 100 students with a pass rate of 80%; School B has 120 students with a pass rate of 75%; School C has 80 students with a pass rate of 90%. A student is selected at random from all students. Find the probability that the student passes.",
+        "options": null,
+        "answer": "121/150",
+        "steps": [
+          "The total number of students is 100+120+80=300. [1M]",
+          "The proportions are P(A)=[[f:100¦300]]=[[f:1¦3]], P(B)=[[f:120¦300]]=[[f:2¦5]] and P(C)=[[f:80¦300]]=[[f:4¦15]]. [1M]",
+          "By the law of total probability, P(pass)=[[f:1¦3]]·[[f:4¦5]]+[[f:2¦5]]·[[f:3¦4]]+[[f:4¦15]]·[[f:9¦10]]. [1M]",
+          "Evaluating each term, [[f:4¦15]]+[[f:3¦10]]+[[f:6¦25]]=[[f:40¦150]]+[[f:45¦150]]+[[f:36¦150]]=[[f:121¦150]]. [1M]",
+          "Hence the required probability is [[f:121¦150]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.1-7",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.1",
+      "tags": [
+        "M1P3.1"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某連鎖店的三間分店出售同款產品。甲店佔總銷量 50%，退貨率為 2%；乙店佔 30%，退貨率為 4%；丙店佔 20%，退貨率為 5%。\n(a) 隨機抽取一件已售產品，求其為退貨的概率。\n(b) 若共售出 10000 件，求退貨中來自丙店的件數。",
+        "options": null,
+        "answer": "(a) 0.032; (b) 100",
+        "steps": [
+          "(a) 由全概率公式 P(R)=0.5(0.02)+0.3(0.04)+0.2(0.05)。[1M]",
+          "計算 P(R)=0.01+0.012+0.01=0.032。[1M]",
+          "(a) 所求退貨概率為 0.032。[1A]",
+          "(b) 退貨總數 =10000× 0.032=320。[1M]",
+          "來自丙店的退貨數 =10000× 0.2× 0.05=100。[1M]",
+          "(b) 所求件數為 100。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A chain store has three branches selling the same product. Branch A accounts for 50% of total sales with a return rate of 2%; Branch B accounts for 30% with a return rate of 4%; Branch C accounts for 20% with a return rate of 5%.\n(a) A sold item is selected at random. Find the probability that it is returned.\n(b) If 10000 items are sold in total, find the number of returned items that come from Branch C.",
+        "options": null,
+        "answer": "(a) 0.032; (b) 100",
+        "steps": [
+          "(a) By the law of total probability, P(R)=0.5(0.02)+0.3(0.04)+0.2(0.05). [1M]",
+          "Computing, P(R)=0.01+0.012+0.01=0.032. [1M]",
+          "(a) The required probability is 0.032. [1A]",
+          "(b) The total number of returns is 10000× 0.032=320. [1M]",
+          "The number of returns from Branch C is 10000× 0.2× 0.05=100. [1M]",
+          "(b) The required number is 100. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.2-1",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.2",
+      "tags": [
+        "M1P3.2"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "甲、乙兩間工廠分別生產某產品總量的 40% 和 60%。甲廠的不良率為 2%，乙廠的不良率為 3%。現隨機抽驗一件產品，發現為不良品。求該產品來自甲廠的概率。",
+        "options": {
+          "A": "[[f:4¦13]]",
+          "B": "[[f:2¦13]]",
+          "C": "[[f:4¦15]]",
+          "D": "[[f:3¦13]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由貝葉斯定理，P(F[[sub:A]]|D) = [[f:0.02 × 0.40¦0.02 × 0.40 + 0.03 × 0.60]] = [[f:0.008¦0.026]] = [[f:4¦13]]。[1M]",
+          "故答案為 [[f:4¦13]]，選 A。[1A]"
+        ],
+        "common_trap": "B：誤將 P(F[[sub:A]]) 當作 0.20，得 [[f:0.004¦0.026]] = [[f:2¦13]]；C：分母誤算為 0.030，得 [[f:0.008¦0.030]] = [[f:4¦15]]；D：混淆甲乙廠，計成 [[f:0.018¦0.026]] = [[f:9¦13]] 後再約分錯誤",
+        "distractor_notes": {
+          "B": "誤將 P(F[[sub:A]]) 當作 0.20，得 [[f:0.004¦0.026]] = [[f:2¦13]]",
+          "C": "分母誤算為 0.030，得 [[f:0.008¦0.030]] = [[f:4¦15]]",
+          "D": "混淆甲乙廠，計成 [[f:0.018¦0.026]] = [[f:9¦13]] 後再約分錯誤"
+        }
+      },
+      "emi": {
+        "stem": "Factories A and B produce 40% and 60% of a product respectively. The defective rates of Factory A and Factory B are 2% and 3% respectively. A randomly inspected item is found to be defective. Find the probability that it came from Factory A.",
+        "options": {
+          "A": "[[f:4¦13]]",
+          "B": "[[f:2¦13]]",
+          "C": "[[f:4¦15]]",
+          "D": "[[f:3¦13]]"
+        },
+        "answer": "A",
+        "steps": [
+          "By Bayes' theorem, P(F[[sub:A]]|D) = [[f:0.02 × 0.40¦0.02 × 0.40 + 0.03 × 0.60]] = [[f:0.008¦0.026]] = [[f:4¦13]]. [1M]",
+          "Hence the answer is [[f:4¦13]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.2-2",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.2",
+      "tags": [
+        "M1P3.2"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某疾病的患病率為 4%。一項檢測的靈敏度（即真陽性率 P(T[[sup:+]]|D)）為 90%，特異度（即真陰性率 P(T[[sup:-]]|D')）為 80%。現有一人檢測結果呈陽性，求其真正患病的概率。",
+        "options": {
+          "A": "[[f:3¦20]]",
+          "B": "[[f:3¦19]]",
+          "C": "[[f:9¦19]]",
+          "D": "[[f:3¦17]]"
+        },
+        "answer": "B",
+        "steps": [
+          "P(D|T[[sup:+]]) = [[f:0.90 × 0.04¦0.90 × 0.04 + 0.20 × 0.96]] = [[f:0.036¦0.228]] = [[f:3¦19]]。[1M]",
+          "故答案為 [[f:3¦19]]，選 B。[1A]"
+        ],
+        "common_trap": "A：分母遺漏假陽性項 0.20 × 0.96，僅除以 0.12 得 [[f:3¦10]] 後再約分錯誤；C：分子分母倒置，誤以 [[f:0.228¦0.036]] 計算後約分；D：誤將患病率當作 5%，得 [[f:0.045¦0.237]] ≈ [[f:3¦17]]",
+        "distractor_notes": {
+          "A": "分母遺漏假陽性項 0.20 × 0.96，僅除以 0.12 得 [[f:3¦10]] 後再約分錯誤",
+          "C": "分子分母倒置，誤以 [[f:0.228¦0.036]] 計算後約分",
+          "D": "誤將患病率當作 5%，得 [[f:0.045¦0.237]] ≈ [[f:3¦17]]"
+        }
+      },
+      "emi": {
+        "stem": "A disease has a prevalence of 4%. A test has a sensitivity (true positive rate P(T[[sup:+]]|D)) of 90% and a specificity (true negative rate P(T[[sup:-]]|D')) of 80%. A person tests positive. Find the probability that the person actually has the disease.",
+        "options": {
+          "A": "[[f:3¦20]]",
+          "B": "[[f:3¦19]]",
+          "C": "[[f:9¦19]]",
+          "D": "[[f:3¦17]]"
+        },
+        "answer": "B",
+        "steps": [
+          "P(D|T[[sup:+]]) = [[f:0.90 × 0.04¦0.90 × 0.04 + 0.20 × 0.96]] = [[f:0.036¦0.228]] = [[f:3¦19]]. [1M]",
+          "Hence the answer is [[f:3¦19]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.2-3",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.2",
+      "tags": [
+        "M1P3.2"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "甲箱內有 3 個紅球和 2 個白球，乙箱內有 4 個紅球和 1 個白球。先隨機選取一個箱子（兩箱機會均等），再從該箱中隨機抽出一個球。若已知抽出的球為紅色，求該球來自甲箱的概率。",
+        "options": null,
+        "answer": "[[f:3¦7]]",
+        "steps": [
+          "設 A 為選中甲箱、B 為選中乙箱、R 為抽出紅球。P(R|A) = [[f:3¦5]]，P(R|B) = [[f:4¦5]]，P(A) = P(B) = [[f:1¦2]]。[1M]",
+          "P(A|R) = [[f:P(R|A) · P(A)¦P(R|A) · P(A) + P(R|B) · P(B)]] = [[f:[[f:3¦5]] · [[f:1¦2]]¦[[f:3¦5]] · [[f:1¦2]] + [[f:4¦5]] · [[f:1¦2]]]] = [[f:[[f:3¦10]]¦[[f:7¦10]]]]。[1M]",
+          "故 P(A|R) = [[f:3¦7]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Box A contains 3 red and 2 white balls, and Box B contains 4 red and 1 white balls. A box is chosen at random (equally likely) and then a ball is drawn from it. Given that the drawn ball is red, find the probability that it came from Box A.",
+        "options": null,
+        "answer": "[[f:3¦7]]",
+        "steps": [
+          "Let A denote choosing Box A, B denote choosing Box B, and R denote drawing a red ball. P(R|A) = [[f:3¦5]], P(R|B) = [[f:4¦5]], P(A) = P(B) = [[f:1¦2]]. [1M]",
+          "P(A|R) = [[f:P(R|A) · P(A)¦P(R|A) · P(A) + P(R|B) · P(B)]] = [[f:[[f:3¦5]] · [[f:1¦2]]¦[[f:3¦5]] · [[f:1¦2]] + [[f:4¦5]] · [[f:1¦2]]]] = [[f:[[f:3¦10]]¦[[f:7¦10]]]]. [1M]",
+          "Hence P(A|R) = [[f:3¦7]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.2-4",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.2",
+      "tags": [
+        "M1P3.2"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三部機器 X、Y、Z 分別生產某零件總量的 20%、30%、50%，它們的不良率依次為 1%、2%、3%。現抽驗一件發現為不良品，求該零件由機器 Z 生產的概率。",
+        "options": {
+          "A": "[[f:15¦46]]",
+          "B": "[[f:3¦23]]",
+          "C": "[[f:6¦23]]",
+          "D": "[[f:15¦23]]"
+        },
+        "answer": "D",
+        "steps": [
+          "P(M[[sub:Z]]|D) = [[f:0.03 × 0.50¦0.01 × 0.20 + 0.02 × 0.30 + 0.03 × 0.50]] = [[f:0.015¦0.023]] = [[f:15¦23]]。[1M]",
+          "故答案為 [[f:15¦23]]，選 D。[1A]"
+        ],
+        "common_trap": "A：誤將分母計為 0.046，得 [[f:0.015¦0.046]] = [[f:15¦46]]；B：誤用先驗概率 P(M[[sub:Z]]) = 0.50，化為 [[f:1¦2]] 後約分得 [[f:3¦23]]（分母取 0.069）；C：誤取機器 Y 的數據 [[f:0.006¦0.023]] = [[f:6¦23]]",
+        "distractor_notes": {
+          "A": "誤將分母計為 0.046，得 [[f:0.015¦0.046]] = [[f:15¦46]]",
+          "B": "誤用先驗概率 P(M[[sub:Z]]) = 0.50，化為 [[f:1¦2]] 後約分得 [[f:3¦23]]（分母取 0.069）",
+          "C": "誤取機器 Y 的數據 [[f:0.006¦0.023]] = [[f:6¦23]]"
+        }
+      },
+      "emi": {
+        "stem": "Three machines X, Y, Z produce 20%, 30%, 50% of a component respectively, with defective rates 1%, 2%, 3% respectively. A defective item is found. Find the probability that it was produced by machine Z.",
+        "options": {
+          "A": "[[f:15¦46]]",
+          "B": "[[f:3¦23]]",
+          "C": "[[f:6¦23]]",
+          "D": "[[f:15¦23]]"
+        },
+        "answer": "D",
+        "steps": [
+          "P(M[[sub:Z]]|D) = [[f:0.03 × 0.50¦0.01 × 0.20 + 0.02 × 0.30 + 0.03 × 0.50]] = [[f:0.015¦0.023]] = [[f:15¦23]]. [1M]",
+          "Hence the answer is [[f:15¦23]], so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.2-5",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.2",
+      "tags": [
+        "M1P3.2"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某傳染病的感染率為 10%。一項快速檢測的靈敏度為 90%（即 P(T[[sup:+]]|D) = 0.9），特異度為 80%（即 P(T[[sup:-]]|D') = 0.8）。\n(a) 求一人檢測呈陽性時真正受感染的概率 P(D|T[[sup:+]])。\n(b) 求一人檢測呈陰性時真正未受感染的概率 P(D'|T[[sup:-]])。",
+        "options": null,
+        "answer": "(a) [[f:1¦3]]; (b) [[f:72¦73]]",
+        "steps": [
+          "P(T[[sup:+]]) = P(T[[sup:+]]|D)P(D) + P(T[[sup:+]]|D')P(D') = 0.9 × 0.1 + 0.2 × 0.9 = 0.27。[1M]",
+          "(a) P(D|T[[sup:+]]) = [[f:0.9 × 0.1¦0.27]] = [[f:0.09¦0.27]] = [[f:1¦3]]。[1A]",
+          "P(T[[sup:-]]) = P(T[[sup:-]]|D')P(D') + P(T[[sup:-]]|D)P(D) = 0.8 × 0.9 + 0.1 × 0.1 = 0.73。[1M]",
+          "(b) P(D'|T[[sup:-]]) = [[f:0.8 × 0.9¦0.73]] = [[f:0.72¦0.73]] = [[f:72¦73]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A contagious disease has an infection rate of 10%. A rapid test has a sensitivity of 90% (i.e. P(T[[sup:+]]|D) = 0.9) and a specificity of 80% (i.e. P(T[[sup:-]]|D') = 0.8).\n(a) Find the probability that a person testing positive is actually infected, P(D|T[[sup:+]]).\n(b) Find the probability that a person testing negative is actually not infected, P(D'|T[[sup:-]]).",
+        "options": null,
+        "answer": "(a) [[f:1¦3]]; (b) [[f:72¦73]]",
+        "steps": [
+          "P(T[[sup:+]]) = P(T[[sup:+]]|D)P(D) + P(T[[sup:+]]|D')P(D') = 0.9 × 0.1 + 0.2 × 0.9 = 0.27. [1M]",
+          "(a) P(D|T[[sup:+]]) = [[f:0.9 × 0.1¦0.27]] = [[f:0.09¦0.27]] = [[f:1¦3]]. [1A]",
+          "P(T[[sup:-]]) = P(T[[sup:-]]|D')P(D') + P(T[[sup:-]]|D)P(D) = 0.8 × 0.9 + 0.1 × 0.1 = 0.73. [1M]",
+          "(b) P(D'|T[[sup:-]]) = [[f:0.8 × 0.9¦0.73]] = [[f:0.72¦0.73]] = [[f:72¦73]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1P3.2-6",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.2",
+      "tags": [
+        "M1P3.2"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三間工廠 F[[sub:1]]、F[[sub:2]]、F[[sub:3]] 分別生產某電子元件總量的 25%、25%、50%，其不良率依次為 4%、4%、2%。\n(a) 求任抽一件為不良品的概率 P(D)。\n(b) 已知某件為不良品，求它來自 F[[sub:1]] 的概率。\n(c) 已知某件為良品（非不良品），求它來自 F[[sub:3]] 的概率。",
+        "options": null,
+        "answer": "(a) 0.03; (b) [[f:1¦3]]; (c) [[f:49¦97]]",
+        "steps": [
+          "(a) P(D) = 0.04 × 0.25 + 0.04 × 0.25 + 0.02 × 0.50 = 0.01 + 0.01 + 0.01 = 0.03。[1A]",
+          "(b) P(F[[sub:1]]|D) = [[f:0.04 × 0.25¦0.03]] = [[f:0.01¦0.03]] = [[f:1¦3]]。[2M]",
+          "P(D') = 1 - 0.03 = 0.97，而 P(D'|F[[sub:1]]) = 0.96，P(D'|F[[sub:2]]) = 0.96，P(D'|F[[sub:3]]) = 0.98。[1M]",
+          "(c) P(F[[sub:3]]|D') = [[f:0.98 × 0.50¦0.96 × 0.25 + 0.96 × 0.25 + 0.98 × 0.50]] = [[f:0.49¦0.97]] = [[f:49¦97]]。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Three factories F[[sub:1]], F[[sub:2]], F[[sub:3]] produce 25%, 25%, 50% of an electronic component respectively, with defective rates 4%, 4%, 2% respectively.\n(a) Find the probability that a randomly selected item is defective, P(D).\n(b) Given that an item is defective, find the probability that it came from F[[sub:1]].\n(c) Given that an item is non-defective, find the probability that it came from F[[sub:3]].",
+        "options": null,
+        "answer": "(a) 0.03; (b) [[f:1¦3]]; (c) [[f:49¦97]]",
+        "steps": [
+          "(a) P(D) = 0.04 × 0.25 + 0.04 × 0.25 + 0.02 × 0.50 = 0.01 + 0.01 + 0.01 = 0.03. [1A]",
+          "(b) P(F[[sub:1]]|D) = [[f:0.04 × 0.25¦0.03]] = [[f:0.01¦0.03]] = [[f:1¦3]]. [2M]",
+          "P(D') = 1 - 0.03 = 0.97, with P(D'|F[[sub:1]]) = 0.96, P(D'|F[[sub:2]]) = 0.96, P(D'|F[[sub:3]]) = 0.98. [1M]",
+          "(c) P(F[[sub:3]]|D') = [[f:0.98 × 0.50¦0.96 × 0.25 + 0.96 × 0.25 + 0.98 × 0.50]] = [[f:0.49¦0.97]] = [[f:49¦97]]. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1P3.2-7",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.2",
+      "tags": [
+        "M1P3.2"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某疾病的感染率為 10%。一項檢測的靈敏度為 90%、特異度為 80%。假設同一人先後接受兩次獨立檢測（每次檢測條件概率相同），兩次結果均呈陽性。求該人真正受感染的概率。",
+        "options": null,
+        "answer": "[[f:9¦13]]",
+        "steps": [
+          "因兩次檢測獨立，P(T[[sub:1]][[sup:+]] ∩ T[[sub:2]][[sup:+]]|D) = 0.9 × 0.9 = 0.81，P(T[[sub:1]][[sup:+]] ∩ T[[sub:2]][[sup:+]]|D') = 0.2 × 0.2 = 0.04。[2M]",
+          "P(T[[sub:1]][[sup:+]] ∩ T[[sub:2]][[sup:+]]) = 0.81 × 0.1 + 0.04 × 0.9 = 0.081 + 0.036 = 0.117。[2M]",
+          "P(D|T[[sub:1]][[sup:+]] ∩ T[[sub:2]][[sup:+]]) = [[f:0.081¦0.117]] = [[f:81¦117]] = [[f:9¦13]]。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A disease has an infection rate of 10%. A test has a sensitivity of 90% and a specificity of 80%. A person takes two independent tests (with identical conditional probabilities each time) and both results are positive. Find the probability that the person is actually infected.",
+        "options": null,
+        "answer": "[[f:9¦13]]",
+        "steps": [
+          "Since the two tests are independent, P(T[[sub:1]][[sup:+]] ∩ T[[sub:2]][[sup:+]]|D) = 0.9 × 0.9 = 0.81 and P(T[[sub:1]][[sup:+]] ∩ T[[sub:2]][[sup:+]]|D') = 0.2 × 0.2 = 0.04. [2M]",
+          "P(T[[sub:1]][[sup:+]] ∩ T[[sub:2]][[sup:+]]) = 0.81 × 0.1 + 0.04 × 0.9 = 0.081 + 0.036 = 0.117. [2M]",
+          "P(D|T[[sub:1]][[sup:+]] ∩ T[[sub:2]][[sup:+]]) = [[f:0.081¦0.117]] = [[f:81¦117]] = [[f:9¦13]]. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.3-1",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.3",
+      "tags": [
+        "M1P3.3"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某病症的盛行率為 [[f:1¦4]]。一項檢測對患病者的陽性率為 [[f:2¦3]]，對未患病者的陽性率為 [[f:1¦6]]。若某人檢測呈陽性，求其患病的概率 P(D∣+)。",
+        "options": {
+          "A": "[[f:4¦7]]",
+          "B": "[[f:2¦3]]",
+          "C": "[[f:1¦6]]",
+          "D": "[[f:4¦19]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由貝葉斯定理，P(D∣+)=[[f:P(+∣ D)P(D)¦P(+∣ D)P(D)+P(+∣ D')P(D')]]。[1M]",
+          "代入得 [[f:[[f:1¦4]]·[[f:2¦3]]¦[[f:1¦4]]·[[f:2¦3]]+[[f:3¦4]]·[[f:1¦6]]]]=[[f:[[f:1¦6]]¦[[f:1¦6]]+[[f:1¦8]]]]=[[f:4¦7]]，故選 A。[1A]"
+        ],
+        "common_trap": "B：誤將敏感度 P(+∣ D) 直接當作後驗；C：未歸一化，僅取聯合概率 P(D∩+)=[[f:1¦6]]；D：誤將偽陽性率當作 [[f:5¦6]] 代入分母",
+        "distractor_notes": {
+          "B": "誤將敏感度 P(+∣ D) 直接當作後驗",
+          "C": "未歸一化，僅取聯合概率 P(D∩+)=[[f:1¦6]]",
+          "D": "誤將偽陽性率當作 [[f:5¦6]] 代入分母"
+        }
+      },
+      "emi": {
+        "stem": "The prevalence of a certain condition is [[f:1¦4]]. A test is positive for a diseased person with probability [[f:2¦3]] and for a non-diseased person with probability [[f:1¦6]]. Given that a person tests positive, find P(D∣+).",
+        "options": {
+          "A": "[[f:4¦7]]",
+          "B": "[[f:2¦3]]",
+          "C": "[[f:1¦6]]",
+          "D": "[[f:4¦19]]"
+        },
+        "answer": "A",
+        "steps": [
+          "By Bayes' theorem, P(D∣+)=[[f:P(+∣ D)P(D)¦P(+∣ D)P(D)+P(+∣ D')P(D')]]. [1M]",
+          "Substituting gives [[f:[[f:1¦4]]·[[f:2¦3]]¦[[f:1¦4]]·[[f:2¦3]]+[[f:3¦4]]·[[f:1¦6]]]]=[[f:[[f:1¦6]]¦[[f:1¦6]]+[[f:1¦8]]]]=[[f:4¦7]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.3-2",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.3",
+      "tags": [
+        "M1P3.3"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某病症的盛行率為 [[f:1¦5]]。兩次獨立檢測均呈陽性，每次檢測對患病者的陽性率為 [[f:9¦10]]、對未患病者的陽性率為 [[f:1¦10]]。求兩次陽性後仍患病的概率 P(D∣+,+)。",
+        "options": {
+          "A": "[[f:81¦100]]",
+          "B": "[[f:81¦85]]",
+          "C": "[[f:9¦10]]",
+          "D": "[[f:9¦13]]"
+        },
+        "answer": "B",
+        "steps": [
+          "兩次檢測條件獨立，故 P(D∣+,+)=[[f:P(D)P(+∣ D)[[sup:2]]¦P(D)P(+∣ D)[[sup:2]]+P(D')P(+∣ D')[[sup:2]]]]。[1M]",
+          "代入 [[f:[[f:1¦5]]·[[f:81¦100]]¦[[f:1¦5]]·[[f:81¦100]]+[[f:4¦5]]·[[f:1¦100]]]]=[[f:[[f:81¦500]]¦[[f:81¦500]]+[[f:4¦500]]]]=[[f:81¦85]]，故選 B。[1A]"
+        ],
+        "common_trap": "A：未歸一化，僅取分子 P(D)P(+∣ D)[[sup:2]]=[[f:81¦100]]；C：誤取單次敏感度 [[f:9¦10]] 作答；D：誤將偽陽性率當作 [[f:9¦100]] 致分母偏大",
+        "distractor_notes": {
+          "A": "未歸一化，僅取分子 P(D)P(+∣ D)[[sup:2]]=[[f:81¦100]]",
+          "C": "誤取單次敏感度 [[f:9¦10]] 作答",
+          "D": "誤將偽陽性率當作 [[f:9¦100]] 致分母偏大"
+        }
+      },
+      "emi": {
+        "stem": "The prevalence of a condition is [[f:1¦5]]. Two independent tests are both positive; each test has sensitivity [[f:9¦10]] and false-positive rate [[f:1¦10]]. Find the posterior P(D∣+,+) after the two positive results.",
+        "options": {
+          "A": "[[f:81¦100]]",
+          "B": "[[f:81¦85]]",
+          "C": "[[f:9¦10]]",
+          "D": "[[f:9¦13]]"
+        },
+        "answer": "B",
+        "steps": [
+          "The two tests are conditionally independent, so P(D∣+,+)=[[f:P(D)P(+∣ D)[[sup:2]]¦P(D)P(+∣ D)[[sup:2]]+P(D')P(+∣ D')[[sup:2]]]]. [1M]",
+          "Substituting [[f:[[f:1¦5]]·[[f:81¦100]]¦[[f:1¦5]]·[[f:81¦100]]+[[f:4¦5]]·[[f:1¦100]]]]=[[f:[[f:81¦500]]¦[[f:81¦500]]+[[f:4¦500]]]]=[[f:81¦85]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.3-3",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.3",
+      "tags": [
+        "M1P3.3"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一項檢測的敏感度為 [[f:3¦4]]、偽陽性率為 [[f:1¦4]]。已知一次陽性後的後驗概率 P(D∣+)=[[f:1¦2]]，求盛行率 P(D)。",
+        "options": {
+          "A": "[[f:1¦2]]",
+          "B": "[[f:1¦3]]",
+          "C": "[[f:1¦4]]",
+          "D": "[[f:3¦4]]"
+        },
+        "answer": "C",
+        "steps": [
+          "設 P(D)=p，則 P(D∣+)=[[f:[[f:3¦4]]p¦[[f:3¦4]]p+[[f:1¦4]](1-p)]]=[[f:3p¦2p+1]]。[1M]",
+          "依題意 [[f:3p¦2p+1]]=[[f:1¦2]]，解得 6p=2p+1，即 p=[[f:1¦4]]，故選 C。[1A]"
+        ],
+        "common_trap": "A：將後驗 [[f:1¦2]] 直接當作盛行率；B：誤以盛行率除以敏感度，得 [[f:p¦P(+∣ D)]]；D：誤取敏感度 [[f:3¦4]] 作答",
+        "distractor_notes": {
+          "A": "將後驗 [[f:1¦2]] 直接當作盛行率",
+          "B": "誤以盛行率除以敏感度，得 [[f:p¦P(+∣ D)]]",
+          "D": "誤取敏感度 [[f:3¦4]] 作答"
+        }
+      },
+      "emi": {
+        "stem": "A test has sensitivity [[f:3¦4]] and false-positive rate [[f:1¦4]]. Given that the posterior after one positive test is P(D∣+)=[[f:1¦2]], find the prevalence P(D).",
+        "options": {
+          "A": "[[f:1¦2]]",
+          "B": "[[f:1¦3]]",
+          "C": "[[f:1¦4]]",
+          "D": "[[f:3¦4]]"
+        },
+        "answer": "C",
+        "steps": [
+          "Let P(D)=p; then P(D∣+)=[[f:[[f:3¦4]]p¦[[f:3¦4]]p+[[f:1¦4]](1-p)]]=[[f:3p¦2p+1]]. [1M]",
+          "Setting [[f:3p¦2p+1]]=[[f:1¦2]] gives 6p=2p+1, so p=[[f:1¦4]], hence C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.3-4",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.3",
+      "tags": [
+        "M1P3.3"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某病症的盛行率為 [[f:3¦10]]。兩次獨立檢測中，第一次呈陽性、第二次呈陰性。每次檢測對患病者的陽性率為 [[f:4¦5]]，對未患病者的陽性率為 [[f:1¦10]]。求兩次檢測後仍患病的概率 P(D∣+,-)。",
+        "options": null,
+        "answer": "P(D∣+,-)=[[f:16¦37]]",
+        "steps": [
+          "由貝葉斯定理 P(D∣+,-)=[[f:P(D)P(+∣ D)P(-∣ D)¦P(D)P(+∣ D)P(-∣ D)+P(D')P(+∣ D')P(-∣ D')]]。[1M]",
+          "分子 =[[f:3¦10]]·[[f:4¦5]]·[[f:1¦5]]=[[f:6¦125]]=[[f:48¦1000]]。[1M]",
+          "分母補項 =[[f:7¦10]]·[[f:1¦10]]·[[f:9¦10]]=[[f:63¦1000]]，故分母 =[[f:111¦1000]]。[1M]",
+          "因此 P(D∣+,-)=[[f:48¦111]]=[[f:16¦37]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The prevalence of a condition is [[f:3¦10]]. In two independent tests, the first result is positive and the second is negative. Each test has sensitivity [[f:4¦5]] and false-positive rate [[f:1¦10]]. Find P(D∣+,-) after the two tests.",
+        "options": null,
+        "answer": "P(D∣+,-)=[[f:16¦37]]",
+        "steps": [
+          "By Bayes' theorem P(D∣+,-)=[[f:P(D)P(+∣ D)P(-∣ D)¦P(D)P(+∣ D)P(-∣ D)+P(D')P(+∣ D')P(-∣ D')]]. [1M]",
+          "The numerator is [[f:3¦10]]·[[f:4¦5]]·[[f:1¦5]]=[[f:6¦125]]=[[f:48¦1000]]. [1M]",
+          "The other term is [[f:7¦10]]·[[f:1¦10]]·[[f:9¦10]]=[[f:63¦1000]], so the denominator is [[f:111¦1000]]. [1M]",
+          "Hence P(D∣+,-)=[[f:48¦111]]=[[f:16¦37]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.3-5",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.3",
+      "tags": [
+        "M1P3.3"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "兩次獨立檢測均呈陽性。每次檢測的敏感度為 [[f:9¦10]]、偽陽性率為 [[f:1¦5]]。已知兩次陽性後的後驗概率 P(D∣+,+)=[[f:9¦10]]，求盛行率 P(D)。",
+        "options": null,
+        "answer": "P(D)=[[f:4¦13]]",
+        "steps": [
+          "設 p=P(D)，則 P(D∣+,+)=[[f:[[f:81¦100]]p¦[[f:81¦100]]p+[[f:1¦25]](1-p)]]=[[f:81p¦77p+4]]。[1M]",
+          "依題意列出 [[f:81p¦77p+4]]=[[f:9¦10]]。[1M]",
+          "交叉相乘得 810p=9(77p+4)=693p+36，化簡得 117p=36。[1M]",
+          "故 p=[[f:36¦117]]=[[f:4¦13]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Two independent tests are both positive. Each test has sensitivity [[f:9¦10]] and false-positive rate [[f:1¦5]]. Given that the posterior P(D∣+,+)=[[f:9¦10]], find the prevalence P(D).",
+        "options": null,
+        "answer": "P(D)=[[f:4¦13]]",
+        "steps": [
+          "Let p=P(D); then P(D∣+,+)=[[f:[[f:81¦100]]p¦[[f:81¦100]]p+[[f:1¦25]](1-p)]]=[[f:81p¦77p+4]]. [1M]",
+          "The given condition yields [[f:81p¦77p+4]]=[[f:9¦10]]. [1M]",
+          "Cross-multiplying gives 810p=9(77p+4)=693p+36, so 117p=36. [1M]",
+          "Hence p=[[f:36¦117]]=[[f:4¦13]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.3-6",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.3",
+      "tags": [
+        "M1P3.3"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某病症盛行率為 [[f:1¦5]]。現有兩種獨立檢測 A 與 B：檢測 A 的敏感度為 [[f:4¦5]]、特異度為 [[f:2¦3]]；檢測 B 的敏感度為 [[f:3¦4]]、特異度為 [[f:5¦6]]。若某人兩項檢測均呈陽性，求該人患病的概率。",
+        "options": null,
+        "answer": "[[f:27¦37]]",
+        "steps": [
+          "特異度轉偽陽性率：檢測 A 為 1-[[f:2¦3]]=[[f:1¦3]]，檢測 B 為 1-[[f:5¦6]]=[[f:1¦6]]。[1M]",
+          "由貝葉斯定理 P(D∣+[[sub:A]],+[[sub:B]])=[[f:P(D)P(+[[sub:A]]∣ D)P(+[[sub:B]]∣ D)¦P(D)P(+[[sub:A]]∣ D)P(+[[sub:B]]∣ D)+P(D')P(+[[sub:A]]∣ D')P(+[[sub:B]]∣ D')]]。[1M]",
+          "分子 =[[f:1¦5]]·[[f:4¦5]]·[[f:3¦4]]=[[f:3¦25]]=[[f:27¦225]]。[1M]",
+          "分母補項 =[[f:4¦5]]·[[f:1¦3]]·[[f:1¦6]]=[[f:2¦45]]=[[f:10¦225]]，故分母 =[[f:37¦225]]。[1M]",
+          "因此 P(D∣+[[sub:A]],+[[sub:B]])=[[f:27¦37]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A condition has prevalence [[f:1¦5]]. Two independent tests A and B are available: test A has sensitivity [[f:4¦5]] and specificity [[f:2¦3]]; test B has sensitivity [[f:3¦4]] and specificity [[f:5¦6]]. If a person tests positive on both tests, find the probability that the person has the condition.",
+        "options": null,
+        "answer": "[[f:27¦37]]",
+        "steps": [
+          "Convert specificity to false-positive rate: test A 1-[[f:2¦3]]=[[f:1¦3]], test B 1-[[f:5¦6]]=[[f:1¦6]]. [1M]",
+          "By Bayes' theorem P(D∣+[[sub:A]],+[[sub:B]])=[[f:P(D)P(+[[sub:A]]∣ D)P(+[[sub:B]]∣ D)¦P(D)P(+[[sub:A]]∣ D)P(+[[sub:B]]∣ D)+P(D')P(+[[sub:A]]∣ D')P(+[[sub:B]]∣ D')]]. [1M]",
+          "The numerator is [[f:1¦5]]·[[f:4¦5]]·[[f:3¦4]]=[[f:3¦25]]=[[f:27¦225]]. [1M]",
+          "The other term is [[f:4¦5]]·[[f:1¦3]]·[[f:1¦6]]=[[f:2¦45]]=[[f:10¦225]], so the denominator is [[f:37¦225]]. [1M]",
+          "Hence P(D∣+[[sub:A]],+[[sub:B]])=[[f:27¦37]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1P3.3-7",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1P3.3",
+      "tags": [
+        "M1P3.3"
+      ],
+      "l3_tab_id": "M1PRB-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某病症的檢測特性如下：敏感度為 [[f:4¦5]]、偽陽性率為 [[f:1¦5]]，兩次獨立檢測結果在給定患病狀態下條件獨立。\n(a) 若盛行率為 [[f:1¦4]]，求兩次檢測均呈陽性後的後驗概率 P(D∣+,+)。\n(b) 承 (a)，若欲使 P(D∣+,+)=[[f:1¦2]]，盛行率應為何？",
+        "options": null,
+        "answer": "(a) [[f:16¦19]]； (b) P(D)=[[f:1¦17]]",
+        "steps": [
+          "(a) 代入貝葉斯公式 P(D∣+,+)=[[f:[[f:1¦4]]·([[f:4¦5]])[[sup:2]]¦[[f:1¦4]]·([[f:4¦5]])[[sup:2]]+[[f:3¦4]]·([[f:1¦5]])[[sup:2]]]]=[[f:[[f:4¦25]]¦[[f:4¦25]]+[[f:3¦100]]]]=[[f:16¦19]]。[2M]",
+          "(b) 設 p=P(D)，則 P(D∣+,+)=[[f:[[f:16¦25]]p¦[[f:16¦25]]p+[[f:1¦25]](1-p)]]=[[f:16p¦15p+1]]。[1M]",
+          "依題意 [[f:16p¦15p+1]]=[[f:1¦2]]，交叉相乘得 32p=15p+1。[1M]",
+          "化簡得 17p=1，故 p=[[f:1¦17]]。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A test has sensitivity [[f:4¦5]] and false-positive rate [[f:1¦5]]. Two independent test results are conditionally independent given the disease status.\n(a) If the prevalence is [[f:1¦4]], find the posterior P(D∣+,+) after two positive tests.\n(b) Using the same test, find the prevalence that would give P(D∣+,+)=[[f:1¦2]].",
+        "options": null,
+        "answer": "(a) [[f:16¦19]]； (b) P(D)=[[f:1¦17]]",
+        "steps": [
+          "(a) Applying Bayes' theorem P(D∣+,+)=[[f:[[f:1¦4]]·([[f:4¦5]])[[sup:2]]¦[[f:1¦4]]·([[f:4¦5]])[[sup:2]]+[[f:3¦4]]·([[f:1¦5]])[[sup:2]]]]=[[f:[[f:4¦25]]¦[[f:4¦25]]+[[f:3¦100]]]]=[[f:16¦19]]. [2M]",
+          "(b) Let p=P(D); then P(D∣+,+)=[[f:[[f:16¦25]]p¦[[f:16¦25]]p+[[f:1¦25]](1-p)]]=[[f:16p¦15p+1]]. [1M]",
+          "Setting [[f:16p¦15p+1]]=[[f:1¦2]] and cross-multiplying gives 32p=15p+1. [1M]",
+          "Simplifying yields 17p=1, so p=[[f:1¦17]]. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1PRB-INT-1",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T1",
+      "tags": [
+        "M1PRB-T1",
+        "M1PRB-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(A) = 0.4，P(B) = 0.3，P(A ∩ B) = 0.12，求 P(A ∣ B)。",
+        "options": {
+          "A": "0.4",
+          "B": "0.3",
+          "C": "0.12",
+          "D": "0.7"
+        },
+        "answer": "A",
+        "steps": [
+          "由條件概率定義，P(A ∣ B) = [[f:P(A ∩ B)¦P(B)]] = [[f:0.12¦0.3]] = 0.4。[1M]",
+          "故答案為 0.4，選 A。[1A]"
+        ],
+        "common_trap": "B：誤取 P(B) 作為條件概率；C：直接回報交集值未除以 P(B)；D：誤算 P(A ∪ B) = 0.4 + 0.3",
+        "distractor_notes": {
+          "B": "誤取 P(B) 作為條件概率",
+          "C": "直接回報交集值未除以 P(B)",
+          "D": "誤算 P(A ∪ B) = 0.4 + 0.3"
+        }
+      },
+      "emi": {
+        "stem": "Given P(A) = 0.4, P(B) = 0.3, and P(A ∩ B) = 0.12, find P(A ∣ B).",
+        "options": {
+          "A": "0.4",
+          "B": "0.3",
+          "C": "0.12",
+          "D": "0.7"
+        },
+        "answer": "A",
+        "steps": [
+          "By the definition of conditional probability, P(A ∣ B) = [[f:P(A ∩ B)¦P(B)]] = [[f:0.12¦0.3]] = 0.4. [1M]",
+          "Hence the answer is 0.4, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-2",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T1",
+      "tags": [
+        "M1PRB-T1",
+        "M1PRB-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(A) = 0.5，P(B) = 0.4，P(A ∩ B) = 0.2。下列何者正確？",
+        "options": {
+          "A": "事件 A 與 B 獨立",
+          "B": "事件 A 與 B 不獨立",
+          "C": "事件 A 與 B 互斥",
+          "D": "P(A ∪ B) = 0.9"
+        },
+        "answer": "A",
+        "steps": [
+          "計算 P(A) × P(B) = 0.5 × 0.4 = 0.2 = P(A ∩ B)，故 A 與 B 獨立。[1M]",
+          "又 P(A ∪ B) = 0.5 + 0.4 - 0.2 = 0.7 ≠ 0.9，且 P(A ∩ B) ≠ 0 故不互斥，選 A。[1A]"
+        ],
+        "common_trap": "B：誤判獨立性，未正確比較 P(A)P(B) 與 P(A ∩ B)；C：誤以交集非零的事件為互斥；D：誤算聯集 P(A) + P(B) = 0.9 而未扣除交集",
+        "distractor_notes": {
+          "B": "誤判獨立性，未正確比較 P(A)P(B) 與 P(A ∩ B)",
+          "C": "誤以交集非零的事件為互斥",
+          "D": "誤算聯集 P(A) + P(B) = 0.9 而未扣除交集"
+        }
+      },
+      "emi": {
+        "stem": "Given P(A) = 0.5, P(B) = 0.4, and P(A ∩ B) = 0.2. Which of the following is correct?",
+        "options": {
+          "A": "Events A and B are independent",
+          "B": "Events A and B are not independent",
+          "C": "Events A and B are mutually exclusive",
+          "D": "P(A ∪ B) = 0.9"
+        },
+        "answer": "A",
+        "steps": [
+          "Compute P(A) × P(B) = 0.5 × 0.4 = 0.2 = P(A ∩ B), so A and B are independent. [1M]",
+          "Also P(A ∪ B) = 0.5 + 0.4 - 0.2 = 0.7 ≠ 0.9, and P(A ∩ B) ≠ 0 so they are not mutually exclusive. Hence A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-3",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T1",
+      "tags": [
+        "M1PRB-T1",
+        "M1PRB-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "擲一枚均勻骰子一次。設 A 為「擲出偶數」，B 為「擲出大於 3」。求 P(A ∣ B)，並判斷 A 與 B 是否獨立。",
+        "options": null,
+        "answer": "P(A|B) = 2/3, A and B are not independent",
+        "steps": [
+          "A = {2,4,6}，B = {4,5,6}，A ∩ B = {4,6}，故 P(A ∣ B) = [[f:n(A ∩ B)¦n(B)]] = [[f:2¦3]]。[1M]",
+          "又 P(A) = [[f:3¦6]] = [[f:1¦2]]，而 P(A ∣ B) = [[f:2¦3]] ≠ P(A)，故 A 與 B 不獨立。[1M]",
+          "結論：P(A ∣ B) = [[f:2¦3]]，A 與 B 不獨立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A fair die is rolled once. Let A be the event of rolling an even number and B be the event of rolling a number greater than 3. Find P(A ∣ B) and determine whether A and B are independent.",
+        "options": null,
+        "answer": "P(A|B) = 2/3, A and B are not independent",
+        "steps": [
+          "A = {2,4,6}, B = {4,5,6}, A ∩ B = {4,6}, so P(A ∣ B) = [[f:n(A ∩ B)¦n(B)]] = [[f:2¦3]]. [1M]",
+          "Also P(A) = [[f:3¦6]] = [[f:1¦2]], and P(A ∣ B) = [[f:2¦3]] ≠ P(A), so A and B are not independent. [1M]",
+          "Conclusion: P(A ∣ B) = [[f:2¦3]], and A and B are not independent. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-4",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T2",
+      "tags": [
+        "M1PRB-T2",
+        "M1PRB-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(A) = 0.4，P(B) = 0.6，且 A 與 B 獨立。求 P(A ∩ B)、P(A ∪ B) 及 P(A ∣ B')，其中 B' 表示 B 的補事件。",
+        "options": null,
+        "answer": "P(A∩B)=0.24, P(A∪B)=0.76, P(A|B')=0.4",
+        "steps": [
+          "因 A 與 B 獨立，P(A ∩ B) = P(A) × P(B) = 0.4 × 0.6 = 0.24。[1M]",
+          "P(A ∪ B) = P(A) + P(B) - P(A ∩ B) = 0.4 + 0.6 - 0.24 = 0.76。[1M]",
+          "P(B') = 1 - 0.6 = 0.4，P(A ∩ B') = P(A) - P(A ∩ B) = 0.4 - 0.24 = 0.16，故 P(A ∣ B') = [[f:0.16¦0.4]] = 0.4。[1M]",
+          "注意 P(A ∣ B') = P(A) = 0.4，符合獨立事件性質。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given P(A) = 0.4, P(B) = 0.6, and A and B are independent. Find P(A ∩ B), P(A ∪ B), and P(A ∣ B'), where B' denotes the complement of B.",
+        "options": null,
+        "answer": "P(A∩B)=0.24, P(A∪B)=0.76, P(A|B')=0.4",
+        "steps": [
+          "Since A and B are independent, P(A ∩ B) = P(A) × P(B) = 0.4 × 0.6 = 0.24. [1M]",
+          "P(A ∪ B) = P(A) + P(B) - P(A ∩ B) = 0.4 + 0.6 - 0.24 = 0.76. [1M]",
+          "P(B') = 1 - 0.6 = 0.4, P(A ∩ B') = P(A) - P(A ∩ B) = 0.4 - 0.24 = 0.16, so P(A ∣ B') = [[f:0.16¦0.4]] = 0.4. [1M]",
+          "Note that P(A ∣ B') = P(A) = 0.4, consistent with independence. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-5",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T1",
+      "tags": [
+        "M1PRB-T1",
+        "M1PRB-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某班有 40 名學生，其中 15 人選修物理，20 人選修化學，8 人同時選修兩科。隨機抽選一名學生。\n(a) 求該學生選修物理的概率。\n(b) 已知該學生選修化學，求他同時選修物理的概率。\n(c) 求該學生至少選修一科的概率。",
+        "options": null,
+        "answer": "(a) 3/8 (b) 2/5 (c) 27/40",
+        "steps": [
+          "(a) ＄P(物理) = [[f:15¦40]] = [[f:3¦8]]。[1A]",
+          "(b) ＄P(物理 ∣ 化學) = [[f:P(物理 ∩ 化學)¦P(化學)]] = [[f:8/40¦20/40]] = [[f:8¦20]] = [[f:2¦5]]。[1M][1A]",
+          "(c) ＄P(物理 ∪ 化學) = [[f:15 + 20 - 8¦40]] = [[f:27¦40]]。[1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A class has 40 students, of which 15 take Physics, 20 take Chemistry, and 8 take both. A student is selected at random.\n(a) Find the probability that the student takes Physics.\n(b) Given that the student takes Chemistry, find the probability that the student also takes Physics.\n(c) Find the probability that the student takes at least one of the two subjects.",
+        "options": null,
+        "answer": "(a) 3/8 (b) 2/5 (c) 27/40",
+        "steps": [
+          "(a) P(Physics) = [[f:15¦40]] = [[f:3¦8]]. [1A]",
+          "(b) P(Physics ∣ Chemistry) = [[f:P(Physics ∩ Chemistry)¦P(Chemistry)]] = [[f:8/40¦20/40]] = [[f:8¦20]] = [[f:2¦5]]. [1M][1A]",
+          "(c) P(Physics ∪ Chemistry) = [[f:15 + 20 - 8¦40]] = [[f:27¦40]]. [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-6",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T2",
+      "tags": [
+        "M1PRB-T2",
+        "M1PRB-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "袋中有 5 個紅球和 3 個藍球。每次抽出一球後不放回，連抽兩次。\n(a) 求兩次皆抽到紅球的概率。\n(b) 求第二次抽到紅球的概率。\n(c) 已知第二次抽到紅球，求第一次也抽到紅球的概率。",
+        "options": null,
+        "answer": "(a) 5/14 (b) 5/8 (c) 4/7",
+        "steps": [
+          "(a) P(R[[sub:1]] ∩ R[[sub:2]]) = [[f:5¦8]] × [[f:4¦7]] = [[f:20¦56]] = [[f:5¦14]]。[1M][1A]",
+          "(b) P(R[[sub:2]]) = P(R[[sub:1]] ∩ R[[sub:2]]) + P(B[[sub:1]] ∩ R[[sub:2]]) = [[f:5¦8]] × [[f:4¦7]] + [[f:3¦8]] × [[f:5¦7]] = [[f:20¦56]] + [[f:15¦56]] = [[f:35¦56]] = [[f:5¦8]]。[1M][1A]",
+          "(c) P(R[[sub:1]] ∣ R[[sub:2]]) = [[f:P(R[[sub:1]] ∩ R[[sub:2]])¦P(R[[sub:2]])]] = [[f:5/14¦5/8]] = [[f:5¦14]] × [[f:8¦5]] = [[f:4¦7]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A bag contains 5 red balls and 3 blue balls. Two balls are drawn one by one without replacement.\n(a) Find the probability that both balls are red.\n(b) Find the probability that the second ball is red.\n(c) Given that the second ball is red, find the probability that the first ball is also red.",
+        "options": null,
+        "answer": "(a) 5/14 (b) 5/8 (c) 4/7",
+        "steps": [
+          "(a) P(R[[sub:1]] ∩ R[[sub:2]]) = [[f:5¦8]] × [[f:4¦7]] = [[f:20¦56]] = [[f:5¦14]]. [1M][1A]",
+          "(b) P(R[[sub:2]]) = P(R[[sub:1]] ∩ R[[sub:2]]) + P(B[[sub:1]] ∩ R[[sub:2]]) = [[f:5¦8]] × [[f:4¦7]] + [[f:3¦8]] × [[f:5¦7]] = [[f:20¦56]] + [[f:15¦56]] = [[f:35¦56]] = [[f:5¦8]]. [1M][1A]",
+          "(c) P(R[[sub:1]] ∣ R[[sub:2]]) = [[f:P(R[[sub:1]] ∩ R[[sub:2]])¦P(R[[sub:2]])]] = [[f:5/14¦5/8]] = [[f:5¦14]] × [[f:8¦5]] = [[f:4¦7]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-7",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T1",
+      "tags": [
+        "M1PRB-T1",
+        "M1PRB-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某工廠有兩部機器生產同一零件。甲機器生產 60% 的零件，其中 2% 為次品；乙機器生產 40% 的零件，其中 5% 為次品。隨機抽檢一個零件。\n(a) 求該零件為次品的概率。\n(b) 已知該零件為次品，求它由甲機器生產的概率。\n(c) 判斷「為次品」與「由甲機器生產」是否獨立，並說明理由。",
+        "options": null,
+        "answer": "(a) 0.032 (b) 3/8 (c) Not independent",
+        "steps": [
+          "(a) 設 D 為次品事件，M[[sub:A]] 為甲機器事件。P(D) = P(M[[sub:A]]) × P(D ∣ M[[sub:A]]) + P(M[[sub:B]]) × P(D ∣ M[[sub:B]]) = 0.6 × 0.02 + 0.4 × 0.05 = 0.012 + 0.020 = 0.032。[1M][1A]",
+          "(b) P(M[[sub:A]] ∣ D) = [[f:P(M[[sub:A]] ∩ D)¦P(D)]] = [[f:0.012¦0.032]] = [[f:12¦32]] = [[f:3¦8]]。[1M][1A]",
+          "(c) P(M[[sub:A]]) = 0.6，而 P(M[[sub:A]] ∣ D) = [[f:3¦8]] = 0.375 ≠ P(M[[sub:A]])，故「為次品」與「由甲機器生產」不獨立。[1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A factory has two machines producing the same part. Machine A produces 60% of the parts, of which 2% are defective; Machine B produces 40% of the parts, of which 5% are defective. A part is randomly inspected.\n(a) Find the probability that the part is defective.\n(b) Given that the part is defective, find the probability that it was produced by Machine A.\n(c) Determine whether \"being defective\" and \"being produced by Machine A\" are independent, with reasoning.",
+        "options": null,
+        "answer": "(a) 0.032 (b) 3/8 (c) Not independent",
+        "steps": [
+          "(a) Let D be the event of being defective and M[[sub:A]] the event of Machine A. P(D) = P(M[[sub:A]]) × P(D ∣ M[[sub:A]]) + P(M[[sub:B]]) × P(D ∣ M[[sub:B]]) = 0.6 × 0.02 + 0.4 × 0.05 = 0.012 + 0.020 = 0.032. [1M][1A]",
+          "(b) P(M[[sub:A]] ∣ D) = [[f:P(M[[sub:A]] ∩ D)¦P(D)]] = [[f:0.012¦0.032]] = [[f:12¦32]] = [[f:3¦8]]. [1M][1A]",
+          "(c) P(M[[sub:A]]) = 0.6, while P(M[[sub:A]] ∣ D) = [[f:3¦8]] = 0.375 ≠ P(M[[sub:A]]), so \"being defective\" and \"being produced by Machine A\" are not independent. [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-8",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T1",
+      "tags": [
+        "M1PRB-T1",
+        "M1PRB-T2",
+        "M1PRB-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 8,
+      "est_minutes": 10,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "甲、乙兩人獨立地解答某道數學題。甲答對的概率為 [[f:2¦3]]，乙答對的概率為 [[f:3¦5]]。\n(a) 求兩人都答對的概率。\n(b) 求恰好一人答對的概率。\n(c) 求至少一人答對的概率。\n(d) 已知至少一人答對，求兩人都答對的概率。",
+        "options": null,
+        "answer": "(a) 2/5 (b) 7/15 (c) 13/15 (d) 6/13",
+        "steps": [
+          "(a) 因甲、乙獨立，P(A ∩ B) = P(A) × P(B) = [[f:2¦3]] × [[f:3¦5]] = [[f:6¦15]] = [[f:2¦5]]。[1M][1A]",
+          "(b) ＄P(恰一人) = P(A ∩ B') + P(A' ∩ B) = [[f:2¦3]] × [[f:2¦5]] + [[f:1¦3]] × [[f:3¦5]] = [[f:4¦15]] + [[f:3¦15]] = [[f:7¦15]]。[1M][1A]",
+          "(c) ＄P(至少一人) = 1 - P(A' ∩ B') = 1 - [[f:1¦3]] × [[f:2¦5]] = 1 - [[f:2¦15]] = [[f:13¦15]]。[1M][1A]",
+          "(d) ＄P(A ∩ B ∣ 至少一人) = [[f:P(A ∩ B)¦P(至少一人)]] = [[f:2/5¦13/15]] = [[f:2¦5]] × [[f:15¦13]] = [[f:30¦65]] = [[f:6¦13]]。[1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A and B independently attempt a mathematics problem. The probability that A solves it is [[f:2¦3]], and the probability that B solves it is [[f:3¦5]].\n(a) Find the probability that both solve it.\n(b) Find the probability that exactly one solves it.\n(c) Find the probability that at least one solves it.\n(d) Given that at least one solves it, find the probability that both solve it.",
+        "options": null,
+        "answer": "(a) 2/5 (b) 7/15 (c) 13/15 (d) 6/13",
+        "steps": [
+          "(a) Since A and B are independent, P(A ∩ B) = P(A) × P(B) = [[f:2¦3]] × [[f:3¦5]] = [[f:6¦15]] = [[f:2¦5]]. [1M][1A]",
+          "(b) P(exactly one) = P(A ∩ B') + P(A' ∩ B) = [[f:2¦3]] × [[f:2¦5]] + [[f:1¦3]] × [[f:3¦5]] = [[f:4¦15]] + [[f:3¦15]] = [[f:7¦15]]. [1M][1A]",
+          "(c) P(at least one) = 1 - P(A' ∩ B') = 1 - [[f:1¦3]] × [[f:2¦5]] = 1 - [[f:2¦15]] = [[f:13¦15]]. [1M][1A]",
+          "(d) P(A ∩ B ∣ at least one) = [[f:P(A ∩ B)¦P(at least one)]] = [[f:2/5¦13/15]] = [[f:2¦5]] × [[f:15¦13]] = [[f:30¦65]] = [[f:6¦13]]. [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-9",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T1",
+      "tags": [
+        "M1PRB-T1",
+        "M1PRB-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某班 50 名學生中，男生有 25 名，其中 15 名參加課外活動；女生有 25 名，其中 12 名參加課外活動。隨機抽選一名學生。\n(a) 求該學生參加課外活動的概率。\n(b) 已知該學生為女生，求她參加課外活動的概率。",
+        "options": null,
+        "answer": "(a) 27/50 (b) 12/25",
+        "steps": [
+          "(a) 參加課外活動的學生總數 = 15 + 12 = 27。[1M]",
+          "(a) 故 ＄P(參加) = [[f:27¦50]]。[1A]",
+          "(b) 女生中參加課外活動的有 12 名，女生共 25 名。[1M]",
+          "(b) 故 ＄P(參加 ∣ 女) = [[f:12¦25]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "In a class of 50 students, 25 are boys of whom 15 join extracurricular activities, and 25 are girls of whom 12 join extracurricular activities. A student is selected at random.\n(a) Find the probability that the student joins extracurricular activities.\n(b) Given that the student is a girl, find the probability that she joins extracurricular activities.",
+        "options": null,
+        "answer": "(a) 27/50 (b) 12/25",
+        "steps": [
+          "(a) The total number of students joining extracurricular activities = 15 + 12 = 27. [1M]",
+          "(a) Hence P(join) = [[f:27¦50]]. [1A]",
+          "(b) Among the girls, 12 join extracurricular activities out of 25 girls. [1M]",
+          "(b) Hence P(join ∣ girl) = [[f:12¦25]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-10",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T2",
+      "tags": [
+        "M1PRB-T2",
+        "M1PRB-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(A) = 0.4，P(B) = 0.3，P(A ∪ B) = 0.58。(a) 求 P(A ∩ B)；(b) 由此判斷事件 A 與 B 是否獨立，並說明理由。",
+        "options": null,
+        "answer": "(a) 0.12 (b) Independent, since P(A)P(B) = 0.12 = P(A ∩ B)",
+        "steps": [
+          "(a) 由加法法則 P(A ∪ B) = P(A) + P(B) - P(A ∩ B)。[1M]",
+          "(a) 代入 0.58 = 0.4 + 0.3 - P(A ∩ B)，故 P(A ∩ B) = 0.12。[1A]",
+          "(b) 計算 P(A) × P(B) = 0.4 × 0.3 = 0.12。[1M]",
+          "(b) 由於 P(A)P(B) = P(A ∩ B)，故 A 與 B 獨立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given P(A) = 0.4, P(B) = 0.3 and P(A ∪ B) = 0.58. (a) Find P(A ∩ B); (b) hence determine whether events A and B are independent, and explain.",
+        "options": null,
+        "answer": "(a) 0.12 (b) Independent, since P(A)P(B) = 0.12 = P(A ∩ B)",
+        "steps": [
+          "(a) By the addition rule P(A ∪ B) = P(A) + P(B) - P(A ∩ B). [1M]",
+          "(a) Substituting 0.58 = 0.4 + 0.3 - P(A ∩ B), so P(A ∩ B) = 0.12. [1A]",
+          "(b) Compute P(A) × P(B) = 0.4 × 0.3 = 0.12. [1M]",
+          "(b) Since P(A)P(B) = P(A ∩ B), events A and B are independent. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-11",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T1",
+      "tags": [
+        "M1PRB-T1",
+        "M1PRB-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知事件 A 與 B 獨立，且 P(A) = p、P(B) = q（其中 p, q > 0）。下列何者表示 P(A|B)？",
+        "options": {
+          "A": "p",
+          "B": "q",
+          "C": "pq",
+          "D": "1-p"
+        },
+        "answer": "A",
+        "steps": [
+          "因 A、B 獨立，P(A ∩ B) = P(A)P(B) = pq。[1M]",
+          "P(A|B) = [[f:P(A ∩ B)¦P(B)]] = [[f:pq¦q]] = p，故選 A。[1A]"
+        ],
+        "common_trap": "B：誤認條件概率為已知事件本身的概率 q；C：誤以交集概率 pq 作為條件概率；D：誤將獨立性與互補事件 1-p 混淆",
+        "distractor_notes": {
+          "B": "誤認條件概率為已知事件本身的概率 q",
+          "C": "誤以交集概率 pq 作為條件概率",
+          "D": "誤將獨立性與互補事件 1-p 混淆"
+        }
+      },
+      "emi": {
+        "stem": "Events A and B are independent, with P(A) = p and P(B) = q where p, q > 0. Which of the following represents P(A|B)?",
+        "options": {
+          "A": "p",
+          "B": "q",
+          "C": "pq",
+          "D": "1-p"
+        },
+        "answer": "A",
+        "steps": [
+          "Since A and B are independent, P(A ∩ B) = P(A)P(B) = pq. [1M]",
+          "P(A|B) = [[f:P(A ∩ B)¦P(B)]] = [[f:pq¦q]] = p, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-12",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T1",
+      "tags": [
+        "M1PRB-T1",
+        "M1PRB-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某班 100 名學生中，60 人修讀數學，40 人修讀物理，25 人同時修讀兩科。隨機抽選一名學生。(a) 求該學生至少修讀一科的的概率；(b) 求該學生修讀數學但不修讀物理的概率；(c) 已知該學生修讀物理，求他亦修讀數學的概率。",
+        "options": null,
+        "answer": "(a) 3/4 (b) 7/20 (c) 5/8",
+        "steps": [
+          "(a) P(M ∪ P) = [[f:60 + 40 - 25¦100]]。[1M]",
+          "(a) = [[f:75¦100]] = [[f:3¦4]]。[1A]",
+          "(b) 只修讀數學的學生 = 60 - 25 = 35。[1M]",
+          "(b) 故概率 = [[f:35¦100]] = [[f:7¦20]]。[1A]",
+          "(c) P(M|P) = [[f:P(M ∩ P)¦P(P)]] = [[f:25/100¦40/100]] = [[f:25¦40]] = [[f:5¦8]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "In a class of 100 students, 60 take Mathematics, 40 take Physics and 25 take both. A student is chosen at random. (a) Find the probability that the student takes at least one of the two subjects; (b) find the probability that the student takes Mathematics but not Physics; (c) given that the student takes Physics, find the probability that the student also takes Mathematics.",
+        "options": null,
+        "answer": "(a) 3/4 (b) 7/20 (c) 5/8",
+        "steps": [
+          "(a) P(M ∪ P) = [[f:60 + 40 - 25¦100]]. [1M]",
+          "(a) = [[f:75¦100]] = [[f:3¦4]]. [1A]",
+          "(b) Students taking Mathematics only = 60 - 25 = 35. [1M]",
+          "(b) So the probability = [[f:35¦100]] = [[f:7¦20]]. [1A]",
+          "(c) P(M|P) = [[f:P(M ∩ P)¦P(P)]] = [[f:25/100¦40/100]] = [[f:25¦40]] = [[f:5¦8]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-13",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T2",
+      "tags": [
+        "M1PRB-T2",
+        "M1PRB-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "桌上有兩盒彈珠。甲盒有 3 紅 2 白，乙盒有 4 紅 1 白。隨機選一盒（概率各半），再從該盒隨機抽一球。(a) 求抽得紅球的概率；(b) 已知抽得紅球，求該球來自甲盒的概率。",
+        "options": null,
+        "answer": "(a) 7/10 (b) 3/7",
+        "steps": [
+          "(a) 分兩情況計算：選甲盒且抽紅，或選乙盒且抽紅，故 P(R) = P(B[[sub:1]])P(R|B[[sub:1]]) + P(B[[sub:2]])P(R|B[[sub:2]])。[1M]",
+          "(a) 代入 = [[f:1¦2]] · [[f:3¦5]] + [[f:1¦2]] · [[f:4¦5]] = [[f:3¦10]] + [[f:4¦10]]。[1M]",
+          "(a) = [[f:7¦10]]。[1A]",
+          "(b) 由條件概率定義 P(B[[sub:1]]|R) = [[f:P(B[[sub:1]] ∩ R)¦P(R)]] = [[f:[[f:3¦10]]¦[[f:7¦10]]]]。[1M]",
+          "(b) = [[f:3¦7]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Two boxes of marbles are on a table. Box 1 contains 3 red and 2 white; Box 2 contains 4 red and 1 white. A box is chosen at random (equally likely) and a marble is drawn from it. (a) Find the probability that the marble is red; (b) given that the marble is red, find the probability that it came from Box 1.",
+        "options": null,
+        "answer": "(a) 7/10 (b) 3/7",
+        "steps": [
+          "(a) Splitting into two cases: choosing Box 1 then drawing red, or choosing Box 2 then drawing red, so P(R) = P(B[[sub:1]])P(R|B[[sub:1]]) + P(B[[sub:2]])P(R|B[[sub:2]]). [1M]",
+          "(a) Substituting = [[f:1¦2]] · [[f:3¦5]] + [[f:1¦2]] · [[f:4¦5]] = [[f:3¦10]] + [[f:4¦10]]. [1M]",
+          "(a) = [[f:7¦10]]. [1A]",
+          "(b) By definition of conditional probability P(B[[sub:1]]|R) = [[f:P(B[[sub:1]] ∩ R)¦P(R)]] = [[f:[[f:3¦10]]¦[[f:7¦10]]]]. [1M]",
+          "(b) = [[f:3¦7]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-14",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T1",
+      "tags": [
+        "M1PRB-T1",
+        "M1PRB-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某工廠有三部機器生產同一種零件。機器甲佔總產量 50%，機器乙佔 30%，機器丙佔 20%。三部機器的次品率分別為 2%、3%、5%。隨機抽取一件成品，發現為次品。(a) 求抽取到次品的總概率；(b) 求該次品來自機器丙的概率（以分數表示）。",
+        "options": null,
+        "answer": "(a) 0.029 (b) 10/29",
+        "steps": [
+          "(a) 分三部機器情況計算 P(D) = P(A)P(D|A) + P(B)P(D|B) + P(C)P(D|C)。[1M]",
+          "(a) 代入 = 0.5 × 0.02 + 0.3 × 0.03 + 0.2 × 0.05。[1M]",
+          "(a) = 0.01 + 0.009 + 0.01 = 0.029。[1M]",
+          "(a) 故 P(D) = 0.029。[1A]",
+          "(b) 由條件概率定義 P(C|D) = [[f:P(C ∩ D)¦P(D)]] = [[f:P(C)P(D|C)¦P(D)]]。[1M]",
+          "(b) = [[f:0.2 × 0.05¦0.029]] = [[f:0.01¦0.029]] = [[f:10¦29]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A factory has three machines producing the same part. Machine A produces 50% of the total output, Machine B 30% and Machine C 20%. The defective rates of the three machines are 2%, 3% and 5% respectively. A finished part is chosen at random and is found to be defective. (a) Find the overall probability that a part is defective; (b) find the probability that the defective part came from Machine C, giving your answer as a fraction.",
+        "options": null,
+        "answer": "(a) 0.029 (b) 10/29",
+        "steps": [
+          "(a) Splitting into the three machine cases, P(D) = P(A)P(D|A) + P(B)P(D|B) + P(C)P(D|C). [1M]",
+          "(a) Substituting = 0.5 × 0.02 + 0.3 × 0.03 + 0.2 × 0.05. [1M]",
+          "(a) = 0.01 + 0.009 + 0.01 = 0.029. [1M]",
+          "(a) Hence P(D) = 0.029. [1A]",
+          "(b) By definition of conditional probability P(C|D) = [[f:P(C ∩ D)¦P(D)]] = [[f:P(C)P(D|C)¦P(D)]]. [1M]",
+          "(b) = [[f:0.2 × 0.05¦0.029]] = [[f:0.01¦0.029]] = [[f:10¦29]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1PRB-INT-15",
+      "unit_code": "M1_08_COND_PROB",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1PRB-T1",
+      "tags": [
+        "M1PRB-T1",
+        "M1PRB-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某種疾病在人群中發病率為 1%。一項檢測的準確率如下：患病者中有 95% 檢測為陽性，未患病者中有 5% 檢測為陽性。隨機抽一人進行檢測，結果為陽性。(a) 求檢測為陽性的總概率；(b) 求該人確實患病的概率（以分數表示）。",
+        "options": null,
+        "answer": "(a) 59/1000 (b) 19/118",
+        "steps": [
+          "(a) 分患病與未患病兩情況計算 P(+) = P(D)P(+|D) + P(D')P(+|D')。[1M]",
+          "(a) = 0.01 × 0.95 + 0.99 × 0.05。[1M]",
+          "(a) = 0.0095 + 0.0495 = 0.059 = [[f:59¦1000]]。[1A]",
+          "(b) 由條件概率定義 P(D|+) = [[f:P(D ∩ +)¦P(+)]] = [[f:P(D)P(+|D)¦P(+)]]。[1M]",
+          "(b) = [[f:0.01 × 0.95¦0.059]] = [[f:0.0095¦0.059]] = [[f:95¦590]]。[1M]",
+          "(b) = [[f:19¦118]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A certain disease has a prevalence of 1% in a population. A test has the following accuracy: 95% of patients with the disease test positive, and 5% of those without the disease test positive. A person is chosen at random and tested, with a positive result. (a) Find the overall probability of a positive test; (b) find the probability that the person actually has the disease, giving your answer as a fraction.",
+        "options": null,
+        "answer": "(a) 59/1000 (b) 19/118",
+        "steps": [
+          "(a) Splitting into the diseased and non-diseased cases, P(+) = P(D)P(+|D) + P(D')P(+|D'). [1M]",
+          "(a) = 0.01 × 0.95 + 0.99 × 0.05. [1M]",
+          "(a) = 0.0095 + 0.0495 = 0.059 = [[f:59¦1000]]. [1A]",
+          "(b) By definition of conditional probability P(D|+) = [[f:P(D ∩ +)¦P(+)]] = [[f:P(D)P(+|D)¦P(+)]]. [1M]",
+          "(b) = [[f:0.01 × 0.95¦0.059]] = [[f:0.0095¦0.059]] = [[f:95¦590]]. [1M]",
+          "(b) = [[f:19¦118]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    }
+  ]
+}

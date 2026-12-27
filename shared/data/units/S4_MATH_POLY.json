@@ -1,0 +1,3932 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "S4_MATH_POLY",
+  "track": "Core",
+  "domain_zh": "數與代數",
+  "domain_en": "Number and Algebra",
+  "title_zh": "多項式、餘式定理與因式定理",
+  "title_en": "Polynomials, Remainder Theorem and Factor Theorem",
+  "grade_range": [
+    "S4",
+    "S5"
+  ],
+  "status": "ready",
+  "question_count": 78,
+  "stats": {
+    "question_count": 78,
+    "cmi_count": 78,
+    "emi_count": 78,
+    "bilingual_count": 78,
+    "mc_count": 30,
+    "short_count": 35,
+    "long_count": 13,
+    "structured_count": 0,
+    "steps_cmi_count": 78,
+    "steps_emi_count": 78,
+    "trap_cmi_count": 30,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 27,
+      "challenge": 3,
+      "integrated": 14,
+      "standard": 34
+    }
+  },
+  "questions": [
+    {
+      "id": "PL1.1-1",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.1",
+      "tags": [
+        "PL1.1"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 (x[[sup:3]] + 2x[[sup:2]] - 5x + 3) ÷ (x + 3) 的餘式。",
+        "options": {
+          "A": "9",
+          "B": "-9",
+          "C": "3",
+          "D": "0"
+        },
+        "answer": "A",
+        "steps": [
+          "以長除法得 x[[sup:3]] + 2x[[sup:2]] - 5x + 3 = (x + 3)(x[[sup:2]] - x - 2) + 9，餘式為 9。[1M]",
+          "故選 A。[1A]"
+        ],
+        "common_trap": "B：餘式符號取反，誤以為餘式為 -9；C：把被除式的常數項 3 直接當作餘式；D：誤判為整除，未算盡最後一項",
+        "distractor_notes": {
+          "B": "餘式符號取反，誤以為餘式為 -9",
+          "C": "把被除式的常數項 3 直接當作餘式",
+          "D": "誤判為整除，未算盡最後一項"
+        }
+      },
+      "emi": {
+        "stem": "Find the remainder when x[[sup:3]] + 2x[[sup:2]] - 5x + 3 is divided by x + 3.",
+        "options": {
+          "A": "9",
+          "B": "-9",
+          "C": "3",
+          "D": "0"
+        },
+        "answer": "A",
+        "steps": [
+          "Long division gives x[[sup:3]] + 2x[[sup:2]] - 5x + 3 = (x + 3)(x[[sup:2]] - x - 2) + 9, so the remainder is 9. [1M]",
+          "Hence A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.1-2",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.1",
+      "tags": [
+        "PL1.1"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 (x[[sup:3]] - 4x[[sup:2]] + x + 6) ÷ (x - 1) 的商式。",
+        "options": {
+          "A": "x[[sup:2]] + 3x - 2",
+          "B": "x[[sup:2]] - 3x - 2",
+          "C": "x[[sup:2]] - 3x + 2",
+          "D": "x[[sup:2]] - 4x + 6"
+        },
+        "answer": "B",
+        "steps": [
+          "長除法：首項 x[[sup:3]] ÷ x = x[[sup:2]]，逐步相減得商式 x[[sup:2]] - 3x - 2，餘式 4。[1M]",
+          "故選 B。[1A]"
+        ],
+        "common_trap": "A：展開時 x 項符號取反，誤得 +3x；C：商式常數項符號取反，誤得 +2；D：未完成長除，只抄被除式首兩項",
+        "distractor_notes": {
+          "A": "展開時 x 項符號取反，誤得 +3x",
+          "C": "商式常數項符號取反，誤得 +2",
+          "D": "未完成長除，只抄被除式首兩項"
+        }
+      },
+      "emi": {
+        "stem": "Determine the quotient when x[[sup:3]] - 4x[[sup:2]] + x + 6 is divided by x - 1.",
+        "options": {
+          "A": "x[[sup:2]] + 3x - 2",
+          "B": "x[[sup:2]] - 3x - 2",
+          "C": "x[[sup:2]] - 3x + 2",
+          "D": "x[[sup:2]] - 4x + 6"
+        },
+        "answer": "B",
+        "steps": [
+          "Long division: leading term x[[sup:3]] ÷ x = x[[sup:2]]; subtracting step by step gives quotient x[[sup:2]] - 3x - 2 with remainder 4. [1M]",
+          "Hence B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.1-3",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.1",
+      "tags": [
+        "PL1.1"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以長除法計算 (x[[sup:4]] - 5x[[sup:2]] + 4) ÷ (x - 1)，寫出商式與餘式。（注意缺項補零）",
+        "options": null,
+        "answer": "Quotient = x[[sup:3]] + x[[sup:2]] - 4x - 4, remainder = 0",
+        "steps": [
+          "補零寫成 x[[sup:4]] + 0x[[sup:3]] - 5x[[sup:2]] + 0x + 4，並以 x - 1 為除式進行長除。[1M]",
+          "依次得 x[[sup:3]] + x[[sup:2]] - 4x - 4，最後相減為 0。[1M]",
+          "故商式為 x[[sup:3]] + x[[sup:2]] - 4x - 4，餘式為 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Use long division to find the quotient and remainder when x[[sup:4]] - 5x[[sup:2]] + 4 is divided by x - 1. Insert zeros for the missing terms.",
+        "options": null,
+        "answer": "Quotient = x[[sup:3]] + x[[sup:2]] - 4x - 4, remainder = 0",
+        "steps": [
+          "Write the dividend as x[[sup:4]] + 0x[[sup:3]] - 5x[[sup:2]] + 0x + 4 and divide by x - 1. [1M]",
+          "Step-by-step subtraction yields x[[sup:3]] + x[[sup:2]] - 4x - 4 with final remainder 0. [1M]",
+          "Hence the quotient is x[[sup:3]] + x[[sup:2]] - 4x - 4 and the remainder is 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.1-4",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.1",
+      "tags": [
+        "PL1.1"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 (x[[sup:3]] - 2x[[sup:2]] + 3x - 1) ÷ (x[[sup:2]] + 1) 的餘式。",
+        "options": {
+          "A": "2x - 1",
+          "B": "-2x + 1",
+          "C": "2x + 1",
+          "D": "x + 1"
+        },
+        "answer": "C",
+        "steps": [
+          "長除得商式 x - 2，餘式 2x + 1。[1M]",
+          "故選 C。[1A]"
+        ],
+        "common_trap": "A：餘式一次項保留正確但常數項符號取反；B：餘式兩項符號皆取反；D：漏除一次項，誤把 x + 1 當餘式",
+        "distractor_notes": {
+          "A": "餘式一次項保留正確但常數項符號取反",
+          "B": "餘式兩項符號皆取反",
+          "D": "漏除一次項，誤把 x + 1 當餘式"
+        }
+      },
+      "emi": {
+        "stem": "What is the remainder when x[[sup:3]] - 2x[[sup:2]] + 3x - 1 is divided by x[[sup:2]] + 1?",
+        "options": {
+          "A": "2x - 1",
+          "B": "-2x + 1",
+          "C": "2x + 1",
+          "D": "x + 1"
+        },
+        "answer": "C",
+        "steps": [
+          "Long division gives quotient x - 2 and remainder 2x + 1. [1M]",
+          "Hence C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.1-5",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.1",
+      "tags": [
+        "PL1.1"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以長除法計算 (x[[sup:4]] - 3x[[sup:2]] + 2x) ÷ (x[[sup:2]] - 1)，求商式與餘式。",
+        "options": null,
+        "answer": "Quotient = x[[sup:2]] - 2, remainder = 2x - 2",
+        "steps": [
+          "補 0x[[sup:3]] 項，以 x[[sup:2]] - 1 為除式進行長除。[1M]",
+          "首項 x[[sup:4]] ÷ x[[sup:2]] = x[[sup:2]]，相減後再得 -2，故商式為 x[[sup:2]] - 2。[1M]",
+          "餘式為 2x - 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Perform polynomial long division: divide x[[sup:4]] - 3x[[sup:2]] + 2x by x[[sup:2]] - 1 and state the quotient and remainder.",
+        "options": null,
+        "answer": "Quotient = x[[sup:2]] - 2, remainder = 2x - 2",
+        "steps": [
+          "Insert the missing 0x[[sup:3]] term and divide by x[[sup:2]] - 1. [1M]",
+          "Leading term x[[sup:4]] ÷ x[[sup:2]] = x[[sup:2]]; after subtraction the next term is -2, giving quotient x[[sup:2]] - 2. [1M]",
+          "The remainder is 2x - 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.1-6",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.1",
+      "tags": [
+        "PL1.1"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] + ax[[sup:2]] + 5x - 3。已知 f(x) 除以 (x - 2) 時餘式為 3，以長除法求 a 的值。",
+        "options": null,
+        "answer": "a = -3",
+        "steps": [
+          "以 (x - 2) 對 x[[sup:3]] + ax[[sup:2]] + 5x - 3 進行長除，得商式 x[[sup:2]] + (a + 2)x + (2a + 9)。[1M]",
+          "餘式為 4a + 15。[1M]",
+          "由題意 4a + 15 = 3。[1M]",
+          "解得 a = -3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] + ax[[sup:2]] + 5x - 3. When f(x) is divided by x - 2, the remainder is 3. Find the value of a using long division.",
+        "options": null,
+        "answer": "a = -3",
+        "steps": [
+          "Dividing x[[sup:3]] + ax[[sup:2]] + 5x - 3 by x - 2 gives quotient x[[sup:2]] + (a + 2)x + (2a + 9). [1M]",
+          "The remainder is 4a + 15. [1M]",
+          "By the given condition, 4a + 15 = 3. [1M]",
+          "Solving gives a = -3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.1-7",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.1",
+      "tags": [
+        "PL1.1"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:4]] - 5x[[sup:3]] + 7x[[sup:2]] - 3x + 2。\n(a) 以長除法求 f(x) ÷ (x[[sup:2]] - 3x + 1) 的商式與餘式。\n(b) 驗證：除式 × 商式 + 餘式 = f(x)。",
+        "options": null,
+        "answer": "(a) Quotient = x[[sup:2]] - 2x, remainder = -x + 2",
+        "steps": [
+          "(a) 以 x[[sup:2]] - 3x + 1 為除式：首項 x[[sup:4]] ÷ x[[sup:2]] = x[[sup:2]]，乘除式相減得 -2x[[sup:3]] + 6x[[sup:2]] - 3x + 2。[1M]",
+          "繼續以 -2x 相除，相減後得 -x + 2，次數低於除式故為餘式。[1M]",
+          "商式為 x[[sup:2]] - 2x，餘式為 -x + 2。[1M][1A]",
+          "(b) 驗證：(x[[sup:2]] - 3x + 1)(x[[sup:2]] - 2x) + (-x + 2) = x[[sup:4]] - 5x[[sup:3]] + 7x[[sup:2]] - 3x + 2 = f(x)。[1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:4]] - 5x[[sup:3]] + 7x[[sup:2]] - 3x + 2.\n(a) By long division, find the quotient and remainder when f(x) is divided by x[[sup:2]] - 3x + 1.\n(b) Verify that (divisor × quotient + remainder) equals f(x).",
+        "options": null,
+        "answer": "(a) Quotient = x[[sup:2]] - 2x, remainder = -x + 2",
+        "steps": [
+          "(a) Dividing by x[[sup:2]] - 3x + 1: the leading term x[[sup:4]] ÷ x[[sup:2]] = x[[sup:2]]; multiplying the divisor and subtracting gives -2x[[sup:3]] + 6x[[sup:2]] - 3x + 2. [1M]",
+          "Continuing with -2x, after subtraction the result -x + 2 has degree lower than the divisor, so it is the remainder. [1M]",
+          "The quotient is x[[sup:2]] - 2x and the remainder is -x + 2. [1M][1A]",
+          "(b) Verification: (x[[sup:2]] - 3x + 1)(x[[sup:2]] - 2x) + (-x + 2) = x[[sup:4]] - 5x[[sup:3]] + 7x[[sup:2]] - 3x + 2 = f(x). [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.2-1",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.2",
+      "tags": [
+        "PL1.2"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(x) = (x - 3)(x[[sup:2]] + 2x + 1) + k，且 P(3) = 7，求 k。",
+        "options": {
+          "A": "7",
+          "B": "0",
+          "C": "16",
+          "D": "23"
+        },
+        "answer": "A",
+        "steps": [
+          "由餘式定理，P(3) = 0 + k = k。[1M]",
+          "因 P(3) = 7，故 k = 7，選 A。[1A]"
+        ],
+        "common_trap": "B：漏加餘數 k，誤認 P(3) = 0；C：誤將商式 x[[sup:2]] + 2x + 1 於 x = 3 的值 16 當作答案；D：誤把商式值 16 與餘數 7 相加得 23",
+        "distractor_notes": {
+          "B": "漏加餘數 k，誤認 P(3) = 0",
+          "C": "誤將商式 x[[sup:2]] + 2x + 1 於 x = 3 的值 16 當作答案",
+          "D": "誤把商式值 16 與餘數 7 相加得 23"
+        }
+      },
+      "emi": {
+        "stem": "Given P(x) = (x - 3)(x[[sup:2]] + 2x + 1) + k and P(3) = 7, find k.",
+        "options": {
+          "A": "7",
+          "B": "0",
+          "C": "16",
+          "D": "23"
+        },
+        "answer": "A",
+        "steps": [
+          "By the remainder theorem, P(3) = 0 + k = k. [1M]",
+          "Since P(3) = 7, we have k = 7, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.2-2",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.2",
+      "tags": [
+        "PL1.2"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(x) = (x + 1)(x[[sup:2]] - 4x + 5) + 3，求 P(x) 的常數項。",
+        "options": {
+          "A": "5",
+          "B": "3",
+          "C": "8",
+          "D": "2"
+        },
+        "answer": "C",
+        "steps": [
+          "展開 (x + 1)(x[[sup:2]] - 4x + 5) = x[[sup:3]] - 3x[[sup:2]] + x + 5。[1M]",
+          "故 P(x) = x[[sup:3]] - 3x[[sup:2]] + x + 5 + 3，常數項為 5 + 3 = 8，選 C。[1A]"
+        ],
+        "common_trap": "A：只取乘積的常數項 5，漏加餘數 3；B：只取餘數 3，漏乘積常數項；D：常數項相減 5 - 3 = 2，符號錯誤",
+        "distractor_notes": {
+          "A": "只取乘積的常數項 5，漏加餘數 3",
+          "B": "只取餘數 3，漏乘積常數項",
+          "D": "常數項相減 5 - 3 = 2，符號錯誤"
+        }
+      },
+      "emi": {
+        "stem": "Given P(x) = (x + 1)(x[[sup:2]] - 4x + 5) + 3, find the constant term of P(x).",
+        "options": {
+          "A": "5",
+          "B": "3",
+          "C": "8",
+          "D": "2"
+        },
+        "answer": "C",
+        "steps": [
+          "Expanding (x + 1)(x[[sup:2]] - 4x + 5) = x[[sup:3]] - 3x[[sup:2]] + x + 5. [1M]",
+          "Hence P(x) = x[[sup:3]] - 3x[[sup:2]] + x + 5 + 3, so the constant term is 5 + 3 = 8, and C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.2-3",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.2",
+      "tags": [
+        "PL1.2"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(x) = (x - 2)(ax[[sup:2]] + bx + 3) + (cx + 1)。若 P(2) = 5，且 P(x) 中 x[[sup:3]] 的係數為 2，求 a 及 c。",
+        "options": null,
+        "answer": "a = 2, c = 2",
+        "steps": [
+          "比較 x[[sup:3]] 的係數：a = 2。[1M]",
+          "由餘式定理，P(2) = 0 + 2c + 1 = 2c + 1 = 5，故 c = 2。[1M]",
+          "因此 a = 2，c = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given P(x) = (x - 2)(ax[[sup:2]] + bx + 3) + (cx + 1). If P(2) = 5 and the coefficient of x[[sup:3]] in P(x) is 2, find a and c.",
+        "options": null,
+        "answer": "a = 2, c = 2",
+        "steps": [
+          "Comparing the coefficient of x[[sup:3]]: a = 2. [1M]",
+          "By the remainder theorem, P(2) = 0 + 2c + 1 = 2c + 1 = 5, so c = 2. [1M]",
+          "Therefore a = 2 and c = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.2-4",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.2",
+      "tags": [
+        "PL1.2"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(x) = (x[[sup:2]] + 1)(x[[sup:2]] - 2x - 3) + (ax + b)。若 P(x) = x[[sup:4]] - 2x[[sup:3]] - 2x[[sup:2]] + 5x + 7，求 a + b。",
+        "options": {
+          "A": "7",
+          "B": "10",
+          "C": "-3",
+          "D": "17"
+        },
+        "answer": "D",
+        "steps": [
+          "展開 (x[[sup:2]] + 1)(x[[sup:2]] - 2x - 3) = x[[sup:4]] - 2x[[sup:3]] - 2x[[sup:2]] - 2x - 3。[1M]",
+          "故 -2 + a = 5 得 a = 7，且 -3 + b = 7 得 b = 10，因此 a + b = 17，選 D。[1A]"
+        ],
+        "common_trap": "A：只求出 a = 7，漏加 b；B：只求出 b = 10，漏加 a；C：誤用乘積常數項 -3 作答",
+        "distractor_notes": {
+          "A": "只求出 a = 7，漏加 b",
+          "B": "只求出 b = 10，漏加 a",
+          "C": "誤用乘積常數項 -3 作答"
+        }
+      },
+      "emi": {
+        "stem": "Given P(x) = (x[[sup:2]] + 1)(x[[sup:2]] - 2x - 3) + (ax + b). If P(x) = x[[sup:4]] - 2x[[sup:3]] - 2x[[sup:2]] + 5x + 7, find a + b.",
+        "options": {
+          "A": "7",
+          "B": "10",
+          "C": "-3",
+          "D": "17"
+        },
+        "answer": "D",
+        "steps": [
+          "Expanding (x[[sup:2]] + 1)(x[[sup:2]] - 2x - 3) = x[[sup:4]] - 2x[[sup:3]] - 2x[[sup:2]] - 2x - 3. [1M]",
+          "Thus -2 + a = 5 gives a = 7 and -3 + b = 7 gives b = 10, so a + b = 17, and D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.2-5",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.2",
+      "tags": [
+        "PL1.2"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(x) = (x[[sup:2]] - 3)(x[[sup:2]] + ax + b) + (2x - 5)。若 P(x) 中 x[[sup:4]]、x[[sup:3]]、x[[sup:2]] 的係數分別為 1、-4、-1，求 a、b 及 P(x) 的常數項。",
+        "options": null,
+        "answer": "a = -4, b = 2, constant term = -11",
+        "steps": [
+          "展開得 P(x) = x[[sup:4]] + ax[[sup:3]] + (b - 3)x[[sup:2]] + (-3a + 2)x + (-3b - 5)。[1M]",
+          "比較 x[[sup:3]] 係數：a = -4。[1M]",
+          "比較 x[[sup:2]] 係數：b - 3 = -1，故 b = 2；常數項 = -3(2) - 5 = -11。[1M]",
+          "因此 a = -4，b = 2，常數項為 -11。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given P(x) = (x[[sup:2]] - 3)(x[[sup:2]] + ax + b) + (2x - 5). If the coefficients of x[[sup:4]], x[[sup:3]] and x[[sup:2]] in P(x) are 1, -4 and -1 respectively, find a, b and the constant term of P(x).",
+        "options": null,
+        "answer": "a = -4, b = 2, constant term = -11",
+        "steps": [
+          "Expanding gives P(x) = x[[sup:4]] + ax[[sup:3]] + (b - 3)x[[sup:2]] + (-3a + 2)x + (-3b - 5). [1M]",
+          "Comparing the coefficient of x[[sup:3]]: a = -4. [1M]",
+          "Comparing the coefficient of x[[sup:2]]: b - 3 = -1, so b = 2; the constant term is -3(2) - 5 = -11. [1M]",
+          "Therefore a = -4, b = 2 and the constant term is -11. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.2-6",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.2",
+      "tags": [
+        "PL1.2"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 P(x) = (x - 1)(x[[sup:3]] + ax[[sup:2]] + bx + 2) + (cx + d)。已知 P(0) = 1、P(1) = 5，且 P(x) 中 x[[sup:3]] 的係數為 1、x 的係數為 0。求 a、b、c 及 d。",
+        "options": null,
+        "answer": "a = 2, b = 4, c = 2, d = 3",
+        "steps": [
+          "展開得 P(x) = x[[sup:4]] + (a - 1)x[[sup:3]] + (b - a)x[[sup:2]] + (2 - b + c)x + (-2 + d)。[1M]",
+          "由 P(0) = -2 + d = 1 得 d = 3；由 P(1) = c + d = c + 3 = 5 得 c = 2。[1M]",
+          "比較 x[[sup:3]] 係數：a - 1 = 1，故 a = 2。[1M]",
+          "比較 x 係數：2 - b + c = 2 - b + 2 = 0，故 b = 4。[1A]",
+          "因此 a = 2，b = 4，c = 2，d = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let P(x) = (x - 1)(x[[sup:3]] + ax[[sup:2]] + bx + 2) + (cx + d). Given P(0) = 1, P(1) = 5, and the coefficients of x[[sup:3]] and x in P(x) are 1 and 0 respectively, find a, b, c and d.",
+        "options": null,
+        "answer": "a = 2, b = 4, c = 2, d = 3",
+        "steps": [
+          "Expanding gives P(x) = x[[sup:4]] + (a - 1)x[[sup:3]] + (b - a)x[[sup:2]] + (2 - b + c)x + (-2 + d). [1M]",
+          "From P(0) = -2 + d = 1 we get d = 3; from P(1) = c + d = c + 3 = 5 we get c = 2. [1M]",
+          "Comparing the coefficient of x[[sup:3]]: a - 1 = 1, so a = 2. [1M]",
+          "Comparing the coefficient of x: 2 - b + c = 2 - b + 2 = 0, so b = 4. [1A]",
+          "Therefore a = 2, b = 4, c = 2 and d = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.2-7",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.2",
+      "tags": [
+        "PL1.2"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 P(x) = (x[[sup:2]] + x - 2)(x[[sup:2]] + px + q) + (rx + s)。已知當 P(x) 除以 (x + 2) 時餘數為 0，除以 (x - 1) 時餘數為 9，且 P(x) 中 x[[sup:2]] 的係數為 0、常數項為 4。求 p、q、r 及 s。",
+        "options": null,
+        "answer": "p = 1, q = 1, r = 3, s = 6",
+        "steps": [
+          "因 x[[sup:2]] + x - 2 = (x + 2)(x - 1)，由餘式定理 P(-2) = -2r + s = 0。[1M]",
+          "由餘式定理 P(1) = r + s = 9。[1M]",
+          "解聯立方程得 r = 3，s = 6。[1A]",
+          "展開 (x[[sup:2]] + x - 2)(x[[sup:2]] + px + q)，比較常數項 -2q + s = -2q + 6 = 4，故 q = 1。[1M]",
+          "比較 x[[sup:2]] 係數 q + p - 2 = 1 + p - 2 = 0，故 p = 1。[1M]",
+          "因此 p = 1，q = 1，r = 3，s = 6。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let P(x) = (x[[sup:2]] + x - 2)(x[[sup:2]] + px + q) + (rx + s). When P(x) is divided by (x + 2) the remainder is 0, and when divided by (x - 1) the remainder is 9. The coefficient of x[[sup:2]] in P(x) is 0 and the constant term is 4. Find p, q, r and s.",
+        "options": null,
+        "answer": "p = 1, q = 1, r = 3, s = 6",
+        "steps": [
+          "Since x[[sup:2]] + x - 2 = (x + 2)(x - 1), by the remainder theorem P(-2) = -2r + s = 0. [1M]",
+          "By the remainder theorem P(1) = r + s = 9. [1M]",
+          "Solving the simultaneous equations gives r = 3 and s = 6. [1A]",
+          "Expanding (x[[sup:2]] + x - 2)(x[[sup:2]] + px + q) and comparing the constant term: -2q + s = -2q + 6 = 4, so q = 1. [1M]",
+          "Comparing the coefficient of x[[sup:2]]: q + p - 2 = 1 + p - 2 = 0, so p = 1. [1M]",
+          "Therefore p = 1, q = 1, r = 3 and s = 6. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.3-1",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.3",
+      "tags": [
+        "PL1.3"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "多項式 P(x) = x[[sup:3]] + x[[sup:2]] - 2x + 1 除以 (x - 1)(x - 2)，求餘式 R(x)。",
+        "options": {
+          "A": "8x - 7",
+          "B": "8x + 7",
+          "C": "7x - 8",
+          "D": "-8x + 7"
+        },
+        "answer": "A",
+        "steps": [
+          "設 R(x) = ax + b，分別代入 x = 1 及 x = 2 得 a + b = 1、2a + b = 9。[1M]",
+          "解得 a = 8、b = -7，故 R(x) = 8x - 7，選 A。[1A]"
+        ],
+        "common_trap": "B：誤將 b 的正負號顛倒；C：錯誤交換 a 與 b 的值；D：同時將 a 與 b 的正負號顛倒",
+        "distractor_notes": {
+          "B": "誤將 b 的正負號顛倒",
+          "C": "錯誤交換 a 與 b 的值",
+          "D": "同時將 a 與 b 的正負號顛倒"
+        }
+      },
+      "emi": {
+        "stem": "When P(x) = x[[sup:3]] + x[[sup:2]] - 2x + 1 is divided by (x - 1)(x - 2), find the remainder R(x).",
+        "options": {
+          "A": "8x - 7",
+          "B": "8x + 7",
+          "C": "7x - 8",
+          "D": "-8x + 7"
+        },
+        "answer": "A",
+        "steps": [
+          "Let R(x) = ax + b. Substituting x = 1 and x = 2 gives a + b = 1 and 2a + b = 9. [1M]",
+          "Solving yields a = 8, b = -7, so R(x) = 8x - 7 and the answer is A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.3-2",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.3",
+      "tags": [
+        "PL1.3"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(x) = x[[sup:3]] + 4x[[sup:2]] - 2x + 3。利用餘式定理，求 P(x) 除以 (x - 1)(x + 3) 時的餘式 R(x)。",
+        "options": {
+          "A": "3x - 9",
+          "B": "3x + 9",
+          "C": "-3x + 9",
+          "D": "-3x - 9"
+        },
+        "answer": "C",
+        "steps": [
+          "因除式為二次，餘式為一次，設 R(x) = ax + b。由餘式定理，以 x = 1 代入得 a + b = P(1) = 6；以 x = -3 代入得 -3a + b = P(-3) = 18。[1M]",
+          "解聯立得 a = -3、b = 9，故 R(x) = -3x + 9，選 C。[1A]"
+        ],
+        "common_trap": "A：誤將 a 的正負號顛倒；B：錯誤交換 a 與 b 的值；D：同時將 a 與 b 的正負號顛倒",
+        "distractor_notes": {
+          "A": "誤將 a 的正負號顛倒",
+          "B": "錯誤交換 a 與 b 的值",
+          "D": "同時將 a 與 b 的正負號顛倒"
+        }
+      },
+      "emi": {
+        "stem": "Given P(x) = x[[sup:3]] + 4x[[sup:2]] - 2x + 3. By the remainder theorem, determine R(x) when P(x) is divided by (x - 1)(x + 3).",
+        "options": {
+          "A": "3x - 9",
+          "B": "3x + 9",
+          "C": "-3x + 9",
+          "D": "-3x - 9"
+        },
+        "answer": "C",
+        "steps": [
+          "Since the divisor is quadratic, the remainder is linear: let R(x) = ax + b. By the remainder theorem, substituting x = 1 gives a + b = P(1) = 6, and substituting x = -3 gives -3a + b = P(-3) = 18. [1M]",
+          "Solving simultaneously gives a = -3, b = 9, so R(x) = -3x + 9 and the answer is C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.3-3",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.3",
+      "tags": [
+        "PL1.3"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "P(x) = x[[sup:3]] - 2x[[sup:2]] + 3x + 1 除以 (x + 1)(x - 2)，餘式為何？",
+        "options": null,
+        "answer": "R(x) = 4x - 1",
+        "steps": [
+          "設 R(x) = ax + b，代入 x = -1 得 -a + b = -5，代入 x = 2 得 2a + b = 7。[1M]",
+          "解聯立方程得 a = 4。[1M]",
+          "故 b = -1，餘式 R(x) = 4x - 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "What is the remainder when P(x) = x[[sup:3]] - 2x[[sup:2]] + 3x + 1 is divided by (x + 1)(x - 2)?",
+        "options": null,
+        "answer": "R(x) = 4x - 1",
+        "steps": [
+          "Let R(x) = ax + b. Substituting x = -1 gives -a + b = -5, and substituting x = 2 gives 2a + b = 7. [1M]",
+          "Solving the simultaneous equations gives a = 4. [1M]",
+          "Hence b = -1 and the remainder is R(x) = 4x - 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.3-4",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.3",
+      "tags": [
+        "PL1.3"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "把 2x[[sup:3]] + x[[sup:2]] - 3x + 1 寫成 (x[[sup:2]] + x - 6) · Q(x) + R(x) 的形式，其中 deg R < 2。求 R(x)。",
+        "options": {
+          "A": "10x + 5",
+          "B": "-10x + 5",
+          "C": "10x - 5",
+          "D": "-10x - 5"
+        },
+        "answer": "C",
+        "steps": [
+          "因 x[[sup:2]] + x - 6 = (x - 2)(x + 3)，餘式為一次，設 R(x) = ax + b。以 x = 2 代入得 2a + b = P(2) = 15；以 x = -3 代入得 -3a + b = P(-3) = -35。[1M]",
+          "解得 a = 10、b = -5，故 R(x) = 10x - 5，選 C。[1A]"
+        ],
+        "common_trap": "A：誤將 b 的正負號顛倒；B：同時將 a 與 b 的正負號顛倒；D：誤將 a 的正負號顛倒",
+        "distractor_notes": {
+          "A": "誤將 b 的正負號顛倒",
+          "B": "同時將 a 與 b 的正負號顛倒",
+          "D": "誤將 a 的正負號顛倒"
+        }
+      },
+      "emi": {
+        "stem": "Express 2x[[sup:3]] + x[[sup:2]] - 3x + 1 in the form (x[[sup:2]] + x - 6) · Q(x) + R(x), where deg R < 2. Find R(x).",
+        "options": {
+          "A": "10x + 5",
+          "B": "-10x + 5",
+          "C": "10x - 5",
+          "D": "-10x - 5"
+        },
+        "answer": "C",
+        "steps": [
+          "Since x[[sup:2]] + x - 6 = (x - 2)(x + 3), the remainder is linear; let R(x) = ax + b. Substituting x = 2 gives 2a + b = P(2) = 15, and substituting x = -3 gives -3a + b = P(-3) = -35. [1M]",
+          "Solving yields a = 10, b = -5, so R(x) = 10x - 5 and the answer is C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.3-5",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.3",
+      "tags": [
+        "PL1.3"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(x) = 2x[[sup:3]] + ax[[sup:2]] - 3x + b。若 P(x) 除以 (x - 1)(x + 2) 的餘式為 x + 1，求 a 及 b。",
+        "options": null,
+        "answer": "a = 2, b = 1",
+        "steps": [
+          "餘式 R(x) = x + 1。代入 x = 1：P(1) = 2 + a - 3 + b = a + b - 1 = R(1) = 2，故 a + b = 3。[1M]",
+          "代入 x = -2：P(-2) = -16 + 4a + 6 + b = 4a + b - 10 = R(-2) = -1，故 4a + b = 9。[1M]",
+          "解得 a = 2。[1A]",
+          "代入得 b = 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given P(x) = 2x[[sup:3]] + ax[[sup:2]] - 3x + b. If the remainder when P(x) is divided by (x - 1)(x + 2) is x + 1, find a and b.",
+        "options": null,
+        "answer": "a = 2, b = 1",
+        "steps": [
+          "The remainder is R(x) = x + 1. Substituting x = 1: P(1) = 2 + a - 3 + b = a + b - 1 = R(1) = 2, so a + b = 3. [1M]",
+          "Substituting x = -2: P(-2) = -16 + 4a + 6 + b = 4a + b - 10 = R(-2) = -1, so 4a + b = 9. [1M]",
+          "Solving gives a = 2. [1A]",
+          "Hence b = 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.3-6",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.3",
+      "tags": [
+        "PL1.3"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "多項式 P(x) = x[[sup:4]] + x[[sup:3]] - 3x[[sup:2]] + 2x - 1 除以 x[[sup:2]] - 1，求餘式 R(x)。",
+        "options": null,
+        "answer": "R(x) = 3x - 3",
+        "steps": [
+          "設 R(x) = ax + b，代入 x = 1 得 P(1) = 1 + 1 - 3 + 2 - 1 = 0，即 a + b = 0。[1M]",
+          "代入 x = -1 得 P(-1) = 1 - 1 - 3 - 2 - 1 = -6，即 -a + b = -6。[1M]",
+          "解得 a = 3、b = -3，故餘式 R(x) = 3x - 3。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The polynomial P(x) = x[[sup:4]] + x[[sup:3]] - 3x[[sup:2]] + 2x - 1 is divided by x[[sup:2]] - 1. Find the remainder R(x).",
+        "options": null,
+        "answer": "R(x) = 3x - 3",
+        "steps": [
+          "Let R(x) = ax + b. Substituting x = 1 gives P(1) = 1 + 1 - 3 + 2 - 1 = 0, so a + b = 0. [1M]",
+          "Substituting x = -1 gives P(-1) = 1 - 1 - 3 - 2 - 1 = -6, so -a + b = -6. [1M]",
+          "Solving yields a = 3, b = -3, so the remainder is R(x) = 3x - 3. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL1.3-7",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL1.3",
+      "tags": [
+        "PL1.3"
+      ],
+      "l3_tab_id": "CPPLY-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 P(x) = x[[sup:3]] + ax[[sup:2]] + bx - 2。當 P(x) 除以 x - 2 時，餘數為 8；當 P(x) 除以 x + 1 時，餘數為 -4。\n(a) 求 a 及 b。\n(b) 求 P(x) 除以 (x - 2)(x + 1) 的餘式。",
+        "options": null,
+        "answer": "(a) a = 0, b = 1; (b) R(x) = 4x",
+        "steps": [
+          "(a) 代入 x = 2：P(2) = 8 + 4a + 2b - 2 = 8，化簡得 2a + b = 1。[1M]",
+          "代入 x = -1：P(-1) = -1 + a - b - 2 = -4，化簡得 a - b = -1。[1M]",
+          "解得 a = 0、b = 1。[1A]",
+          "(b) 設 R(x) = px + q。因 P(2) = 8、P(-1) = -4，故 2p + q = 8 且 -p + q = -4。[1M]",
+          "解得 p = 4、q = 0。[1M]",
+          "故餘式 R(x) = 4x。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let P(x) = x[[sup:3]] + ax[[sup:2]] + bx - 2. When P(x) is divided by x - 2, the remainder is 8; when P(x) is divided by x + 1, the remainder is -4.\n(a) Find a and b.\n(b) Find the remainder when P(x) is divided by (x - 2)(x + 1).",
+        "options": null,
+        "answer": "(a) a = 0, b = 1; (b) R(x) = 4x",
+        "steps": [
+          "(a) Substituting x = 2: P(2) = 8 + 4a + 2b - 2 = 8, simplifying to 2a + b = 1. [1M]",
+          "Substituting x = -1: P(-1) = -1 + a - b - 2 = -4, simplifying to a - b = -1. [1M]",
+          "Solving gives a = 0, b = 1. [1A]",
+          "(b) Let R(x) = px + q. Since P(2) = 8 and P(-1) = -4, we have 2p + q = 8 and -p + q = -4. [1M]",
+          "Solving gives p = 4, q = 0. [1M]",
+          "Hence the remainder is R(x) = 4x. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.1-1",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.1",
+      "tags": [
+        "PL2.1"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "當 f(x) = 2x[[sup:3]] + 3x[[sup:2]] - 4x + 6 除以 (2x - 1) 時，餘式為何？",
+        "options": {
+          "A": "5",
+          "B": "-5",
+          "C": "1",
+          "D": "7"
+        },
+        "answer": "A",
+        "steps": [
+          "由餘式定理，令 x = [[f:1¦2]]，餘式 = f([[f:1¦2]]) = [[f:1¦4]] + [[f:3¦4]] - 2 + 6 = 5。[1M]",
+          "故餘式為 5，選 A。[1A]"
+        ],
+        "common_trap": "B：將餘式取相反數；C：只計算 [[f:1¦4]]+[[f:3¦4]] 而漏去 -4x+6 兩項；D：誤以 x=1 代入（未除以係數 2）",
+        "distractor_notes": {
+          "B": "將餘式取相反數",
+          "C": "只計算 [[f:1¦4]]+[[f:3¦4]] 而漏去 -4x+6 兩項",
+          "D": "誤以 x=1 代入（未除以係數 2）"
+        }
+      },
+      "emi": {
+        "stem": "When f(x) = 2x[[sup:3]] + 3x[[sup:2]] - 4x + 6 is divided by (2x - 1), find the remainder.",
+        "options": {
+          "A": "5",
+          "B": "-5",
+          "C": "1",
+          "D": "7"
+        },
+        "answer": "A",
+        "steps": [
+          "By the Remainder Theorem, set x = [[f:1¦2]]; the remainder is f([[f:1¦2]]) = [[f:1¦4]] + [[f:3¦4]] - 2 + 6 = 5. [1M]",
+          "Hence the remainder is 5, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.1-2",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.1",
+      "tags": [
+        "PL2.1"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 f(x) = x[[sup:3]] - 2x[[sup:2]] + 5x - 3 除以 (x - 2) 的餘式。",
+        "options": {
+          "A": "-7",
+          "B": "-3",
+          "C": "7",
+          "D": "-4"
+        },
+        "answer": "C",
+        "steps": [
+          "由餘式定理，令 x = 2，餘式 = f(2) = 8 - 8 + 10 - 3 = 7。[1M]",
+          "故餘式為 7，選 C。[1A]"
+        ],
+        "common_trap": "A：將餘式取相反數；B：只取常數項 -3，未進行代入運算；D：誤將 -2x[[sup:2]] 視為 -3x[[sup:2]]，且只計算 x[[sup:3]] - 3x[[sup:2]] 於 x=2 之值 8-12=-4，漏去其後各項",
+        "distractor_notes": {
+          "A": "將餘式取相反數",
+          "B": "只取常數項 -3，未進行代入運算",
+          "D": "誤將 -2x[[sup:2]] 視為 -3x[[sup:2]]，且只計算 x[[sup:3]] - 3x[[sup:2]] 於 x=2 之值 8-12=-4，漏去其後各項"
+        }
+      },
+      "emi": {
+        "stem": "Find the remainder when f(x) = x[[sup:3]] - 2x[[sup:2]] + 5x - 3 is divided by (x - 2).",
+        "options": {
+          "A": "-7",
+          "B": "-3",
+          "C": "7",
+          "D": "-4"
+        },
+        "answer": "C",
+        "steps": [
+          "By the Remainder Theorem, set x = 2; the remainder is f(2) = 8 - 8 + 10 - 3 = 7. [1M]",
+          "Hence the remainder is 7, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.1-3",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.1",
+      "tags": [
+        "PL2.1"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 f(x) = 4x[[sup:3]] - 3x[[sup:2]] + 2x - 5 除以 (2x + 1) 的餘式。",
+        "options": null,
+        "answer": "-[[f:29¦4]]",
+        "steps": [
+          "由餘式定理，除式為 (2x + 1) 時令 x = -[[f:1¦2]]，餘式 = f(-[[f:1¦2]])。[1M]",
+          "代入得 4(-[[f:1¦2]])[[sup:3]] - 3(-[[f:1¦2]])[[sup:2]] + 2(-[[f:1¦2]]) - 5 = -[[f:1¦2]] - [[f:3¦4]] - 1 - 5 = -[[f:29¦4]]。[1M]",
+          "故餘式為 -[[f:29¦4]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Determine the remainder when f(x) = 4x[[sup:3]] - 3x[[sup:2]] + 2x - 5 is divided by the linear expression (2x + 1).",
+        "options": null,
+        "answer": "-[[f:29¦4]]",
+        "steps": [
+          "By the Remainder Theorem, for the divisor (2x + 1) set x = -[[f:1¦2]]; the remainder is f(-[[f:1¦2]]). [1M]",
+          "Substituting gives 4(-[[f:1¦2]])[[sup:3]] - 3(-[[f:1¦2]])[[sup:2]] + 2(-[[f:1¦2]]) - 5 = -[[f:1¦2]] - [[f:3¦4]] - 1 - 5 = -[[f:29¦4]]. [1M]",
+          "Hence the remainder is -[[f:29¦4]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.1-4",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.1",
+      "tags": [
+        "PL2.1"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = 2x[[sup:3]] + kx[[sup:2]] - 4x + 1 除以 (2x - 1) 的餘式為 3，求 k。",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "15",
+          "D": "-15"
+        },
+        "answer": "C",
+        "steps": [
+          "由餘式定理，令 x = [[f:1¦2]]，得 f([[f:1¦2]]) = [[f:1¦4]] + [[f:k¦4]] - 2 + 1 = [[f:k¦4]] - [[f:3¦4]] = 3，解得 k = 15。[1M]",
+          "故 k = 15，選 C。[1A]"
+        ],
+        "common_trap": "A：直接取餘式值 3 為 k（未經運算）；B：誤以 x=1 代入（未除以係數 2），得 k-1=3 故 k=4；D：誤將 k([[f:1¦2]])[[sup:2]] 取負號，得 -[[f:k¦4]]-[[f:3¦4]]=3 故 k=-15",
+        "distractor_notes": {
+          "A": "直接取餘式值 3 為 k（未經運算）",
+          "B": "誤以 x=1 代入（未除以係數 2），得 k-1=3 故 k=4",
+          "D": "誤將 k([[f:1¦2]])[[sup:2]] 取負號，得 -[[f:k¦4]]-[[f:3¦4]]=3 故 k=-15"
+        }
+      },
+      "emi": {
+        "stem": "Given that dividing f(x) = 2x[[sup:3]] + kx[[sup:2]] - 4x + 1 by (2x - 1) leaves a remainder of 3, determine the value of k.",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "15",
+          "D": "-15"
+        },
+        "answer": "C",
+        "steps": [
+          "By the Remainder Theorem, set x = [[f:1¦2]], giving f([[f:1¦2]]) = [[f:1¦4]] + [[f:k¦4]] - 2 + 1 = [[f:k¦4]] - [[f:3¦4]] = 3, so k = 15. [1M]",
+          "Hence k = 15, and C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.1-5",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.1",
+      "tags": [
+        "PL2.1"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "多項式 f(x) = 6x[[sup:3]] + ax[[sup:2]] - 5x + 2 除以 (3x - 1) 的餘式為 0，求 a。",
+        "options": null,
+        "answer": "a = -5",
+        "steps": [
+          "由餘式定理，除式為 (3x - 1) 時令 x = [[f:1¦3]]，餘式 = f([[f:1¦3]])。[1M]",
+          "代入得 6([[f:1¦3]])[[sup:3]] + a([[f:1¦3]])[[sup:2]] - 5([[f:1¦3]]) + 2 = [[f:2¦9]] + [[f:a¦9]] - [[f:5¦3]] + 2 = [[f:a + 5¦9]]。[1M]",
+          "因餘式為 0，故 [[f:a + 5¦9]] = 0，即 a = -5。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The polynomial f(x) = 6x[[sup:3]] + ax[[sup:2]] - 5x + 2 gives a remainder of 0 upon division by (3x - 1). Find a.",
+        "options": null,
+        "answer": "a = -5",
+        "steps": [
+          "By the Remainder Theorem, for the divisor (3x - 1) set x = [[f:1¦3]]; the remainder is f([[f:1¦3]]). [1M]",
+          "Substituting gives 6([[f:1¦3]])[[sup:3]] + a([[f:1¦3]])[[sup:2]] - 5([[f:1¦3]]) + 2 = [[f:2¦9]] + [[f:a¦9]] - [[f:5¦3]] + 2 = [[f:a + 5¦9]]. [1M]",
+          "Since the remainder is 0, we have [[f:a + 5¦9]] = 0, giving a = -5. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.1-6",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.1",
+      "tags": [
+        "PL2.1"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若 f(x) = 2x[[sup:3]] + x[[sup:2]] + mx - 5 除以 (2x - 1) 的餘式為 3，求 m 的值。",
+        "options": null,
+        "answer": "m = 15",
+        "steps": [
+          "由餘式定理，除式為 (2x - 1) 時令 x = [[f:1¦2]]，餘式 = f([[f:1¦2]])。[1M]",
+          "代入得 2([[f:1¦2]])[[sup:3]] + ([[f:1¦2]])[[sup:2]] + m([[f:1¦2]]) - 5 = [[f:1¦4]] + [[f:1¦4]] + [[f:m¦2]] - 5 = [[f:m¦2]] - [[f:9¦2]]。[1M]",
+          "因餘式為 3，故 [[f:m¦2]] - [[f:9¦2]] = 3，解得 m = 15。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "If the remainder is 3 when f(x) = 2x[[sup:3]] + x[[sup:2]] + mx - 5 is divided by (2x - 1), find the value of m.",
+        "options": null,
+        "answer": "m = 15",
+        "steps": [
+          "By the Remainder Theorem, for the divisor (2x - 1) set x = [[f:1¦2]]; the remainder is f([[f:1¦2]]). [1M]",
+          "Substituting gives 2([[f:1¦2]])[[sup:3]] + ([[f:1¦2]])[[sup:2]] + m([[f:1¦2]]) - 5 = [[f:1¦4]] + [[f:1¦4]] + [[f:m¦2]] - 5 = [[f:m¦2]] - [[f:9¦2]]. [1M]",
+          "Since the remainder is 3, we have [[f:m¦2]] - [[f:9¦2]] = 3, giving m = 15. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.1-7",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.1",
+      "tags": [
+        "PL2.1"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = 2x[[sup:3]] - 3x[[sup:2]] + kx + 4。\n(a) 當 f(x) 除以 (x - 1) 時，餘式為 3，求 k。\n(b) 由此判斷 (2x + 1) 是否為 f(x) 的因式。",
+        "options": null,
+        "answer": "(a) k = 0; (b) (2x + 1) is not a factor of f(x)",
+        "steps": [
+          "(a) 由餘式定理，令 x = 1，餘式 = f(1) = 2(1)[[sup:3]] - 3(1)[[sup:2]] + k(1) + 4 = k + 3。[1M]",
+          "因餘式為 3，故 k + 3 = 3，即 k = 0。[2A]",
+          "(b) 代入 k = 0，得 f(x) = 2x[[sup:3]] - 3x[[sup:2]] + 4。[1M]",
+          "由因式定理，檢驗 f(-[[f:1¦2]]) = 2(-[[f:1¦2]])[[sup:3]] - 3(-[[f:1¦2]])[[sup:2]] + 4 = -[[f:1¦4]] - [[f:3¦4]] + 4 = 3 ≠ 0。[1M]",
+          "故 (2x + 1) 不是 f(x) 的因式。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = 2x[[sup:3]] - 3x[[sup:2]] + kx + 4.\n(a) When f(x) is divided by (x - 1), the remainder is 3. Find k.\n(b) Hence determine whether (2x + 1) is a factor of f(x).",
+        "options": null,
+        "answer": "(a) k = 0; (b) (2x + 1) is not a factor of f(x)",
+        "steps": [
+          "(a) By the Remainder Theorem, set x = 1; the remainder is f(1) = 2(1)[[sup:3]] - 3(1)[[sup:2]] + k(1) + 4 = k + 3. [1M]",
+          "Since the remainder is 3, we have k + 3 = 3, giving k = 0. [2A]",
+          "(b) Substituting k = 0 gives f(x) = 2x[[sup:3]] - 3x[[sup:2]] + 4. [1M]",
+          "By the Factor Theorem, check f(-[[f:1¦2]]) = 2(-[[f:1¦2]])[[sup:3]] - 3(-[[f:1¦2]])[[sup:2]] + 4 = -[[f:1¦4]] - [[f:3¦4]] + 4 = 3 ≠ 0. [1M]",
+          "Therefore (2x + 1) is not a factor of f(x). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.2-1",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.2",
+      "tags": [
+        "PL2.2"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = x[[sup:3]] - 6x[[sup:2]] + 11x - 6。下列何者為方程 f(x) = 0 的全部實根？",
+        "options": {
+          "A": "x = 1, 2, 3",
+          "B": "x = 1, 2, -3",
+          "C": "x = 2, 3, -3",
+          "D": "x = -1, 2, 3"
+        },
+        "answer": "A",
+        "steps": [
+          "代入試根：f(1) = 1 - 6 + 11 - 6 = 0，故 x - 1 為因子，以長除法降階得 x[[sup:3]] - 6x[[sup:2]] + 11x - 6 = (x - 1)(x[[sup:2]] - 5x + 6)。[1M]",
+          "再分解二次因子 (x - 2)(x - 3)，故根為 x = 1, 2, 3，選 A。[1A]"
+        ],
+        "common_trap": "B：第三根符號寫反，誤把 x - 3 寫成 x + 3。；C：漏掉根 1 且誤增 -3，分解二次因子時常數項正負混淆。；D：把第一因子誤判為 x + 1，未驗證 f(-1) ≠ 0。",
+        "distractor_notes": {
+          "B": "第三根符號寫反，誤把 x - 3 寫成 x + 3。",
+          "C": "漏掉根 1 且誤增 -3，分解二次因子時常數項正負混淆。",
+          "D": "把第一因子誤判為 x + 1，未驗證 f(-1) ≠ 0。"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 6x[[sup:2]] + 11x - 6. Which set lists all real roots of f(x) = 0?",
+        "options": {
+          "A": "x = 1, 2, 3",
+          "B": "x = 1, 2, -3",
+          "C": "x = 2, 3, -3",
+          "D": "x = -1, 2, 3"
+        },
+        "answer": "A",
+        "steps": [
+          "By trial: f(1) = 1 - 6 + 11 - 6 = 0, so x - 1 is a factor; long division gives x[[sup:3]] - 6x[[sup:2]] + 11x - 6 = (x - 1)(x[[sup:2]] - 5x + 6). [1M]",
+          "The quadratic factorises as (x - 2)(x - 3), hence the roots are x = 1, 2, 3, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.2-2",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.2",
+      "tags": [
+        "PL2.2"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = x[[sup:3]] + 2x[[sup:2]] - x - 2。利用因式定理判斷 f(x) = 0 的三個實根。",
+        "options": {
+          "A": "x = 1, -2, 2",
+          "B": "x = 1, -1, -2",
+          "C": "x = -1, 1, 2",
+          "D": "x = 1, 1, -2"
+        },
+        "answer": "B",
+        "steps": [
+          "試根 f(1) = 1 + 2 - 1 - 2 = 0，故 x - 1 為因子；長除法降階得 (x - 1)(x[[sup:2]] + 3x + 2)，再分解為 (x - 1)(x + 1)(x + 2)。[1M]",
+          "故根為 x = 1, -1, -2，選 B。[1A]"
+        ],
+        "common_trap": "A：把二次因子中 x + 1 誤算成 x - 2，未正確分解 x[[sup:2]] + 3x + 2。；C：符號方向相反，誤把因子寫成 (x - 1)(x - 2)(x + 2)。；D：重複計算根 1 兩次，忽略三個相異一次因子的存在。",
+        "distractor_notes": {
+          "A": "把二次因子中 x + 1 誤算成 x - 2，未正確分解 x[[sup:2]] + 3x + 2。",
+          "C": "符號方向相反，誤把因子寫成 (x - 1)(x - 2)(x + 2)。",
+          "D": "重複計算根 1 兩次，忽略三個相異一次因子的存在。"
+        }
+      },
+      "emi": {
+        "stem": "For f(x) = x[[sup:3]] + 2x[[sup:2]] - x - 2, use the factor theorem to determine the three real roots of f(x) = 0.",
+        "options": {
+          "A": "x = 1, -2, 2",
+          "B": "x = 1, -1, -2",
+          "C": "x = -1, 1, 2",
+          "D": "x = 1, 1, -2"
+        },
+        "answer": "B",
+        "steps": [
+          "Trial root f(1) = 1 + 2 - 1 - 2 = 0, so x - 1 is a factor; long division gives (x - 1)(x[[sup:2]] + 3x + 2) = (x - 1)(x + 1)(x + 2). [1M]",
+          "Hence the roots are x = 1, -1, -2, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.2-3",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.2",
+      "tags": [
+        "PL2.2"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = x[[sup:3]] - 3x[[sup:2]] - 4x + 12。驗證 f(2) = 0 後，求 f(x) = 0 的所有實根。",
+        "options": {
+          "A": "x = 2, -3, 2",
+          "B": "x = 2, 3, 2",
+          "C": "x = 2, 3, -2",
+          "D": "x = -2, -3, 2"
+        },
+        "answer": "C",
+        "steps": [
+          "由 f(2) = 0 知 x - 2 為因子，長除法降階得 (x - 2)(x[[sup:2]] - x - 6) = (x - 2)(x - 3)(x + 2)。[1M]",
+          "故根為 x = 2, 3, -2，選 C。[1A]"
+        ],
+        "common_trap": "A：把 x + 2 誤寫成 x - 2，致重複出現根 2 且遺漏根 -2。；B：把 x + 2 誤寫成 x - 2，致根 -2 被遺漏且 2 重複。；D：符號全部取反，把 x - 3 誤判為 x + 3。",
+        "distractor_notes": {
+          "A": "把 x + 2 誤寫成 x - 2，致重複出現根 2 且遺漏根 -2。",
+          "B": "把 x + 2 誤寫成 x - 2，致根 -2 被遺漏且 2 重複。",
+          "D": "符號全部取反，把 x - 3 誤判為 x + 3。"
+        }
+      },
+      "emi": {
+        "stem": "Given f(x) = x[[sup:3]] - 3x[[sup:2]] - 4x + 12 with f(2) = 0 verified, find all real roots of f(x) = 0.",
+        "options": {
+          "A": "x = 2, -3, 2",
+          "B": "x = 2, 3, 2",
+          "C": "x = 2, 3, -2",
+          "D": "x = -2, -3, 2"
+        },
+        "answer": "C",
+        "steps": [
+          "Since f(2) = 0, x - 2 is a factor; long division gives (x - 2)(x[[sup:2]] - x - 6) = (x - 2)(x - 3)(x + 2). [1M]",
+          "Hence the roots are x = 2, 3, -2, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.2-4",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.2",
+      "tags": [
+        "PL2.2"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = 2x[[sup:3]] + 3x[[sup:2]] - 3x - 2。利用因式定理找出 f(x) 的一個一次因子，並以此將 f(x) 完全分解。",
+        "options": null,
+        "answer": "f(x) = (x - 1)(2x + 1)(x + 2)",
+        "steps": [
+          "試根 f(1) = 2 + 3 - 3 - 2 = 0，故 x - 1 為一次因子。[1M]",
+          "以長除法將 2x[[sup:3]] + 3x[[sup:2]] - 3x - 2 除以 x - 1，得商 2x[[sup:2]] + 5x + 2。[1M]",
+          "分解二次因子 2x[[sup:2]] + 5x + 2 = (2x + 1)(x + 2)。[1M]",
+          "故 f(x) = (x - 1)(2x + 1)(x + 2)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = 2x[[sup:3]] + 3x[[sup:2]] - 3x - 2. Use the factor theorem to identify a linear factor of f(x), then completely factorise f(x).",
+        "options": null,
+        "answer": "f(x) = (x - 1)(2x + 1)(x + 2)",
+        "steps": [
+          "Trial root f(1) = 2 + 3 - 3 - 2 = 0, so x - 1 is a linear factor. [1M]",
+          "Dividing 2x[[sup:3]] + 3x[[sup:2]] - 3x - 2 by x - 1 using long division gives quotient 2x[[sup:2]] + 5x + 2. [1M]",
+          "Factorise the quadratic: 2x[[sup:2]] + 5x + 2 = (2x + 1)(x + 2). [1M]",
+          "Hence f(x) = (x - 1)(2x + 1)(x + 2). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.2-5",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.2",
+      "tags": [
+        "PL2.2"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 x + 2 為 f(x) = x[[sup:3]] + x[[sup:2]] - 8x - 12 的一次因子。先驗證此條件，再將 f(x) 完全因式分解。",
+        "options": null,
+        "answer": "f(x) = (x + 2)[[sup:2]] (x - 3)",
+        "steps": [
+          "代入 x = -2：f(-2) = -8 + 4 + 16 - 12 = 0，故 x + 2 確為因子。[1M]",
+          "以長除法將 f(x) 除以 x + 2，得商 x[[sup:2]] - x - 6。[1M]",
+          "分解二次因子 x[[sup:2]] - x - 6 = (x + 2)(x - 3)。[1M]",
+          "故 f(x) = (x + 2)[[sup:2]] (x - 3)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "It is given that x + 2 is a linear factor of f(x) = x[[sup:3]] + x[[sup:2]] - 8x - 12. Verify this condition first, then completely factorise f(x).",
+        "options": null,
+        "answer": "f(x) = (x + 2)[[sup:2]] (x - 3)",
+        "steps": [
+          "Substitute x = -2: f(-2) = -8 + 4 + 16 - 12 = 0, so x + 2 is indeed a factor. [1M]",
+          "Dividing f(x) by x + 2 using long division gives quotient x[[sup:2]] - x - 6. [1M]",
+          "Factorise the quadratic: x[[sup:2]] - x - 6 = (x + 2)(x - 3). [1M]",
+          "Hence f(x) = (x + 2)[[sup:2]] (x - 3). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.2-6",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.2",
+      "tags": [
+        "PL2.2"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = x[[sup:3]] - 7x + 6，且 x - 1 為其一個一次因子。將 f(x) 完全因式分解，並解不等式 f(x) ≤ 0。",
+        "options": null,
+        "answer": "x ≤ -3 or 1 ≤ x ≤ 2",
+        "steps": [
+          "代入驗證 f(1) = 1 - 7 + 6 = 0，故 x - 1 為因子。[1M]",
+          "長除法降階得 x[[sup:3]] - 7x + 6 = (x - 1)(x[[sup:2]] + x - 6)，再分解為 (x - 1)(x + 3)(x - 2)。[1M]",
+          "三根為 x = -3, 1, 2，將數線分為 (-∞, -3)、(-3, 1)、(1, 2)、(2, +∞) 四段。[1M]",
+          "取試驗點判定各區間符號，知 f(x) ≤ 0 於 x ≤ -3 或 1 ≤ x ≤ 2。[1M]",
+          "故解集為 ＄{x : x ≤ -3 或 1 ≤ x ≤ 2}。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = x[[sup:3]] - 7x + 6 with x - 1 as a linear factor, completely factorise f(x) and hence solve the inequality f(x) ≤ 0.",
+        "options": null,
+        "answer": "x ≤ -3 or 1 ≤ x ≤ 2",
+        "steps": [
+          "Verify f(1) = 1 - 7 + 6 = 0, so x - 1 is a factor. [1M]",
+          "Long division gives x[[sup:3]] - 7x + 6 = (x - 1)(x[[sup:2]] + x - 6) = (x - 1)(x + 3)(x - 2). [1M]",
+          "The three roots are x = -3, 1, 2, splitting the real line into (-∞, -3), (-3, 1), (1, 2) and (2, +∞). [1M]",
+          "Testing one point in each interval shows f(x) ≤ 0 when x ≤ -3 or 1 ≤ x ≤ 2. [1M]",
+          "Hence the solution set is {x : x ≤ -3 or 1 ≤ x ≤ 2}. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.2-7",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.2",
+      "tags": [
+        "PL2.2"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] + 3x[[sup:2]] + ax + b。已知 x + 1 與 x - 2 均為 f(x) 的一次因子。求常數 a 與 b 的值，並將 f(x) 完全因式分解。",
+        "options": null,
+        "answer": "a = -6, b = -8, f(x) = (x + 1)(x + 4)(x - 2)",
+        "steps": [
+          "由 x + 1 為因子知 f(-1) = 0，即 -1 + 3 - a + b = 0，化簡得 b - a = -2。[1M]",
+          "由 x - 2 為因子知 f(2) = 0，即 8 + 12 + 2a + b = 0，化簡得 2a + b = -20。[1M]",
+          "聯立解得 a = -6、b = -8。[1M]",
+          "故 f(x) = x[[sup:3]] + 3x[[sup:2]] - 6x - 8，以長除法除以 x + 1 得商 x[[sup:2]] + 2x - 8。[1M]",
+          "分解二次因子 x[[sup:2]] + 2x - 8 = (x + 4)(x - 2)。[1M]",
+          "故 f(x) = (x + 1)(x + 4)(x - 2)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] + 3x[[sup:2]] + ax + b, where x + 1 and x - 2 are both linear factors of f(x). Find the values of a and b, and completely factorise f(x).",
+        "options": null,
+        "answer": "a = -6, b = -8, f(x) = (x + 1)(x + 4)(x - 2)",
+        "steps": [
+          "Since x + 1 is a factor, f(-1) = 0, giving -1 + 3 - a + b = 0, i.e. b - a = -2. [1M]",
+          "Since x - 2 is a factor, f(2) = 0, giving 8 + 12 + 2a + b = 0, i.e. 2a + b = -20. [1M]",
+          "Solving the simultaneous equations gives a = -6 and b = -8. [1M]",
+          "Thus f(x) = x[[sup:3]] + 3x[[sup:2]] - 6x - 8; dividing by x + 1 using long division gives quotient x[[sup:2]] + 2x - 8. [1M]",
+          "Factorise the quadratic: x[[sup:2]] + 2x - 8 = (x + 4)(x - 2). [1M]",
+          "Hence f(x) = (x + 1)(x + 4)(x - 2). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.3-1",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.3",
+      "tags": [
+        "PL2.3"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某人宣稱方程 x[[sup:2]] - 6x + 10 = 0 的所有根皆為實數。利用判別式 Δ 判斷該宣稱是否成立。",
+        "options": {
+          "A": "宣稱不成立，方程無實根",
+          "B": "宣稱成立，方程有兩相異實根",
+          "C": "宣稱成立，方程有重根",
+          "D": "宣稱不成立，方程僅有一實根"
+        },
+        "answer": "A",
+        "steps": [
+          "計算判別式 Δ = (-6)[[sup:2]] - 4(1)(10) = 36 - 40 = -4 < 0。[1M]",
+          "因 Δ < 0，方程無實根，故宣稱不成立，選 A。[1A]"
+        ],
+        "common_trap": "B：誤把 Δ 算成 +4 或忽略 Δ<0 之意義；C：誤以為 Δ = 0 為重根；D：誤解二次方程實根個數，以為 Δ<0 仍有一實根",
+        "distractor_notes": {
+          "B": "誤把 Δ 算成 +4 或忽略 Δ<0 之意義",
+          "C": "誤以為 Δ = 0 為重根",
+          "D": "誤解二次方程實根個數，以為 Δ<0 仍有一實根"
+        }
+      },
+      "emi": {
+        "stem": "A student claims that all roots of x[[sup:2]] - 6x + 10 = 0 are real. Use the discriminant Δ to decide whether the claim holds.",
+        "options": {
+          "A": "Claim is false; the equation has no real roots",
+          "B": "Claim is true; the equation has two distinct real roots",
+          "C": "Claim is true; the equation has a repeated root",
+          "D": "Claim is false; the equation has exactly one real root"
+        },
+        "answer": "A",
+        "steps": [
+          "Compute the discriminant Δ = (-6)[[sup:2]] - 4(1)(10) = 36 - 40 = -4 < 0. [1M]",
+          "Since Δ < 0, the equation has no real roots, so the claim is false; choose A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.3-2",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.3",
+      "tags": [
+        "PL2.3"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某人宣稱方程 x[[sup:2]] - 7x + 12 = 0 的兩根皆為有理數。利用判別式 Δ 判斷該宣稱是否成立。",
+        "options": {
+          "A": "宣稱不成立，兩根皆為無理數",
+          "B": "宣稱成立，但兩根為無理數",
+          "C": "宣稱成立，兩根為 3 與 4",
+          "D": "宣稱不成立，僅一根為有理數"
+        },
+        "answer": "C",
+        "steps": [
+          "計算判別式 Δ = (-7)[[sup:2]] - 4(1)(12) = 49 - 48 = 1 > 0 且 1 為完全平方，故兩根為相異有理數。[1M]",
+          "因式分解 (x-3)(x-4)=0，得 x=3 或 x=4，宣稱成立，選 C。[1A]"
+        ],
+        "common_trap": "A：誤判 Δ<0 或忽略 Δ 為完全平方之意義；B：結論與理據自相矛盾，誤以為有理但寫無理；D：誤以為二次方程可僅有一有理根",
+        "distractor_notes": {
+          "A": "誤判 Δ<0 或忽略 Δ 為完全平方之意義",
+          "B": "結論與理據自相矛盾，誤以為有理但寫無理",
+          "D": "誤以為二次方程可僅有一有理根"
+        }
+      },
+      "emi": {
+        "stem": "A student claims that both roots of x[[sup:2]] - 7x + 12 = 0 are rational. Use the discriminant Δ to decide whether the claim holds.",
+        "options": {
+          "A": "Claim is false; both roots are irrational",
+          "B": "Claim is true, but the roots are irrational",
+          "C": "Claim is true; the roots are 3 and 4",
+          "D": "Claim is false; only one root is rational"
+        },
+        "answer": "C",
+        "steps": [
+          "Compute the discriminant Δ = (-7)[[sup:2]] - 4(1)(12) = 49 - 48 = 1 > 0, and 1 is a perfect square, so the two roots are distinct rational numbers. [1M]",
+          "Factorising gives (x-3)(x-4)=0, hence x=3 or x=4; the claim holds, choose C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.3-3",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.3",
+      "tags": [
+        "PL2.3"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = x[[sup:3]] - 2x[[sup:2]] - x + 2。某人宣稱方程 f(x) = 0 的所有根皆為實數。先利用因式定理找出一個一次因子，再判斷宣稱是否成立。",
+        "options": {
+          "A": "宣稱成立，但僅一根為實數",
+          "B": "宣稱成立，三根為 -1, 1, 2",
+          "C": "宣稱不成立，僅兩根為實數",
+          "D": "宣稱不成立，有兩實根一複根"
+        },
+        "answer": "B",
+        "steps": [
+          "因 f(1) = 1 - 2 - 1 + 2 = 0，故 (x-1) 為一次因子；分解得 f(x) = (x-1)(x[[sup:2]]-x-2) = (x-1)(x-2)(x+1)。[1M]",
+          "三根為 -1, 1, 2，皆為實數，宣稱成立，選 B。[1A]"
+        ],
+        "common_trap": "A：未完成因式分解，誤以為僅一根為實；C：誤算 Δ 或漏掉其中一根；D：誤判二次因子之 Δ 為負",
+        "distractor_notes": {
+          "A": "未完成因式分解，誤以為僅一根為實",
+          "C": "誤算 Δ 或漏掉其中一根",
+          "D": "誤判二次因子之 Δ 為負"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 2x[[sup:2]] - x + 2. A student claims that all roots of f(x) = 0 are real. Use the factor theorem to find a linear factor first, then decide whether the claim holds.",
+        "options": {
+          "A": "Claim is true, but only one root is real",
+          "B": "Claim is true; the three roots are -1, 1, 2",
+          "C": "Claim is false; only two roots are real",
+          "D": "Claim is false; there are two real roots and one complex root"
+        },
+        "answer": "B",
+        "steps": [
+          "Since f(1) = 1 - 2 - 1 + 2 = 0, (x-1) is a factor; factorising gives f(x) = (x-1)(x[[sup:2]]-x-2) = (x-1)(x-2)(x+1). [1M]",
+          "The three roots are -1, 1, 2, all real, so the claim holds; choose B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.3-4",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.3",
+      "tags": [
+        "PL2.3"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] + x[[sup:2]] + x + 1。某人宣稱方程 f(x) = 0 的所有根皆為實數。利用因式定理及判別式驗證該宣稱是否成立，並寫出所有實根。",
+        "options": null,
+        "answer": "宣稱不成立；實根為 x = -1",
+        "steps": [
+          "因 f(-1) = -1 + 1 - 1 + 1 = 0，故 (x+1) 為因子，f(x) = (x+1)(x[[sup:2]]+1)。[1M]",
+          "對 x[[sup:2]]+1=0，Δ = 0[[sup:2]] - 4(1)(1) = -4 < 0，故無實根。[1M]",
+          "宣稱不成立，方程僅有實根 x = -1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] + x[[sup:2]] + x + 1. A student claims that all roots of f(x) = 0 are real. Using the factor theorem and the discriminant, verify whether the claim holds and state all real roots.",
+        "options": null,
+        "answer": "宣稱不成立；實根為 x = -1",
+        "steps": [
+          "Since f(-1) = -1 + 1 - 1 + 1 = 0, (x+1) is a factor, so f(x) = (x+1)(x[[sup:2]]+1). [1M]",
+          "For x[[sup:2]]+1=0, Δ = 0[[sup:2]] - 4(1)(1) = -4 < 0, so it has no real roots. [1M]",
+          "The claim is false; the only real root is x = -1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.3-5",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.3",
+      "tags": [
+        "PL2.3"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:4]] - 5x[[sup:2]] + 4。某人宣稱方程 f(x) = 0 的所有根皆為實數且為有理數。利用代換 y = x[[sup:2]] 及因式分解驗證該宣稱，並列出所有根。",
+        "options": null,
+        "answer": "宣稱成立；根為 x = -2, -1, 1, 2",
+        "steps": [
+          "設 y = x[[sup:2]]，則 y[[sup:2]] - 5y + 4 = 0。[1M]",
+          "因式分解 (y-1)(y-4) = 0，得 y = 1 或 y = 4。[1M]",
+          "由 x[[sup:2]] = 1 得 x = ± 1；由 x[[sup:2]] = 4 得 x = ± 2。[1M]",
+          "四根 -2, -1, 1, 2 皆為實數且有理數，宣稱成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:4]] - 5x[[sup:2]] + 4. A student claims that all roots of f(x) = 0 are real and rational. Using the substitution y = x[[sup:2]] and factorisation, verify the claim and list all roots.",
+        "options": null,
+        "answer": "宣稱成立；根為 x = -2, -1, 1, 2",
+        "steps": [
+          "Let y = x[[sup:2]]; then y[[sup:2]] - 5y + 4 = 0. [1M]",
+          "Factorising gives (y-1)(y-4) = 0, so y = 1 or y = 4. [1M]",
+          "From x[[sup:2]] = 1, x = ± 1; from x[[sup:2]] = 4, x = ± 2. [1M]",
+          "The four roots -2, -1, 1, 2 are all real and rational, so the claim holds. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.3-6",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.3",
+      "tags": [
+        "PL2.3"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = 2x[[sup:3]] - x[[sup:2]] - 5x - 2。某人宣稱方程 f(x) = 0 的所有根皆為有理數。先利用因式定理求一個一次因子，再用判別式驗證二次因子之根的性質，最後列出所有根。",
+        "options": null,
+        "answer": "宣稱成立；根為 x = -1, -1/2, 2",
+        "steps": [
+          "因 f(-1) = -2 - 1 + 5 - 2 = 0，故 (x+1) 為因子；除法得 f(x) = (x+1)(2x[[sup:2]] - 3x - 2)。[1M]",
+          "對 2x[[sup:2]] - 3x - 2 = 0，Δ = (-3)[[sup:2]] - 4(2)(-2) = 9 + 16 = 25 > 0 且為完全平方。[1M]",
+          "故二次因子有兩相異有理根；因式分解 2x[[sup:2]] - 3x - 2 = (2x+1)(x-2)，得 x = -[[f:1¦2]] 或 x = 2。[1M]",
+          "三根 -1, -[[f:1¦2]], 2 皆為有理數，宣稱成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = 2x[[sup:3]] - x[[sup:2]] - 5x - 2. A student claims that all roots of f(x) = 0 are rational. First use the factor theorem to obtain a linear factor, then use the discriminant to determine the nature of the roots of the quadratic factor, and finally list all roots.",
+        "options": null,
+        "answer": "宣稱成立；根為 x = -1, -1/2, 2",
+        "steps": [
+          "Since f(-1) = -2 - 1 + 5 - 2 = 0, (x+1) is a factor; division gives f(x) = (x+1)(2x[[sup:2]] - 3x - 2). [1M]",
+          "For 2x[[sup:2]] - 3x - 2 = 0, Δ = (-3)[[sup:2]] - 4(2)(-2) = 9 + 16 = 25 > 0 and is a perfect square. [1M]",
+          "Hence the quadratic factor has two distinct rational roots; factorising 2x[[sup:2]] - 3x - 2 = (2x+1)(x-2) gives x = -[[f:1¦2]] or x = 2. [1M]",
+          "The three roots -1, -[[f:1¦2]], 2 are all rational, so the claim holds. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL2.3-7",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL2.3",
+      "tags": [
+        "PL2.3"
+      ],
+      "l3_tab_id": "CPPLY-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - 6x[[sup:2]] + 11x - 6。某學生宣稱：『方程 f(x) = 0 的所有根皆為實數且為有理數』。(a) 利用因式定理找出 f(x) 的一個一次因子；(b) 求對應的二次因子並計算其判別式 Δ；(c) 因式分解該二次因子；(d) 列出方程的所有根，並判斷宣稱是否成立。",
+        "options": null,
+        "answer": "宣稱成立；根為 x = 1, 2, 3",
+        "steps": [
+          "(a) 因 f(1) = 1 - 6 + 11 - 6 = 0，故 (x-1) 為一次因子。[1M]",
+          "(b) 除法得 f(x) = (x-1)(x[[sup:2]] - 5x + 6)；判別式 Δ = (-5)[[sup:2]] - 4(1)(6) = 25 - 24 = 1 > 0 且為完全平方。[1M]",
+          "因 Δ 為正的完全平方，二次因子有兩相異有理根。[1M]",
+          "(c) 因式分解 x[[sup:2]] - 5x + 6 = (x-2)(x-3)。[1M]",
+          "(d) 故 f(x) = (x-1)(x-2)(x-3)，方程之根為 x = 1, 2, 3。[1M]",
+          "三根皆為實數且有理數，宣稱成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 6x[[sup:2]] + 11x - 6. A student claims: 'All roots of f(x) = 0 are real and rational.' (a) Use the factor theorem to find a linear factor of f(x); (b) determine the corresponding quadratic factor and compute its discriminant Δ; (c) factorise that quadratic factor; (d) list all roots of the equation and decide whether the claim holds.",
+        "options": null,
+        "answer": "宣稱成立；根為 x = 1, 2, 3",
+        "steps": [
+          "(a) Since f(1) = 1 - 6 + 11 - 6 = 0, (x-1) is a linear factor. [1M]",
+          "(b) Division gives f(x) = (x-1)(x[[sup:2]] - 5x + 6); the discriminant is Δ = (-5)[[sup:2]] - 4(1)(6) = 25 - 24 = 1 > 0 and is a perfect square. [1M]",
+          "As Δ is a positive perfect square, the quadratic factor has two distinct rational roots. [1M]",
+          "(c) Factorising x[[sup:2]] - 5x + 6 = (x-2)(x-3). [1M]",
+          "(d) Hence f(x) = (x-1)(x-2)(x-3) and the roots are x = 1, 2, 3. [1M]",
+          "All three roots are real and rational, so the claim holds. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.1-1",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.1",
+      "tags": [
+        "PL3.1"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(x) = 3x[[sup:2]](x - 1)[[sup:2]] 及 Q(x) = 6x(x - 1)[[sup:3]]，求 P(x) 與 Q(x) 的最大公因式（HCF）。",
+        "options": {
+          "A": "3x(x - 1)[[sup:2]]",
+          "B": "3x[[sup:2]](x - 1)[[sup:3]]",
+          "C": "x(x - 1)[[sup:2]]",
+          "D": "6x[[sup:2]](x - 1)[[sup:2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "比較各因子：數字係數取 gcd(3, 6) = 3；x 取最低次冪 x[[sup:1]]；(x - 1) 取最低次冪 (x - 1)[[sup:2]]。[1M]",
+          "故 HCF = 3x(x - 1)[[sup:2]]，選 A。[1A]"
+        ],
+        "common_trap": "B：取了各因子的最高次冪，得到的是 LCM 而非 HCF；C：漏算數字係數的最大公約數 3；D：數字係數誤取為 6，且 x 取了最高次冪",
+        "distractor_notes": {
+          "B": "取了各因子的最高次冪，得到的是 LCM 而非 HCF",
+          "C": "漏算數字係數的最大公約數 3",
+          "D": "數字係數誤取為 6，且 x 取了最高次冪"
+        }
+      },
+      "emi": {
+        "stem": "Given P(x) = 3x[[sup:2]](x - 1)[[sup:2]] and Q(x) = 6x(x - 1)[[sup:3]], find the highest common factor (HCF) of P(x) and Q(x).",
+        "options": {
+          "A": "3x(x - 1)[[sup:2]]",
+          "B": "3x[[sup:2]](x - 1)[[sup:3]]",
+          "C": "x(x - 1)[[sup:2]]",
+          "D": "6x[[sup:2]](x - 1)[[sup:2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Take the lowest power of each common factor: numerical gcd(3, 6) = 3, lowest power of x is x[[sup:1]], lowest power of (x - 1) is (x - 1)[[sup:2]]. [1M]",
+          "Hence the HCF is 3x(x - 1)[[sup:2]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.1-2",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.1",
+      "tags": [
+        "PL3.1"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A(x) = 2x(x + 3) 及 B(x) = x[[sup:2]](x + 3)[[sup:2]]，求 A(x) 與 B(x) 的最小公倍式（LCM）。",
+        "options": {
+          "A": "x(x + 3)",
+          "B": "2x[[sup:2]](x + 3)[[sup:2]]",
+          "C": "2x(x + 3)",
+          "D": "x[[sup:2]](x + 3)[[sup:2]]"
+        },
+        "answer": "B",
+        "steps": [
+          "取各因子最高次冪：數字係數取 2；x 取 x[[sup:2]]；(x + 3) 取 (x + 3)[[sup:2]]。[1M]",
+          "故 LCM = 2x[[sup:2]](x + 3)[[sup:2]]，選 B。[1A]"
+        ],
+        "common_trap": "A：取了各因子的最低次冪，得到的是 HCF；C：x 的次冪只取了最低次，未取最高次；D：漏掉了數字係數 2",
+        "distractor_notes": {
+          "A": "取了各因子的最低次冪，得到的是 HCF",
+          "C": "x 的次冪只取了最低次，未取最高次",
+          "D": "漏掉了數字係數 2"
+        }
+      },
+      "emi": {
+        "stem": "Given A(x) = 2x(x + 3) and B(x) = x[[sup:2]](x + 3)[[sup:2]], find the lowest common multiple (LCM) of A(x) and B(x).",
+        "options": {
+          "A": "x(x + 3)",
+          "B": "2x[[sup:2]](x + 3)[[sup:2]]",
+          "C": "2x(x + 3)",
+          "D": "x[[sup:2]](x + 3)[[sup:2]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Take the highest power of each factor: numerical coefficient 2, highest power of x is x[[sup:2]], highest power of (x + 3) is (x + 3)[[sup:2]]. [1M]",
+          "Hence the LCM is 2x[[sup:2]](x + 3)[[sup:2]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.1-3",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.1",
+      "tags": [
+        "PL3.1"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(x) = 2x[[sup:3]] - 2x 及 Q(x) = 3x[[sup:2]] - 3。先將兩式完全因式分解（包括取出數字公因數），再求 HCF 與 LCM。",
+        "options": null,
+        "answer": "HCF = (x - 1)(x + 1); LCM = 6x(x - 1)(x + 1)",
+        "steps": [
+          "因式分解：P(x) = 2x(x[[sup:2]] - 1) = 2x(x - 1)(x + 1)，Q(x) = 3(x[[sup:2]] - 1) = 3(x - 1)(x + 1)。[1M]",
+          "數字係數部分：gcd(2, 3) = 1，lcm(2, 3) = 6；變因式部分各取最低（HCF）或最高（LCM）次冪。[1M]",
+          "故 HCF = (x - 1)(x + 1)，LCM = 6x(x - 1)(x + 1)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given P(x) = 2x[[sup:3]] - 2x and Q(x) = 3x[[sup:2]] - 3. Factorise both expressions completely (including any common numerical factors), then find the HCF and LCM.",
+        "options": null,
+        "answer": "HCF = (x - 1)(x + 1); LCM = 6x(x - 1)(x + 1)",
+        "steps": [
+          "Factorise: P(x) = 2x(x[[sup:2]] - 1) = 2x(x - 1)(x + 1) and Q(x) = 3(x[[sup:2]] - 1) = 3(x - 1)(x + 1). [1M]",
+          "Numerical coefficients: gcd(2, 3) = 1 and lcm(2, 3) = 6; take the lowest power for the HCF and the highest power for the LCM of each variable factor. [1M]",
+          "Hence HCF = (x - 1)(x + 1) and LCM = 6x(x - 1)(x + 1). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.1-4",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.1",
+      "tags": [
+        "PL3.1"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(x) = x[[sup:2]] - 9 及 Q(x) = x[[sup:2]] + 6x + 9。先因式分解，再求 LCM。",
+        "options": {
+          "A": "(x + 3)",
+          "B": "(x - 3)(x + 3)",
+          "C": "(x - 3)(x + 3)[[sup:2]]",
+          "D": "(x + 3)[[sup:2]]"
+        },
+        "answer": "C",
+        "steps": [
+          "因式分解：P(x) = (x - 3)(x + 3)，Q(x) = (x + 3)[[sup:2]]；取各因子最高次冪。[1M]",
+          "故 LCM = (x - 3)(x + 3)[[sup:2]]，選 C。[1A]"
+        ],
+        "common_trap": "A：取了最低次冪，得到的是 HCF；B：(x + 3) 的次冪未取最高次 2；D：漏掉了只在 P(x) 出現的因子 (x - 3)",
+        "distractor_notes": {
+          "A": "取了最低次冪，得到的是 HCF",
+          "B": "(x + 3) 的次冪未取最高次 2",
+          "D": "漏掉了只在 P(x) 出現的因子 (x - 3)"
+        }
+      },
+      "emi": {
+        "stem": "Given P(x) = x[[sup:2]] - 9 and Q(x) = x[[sup:2]] + 6x + 9. Factorise first, then find the LCM.",
+        "options": {
+          "A": "(x + 3)",
+          "B": "(x - 3)(x + 3)",
+          "C": "(x - 3)(x + 3)[[sup:2]]",
+          "D": "(x + 3)[[sup:2]]"
+        },
+        "answer": "C",
+        "steps": [
+          "Factorise: P(x) = (x - 3)(x + 3) and Q(x) = (x + 3)[[sup:2]]; take the highest power of each factor. [1M]",
+          "Hence the LCM is (x - 3)(x + 3)[[sup:2]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.1-5",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.1",
+      "tags": [
+        "PL3.1"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(x) = x[[sup:3]] + 2x[[sup:2]] 及 Q(x) = x[[sup:2]] + 4x + 4。先因式分解，再求 HCF 與 LCM。",
+        "options": null,
+        "answer": "HCF = (x + 2); LCM = x[[sup:2]](x + 2)[[sup:2]]",
+        "steps": [
+          "因式分解：P(x) = x[[sup:2]](x + 2)，Q(x) = (x + 2)[[sup:2]]。[1M]",
+          "HCF 取公因子 (x + 2) 的最低次冪：(x + 2)。[1M]",
+          "LCM 取全部因子最高次冪：x[[sup:2]] 與 (x + 2)[[sup:2]]，即 x[[sup:2]](x + 2)[[sup:2]]。[1M]",
+          "故 HCF = (x + 2)，LCM = x[[sup:2]](x + 2)[[sup:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given P(x) = x[[sup:3]] + 2x[[sup:2]] and Q(x) = x[[sup:2]] + 4x + 4. Factorise both expressions completely, then find the HCF and LCM.",
+        "options": null,
+        "answer": "HCF = (x + 2); LCM = x[[sup:2]](x + 2)[[sup:2]]",
+        "steps": [
+          "Factorise: P(x) = x[[sup:2]](x + 2) and Q(x) = (x + 2)[[sup:2]]. [1M]",
+          "HCF takes the lowest power of the common factor (x + 2): (x + 2). [1M]",
+          "LCM takes the highest power of all factors: x[[sup:2]] and (x + 2)[[sup:2]], giving x[[sup:2]](x + 2)[[sup:2]]. [1M]",
+          "Hence HCF = (x + 2) and LCM = x[[sup:2]](x + 2)[[sup:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.1-6",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.1",
+      "tags": [
+        "PL3.1"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知三個多項式 P(x) = x[[sup:2]](x - 2)、Q(x) = x(x - 2)[[sup:2]](x + 1) 及 R(x) = x(x + 1)。求此三式的 HCF 與 LCM，並驗證 LCM 能被各多項式整除。",
+        "options": null,
+        "answer": "HCF = x; LCM = x[[sup:2]](x - 2)[[sup:2]](x + 1)",
+        "steps": [
+          "列出各式的全部因子：P 含 x[[sup:2]]、(x - 2)；Q 含 x、(x - 2)[[sup:2]]、(x + 1)；R 含 x、(x + 1)。[1M]",
+          "三式共同因子只有 x，取最低次冪，故 HCF = x。[1A]",
+          "LCM 取全部因子的最高次冪：x[[sup:2]]、(x - 2)[[sup:2]]、(x + 1)，即 x[[sup:2]](x - 2)[[sup:2]](x + 1)。[1M]",
+          "故 LCM = x[[sup:2]](x - 2)[[sup:2]](x + 1)。[1A]",
+          "驗證：LCM 各因子次冪均不低於 P、Q、R 中相應因子的次冪，故可被三式整除。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given three polynomials P(x) = x[[sup:2]](x - 2), Q(x) = x(x - 2)[[sup:2]](x + 1) and R(x) = x(x + 1). Find the HCF and LCM of all three expressions, and verify that the LCM is divisible by each polynomial.",
+        "options": null,
+        "answer": "HCF = x; LCM = x[[sup:2]](x - 2)[[sup:2]](x + 1)",
+        "steps": [
+          "List all factors: P has x[[sup:2]] and (x - 2); Q has x, (x - 2)[[sup:2]] and (x + 1); R has x and (x + 1). [1M]",
+          "The only factor common to all three is x; taking the lowest power gives HCF = x. [1A]",
+          "For the LCM take the highest power of every factor: x[[sup:2]], (x - 2)[[sup:2]] and (x + 1), giving x[[sup:2]](x - 2)[[sup:2]](x + 1). [1M]",
+          "Hence LCM = x[[sup:2]](x - 2)[[sup:2]](x + 1). [1A]",
+          "Verification: each factor in the LCM has power at least as large as in P, Q and R, so the LCM is divisible by all three. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.1-7",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.1",
+      "tags": [
+        "PL3.1"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 P(x) = x[[sup:3]] - 4x、Q(x) = x[[sup:2]] - 2x 及 R(x) = x[[sup:2]] - 4。(a) 將三式因式分解；(b) 求三式的 HCF 與 LCM；(c) 驗證 HCF × LCM = P(x) × Q(x) × R(x) 是否成立，並以文字說明其原因。",
+        "options": null,
+        "answer": "(a) P = x(x-2)(x+2), Q = x(x-2), R = (x-2)(x+2); (b) HCF = (x-2), LCM = x(x-2)(x+2); (c) No (three expressions).",
+        "steps": [
+          "(a) 因式分解：P(x) = x(x[[sup:2]] - 4) = x(x - 2)(x + 2)；Q(x) = x(x - 2)；R(x) = (x - 2)(x + 2)。[1M]",
+          "R(x) 亦可寫作 (x - 2)(x + 2)，分解完成。[1M]",
+          "(b) 三式共同因子為 (x - 2)，取最低次冪，故 HCF = (x - 2)。[1A]",
+          "LCM 取全部因子最高次冪：x、(x - 2)、(x + 2)，故 LCM = x(x - 2)(x + 2)。[1A]",
+          "(c) 計算 P × Q × R = [x(x-2)(x+2)] · [x(x-2)] · [(x-2)(x+2)] = x[[sup:2]](x-2)[[sup:3]](x+2)[[sup:2]]，而 HCF × LCM = (x-2) · x(x-2)(x+2) = x(x-2)[[sup:2]](x+2)，兩者不相等。[1M]",
+          "原因：HCF × LCM = 兩式乘積的關係僅適用於兩個多項式；本題有三個多項式，故等式不成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given P(x) = x[[sup:3]] - 4x, Q(x) = x[[sup:2]] - 2x and R(x) = x[[sup:2]] - 4. (a) Factorise all three expressions; (b) find the HCF and LCM of all three; (c) check whether HCF × LCM = P(x) × Q(x) × R(x) holds, and explain the reason in words.",
+        "options": null,
+        "answer": "(a) P = x(x-2)(x+2), Q = x(x-2), R = (x-2)(x+2); (b) HCF = (x-2), LCM = x(x-2)(x+2); (c) No (three expressions).",
+        "steps": [
+          "(a) Factorise: P(x) = x(x[[sup:2]] - 4) = x(x - 2)(x + 2); Q(x) = x(x - 2); R(x) = (x - 2)(x + 2). [1M]",
+          "R(x) is also written as (x - 2)(x + 2), completing the factorisation. [1M]",
+          "(b) The factor common to all three is (x - 2); taking the lowest power gives HCF = (x - 2). [1A]",
+          "For the LCM take the highest power of every factor: x, (x - 2) and (x + 2), so LCM = x(x - 2)(x + 2). [1A]",
+          "(c) Compute P × Q × R = [x(x-2)(x+2)] · [x(x-2)] · [(x-2)(x+2)] = x[[sup:2]](x-2)[[sup:3]](x+2)[[sup:2]], whereas HCF × LCM = (x-2) · x(x-2)(x+2) = x(x-2)[[sup:2]](x+2); the two sides are not equal. [1M]",
+          "Reason: the identity HCF × LCM = product of the expressions holds only for two polynomials; here there are three, so the identity fails. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.2-1",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.2",
+      "tags": [
+        "PL3.2"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "把 [[f:(x+1)[[sup:2]]¦x+1]] 化簡（已知 x ≠ -1）。",
+        "options": {
+          "A": "x + 1",
+          "B": "x - 1",
+          "C": "(x+1)[[sup:2]]",
+          "D": "1"
+        },
+        "answer": "A",
+        "steps": [
+          "分子 (x+1)[[sup:2]] = (x+1)(x+1)，與分母共有一個因式 (x+1)。[1M]",
+          "消去公因式 (x+1) 後剩下 x+1，所以答案是 A。[1A]"
+        ],
+        "common_trap": "B：誤把 (x+1)[[sup:2]] 展開為 (x-1)(x+1)，符號出錯；C：未進行約簡，直接保留原平方項；D：誤以為分子分母相同，約去後剩下 1",
+        "distractor_notes": {
+          "B": "誤把 (x+1)[[sup:2]] 展開為 (x-1)(x+1)，符號出錯",
+          "C": "未進行約簡，直接保留原平方項",
+          "D": "誤以為分子分母相同，約去後剩下 1"
+        }
+      },
+      "emi": {
+        "stem": "Reduce [[f:(x+1)[[sup:2]]¦x+1]] to its simplest form, given x ≠ -1.",
+        "options": {
+          "A": "x + 1",
+          "B": "x - 1",
+          "C": "(x+1)[[sup:2]]",
+          "D": "1"
+        },
+        "answer": "A",
+        "steps": [
+          "The numerator (x+1)[[sup:2]] = (x+1)(x+1) shares a common factor (x+1) with the denominator. [1M]",
+          "Removing the common factor (x+1) leaves x+1, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.2-2",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.2",
+      "tags": [
+        "PL3.2"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 a ≠ b，求 [[f:a - b¦b - a]] 的值。",
+        "options": {
+          "A": "1",
+          "B": "-1",
+          "C": "0",
+          "D": "[[f:a - b¦b - a]]"
+        },
+        "answer": "B",
+        "steps": [
+          "b - a 與 a - b 互為相反數，即 b - a = -(a - b)。[1M]",
+          "因此分子分母相差一個負號，比值為 -1，故選 B。[1A]"
+        ],
+        "common_trap": "A：未察覺 a - b 與 b - a 符號相反，誤認兩者相等；C：誤以為分子分母互為相反數則比值為零；D：未化簡，保留原分式",
+        "distractor_notes": {
+          "A": "未察覺 a - b 與 b - a 符號相反，誤認兩者相等",
+          "C": "誤以為分子分母互為相反數則比值為零",
+          "D": "未化簡，保留原分式"
+        }
+      },
+      "emi": {
+        "stem": "Given a ≠ b, find the value of [[f:a - b¦b - a]].",
+        "options": {
+          "A": "1",
+          "B": "-1",
+          "C": "0",
+          "D": "[[f:a - b¦b - a]]"
+        },
+        "answer": "B",
+        "steps": [
+          "b - a and a - b are negatives of each other, so b - a = -(a - b). [1M]",
+          "The numerator and denominator differ only by a sign, giving a ratio of -1, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.2-3",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.2",
+      "tags": [
+        "PL3.2"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若 x ≠ 3，下列何者為 [[f:x[[sup:2]] - x - 6¦x - 3]] 的最簡形式？",
+        "options": {
+          "A": "x - 2",
+          "B": "x + 3",
+          "C": "x + 2",
+          "D": "x - 3"
+        },
+        "answer": "C",
+        "steps": [
+          "將 x[[sup:2]] - x - 6 拆成 (x - 3)(x + 2)。[1M]",
+          "分子分母的公因式 (x - 3) 可相消，餘下 x + 2，故答案為 C。[1A]"
+        ],
+        "common_trap": "A：因式分解時符號寫反，誤認 x + 2 為 x - 2；B：錯把因式之一寫成 x + 3，未檢驗 (-3) × 2 = -6 與 -3 + 2 = -1；D：誤約去 x，剩下常數項 -3",
+        "distractor_notes": {
+          "A": "因式分解時符號寫反，誤認 x + 2 為 x - 2",
+          "B": "錯把因式之一寫成 x + 3，未檢驗 (-3) × 2 = -6 與 -3 + 2 = -1",
+          "D": "誤約去 x，剩下常數項 -3"
+        }
+      },
+      "emi": {
+        "stem": "If x ≠ 3, which of the following is the simplest form of [[f:x[[sup:2]] - x - 6¦x - 3]]?",
+        "options": {
+          "A": "x - 2",
+          "B": "x + 3",
+          "C": "x + 2",
+          "D": "x - 3"
+        },
+        "answer": "C",
+        "steps": [
+          "Splitting x[[sup:2]] - x - 6 into (x - 3)(x + 2). [1M]",
+          "The common factor (x - 3) cancels out, leaving x + 2, so the answer is C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.2-4",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.2",
+      "tags": [
+        "PL3.2"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:(x[[sup:2]] - 4)(x + 3)¦(x - 2)(x[[sup:2]] + 2x - 3)]]，其中 x ≠ 2 且 x ≠ 1。",
+        "options": null,
+        "answer": "[[f:x + 2¦x - 1]]",
+        "steps": [
+          "因式分解：x[[sup:2]] - 4 = (x - 2)(x + 2)，x[[sup:2]] + 2x - 3 = (x + 3)(x - 1)。[1M]",
+          "代入並約去 (x - 2) 與 (x + 3)：原式 = [[f:(x - 2)(x + 2)(x + 3)¦(x - 2)(x + 3)(x - 1)]] = [[f:x + 2¦x - 1]]。[1M]",
+          "故化簡結果為 [[f:x + 2¦x - 1]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify [[f:(x[[sup:2]] - 4)(x + 3)¦(x - 2)(x[[sup:2]] + 2x - 3)]], where x ≠ 2 and x ≠ 1.",
+        "options": null,
+        "answer": "[[f:x + 2¦x - 1]]",
+        "steps": [
+          "Factorising: x[[sup:2]] - 4 = (x - 2)(x + 2) and x[[sup:2]] + 2x - 3 = (x + 3)(x - 1). [1M]",
+          "Substituting and cancelling (x - 2) and (x + 3) gives [[f:(x - 2)(x + 2)(x + 3)¦(x - 2)(x + 3)(x - 1)]] = [[f:x + 2¦x - 1]]. [1M]",
+          "Hence the simplified form is [[f:x + 2¦x - 1]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.2-5",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.2",
+      "tags": [
+        "PL3.2"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 x ≠ 3。試化簡 [[f:x[[sup:2]] - 5x + 6¦3 - x]]，並以最簡形式表示答案。",
+        "options": null,
+        "answer": "2 - x",
+        "steps": [
+          "把分子因式分解：x[[sup:2]] - 5x + 6 = (x - 2)(x - 3)。[1M]",
+          "留意分母 3 - x = -(x - 3)，故原式 = [[f:(x - 2)(x - 3)¦-(x - 3)]]。[1M]",
+          "消去 (x - 3) 並處理負號：-(x - 2) = 2 - x。[1M]",
+          "故最簡形式為 2 - x。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let x ≠ 3. Simplify [[f:x[[sup:2]] - 5x + 6¦3 - x]] and express the answer in simplest form.",
+        "options": null,
+        "answer": "2 - x",
+        "steps": [
+          "Factorising the numerator: x[[sup:2]] - 5x + 6 = (x - 2)(x - 3). [1M]",
+          "Note that 3 - x = -(x - 3), so the expression becomes [[f:(x - 2)(x - 3)¦-(x - 3)]]. [1M]",
+          "Cancel (x - 3) and handle the sign: -(x - 2) = 2 - x. [1M]",
+          "Hence the simplest form is 2 - x. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.2-6",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.2",
+      "tags": [
+        "PL3.2"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:x[[sup:2]] - 1¦x[[sup:2]] + 4x + 3]] × [[f:x + 3¦x - 1]]，其中 x ≠ 1、x ≠ -1 且 x ≠ -3。",
+        "options": null,
+        "answer": "1",
+        "steps": [
+          "因式分解：x[[sup:2]] - 1 = (x - 1)(x + 1)，x[[sup:2]] + 4x + 3 = (x + 1)(x + 3)。[1M]",
+          "相乘後約去 (x - 1)、(x + 1)、(x + 3)：原式 = [[f:(x - 1)(x + 1)(x + 3)¦(x + 1)(x + 3)(x - 1)]] = 1。[1M]",
+          "故化簡結果為 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify [[f:x[[sup:2]] - 1¦x[[sup:2]] + 4x + 3]] × [[f:x + 3¦x - 1]], where x ≠ 1, x ≠ -1 and x ≠ -3.",
+        "options": null,
+        "answer": "1",
+        "steps": [
+          "Factorising: x[[sup:2]] - 1 = (x - 1)(x + 1) and x[[sup:2]] + 4x + 3 = (x + 1)(x + 3). [1M]",
+          "Multiplying and cancelling (x - 1), (x + 1) and (x + 3) gives [[f:(x - 1)(x + 1)(x + 3)¦(x + 1)(x + 3)(x - 1)]] = 1. [1M]",
+          "Hence the simplified form is 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.2-7",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.2",
+      "tags": [
+        "PL3.2"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:x[[sup:2]] - 9¦2 - x]] ÷ [[f:x + 3¦x[[sup:2]] - 4]]，其中 x ≠ 2、x ≠ -2、x ≠ -3 且 x ≠ 3。請寫出化簡後的式子。",
+        "options": null,
+        "answer": "-(x - 3)(x + 2)",
+        "steps": [
+          "因式分解各部分：x[[sup:2]] - 9 = (x - 3)(x + 3)，x[[sup:2]] - 4 = (x - 2)(x + 2)。[1M]",
+          "把除法改寫為乘以倒數：原式 = [[f:(x - 3)(x + 3)¦2 - x]] × [[f:(x - 2)(x + 2)¦x + 3]]。[1M]",
+          "處理符號：2 - x = -(x - 2)，故原式 = [[f:(x - 3)(x + 3)¦-(x - 2)]] × [[f:(x - 2)(x + 2)¦x + 3]]。[1M]",
+          "約去 (x - 2)、(x + 3) 後得 -(x - 3)(x + 2)。[1M]",
+          "故化簡結果為 -(x - 3)(x + 2)，亦可寫作 (3 - x)(x + 2)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify [[f:x[[sup:2]] - 9¦2 - x]] ÷ [[f:x + 3¦x[[sup:2]] - 4]], where x ≠ 2, x ≠ -2, x ≠ -3 and x ≠ 3. Give the simplified expression.",
+        "options": null,
+        "answer": "-(x - 3)(x + 2)",
+        "steps": [
+          "Factorising each part: x[[sup:2]] - 9 = (x - 3)(x + 3) and x[[sup:2]] - 4 = (x - 2)(x + 2). [1M]",
+          "Rewriting division as multiplying by the reciprocal gives [[f:(x - 3)(x + 3)¦2 - x]] × [[f:(x - 2)(x + 2)¦x + 3]]. [1M]",
+          "Handling signs: 2 - x = -(x - 2), so the expression becomes [[f:(x - 3)(x + 3)¦-(x - 2)]] × [[f:(x - 2)(x + 2)¦x + 3]]. [1M]",
+          "Cancelling (x - 2) and (x + 3) gives -(x - 3)(x + 2). [1M]",
+          "Hence the simplified form is -(x - 3)(x + 2), equivalently (3 - x)(x + 2). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.3-1",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.3",
+      "tags": [
+        "PL3.3"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:1¦x-2]] + [[f:1¦x+3]] 至最簡分式。",
+        "options": {
+          "A": "[[f:2x+1¦(x-2)(x+3)]]",
+          "B": "[[f:2x-1¦(x-2)(x+3)]]",
+          "C": "[[f:2x¦(x-2)(x+3)]]",
+          "D": "[[f:2x+1¦x[[sup:2]]+1]]"
+        },
+        "answer": "A",
+        "steps": [
+          "通分，公分母為 (x-2)(x+3)，原式 = [[f:x+3¦(x-2)(x+3)]] + [[f:x-2¦(x-2)(x+3)]]。[1M]",
+          "合併分子得 [[f:(x+3)+(x-2)¦(x-2)(x+3)]] = [[f:2x+1¦(x-2)(x+3)]]，分子不能再約簡，選 A。[1A]"
+        ],
+        "common_trap": "B：分子符號寫反，誤得 2x-1；C：漏算常數項，分子誤為 2x；D：分母誤展開為 x[[sup:2]]+1，未保留因式",
+        "distractor_notes": {
+          "B": "分子符號寫反，誤得 2x-1",
+          "C": "漏算常數項，分子誤為 2x",
+          "D": "分母誤展開為 x[[sup:2]]+1，未保留因式"
+        }
+      },
+      "emi": {
+        "stem": "Simplify [[f:1¦x-2]] + [[f:1¦x+3]] and give the result in its simplest form.",
+        "options": {
+          "A": "[[f:2x+1¦(x-2)(x+3)]]",
+          "B": "[[f:2x-1¦(x-2)(x+3)]]",
+          "C": "[[f:2x¦(x-2)(x+3)]]",
+          "D": "[[f:2x+1¦x[[sup:2]]+1]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Use the common denominator (x-2)(x+3): the expression becomes [[f:x+3¦(x-2)(x+3)]] + [[f:x-2¦(x-2)(x+3)]]. [1M]",
+          "Combine the numerators: [[f:(x+3)+(x-2)¦(x-2)(x+3)]] = [[f:2x+1¦(x-2)(x+3)]], which cannot be cancelled further, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.3-2",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.3",
+      "tags": [
+        "PL3.3"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:2¦x]] - [[f:3¦x+4]]。",
+        "options": {
+          "A": "[[f:x-8¦x(x+4)]]",
+          "B": "[[f:8-x¦x(x+4)]]",
+          "C": "[[f:8+x¦x(x+4)]]",
+          "D": "[[f:8-x¦x(x-4)]]"
+        },
+        "answer": "B",
+        "steps": [
+          "公分母為 x(x+4)，原式 = [[f:2(x+4)¦x(x+4)]] - [[f:3x¦x(x+4)]]。[1M]",
+          "合併得 [[f:2x+8-3x¦x(x+4)]] = [[f:8-x¦x(x+4)]]，已為最簡，選 B。[1A]"
+        ],
+        "common_trap": "A：分子符號寫反，誤得 x-8；C：3x 變號誤算，分子誤為 8+x；D：分母第二因子誤寫為 x-4",
+        "distractor_notes": {
+          "A": "分子符號寫反，誤得 x-8",
+          "C": "3x 變號誤算，分子誤為 8+x",
+          "D": "分母第二因子誤寫為 x-4"
+        }
+      },
+      "emi": {
+        "stem": "Reduce [[f:2¦x]] - [[f:3¦x+4]] to a single fraction in its simplest form.",
+        "options": {
+          "A": "[[f:x-8¦x(x+4)]]",
+          "B": "[[f:8-x¦x(x+4)]]",
+          "C": "[[f:8+x¦x(x+4)]]",
+          "D": "[[f:8-x¦x(x-4)]]"
+        },
+        "answer": "B",
+        "steps": [
+          "The common denominator is x(x+4): the expression becomes [[f:2(x+4)¦x(x+4)]] - [[f:3x¦x(x+4)]]. [1M]",
+          "Combining gives [[f:2x+8-3x¦x(x+4)]] = [[f:8-x¦x(x+4)]], already in simplest form, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.3-3",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.3",
+      "tags": [
+        "PL3.3"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:1¦x-2]] + [[f:1¦x+2]] - [[f:4¦x[[sup:2]]-4]] 至最簡分式。",
+        "options": null,
+        "answer": "[[f:2¦x+2]]",
+        "steps": [
+          "因式分解 x[[sup:2]]-4 = (x-2)(x+2)，故公分母為 (x-2)(x+2)。[1M]",
+          "通分得 [[f:(x+2)+(x-2)-4¦(x-2)(x+2)]] = [[f:2x-4¦(x-2)(x+2)]]。[1M]",
+          "約去公因式 (x-2) 得 [[f:2(x-2)¦(x-2)(x+2)]] = [[f:2¦x+2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify [[f:1¦x-2]] + [[f:1¦x+2]] - [[f:4¦x[[sup:2]]-4]] and express the answer as a single fraction in its lowest terms.",
+        "options": null,
+        "answer": "[[f:2¦x+2]]",
+        "steps": [
+          "Factorise x[[sup:2]]-4 = (x-2)(x+2), so the common denominator is (x-2)(x+2). [1M]",
+          "Rewrite each term: [[f:(x+2)+(x-2)-4¦(x-2)(x+2)]] = [[f:2x-4¦(x-2)(x+2)]]. [1M]",
+          "Cancel the common factor (x-2): [[f:2(x-2)¦(x-2)(x+2)]] = [[f:2¦x+2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.3-4",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.3",
+      "tags": [
+        "PL3.3"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:1¦x[[sup:2]]-4]] + [[f:1¦x-2]]，其中 x ≠ 2 且 x ≠ -2。",
+        "options": {
+          "A": "[[f:2x¦(x-2)(x+2)]]",
+          "B": "[[f:x+1¦(x-2)(x+2)]]",
+          "C": "[[f:x+3¦x-2]]",
+          "D": "[[f:x+3¦(x-2)(x+2)]]"
+        },
+        "answer": "D",
+        "steps": [
+          "因式分解 x[[sup:2]]-4 = (x-2)(x+2)，公分母為 (x-2)(x+2)，第二項乘以 (x+2)。[1M]",
+          "合併得 [[f:1+(x+2)¦(x-2)(x+2)]] = [[f:x+3¦(x-2)(x+2)]]，分子無公因式可約，選 D。[1A]"
+        ],
+        "common_trap": "A：誤將兩分子直接相加為 2x；B：漏算 +2，分子誤為 x+1；C：漏乘分母 (x+2)，僅保留 x-2",
+        "distractor_notes": {
+          "A": "誤將兩分子直接相加為 2x",
+          "B": "漏算 +2，分子誤為 x+1",
+          "C": "漏乘分母 (x+2)，僅保留 x-2"
+        }
+      },
+      "emi": {
+        "stem": "Express [[f:1¦x[[sup:2]]-4]] + [[f:1¦x-2]] as a single fraction, given x ≠ 2 and x ≠ -2.",
+        "options": {
+          "A": "[[f:2x¦(x-2)(x+2)]]",
+          "B": "[[f:x+1¦(x-2)(x+2)]]",
+          "C": "[[f:x+3¦x-2]]",
+          "D": "[[f:x+3¦(x-2)(x+2)]]"
+        },
+        "answer": "D",
+        "steps": [
+          "Factorise x[[sup:2]]-4 = (x-2)(x+2); the common denominator is (x-2)(x+2) and the second term is multiplied by (x+2). [1M]",
+          "Combine: [[f:1+(x+2)¦(x-2)(x+2)]] = [[f:x+3¦(x-2)(x+2)]], with no common factor to cancel, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.3-5",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.3",
+      "tags": [
+        "PL3.3"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:3¦x-1]] - [[f:2¦x[[sup:2]]-1]] - [[f:1¦x+1]]，並指出約簡過程中所約去的公因式。",
+        "options": null,
+        "answer": "[[f:2¦x-1]]（約去公因式 (x+1)）",
+        "steps": [
+          "因式分解 x[[sup:2]]-1 = (x-1)(x+1)，公分母為 (x-1)(x+1)。[1M]",
+          "通分改寫：[[f:3(x+1)¦(x-1)(x+1)]] - [[f:2¦(x-1)(x+1)]] - [[f:x-1¦(x-1)(x+1)]]。[1M]",
+          "合併分子：3(x+1) - 2 - (x-1) = 3x+3-2-x+1 = 2x+2 = 2(x+1)。[1M]",
+          "約去公因式 (x+1) 得 [[f:2(x+1)¦(x-1)(x+1)]] = [[f:2¦x-1]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify [[f:3¦x-1]] - [[f:2¦x[[sup:2]]-1]] - [[f:1¦x+1]] and state the common factor cancelled during reduction.",
+        "options": null,
+        "answer": "[[f:2¦x-1]]（約去公因式 (x+1)）",
+        "steps": [
+          "Factorise x[[sup:2]]-1 = (x-1)(x+1); the common denominator is (x-1)(x+1). [1M]",
+          "Rewrite each term: [[f:3(x+1)¦(x-1)(x+1)]] - [[f:2¦(x-1)(x+1)]] - [[f:x-1¦(x-1)(x+1)]]. [1M]",
+          "Combine the numerators: 3(x+1) - 2 - (x-1) = 3x+3-2-x+1 = 2x+2 = 2(x+1). [1M]",
+          "Cancel the common factor (x+1): [[f:2(x+1)¦(x-1)(x+1)]] = [[f:2¦x-1]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.3-6",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.3",
+      "tags": [
+        "PL3.3"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:1¦x-3]] + [[f:1¦x[[sup:2]]+x-12]]，並由此解方程使該化簡式等於 0。",
+        "options": null,
+        "answer": "x = -5（x ≠ 3 且 x ≠ -4）",
+        "steps": [
+          "因式分解 x[[sup:2]]+x-12 = (x+4)(x-3)，故公分母為 (x-3)(x+4)。[1M]",
+          "改寫第一項為 [[f:x+4¦(x-3)(x+4)]]，第二項保留 [[f:1¦(x-3)(x+4)]]。[1M]",
+          "合併得 [[f:(x+4)+1¦(x-3)(x+4)]] = [[f:x+5¦(x-3)(x+4)]]。[1M]",
+          "令其等於 0，則分子 x+5=0，解得 x=-5。[1M]",
+          "檢驗 x=-5 不使分母為 0（x ≠ 3 且 x ≠ -4），故解為 x=-5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify [[f:1¦x-3]] + [[f:1¦x[[sup:2]]+x-12]], and hence solve the equation obtained by setting the simplified form equal to 0.",
+        "options": null,
+        "answer": "x = -5（x ≠ 3 且 x ≠ -4）",
+        "steps": [
+          "Factorise x[[sup:2]]+x-12 = (x+4)(x-3), so the common denominator is (x-3)(x+4). [1M]",
+          "Rewrite the first term as [[f:x+4¦(x-3)(x+4)]] and keep the second as [[f:1¦(x-3)(x+4)]]. [1M]",
+          "Combine: [[f:(x+4)+1¦(x-3)(x+4)]] = [[f:x+5¦(x-3)(x+4)]]. [1M]",
+          "Set this equal to 0: the numerator must vanish, so x+5=0 and x=-5. [1M]",
+          "Check that x=-5 does not make the denominator zero (x ≠ 3 and x ≠ -4), hence the solution is x=-5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "PL3.3-7",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "PL3.3",
+      "tags": [
+        "PL3.3"
+      ],
+      "l3_tab_id": "CPPLY-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 ([[f:1¦x-2]] - [[f:1¦x+2]]) ÷ ([[f:1¦x-2]] + [[f:1¦x+2]])，並求當 x=5 時該式之值。",
+        "options": null,
+        "answer": "[[f:2¦x]]；當 x=5 時其值為 [[f:2¦5]]",
+        "steps": [
+          "處理括號內通分，公分母為 (x-2)(x+2)。[1M]",
+          "分子的差：[[f:(x+2)-(x-2)¦(x-2)(x+2)]] = [[f:4¦(x-2)(x+2)]]。[1M]",
+          "分母的和：[[f:(x+2)+(x-2)¦(x-2)(x+2)]] = [[f:2x¦(x-2)(x+2)]]。[1M]",
+          "相除即乘以倒數：[[f:4¦(x-2)(x+2)]] × [[f:(x-2)(x+2)¦2x]] = [[f:4¦2x]] = [[f:2¦x]]。[1M]",
+          "代入 x=5 得 [[f:2¦5]]。[1M]",
+          "故化簡結果為 [[f:2¦x]]，當 x=5 時其值為 [[f:2¦5]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify ([[f:1¦x-2]] - [[f:1¦x+2]]) ÷ ([[f:1¦x-2]] + [[f:1¦x+2]]) and evaluate it at x=5.",
+        "options": null,
+        "answer": "[[f:2¦x]]；當 x=5 時其值為 [[f:2¦5]]",
+        "steps": [
+          "Within each bracket use the common denominator (x-2)(x+2). [1M]",
+          "The difference in the numerator: [[f:(x+2)-(x-2)¦(x-2)(x+2)]] = [[f:4¦(x-2)(x+2)]]. [1M]",
+          "The sum in the denominator: [[f:(x+2)+(x-2)¦(x-2)(x+2)]] = [[f:2x¦(x-2)(x+2)]]. [1M]",
+          "Divide by multiplying by the reciprocal: [[f:4¦(x-2)(x+2)]] × [[f:(x-2)(x+2)¦2x]] = [[f:4¦2x]] = [[f:2¦x]]. [1M]",
+          "Substitute x=5 to obtain [[f:2¦5]]. [1M]",
+          "Hence the simplified form is [[f:2¦x]] and its value at x=5 is [[f:2¦5]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-1",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T1",
+      "tags": [
+        "CPPLY-T1",
+        "CPPLY-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "展開 (2x - 1)(x + 3)(x - 2) 並按 x 的降冪排列。所得多項式為何？",
+        "options": {
+          "A": "2x[[sup:3]] + x[[sup:2]] - 13x + 6",
+          "B": "2x[[sup:3]] - 3x[[sup:2]] - 11x + 6",
+          "C": "2x[[sup:3]] + x[[sup:2]] + 13x - 6",
+          "D": "2x[[sup:3]] - x[[sup:2]] + 13x - 6"
+        },
+        "answer": "A",
+        "steps": [
+          "先乘前兩項：(2x - 1)(x + 3) = 2x[[sup:2]] + 5x - 3。[1M]",
+          "再乘 (x - 2) 得 2x[[sup:3]] + x[[sup:2]] - 13x + 6，故選 A。[1A]"
+        ],
+        "common_trap": "B：中間項 5x[[sup:2]] 與 -4x[[sup:2]] 合併時漏項，誤得 -3x[[sup:2]] 且一次項錯算；C：一次項與常數項符號全部相反；D：x[[sup:2]] 項符號寫反，且一次項、常數項符號亦錯",
+        "distractor_notes": {
+          "B": "中間項 5x[[sup:2]] 與 -4x[[sup:2]] 合併時漏項，誤得 -3x[[sup:2]] 且一次項錯算",
+          "C": "一次項與常數項符號全部相反",
+          "D": "x[[sup:2]] 項符號寫反，且一次項、常數項符號亦錯"
+        }
+      },
+      "emi": {
+        "stem": "Expand (2x - 1)(x + 3)(x - 2) and arrange in descending powers of x. Which polynomial is obtained?",
+        "options": {
+          "A": "2x[[sup:3]] + x[[sup:2]] - 13x + 6",
+          "B": "2x[[sup:3]] - 3x[[sup:2]] - 11x + 6",
+          "C": "2x[[sup:3]] + x[[sup:2]] + 13x - 6",
+          "D": "2x[[sup:3]] - x[[sup:2]] + 13x - 6"
+        },
+        "answer": "A",
+        "steps": [
+          "Multiply the first two factors: (2x - 1)(x + 3) = 2x[[sup:2]] + 5x - 3. [1M]",
+          "Then multiply by (x - 2) to obtain 2x[[sup:3]] + x[[sup:2]] - 13x + 6, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-2",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T2",
+      "tags": [
+        "CPPLY-T2",
+        "CPPLY-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求方程 x[[sup:3]] - 7x + 6 = 0 的所有實根。",
+        "options": {
+          "A": "x = -1, -2, 3",
+          "B": "x = -2, 1, 3",
+          "C": "x = -3, 1, 2",
+          "D": "x = -3, -1, 2"
+        },
+        "answer": "C",
+        "steps": [
+          "由因式定理 f(1) = 1 - 7 + 6 = 0，故 (x - 1) 為因式。[1M]",
+          "分解得 x[[sup:3]] - 7x + 6 = (x - 1)(x[[sup:2]] + x - 6) = (x - 1)(x + 3)(x - 2)，根為 -3, 1, 2，選 C。[1A]"
+        ],
+        "common_trap": "A：三個根的符號全部相反；B：將 -3 誤寫為 -2；D：正確保留 -3，但將 1 誤寫為 -1 且遺漏 1 此實根",
+        "distractor_notes": {
+          "A": "三個根的符號全部相反",
+          "B": "將 -3 誤寫為 -2",
+          "D": "正確保留 -3，但將 1 誤寫為 -1 且遺漏 1 此實根"
+        }
+      },
+      "emi": {
+        "stem": "Find all real roots of the equation x[[sup:3]] - 7x + 6 = 0.",
+        "options": {
+          "A": "x = -1, -2, 3",
+          "B": "x = -2, 1, 3",
+          "C": "x = -3, 1, 2",
+          "D": "x = -3, -1, 2"
+        },
+        "answer": "C",
+        "steps": [
+          "By the factor theorem f(1) = 1 - 7 + 6 = 0, so (x - 1) is a factor. [1M]",
+          "Factorising gives x[[sup:3]] - 7x + 6 = (x - 1)(x[[sup:2]] + x - 6) = (x - 1)(x + 3)(x - 2), roots are -3, 1, 2, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-3",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T2",
+      "tags": [
+        "CPPLY-T2",
+        "CPPLY-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - 2x[[sup:2]] - 5x + 6。已知 (x - 1) 為 f(x) 的因式。求方程 f(x) = 0 的所有實根。",
+        "options": null,
+        "answer": "x = -2, 1 or 3",
+        "steps": [
+          "由因式定理驗證 f(1) = 1 - 2 - 5 + 6 = 0，確認 (x - 1) 為因式。[1M]",
+          "進行除法得 f(x) = (x - 1)(x[[sup:2]] - x - 6) = (x - 1)(x - 3)(x + 2)。[1M]",
+          "故 x = -2、x = 1 或 x = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 2x[[sup:2]] - 5x + 6. Given that (x - 1) is a factor of f(x), find all real roots of f(x) = 0.",
+        "options": null,
+        "answer": "x = -2, 1 or 3",
+        "steps": [
+          "Verify by the factor theorem: f(1) = 1 - 2 - 5 + 6 = 0, confirming (x - 1) is a factor. [1M]",
+          "Dividing gives f(x) = (x - 1)(x[[sup:2]] - x - 6) = (x - 1)(x - 3)(x + 2). [1M]",
+          "Hence x = -2, x = 1 or x = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-4",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T1",
+      "tags": [
+        "CPPLY-T1",
+        "CPPLY-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "將 f(x) = 2x[[sup:3]] - 5x[[sup:2]] + 3x + 1 除以 (x - 2)。求商式 Q(x) 及餘數 R，並以 f(x) = (x - 2) · Q(x) + R 的形式表示。",
+        "options": null,
+        "answer": "Q(x) = 2x[[sup:2]] - x + 1, R = 3",
+        "steps": [
+          "以綜合除法（或長除法）設表，根為 2，係數 2, -5, 3, 1。[1M]",
+          "得商式 Q(x) = 2x[[sup:2]] - x + 1。[1M]",
+          "餘數 R = 3（亦可由餘式定理 f(2) = 16 - 20 + 6 + 1 = 3 驗證）。[1M]",
+          "故 f(x) = (x - 2)(2x[[sup:2]] - x + 1) + 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Divide f(x) = 2x[[sup:3]] - 5x[[sup:2]] + 3x + 1 by (x - 2). Find the quotient Q(x) and the remainder R, and express the result as f(x) = (x - 2) · Q(x) + R.",
+        "options": null,
+        "answer": "Q(x) = 2x[[sup:2]] - x + 1, R = 3",
+        "steps": [
+          "Set up synthetic division with root 2 and coefficients 2, -5, 3, 1. [1M]",
+          "The quotient is Q(x) = 2x[[sup:2]] - x + 1. [1M]",
+          "The remainder is R = 3 (verifiable via the remainder theorem: f(2) = 16 - 20 + 6 + 1 = 3). [1M]",
+          "Hence f(x) = (x - 2)(2x[[sup:2]] - x + 1) + 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-5",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T1",
+      "tags": [
+        "CPPLY-T1",
+        "CPPLY-T2",
+        "CPPLY-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = (x + 1)(x - 2)(x + k)，其中 k 為常數。已知 f(3) = 60。求 k 的值，並解方程 f(x) = 0。",
+        "options": null,
+        "answer": "k = 12; x = -12, -1 or 2",
+        "steps": [
+          "代入 x = 3：f(3) = (3 + 1)(3 - 2)(3 + k) = 4(3 + k)。[1M]",
+          "由 f(3) = 60 得 4(3 + k) = 60，解得 k = 12。[1M]",
+          "故 f(x) = (x + 1)(x - 2)(x + 12)。[1M]",
+          "令各因式為零：x + 1 = 0、x - 2 = 0、x + 12 = 0。[1M]",
+          "得 x = -12、x = -1 或 x = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = (x + 1)(x - 2)(x + k), where k is a constant. Given that f(3) = 60, find the value of k and solve the equation f(x) = 0.",
+        "options": null,
+        "answer": "k = 12; x = -12, -1 or 2",
+        "steps": [
+          "Substitute x = 3: f(3) = (3 + 1)(3 - 2)(3 + k) = 4(3 + k). [1M]",
+          "From f(3) = 60, we have 4(3 + k) = 60, giving k = 12. [1M]",
+          "Hence f(x) = (x + 1)(x - 2)(x + 12). [1M]",
+          "Set each factor equal to zero: x + 1 = 0, x - 2 = 0, x + 12 = 0. [1M]",
+          "Thus x = -12, x = -1 or x = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-6",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T2",
+      "tags": [
+        "CPPLY-T2",
+        "CPPLY-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] + ax[[sup:2]] - 11x + b。已知 (x - 2) 與 (x + 3) 均為 f(x) 的因式。求 a 與 b 的值，並解方程 f(x) = 0。",
+        "options": null,
+        "answer": "a = -4, b = 30; x = -3, 2 or 5",
+        "steps": [
+          "由因式定理，f(2) = 8 + 4a - 22 + b = 0，即 4a + b = 14。[1M]",
+          "又 f(-3) = -27 + 9a + 33 + b = 0，即 9a + b = -6。[1M]",
+          "兩式相減得 5a = -20，故 a = -4。[1M]",
+          "代入得 b = 14 - 4(-4) = 30。[1M]",
+          "故 f(x) = x[[sup:3]] - 4x[[sup:2]] - 11x + 30；已知兩根為 2 與 -3，由根積和 = -a = 4 得第三根 = 4 - 2 - (-3) = 5。[1M]",
+          "故 x = -3、x = 2 或 x = 5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] + ax[[sup:2]] - 11x + b. Given that both (x - 2) and (x + 3) are factors of f(x), find the values of a and b, and solve the equation f(x) = 0.",
+        "options": null,
+        "answer": "a = -4, b = 30; x = -3, 2 or 5",
+        "steps": [
+          "By the factor theorem, f(2) = 8 + 4a - 22 + b = 0, i.e. 4a + b = 14. [1M]",
+          "Also f(-3) = -27 + 9a + 33 + b = 0, i.e. 9a + b = -6. [1M]",
+          "Subtracting the two equations gives 5a = -20, so a = -4. [1M]",
+          "Substituting back gives b = 14 - 4(-4) = 30. [1M]",
+          "Hence f(x) = x[[sup:3]] - 4x[[sup:2]] - 11x + 30; with two known roots 2 and -3, the sum of roots = -a = 4 gives the third root = 4 - 2 - (-3) = 5. [1M]",
+          "Therefore x = -3, x = 2 or x = 5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-7",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T1",
+      "tags": [
+        "CPPLY-T1",
+        "CPPLY-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = (3x + 1)(x - 2) + k。已知 x = -1 為方程 f(x) = 0 的一個根。求 k 的值，並求方程的另一根。",
+        "options": null,
+        "answer": "k = -6; the other root is x = 8/3",
+        "steps": [
+          "因 x = -1 為根，代入 f(-1) = 0。[1M]",
+          "計算 (3(-1) + 1)(-1 - 2) = (-2)(-3) = 6。[1M]",
+          "由 6 + k = 0 得 k = -6。[1M]",
+          "展開 f(x) = (3x + 1)(x - 2) - 6 = 3x[[sup:2]] - 5x - 8。[1M]",
+          "分解得 3x[[sup:2]] - 5x - 8 = (x + 1)(3x - 8)，令各因式為零。[1M]",
+          "故另一根為 x = [[f:8¦3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = (3x + 1)(x - 2) + k. Given that x = -1 is a root of the equation f(x) = 0, find the value of k and determine the other root of the equation.",
+        "options": null,
+        "answer": "k = -6; the other root is x = 8/3",
+        "steps": [
+          "Since x = -1 is a root, substitute into f(-1) = 0. [1M]",
+          "Compute (3(-1) + 1)(-1 - 2) = (-2)(-3) = 6. [1M]",
+          "From 6 + k = 0, we get k = -6. [1M]",
+          "Expand f(x) = (3x + 1)(x - 2) - 6 = 3x[[sup:2]] - 5x - 8. [1M]",
+          "Factorise 3x[[sup:2]] - 5x - 8 = (x + 1)(3x - 8) and set each factor to zero. [1M]",
+          "Hence the other root is x = [[f:8¦3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-8",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T1",
+      "tags": [
+        "CPPLY-T1",
+        "CPPLY-T2",
+        "CPPLY-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 7,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:4]] - 5x[[sup:3]] + 5x[[sup:2]] + 5x - 6。\n(a) 求 f(1) 與 f(-1)，由此證明 (x - 1) 與 (x + 1) 均為 f(x) 的因式。\n(b) 將 f(x) 完全分解為一次因式的乘積。\n(c) 解方程 f(x) = 0。",
+        "options": null,
+        "answer": "x = -1, 1, 2 or 3",
+        "steps": [
+          "(a) f(1) = 1 - 5 + 5 + 5 - 6 = 0。[1M]",
+          "(a) f(-1) = 1 + 5 + 5 - 5 - 6 = 0。[1M]",
+          "(a) 由因式定理，(x - 1) 與 (x + 1) 均為 f(x) 的因式，即 (x[[sup:2]] - 1) 為因式。[1M]",
+          "(b) 以 (x[[sup:2]] - 1) 除 f(x)，得商式 x[[sup:2]] - 5x + 6。[1M]",
+          "(b) 分解 x[[sup:2]] - 5x + 6 = (x - 2)(x - 3)。[1M]",
+          "(b) 故 f(x) = (x - 1)(x + 1)(x - 2)(x - 3)。[1M]",
+          "(c) 解得 x = -1、x = 1、x = 2 或 x = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:4]] - 5x[[sup:3]] + 5x[[sup:2]] + 5x - 6.\n(a) Find f(1) and f(-1), and hence show that both (x - 1) and (x + 1) are factors of f(x).\n(b) Fully factorise f(x) into a product of linear factors.\n(c) Solve the equation f(x) = 0.",
+        "options": null,
+        "answer": "x = -1, 1, 2 or 3",
+        "steps": [
+          "(a) f(1) = 1 - 5 + 5 + 5 - 6 = 0. [1M]",
+          "(a) f(-1) = 1 + 5 + 5 - 5 - 6 = 0. [1M]",
+          "(a) By the factor theorem, both (x - 1) and (x + 1) are factors of f(x), so (x[[sup:2]] - 1) is a factor. [1M]",
+          "(b) Dividing f(x) by (x[[sup:2]] - 1) gives the quotient x[[sup:2]] - 5x + 6. [1M]",
+          "(b) Factorise x[[sup:2]] - 5x + 6 = (x - 2)(x - 3). [1M]",
+          "(b) Hence f(x) = (x - 1)(x + 1)(x - 2)(x - 3). [1M]",
+          "(c) The solutions are x = -1, x = 1, x = 2 or x = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-9",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T2",
+      "tags": [
+        "CPPLY-T2",
+        "CPPLY-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 x[[sup:2]] + x - 12 = 0。",
+        "options": {
+          "A": "x = 3 或 x = -4",
+          "B": "x = -3 或 x = 4",
+          "C": "x = 2 或 x = -6",
+          "D": "x = -2 或 x = 6"
+        },
+        "answer": "A",
+        "steps": [
+          "因式分解得 (x + 4)(x - 3) = 0。[1M]",
+          "故 x = -4 或 x = 3，選 A。[1A]"
+        ],
+        "common_trap": "B：兩根符號同時取反；C：誤將常數項 -12 拆為 2 與 -6；D：符號與數值組合同時出錯",
+        "distractor_notes": {
+          "B": "兩根符號同時取反",
+          "C": "誤將常數項 -12 拆為 2 與 -6",
+          "D": "符號與數值組合同時出錯"
+        }
+      },
+      "emi": {
+        "stem": "Solve the equation x[[sup:2]] + x - 12 = 0.",
+        "options": {
+          "A": "x = 3 or x = -4",
+          "B": "x = -3 or x = 4",
+          "C": "x = 2 or x = -6",
+          "D": "x = -2 or x = 6"
+        },
+        "answer": "A",
+        "steps": [
+          "Factorising gives (x + 4)(x - 3) = 0. [1M]",
+          "Hence x = -4 or x = 3, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-10",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T2",
+      "tags": [
+        "CPPLY-T2",
+        "CPPLY-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求方程 2x[[sup:3]] - 3x[[sup:2]] - 11x + 6 = 0 的所有實根。",
+        "options": null,
+        "answer": "x = -2, x = 1/2, x = 3",
+        "steps": [
+          "試 x = -2：f(-2) = -16 - 12 + 22 + 6 = 0，故 (x + 2) 為因式。[1M]",
+          "長除法得 f(x) = (x + 2)(2x[[sup:2]] - 7x + 3)，再分解為 (x + 2)(2x - 1)(x - 3)。[1M]",
+          "故實根為 x = -2、x = [[f:1¦2]]、x = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find all real roots of the equation 2x[[sup:3]] - 3x[[sup:2]] - 11x + 6 = 0.",
+        "options": null,
+        "answer": "x = -2, x = 1/2, x = 3",
+        "steps": [
+          "Test x = -2: f(-2) = -16 - 12 + 22 + 6 = 0, so (x + 2) is a factor. [1M]",
+          "Long division gives f(x) = (x + 2)(2x[[sup:2]] - 7x + 3) = (x + 2)(2x - 1)(x - 3). [1M]",
+          "Hence the real roots are x = -2, x = [[f:1¦2]] and x = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-11",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T1",
+      "tags": [
+        "CPPLY-T1",
+        "CPPLY-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 x = 2 是方程 x[[sup:3]] - 4x[[sup:2]] + 5x - 2 = 0 的一個根。利用此條件，求該方程的所有實根（含重根）。",
+        "options": null,
+        "answer": "x = 1 (double root) or x = 2",
+        "steps": [
+          "由因式定理，(x - 2) 為 f(x) 的因式。[1M]",
+          "長除法：x[[sup:3]] - 4x[[sup:2]] + 5x - 2 = (x - 2)(x[[sup:2]] - 2x + 1)。[1M]",
+          "再分解 x[[sup:2]] - 2x + 1 = (x - 1)[[sup:2]]。[1M]",
+          "故實根為 x = 1（二重）或 x = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "It is given that x = 2 is a root of x[[sup:3]] - 4x[[sup:2]] + 5x - 2 = 0. Using this fact, find all real roots of the equation, including any repeated roots.",
+        "options": null,
+        "answer": "x = 1 (double root) or x = 2",
+        "steps": [
+          "By the factor theorem, (x - 2) is a factor of f(x). [1M]",
+          "Long division gives x[[sup:3]] - 4x[[sup:2]] + 5x - 2 = (x - 2)(x[[sup:2]] - 2x + 1). [1M]",
+          "Further factorise x[[sup:2]] - 2x + 1 = (x - 1)[[sup:2]]. [1M]",
+          "Hence the real roots are x = 1 (double) and x = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-12",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T1",
+      "tags": [
+        "CPPLY-T1",
+        "CPPLY-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = (x - 1)(x + 2)(x - 3) - 6。\n(a) 展開 f(x) 並寫成 ax[[sup:3]] + bx[[sup:2]] + cx + d 的形式。\n(b) 由此解方程 f(x) = 0。",
+        "options": null,
+        "answer": "(a) f(x) = x[[sup:3]] - 2x[[sup:2]] - 5x; (b) x = 0 or x = 1 + sqrt(6) or x = 1 - sqrt(6)",
+        "steps": [
+          "先展開 (x - 1)(x + 2) = x[[sup:2]] + x - 2。[1M]",
+          "再乘以 (x - 3) 得 x[[sup:3]] - 2x[[sup:2]] - 5x + 6。[1M]",
+          "故 f(x) = x[[sup:3]] - 2x[[sup:2]] - 5x + 6 - 6 = x[[sup:3]] - 2x[[sup:2]] - 5x。[1M]",
+          "因式分解 f(x) = x(x[[sup:2]] - 2x - 5)，故 x = 0 或 x[[sup:2]] - 2x - 5 = 0。[1M]",
+          "解二次方程得 x = 1 ± [[r:6]]，故解為 x = 0 或 x = 1 ± [[r:6]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = (x - 1)(x + 2)(x - 3) - 6.\n(a) Expand f(x) and write it in the form ax[[sup:3]] + bx[[sup:2]] + cx + d.\n(b) Hence solve the equation f(x) = 0.",
+        "options": null,
+        "answer": "(a) f(x) = x[[sup:3]] - 2x[[sup:2]] - 5x; (b) x = 0 or x = 1 + sqrt(6) or x = 1 - sqrt(6)",
+        "steps": [
+          "First expand (x - 1)(x + 2) = x[[sup:2]] + x - 2. [1M]",
+          "Then multiply by (x - 3) to obtain x[[sup:3]] - 2x[[sup:2]] - 5x + 6. [1M]",
+          "Hence f(x) = x[[sup:3]] - 2x[[sup:2]] - 5x + 6 - 6 = x[[sup:3]] - 2x[[sup:2]] - 5x. [1M]",
+          "Factorise f(x) = x(x[[sup:2]] - 2x - 5), so x = 0 or x[[sup:2]] - 2x - 5 = 0. [1M]",
+          "Solving the quadratic gives x = 1 ± [[r:6]], so the solutions are x = 0 or x = 1 ± [[r:6]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-13",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T2",
+      "tags": [
+        "CPPLY-T2",
+        "CPPLY-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知多項式 f(x) = x[[sup:3]] + kx[[sup:2]] - 7x + 6 可被 (x - 1) 整除。\n(a) 求 k 的值。\n(b) 由此解方程 f(x) = 0。",
+        "options": null,
+        "answer": "(a) k = 0; (b) x = -3 or x = 1 or x = 2",
+        "steps": [
+          "由因式定理，f(1) = 1 + k - 7 + 6 = 0。[1M]",
+          "解得 k = 0。[1A]",
+          "故 f(x) = x[[sup:3]] - 7x + 6 = (x - 1)(x[[sup:2]] + x - 6)。[1M]",
+          "再分解 x[[sup:2]] + x - 6 = (x + 3)(x - 2)。[1M]",
+          "所以 f(x) = 0 之解為 x = -3、x = 1、x = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "It is given that the polynomial f(x) = x[[sup:3]] + kx[[sup:2]] - 7x + 6 is divisible by (x - 1).\n(a) Find the value of k.\n(b) Hence solve the equation f(x) = 0.",
+        "options": null,
+        "answer": "(a) k = 0; (b) x = -3 or x = 1 or x = 2",
+        "steps": [
+          "By the factor theorem, f(1) = 1 + k - 7 + 6 = 0. [1M]",
+          "Hence k = 0. [1A]",
+          "So f(x) = x[[sup:3]] - 7x + 6 = (x - 1)(x[[sup:2]] + x - 6). [1M]",
+          "Further factorise x[[sup:2]] + x - 6 = (x + 3)(x - 2). [1M]",
+          "Therefore the solutions of f(x) = 0 are x = -3, x = 1 and x = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-14",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T1",
+      "tags": [
+        "CPPLY-T1",
+        "CPPLY-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] + ax[[sup:2]] + bx - 6。已知 f(x) 可被 (x - 1) 整除，且當 f(x) 除以 (x + 2) 時餘數為 12。\n(a) 求 a 與 b 的值。\n(b) 由此將 f(x) 完全因式分解。",
+        "options": null,
+        "answer": "(a) a = 6, b = -1; (b) f(x) = (x - 1)(x + 1)(x + 6)",
+        "steps": [
+          "由整除性：f(1) = 1 + a + b - 6 = 0，即 a + b = 5。[1M]",
+          "由餘式定理：f(-2) = -8 + 4a - 2b - 6 = 12，即 2a - b = 13。[1M]",
+          "兩式相加得 3a = 18，故 a = 6，b = -1。[1M]",
+          "故 f(x) = x[[sup:3]] + 6x[[sup:2]] - x - 6 = (x - 1)(x[[sup:2]] + 7x + 6)。[1M]",
+          "再分解 x[[sup:2]] + 7x + 6 = (x + 1)(x + 6)。[1M]",
+          "所以 f(x) = (x - 1)(x + 1)(x + 6)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] + ax[[sup:2]] + bx - 6. It is given that f(x) is divisible by (x - 1), and that when f(x) is divided by (x + 2) the remainder is 12.\n(a) Find the values of a and b.\n(b) Hence factorise f(x) completely.",
+        "options": null,
+        "answer": "(a) a = 6, b = -1; (b) f(x) = (x - 1)(x + 1)(x + 6)",
+        "steps": [
+          "By divisibility: f(1) = 1 + a + b - 6 = 0, so a + b = 5. [1M]",
+          "By the remainder theorem: f(-2) = -8 + 4a - 2b - 6 = 12, so 2a - b = 13. [1M]",
+          "Adding the two equations gives 3a = 18, hence a = 6 and b = -1. [1M]",
+          "Thus f(x) = x[[sup:3]] + 6x[[sup:2]] - x - 6 = (x - 1)(x[[sup:2]] + 7x + 6). [1M]",
+          "Further factorise x[[sup:2]] + 7x + 6 = (x + 1)(x + 6). [1M]",
+          "Therefore f(x) = (x - 1)(x + 1)(x + 6). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPPLY-INT-15",
+      "unit_code": "S4_MATH_POLY",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPPLY-T1",
+      "tags": [
+        "CPPLY-T1",
+        "CPPLY-T2",
+        "CPPLY-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 7,
+      "est_minutes": 8,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = 2x[[sup:3]] + px[[sup:2]] + qx - 4。當 f(x) 除以 (x - 1) 時餘數為 -9；當 f(x) 除以 (x + 1) 時餘數為 3。\n(a) 求 p 與 q 的值。\n(b) 將 f(x) 完全因式分解。\n(c) 由此解不等式 f(x) ≥ 0。",
+        "options": null,
+        "answer": "(a) p = 1, q = -8; (b) f(x) = (x + 2)(2x + 1)(x - 2); (c) -2 <= x <= -1/2 or x >= 2",
+        "steps": [
+          "由餘式定理：f(1) = 2 + p + q - 4 = -9，即 p + q = -7。[1M]",
+          "又 f(-1) = -2 + p - q - 4 = 3，即 p - q = 9。[1M]",
+          "兩式相加得 2p = 2，故 p = 1，q = -8。[1M]",
+          "故 f(x) = 2x[[sup:3]] + x[[sup:2]] - 8x - 4。試 f(-2) = -16 + 4 + 16 - 4 = 0，故 (x + 2) 為因式。[1M]",
+          "長除法得 f(x) = (x + 2)(2x[[sup:2]] - 3x - 2) = (x + 2)(2x + 1)(x - 2)。[1M]",
+          "故方程 f(x) = 0 之根為 x = -2、x = -[[f:1¦2]]、x = 2。[1A]",
+          "由符號分析，f(x) ≥ 0 之解為 -2 ≤ x ≤ -[[f:1¦2]] 或 x ≥ 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = 2x[[sup:3]] + px[[sup:2]] + qx - 4. When f(x) is divided by (x - 1), the remainder is -9; when f(x) is divided by (x + 1), the remainder is 3.\n(a) Find the values of p and q.\n(b) Factorise f(x) completely.\n(c) Hence solve the inequality f(x) ≥ 0.",
+        "options": null,
+        "answer": "(a) p = 1, q = -8; (b) f(x) = (x + 2)(2x + 1)(x - 2); (c) -2 <= x <= -1/2 or x >= 2",
+        "steps": [
+          "By the remainder theorem: f(1) = 2 + p + q - 4 = -9, so p + q = -7. [1M]",
+          "Also f(-1) = -2 + p - q - 4 = 3, so p - q = 9. [1M]",
+          "Adding the two equations gives 2p = 2, hence p = 1 and q = -8. [1M]",
+          "Thus f(x) = 2x[[sup:3]] + x[[sup:2]] - 8x - 4. Testing f(-2) = -16 + 4 + 16 - 4 = 0, so (x + 2) is a factor. [1M]",
+          "Long division gives f(x) = (x + 2)(2x[[sup:2]] - 3x - 2) = (x + 2)(2x + 1)(x - 2). [1M]",
+          "Hence the roots of f(x) = 0 are x = -2, x = -[[f:1¦2]] and x = 2. [1A]",
+          "By sign analysis, the solution of f(x) ≥ 0 is -2 ≤ x ≤ -[[f:1¦2]] or x ≥ 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    }
+  ]
+}

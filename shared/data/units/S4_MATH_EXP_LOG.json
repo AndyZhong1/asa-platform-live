@@ -1,0 +1,3910 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "S4_MATH_EXP_LOG",
+  "track": "Core",
+  "domain_zh": "數與代數",
+  "domain_en": "Number and Algebra",
+  "title_zh": "指數函數與對數函數",
+  "title_en": "Exponential and Logarithmic Functions",
+  "grade_range": [
+    "S4",
+    "S5"
+  ],
+  "status": "ready",
+  "question_count": 78,
+  "stats": {
+    "question_count": 78,
+    "cmi_count": 78,
+    "emi_count": 78,
+    "bilingual_count": 78,
+    "mc_count": 31,
+    "short_count": 36,
+    "long_count": 11,
+    "structured_count": 0,
+    "steps_cmi_count": 78,
+    "steps_emi_count": 78,
+    "trap_cmi_count": 31,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 27,
+      "challenge": 3,
+      "integrated": 14,
+      "standard": 34
+    }
+  },
+  "questions": [
+    {
+      "id": "EL1.1-1",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.1",
+      "tags": [
+        "EL1.1"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:a[[sup:-2]] × a[[sup:3]]¦a[[sup:-1]]]]，並以正指數表示答案。",
+        "options": {
+          "A": "a[[sup:2]]",
+          "B": "a[[sup:0]]",
+          "C": "a[[sup:6]]",
+          "D": "a[[sup:-6]]"
+        },
+        "answer": "A",
+        "steps": [
+          "應用指數定律：a[[sup:-2]] × a[[sup:3]] = a[[sup:-2+3]] = a[[sup:1]]，而 [[f:a[[sup:1]]¦a[[sup:-1]]]] = a[[sup:1-(-1)]] = a[[sup:2]]。[1M]",
+          "故答案為 a[[sup:2]]，選 A。[1A]"
+        ],
+        "common_trap": "B：將 [[f:1¦a[[sup:-1]]]] 誤為 [[f:1¦a]]，指數取 -1 而非 +1，得 -2+3-1 = 0；C：把指數相加誤為指數相乘，得 (-2)(3)(-1) = 6；D：把指數相乘並出現符號錯誤，得 -6",
+        "distractor_notes": {
+          "B": "將 [[f:1¦a[[sup:-1]]]] 誤為 [[f:1¦a]]，指數取 -1 而非 +1，得 -2+3-1 = 0",
+          "C": "把指數相加誤為指數相乘，得 (-2)(3)(-1) = 6",
+          "D": "把指數相乘並出現符號錯誤，得 -6"
+        }
+      },
+      "emi": {
+        "stem": "Simplify [[f:a[[sup:-2]] × a[[sup:3]]¦a[[sup:-1]]]] and express the answer using a positive index.",
+        "options": {
+          "A": "a[[sup:2]]",
+          "B": "a[[sup:0]]",
+          "C": "a[[sup:6]]",
+          "D": "a[[sup:-6]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Applying index laws: a[[sup:-2]] × a[[sup:3]] = a[[sup:-2+3]] = a[[sup:1]], and [[f:a[[sup:1]]¦a[[sup:-1]]]] = a[[sup:1-(-1)]] = a[[sup:2]]. [1M]",
+          "Hence the answer is a[[sup:2]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.1-2",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.1",
+      "tags": [
+        "EL1.1"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "將 x[[sup:[[f:1¦2]]]] × x[[sup:[[f:1¦3]]]] 寫成 x 的單一冪。",
+        "options": {
+          "A": "x[[sup:[[f:1¦6]]]]",
+          "B": "x[[sup:[[f:2¦5]]]]",
+          "C": "x[[sup:[[f:6¦5]]]]",
+          "D": "x[[sup:[[f:5¦6]]]]"
+        },
+        "answer": "D",
+        "steps": [
+          "同底冪相乘，指數相加：x[[sup:[[f:1¦2]]]] × x[[sup:[[f:1¦3]]]] = x[[sup:[[f:1¦2]]+[[f:1¦3]]]] = x[[sup:[[f:3+2¦6]]]] = x[[sup:[[f:5¦6]]]]。[1M]",
+          "故答案為 x[[sup:[[f:5¦6]]]]，選 D。[1A]"
+        ],
+        "common_trap": "A：把指數相乘，得 [[f:1¦2]] × [[f:1¦3]] = [[f:1¦6]]；B：分子分母各自相加，得 [[f:1+1¦2+3]] = [[f:2¦5]]；C：把正確結果 [[f:5¦6]] 倒置為 [[f:6¦5]]",
+        "distractor_notes": {
+          "A": "把指數相乘，得 [[f:1¦2]] × [[f:1¦3]] = [[f:1¦6]]",
+          "B": "分子分母各自相加，得 [[f:1+1¦2+3]] = [[f:2¦5]]",
+          "C": "把正確結果 [[f:5¦6]] 倒置為 [[f:6¦5]]"
+        }
+      },
+      "emi": {
+        "stem": "Express x[[sup:[[f:1¦2]]]] × x[[sup:[[f:1¦3]]]] as a single power of x.",
+        "options": {
+          "A": "x[[sup:[[f:1¦6]]]]",
+          "B": "x[[sup:[[f:2¦5]]]]",
+          "C": "x[[sup:[[f:6¦5]]]]",
+          "D": "x[[sup:[[f:5¦6]]]]"
+        },
+        "answer": "D",
+        "steps": [
+          "For the product of powers with the same base, add the indices: x[[sup:[[f:1¦2]]]] × x[[sup:[[f:1¦3]]]] = x[[sup:[[f:1¦2]]+[[f:1¦3]]]] = x[[sup:[[f:3+2¦6]]]] = x[[sup:[[f:5¦6]]]]. [1M]",
+          "Hence the answer is x[[sup:[[f:5¦6]]]], so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.1-3",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.1",
+      "tags": [
+        "EL1.1"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 ([[f:a[[sup:-3]]¦a[[sup:2]]]])[[sup:-2]]，並以正指數表示答案。",
+        "options": {
+          "A": "a[[sup:-10]]",
+          "B": "a[[sup:10]]",
+          "C": "a[[sup:2]]",
+          "D": "a[[sup:-7]]"
+        },
+        "answer": "B",
+        "steps": [
+          "先化括號內：[[f:a[[sup:-3]]¦a[[sup:2]]]] = a[[sup:-3-2]] = a[[sup:-5]]，再施外層冪：(a[[sup:-5]])[[sup:-2]] = a[[sup:-5 × (-2)]] = a[[sup:10]]。[1M]",
+          "故答案為 a[[sup:10]]，選 B。[1A]"
+        ],
+        "common_trap": "A：外層冪的負號遺漏，誤算 (a[[sup:-5]])[[sup:-2]] = a[[sup:-5 × 2]] = a[[sup:-10]]；C：除法誤為加法，a[[sup:-3+2]] = a[[sup:-1]]，再 (a[[sup:-1]])[[sup:-2]] = a[[sup:2]]；D：把外層冪誤為指數相加，a[[sup:-5+(-2)]] = a[[sup:-7]]",
+        "distractor_notes": {
+          "A": "外層冪的負號遺漏，誤算 (a[[sup:-5]])[[sup:-2]] = a[[sup:-5 × 2]] = a[[sup:-10]]",
+          "C": "除法誤為加法，a[[sup:-3+2]] = a[[sup:-1]]，再 (a[[sup:-1]])[[sup:-2]] = a[[sup:2]]",
+          "D": "把外層冪誤為指數相加，a[[sup:-5+(-2)]] = a[[sup:-7]]"
+        }
+      },
+      "emi": {
+        "stem": "Simplify ([[f:a[[sup:-3]]¦a[[sup:2]]]])[[sup:-2]], giving the answer with a positive index.",
+        "options": {
+          "A": "a[[sup:-10]]",
+          "B": "a[[sup:10]]",
+          "C": "a[[sup:2]]",
+          "D": "a[[sup:-7]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Simplify inside the brackets first: [[f:a[[sup:-3]]¦a[[sup:2]]]] = a[[sup:-3-2]] = a[[sup:-5]], then apply the outer power: (a[[sup:-5]])[[sup:-2]] = a[[sup:-5 × (-2)]] = a[[sup:10]]. [1M]",
+          "Hence the answer is a[[sup:10]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.1-4",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.1",
+      "tags": [
+        "EL1.1"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:x[[sup:-[[f:1¦2]]]] · x[[sup:[[f:3¦2]]]]¦x[[sup:-[[f:1¦4]]]]]]，並以正指數表示答案。",
+        "options": null,
+        "answer": "x[[sup:[[f:5¦4]]]]",
+        "steps": [
+          "合併分子指數：x[[sup:-[[f:1¦2]]+[[f:3¦2]]]] = x[[sup:1]]。[1M]",
+          "除以 x[[sup:-[[f:1¦4]]]]：x[[sup:1-(-[[f:1¦4]])]] = x[[sup:[[f:5¦4]]]]。[1M]",
+          "故答案為 x[[sup:[[f:5¦4]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify [[f:x[[sup:-[[f:1¦2]]]] · x[[sup:[[f:3¦2]]]]¦x[[sup:-[[f:1¦4]]]]]] and write the result using a positive index.",
+        "options": null,
+        "answer": "x[[sup:[[f:5¦4]]]]",
+        "steps": [
+          "Combine the indices in the numerator: x[[sup:-[[f:1¦2]]+[[f:3¦2]]]] = x[[sup:1]]. [1M]",
+          "Divide by x[[sup:-[[f:1¦4]]]]: x[[sup:1-(-[[f:1¦4]])]] = x[[sup:[[f:5¦4]]]]. [1M]",
+          "Hence the answer is x[[sup:[[f:5¦4]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.1-5",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.1",
+      "tags": [
+        "EL1.1"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 (a[[sup:[[f:2¦3]]]] b[[sup:-[[f:1¦2]]]])[[sup:6]] ÷ (a[[sup:[[f:1¦3]]]] b[[sup:-[[f:1¦3]]]])[[sup:3]]，並以正指數表示答案。",
+        "options": null,
+        "answer": "[[f:a[[sup:3]]¦b[[sup:2]]]]",
+        "steps": [
+          "展開左方：(a[[sup:[[f:2¦3]]]])[[sup:6]] (b[[sup:-[[f:1¦2]]]])[[sup:6]] = a[[sup:4]] b[[sup:-3]]。[1M]",
+          "展開右方：(a[[sup:[[f:1¦3]]]])[[sup:3]] (b[[sup:-[[f:1¦3]]]])[[sup:3]] = a[[sup:1]] b[[sup:-1]]。[1M]",
+          "相除合併：[[f:a[[sup:4]] b[[sup:-3]]¦a[[sup:1]] b[[sup:-1]]]] = a[[sup:4-1]] b[[sup:-3-(-1)]] = a[[sup:3]] b[[sup:-2]]。[1M]",
+          "以正指數表示：[[f:a[[sup:3]]¦b[[sup:2]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify (a[[sup:[[f:2¦3]]]] b[[sup:-[[f:1¦2]]]])[[sup:6]] ÷ (a[[sup:[[f:1¦3]]]] b[[sup:-[[f:1¦3]]]])[[sup:3]], expressing the answer with positive indices.",
+        "options": null,
+        "answer": "[[f:a[[sup:3]]¦b[[sup:2]]]]",
+        "steps": [
+          "Expand the left factor: (a[[sup:[[f:2¦3]]]])[[sup:6]] (b[[sup:-[[f:1¦2]]]])[[sup:6]] = a[[sup:4]] b[[sup:-3]]. [1M]",
+          "Expand the right factor: (a[[sup:[[f:1¦3]]]])[[sup:3]] (b[[sup:-[[f:1¦3]]]])[[sup:3]] = a[[sup:1]] b[[sup:-1]]. [1M]",
+          "Divide and combine: [[f:a[[sup:4]] b[[sup:-3]]¦a[[sup:1]] b[[sup:-1]]]] = a[[sup:4-1]] b[[sup:-3-(-1)]] = a[[sup:3]] b[[sup:-2]]. [1M]",
+          "Express with positive indices: [[f:a[[sup:3]]¦b[[sup:2]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.1-6",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.1",
+      "tags": [
+        "EL1.1"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 ([[f:x[[sup:-[[f:3¦4]]]]¦x[[sup:[[f:1¦4]]]]]])[[sup:-[[f:2¦3]]]]，並以正指數表示答案。",
+        "options": null,
+        "answer": "x[[sup:[[f:2¦3]]]]",
+        "steps": [
+          "合併括號內指數：[[f:x[[sup:-[[f:3¦4]]]]¦x[[sup:[[f:1¦4]]]]]] = x[[sup:-[[f:3¦4]]-[[f:1¦4]]]] = x[[sup:-1]]。[1M]",
+          "施以外層冪：(x[[sup:-1]])[[sup:-[[f:2¦3]]]] = x[[sup:-1 × (-[[f:2¦3]])]] = x[[sup:[[f:2¦3]]]]。[1M]",
+          "故答案為 x[[sup:[[f:2¦3]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify ([[f:x[[sup:-[[f:3¦4]]]]¦x[[sup:[[f:1¦4]]]]]])[[sup:-[[f:2¦3]]]] and express the answer with a positive index.",
+        "options": null,
+        "answer": "x[[sup:[[f:2¦3]]]]",
+        "steps": [
+          "Combine the indices inside the brackets: [[f:x[[sup:-[[f:3¦4]]]]¦x[[sup:[[f:1¦4]]]]]] = x[[sup:-[[f:3¦4]]-[[f:1¦4]]]] = x[[sup:-1]]. [1M]",
+          "Apply the outer power: (x[[sup:-1]])[[sup:-[[f:2¦3]]]] = x[[sup:-1 × (-[[f:2¦3]])]] = x[[sup:[[f:2¦3]]]]. [1M]",
+          "Hence the answer is x[[sup:[[f:2¦3]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.1-7",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.1",
+      "tags": [
+        "EL1.1"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 a = x[[sup:-[[f:2¦3]]]] 及 b = x[[sup:[[f:1¦6]]]]。把 [[f:a[[sup:3]] b[[sup:4]]¦[[r:x]]]] 寫成 x 的單一冪且以正指數表示，並由此求當 x = 8 時的值。",
+        "options": null,
+        "answer": "[[f:1¦x[[sup:[[f:11¦6]]]]]]；當 x = 8 時為 [[f:[[r:2]]¦64]]",
+        "steps": [
+          "代入並化簡：a[[sup:3]] = (x[[sup:-[[f:2¦3]]]])[[sup:3]] = x[[sup:-2]]，b[[sup:4]] = (x[[sup:[[f:1¦6]]]])[[sup:4]] = x[[sup:[[f:2¦3]]]]。[1M]",
+          "把 [[r:x]] 寫成 x[[sup:[[f:1¦2]]]]。[1M]",
+          "合併指數：x[[sup:-2+[[f:2¦3]]-[[f:1¦2]]]] = x[[sup:[[f:-12+4-3¦6]]]] = x[[sup:-[[f:11¦6]]]]。[1M]",
+          "以正指數表示：[[f:1¦x[[sup:[[f:11¦6]]]]]]。[1M]",
+          "代入 x = 8 = 2[[sup:3]]：x[[sup:[[f:11¦6]]]] = (2[[sup:3]])[[sup:[[f:11¦6]]]] = 2[[sup:[[f:11¦2]]]] = 32[[r:2]]。[1M]",
+          "故 [[f:1¦x[[sup:[[f:11¦6]]]]]] = [[f:1¦32[[r:2]]]] = [[f:[[r:2]]¦64]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let a = x[[sup:-[[f:2¦3]]]] and b = x[[sup:[[f:1¦6]]]]. Express [[f:a[[sup:3]] b[[sup:4]]¦[[r:x]]]] as a single power of x with a positive index, and hence evaluate it when x = 8.",
+        "options": null,
+        "answer": "[[f:1¦x[[sup:[[f:11¦6]]]]]]；當 x = 8 時為 [[f:[[r:2]]¦64]]",
+        "steps": [
+          "Substitute and simplify: a[[sup:3]] = (x[[sup:-[[f:2¦3]]]])[[sup:3]] = x[[sup:-2]] and b[[sup:4]] = (x[[sup:[[f:1¦6]]]])[[sup:4]] = x[[sup:[[f:2¦3]]]]. [1M]",
+          "Write [[r:x]] as x[[sup:[[f:1¦2]]]]. [1M]",
+          "Combine the indices: x[[sup:-2+[[f:2¦3]]-[[f:1¦2]]]] = x[[sup:[[f:-12+4-3¦6]]]] = x[[sup:-[[f:11¦6]]]]. [1M]",
+          "Express with a positive index: [[f:1¦x[[sup:[[f:11¦6]]]]]]. [1M]",
+          "Substitute x = 8 = 2[[sup:3]]: x[[sup:[[f:11¦6]]]] = (2[[sup:3]])[[sup:[[f:11¦6]]]] = 2[[sup:[[f:11¦2]]]] = 32[[r:2]]. [1M]",
+          "Hence [[f:1¦x[[sup:[[f:11¦6]]]]]] = [[f:1¦32[[r:2]]]] = [[f:[[r:2]]¦64]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.2-1",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.2",
+      "tags": [
+        "EL1.2"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求滿足 5[[sup:x-2]] = 125 的 x 值。",
+        "options": {
+          "A": "x = 5",
+          "B": "x = 3",
+          "C": "x = 1",
+          "D": "x = 8"
+        },
+        "answer": "A",
+        "steps": [
+          "化同底：5[[sup:x-2]] = 5[[sup:3]]，故 x - 2 = 3。[1M]",
+          "解得 x = 5，選 A。[1A]"
+        ],
+        "common_trap": "B：誤認 125 = 5[[sup:2]]；C：誤認 125 = 5[[sup:1]]；D：誤將 x - 2 = 3 算成 x + 2 = 10",
+        "distractor_notes": {
+          "B": "誤認 125 = 5[[sup:2]]",
+          "C": "誤認 125 = 5[[sup:1]]",
+          "D": "誤將 x - 2 = 3 算成 x + 2 = 10"
+        }
+      },
+      "emi": {
+        "stem": "Find the value of x that satisfies 5[[sup:x-2]] = 125.",
+        "options": {
+          "A": "x = 5",
+          "B": "x = 3",
+          "C": "x = 1",
+          "D": "x = 8"
+        },
+        "answer": "A",
+        "steps": [
+          "Rewrite with the same base: 5[[sup:x-2]] = 5[[sup:3]], so x - 2 = 3. [1M]",
+          "Hence x = 5, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.2-2",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.2",
+      "tags": [
+        "EL1.2"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 2[[sup:x+3]] = [[f:1¦8]]。",
+        "options": {
+          "A": "x = 0",
+          "B": "x = -9",
+          "C": "x = -6",
+          "D": "x = 6"
+        },
+        "answer": "C",
+        "steps": [
+          "化同底：2[[sup:x+3]] = 2[[sup:-3]]，故 x + 3 = -3。[1M]",
+          "解得 x = -6，選 C。[1A]"
+        ],
+        "common_trap": "A：誤認 [[f:1¦8]] = 2[[sup:0]]；B：誤將 x + 3 = -3 算成 x - 3 = -6；D：漏掉指數的負號",
+        "distractor_notes": {
+          "A": "誤認 [[f:1¦8]] = 2[[sup:0]]",
+          "B": "誤將 x + 3 = -3 算成 x - 3 = -6",
+          "D": "漏掉指數的負號"
+        }
+      },
+      "emi": {
+        "stem": "Solve the equation 2[[sup:x+3]] = [[f:1¦8]].",
+        "options": {
+          "A": "x = 0",
+          "B": "x = -9",
+          "C": "x = -6",
+          "D": "x = 6"
+        },
+        "answer": "C",
+        "steps": [
+          "Rewrite with the same base: 2[[sup:x+3]] = 2[[sup:-3]], so x + 3 = -3. [1M]",
+          "Hence x = -6, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.2-3",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.2",
+      "tags": [
+        "EL1.2"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 u = 3[[sup:x]]，解 9[[sup:x]] - 10 · 3[[sup:x]] + 9 = 0。",
+        "options": null,
+        "answer": "x = 0 or x = 2",
+        "steps": [
+          "設 u = 3[[sup:x]]，則 9[[sup:x]] = u[[sup:2]]，原方程化為 u[[sup:2]] - 10u + 9 = 0。[1M]",
+          "因式分解得 (u - 1)(u - 9) = 0，故 u = 1 或 u = 9。[1M]",
+          "由 3[[sup:x]] = 1 = 3[[sup:0]] 得 x = 0；由 3[[sup:x]] = 9 = 3[[sup:2]] 得 x = 2。故 x = 0 或 x = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "By substituting u = 3[[sup:x]], solve 9[[sup:x]] - 10 · 3[[sup:x]] + 9 = 0.",
+        "options": null,
+        "answer": "x = 0 or x = 2",
+        "steps": [
+          "Let u = 3[[sup:x]], then 9[[sup:x]] = u[[sup:2]] and the equation becomes u[[sup:2]] - 10u + 9 = 0. [1M]",
+          "Factorising gives (u - 1)(u - 9) = 0, so u = 1 or u = 9. [1M]",
+          "From 3[[sup:x]] = 1 = 3[[sup:0]] we get x = 0; from 3[[sup:x]] = 9 = 3[[sup:2]] we get x = 2. Hence x = 0 or x = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.2-4",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.2",
+      "tags": [
+        "EL1.2"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 4[[sup:x]] - 3 · 2[[sup:x]] - 4 = 0 的所有實根。",
+        "options": {
+          "A": "x = 4",
+          "B": "x = 2",
+          "C": "x = 2 或 x = -1",
+          "D": "x = 4 或 x = -1"
+        },
+        "answer": "B",
+        "steps": [
+          "設 u = 2[[sup:x]]，則 u[[sup:2]] - 3u - 4 = 0，因式分解得 (u - 4)(u + 1) = 0，故 u = 4 或 u = -1。[1M]",
+          "因 2[[sup:x]] > 0 恆成立，捨去 u = -1；由 2[[sup:x]] = 4 得 x = 2，選 B。[1A]"
+        ],
+        "common_trap": "A：將 u = 4 直接當作 x 的值；C：未因 2[[sup:x]] > 0 捨去 u = -1，誤得 x = -1；D：將 u = 4 誤作 x = 4 且未捨去 u = -1",
+        "distractor_notes": {
+          "A": "將 u = 4 直接當作 x 的值",
+          "C": "未因 2[[sup:x]] > 0 捨去 u = -1，誤得 x = -1",
+          "D": "將 u = 4 誤作 x = 4 且未捨去 u = -1"
+        }
+      },
+      "emi": {
+        "stem": "Find all real solutions of 4[[sup:x]] - 3 · 2[[sup:x]] - 4 = 0.",
+        "options": {
+          "A": "x = 4",
+          "B": "x = 2",
+          "C": "x = 2 or x = -1",
+          "D": "x = 4 or x = -1"
+        },
+        "answer": "B",
+        "steps": [
+          "Let u = 2[[sup:x]], then u[[sup:2]] - 3u - 4 = 0 and factorising gives (u - 4)(u + 1) = 0, so u = 4 or u = -1. [1M]",
+          "Since 2[[sup:x]] > 0 for all real x, reject u = -1; from 2[[sup:x]] = 4 we get x = 2, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.2-5",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.2",
+      "tags": [
+        "EL1.2"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 9[[sup:x+1]] - 4 · 3[[sup:x+1]] + 3 = 0 的實根。",
+        "options": null,
+        "answer": "x = -1 or x = 0",
+        "steps": [
+          "設 u = 3[[sup:x]]，則 9[[sup:x+1]] = 9u[[sup:2]] 及 3[[sup:x+1]] = 3u，原方程化為 9u[[sup:2]] - 12u + 3 = 0，即 3u[[sup:2]] - 4u + 1 = 0。[1M]",
+          "因式分解得 (3u - 1)(u - 1) = 0，故 u = [[f:1¦3]] 或 u = 1。[1M]",
+          "由 3[[sup:x]] = [[f:1¦3]] = 3[[sup:-1]] 得 x = -1。[1A]",
+          "由 3[[sup:x]] = 1 = 3[[sup:0]] 得 x = 0。故 x = -1 或 x = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Determine the real roots of 9[[sup:x+1]] - 4 · 3[[sup:x+1]] + 3 = 0.",
+        "options": null,
+        "answer": "x = -1 or x = 0",
+        "steps": [
+          "Let u = 3[[sup:x]], then 9[[sup:x+1]] = 9u[[sup:2]] and 3[[sup:x+1]] = 3u, so the equation becomes 9u[[sup:2]] - 12u + 3 = 0, i.e. 3u[[sup:2]] - 4u + 1 = 0. [1M]",
+          "Factorising gives (3u - 1)(u - 1) = 0, so u = [[f:1¦3]] or u = 1. [1M]",
+          "From 3[[sup:x]] = [[f:1¦3]] = 3[[sup:-1]] we obtain x = -1. [1A]",
+          "From 3[[sup:x]] = 1 = 3[[sup:0]] we obtain x = 0. Hence x = -1 or x = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.2-6",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.2",
+      "tags": [
+        "EL1.2"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解 2[[sup:2x+1]] - 9 · 2[[sup:x]] + 4 = 0。",
+        "options": null,
+        "answer": "x = -1 or x = 2",
+        "steps": [
+          "設 u = 2[[sup:x]]，則 2[[sup:2x+1]] = 2u[[sup:2]]，原方程化為 2u[[sup:2]] - 9u + 4 = 0。[1M]",
+          "因式分解得 (2u - 1)(u - 4) = 0，故 u = [[f:1¦2]] 或 u = 4。[1M]",
+          "由 2[[sup:x]] = [[f:1¦2]] = 2[[sup:-1]] 得 x = -1。[1A]",
+          "由 2[[sup:x]] = 4 = 2[[sup:2]] 得 x = 2。故 x = -1 或 x = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve 2[[sup:2x+1]] - 9 · 2[[sup:x]] + 4 = 0 for real values of x.",
+        "options": null,
+        "answer": "x = -1 or x = 2",
+        "steps": [
+          "Let u = 2[[sup:x]], then 2[[sup:2x+1]] = 2u[[sup:2]] and the equation becomes 2u[[sup:2]] - 9u + 4 = 0. [1M]",
+          "Factorising gives (2u - 1)(u - 4) = 0, so u = [[f:1¦2]] or u = 4. [1M]",
+          "From 2[[sup:x]] = [[f:1¦2]] = 2[[sup:-1]] we obtain x = -1. [1A]",
+          "From 2[[sup:x]] = 4 = 2[[sup:2]] we obtain x = 2. Hence x = -1 or x = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.2-7",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.2",
+      "tags": [
+        "EL1.2"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮方程 9[[sup:x]] - 10 · 3[[sup:x]] + 9 = 0。\n(a) 設 u = 3[[sup:x]]，寫出對應的 u 的二次方程。\n(b) 解 (a) 中的二次方程，並解釋為何無需捨去任何 u 值。\n(c) 由此求原方程的所有實根。\n(d) 利用類似方法解 4[[sup:x]] - 3 · 2[[sup:x]] - 4 = 0，指出並說明需要捨去的 u 值。",
+        "options": null,
+        "answer": "(a) u[[sup:2]] - 10u + 9 = 0; (b) u = 1 or u = 9 (both positive, no rejection); (c) x = 0 or x = 2; (d) x = 2 (reject u = -1 since 2[[sup:x]] > 0)",
+        "steps": [
+          "(a) 設 u = 3[[sup:x]]，則 9[[sup:x]] = u[[sup:2]]，故 u[[sup:2]] - 10u + 9 = 0。[1M]",
+          "(b) 因式分解得 (u - 1)(u - 9) = 0，故 u = 1 或 u = 9。因 3[[sup:x]] > 0 恆成立，兩根均為正數，無需捨去。[1M]",
+          "(c) 由 3[[sup:x]] = 1 = 3[[sup:0]] 得 x = 0；由 3[[sup:x]] = 9 = 3[[sup:2]] 得 x = 2。故實根為 x = 0 或 x = 2。[1A]",
+          "(d) 設 u = 2[[sup:x]]，則 u[[sup:2]] - 3u - 4 = 0，因式分解得 (u - 4)(u + 1) = 0，故 u = 4 或 u = -1。[1M]",
+          "因 2[[sup:x]] > 0 恆成立，捨去 u = -1。[1A]",
+          "由 2[[sup:x]] = 4 = 2[[sup:2]] 得 x = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the equation 9[[sup:x]] - 10 · 3[[sup:x]] + 9 = 0.\n(a) Let u = 3[[sup:x]]. Write down the resulting quadratic equation in u.\n(b) Solve the quadratic equation in (a) and explain why no value of u needs to be rejected.\n(c) Hence find all real roots of the original equation.\n(d) Using a similar method, solve 4[[sup:x]] - 3 · 2[[sup:x]] - 4 = 0, stating the value of u to be rejected with a reason.",
+        "options": null,
+        "answer": "(a) u[[sup:2]] - 10u + 9 = 0; (b) u = 1 or u = 9 (both positive, no rejection); (c) x = 0 or x = 2; (d) x = 2 (reject u = -1 since 2[[sup:x]] > 0)",
+        "steps": [
+          "(a) Let u = 3[[sup:x]], then 9[[sup:x]] = u[[sup:2]], so u[[sup:2]] - 10u + 9 = 0. [1M]",
+          "(b) Factorising gives (u - 1)(u - 9) = 0, so u = 1 or u = 9. Since 3[[sup:x]] > 0 for all real x, both roots are positive and neither is rejected. [1M]",
+          "(c) From 3[[sup:x]] = 1 = 3[[sup:0]] we get x = 0; from 3[[sup:x]] = 9 = 3[[sup:2]] we get x = 2. The real roots are x = 0 or x = 2. [1A]",
+          "(d) Let u = 2[[sup:x]], then u[[sup:2]] - 3u - 4 = 0 and factorising gives (u - 4)(u + 1) = 0, so u = 4 or u = -1. [1M]",
+          "Since 2[[sup:x]] > 0 for all real x, reject u = -1. [1A]",
+          "From 2[[sup:x]] = 4 = 2[[sup:2]] we obtain x = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.3-1",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.3",
+      "tags": [
+        "EL1.3"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "下列哪一點是任意指數函數 y = a[[sup:x]]（a > 0 且 a ≠ 1）圖像必經之點？",
+        "options": {
+          "A": "(0, 1)",
+          "B": "(1, 0)",
+          "C": "(0, 0)",
+          "D": "(1, a)"
+        },
+        "answer": "A",
+        "steps": [
+          "對任意底數 a > 0 且 a ≠ 1，皆有 a[[sup:0]] = 1，故圖像必過 (0, 1)。[1M]",
+          "(0, 1) 與底數 a 無關，是所有指數函數共同的必經點，選 A。[1A]"
+        ],
+        "common_trap": "B：誤將 x 與 y 對調，誤以為 a[[sup:1]] = 0；C：誤以為指數函數過原點；D：(1, a) 隨底數 a 改變，並非所有指數函數共同必經之點",
+        "distractor_notes": {
+          "B": "誤將 x 與 y 對調，誤以為 a[[sup:1]] = 0",
+          "C": "誤以為指數函數過原點",
+          "D": "(1, a) 隨底數 a 改變，並非所有指數函數共同必經之點"
+        }
+      },
+      "emi": {
+        "stem": "Which of the following points must lie on the graph of every exponential function y = a[[sup:x]] (a > 0 and a ≠ 1)?",
+        "options": {
+          "A": "(0, 1)",
+          "B": "(1, 0)",
+          "C": "(0, 0)",
+          "D": "(1, a)"
+        },
+        "answer": "A",
+        "steps": [
+          "For any base a > 0 with a ≠ 1, a[[sup:0]] = 1, so the graph always passes through (0, 1). [1M]",
+          "(0, 1) is independent of the base a and is the common point on every exponential graph, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.3-2",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.3",
+      "tags": [
+        "EL1.3"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 a > 1。比較 a[[sup:[[f:1¦2]]]] 與 a[[sup:[[f:1¦3]]]] 的大小。",
+        "options": {
+          "A": "a[[sup:[[f:1¦2]]]] < a[[sup:[[f:1¦3]]]]",
+          "B": "a[[sup:[[f:1¦2]]]] > a[[sup:[[f:1¦3]]]]",
+          "C": "a[[sup:[[f:1¦2]]]] = a[[sup:[[f:1¦3]]]]",
+          "D": "大小關係視 a 的具體數值而定"
+        },
+        "answer": "B",
+        "steps": [
+          "當 a > 1 時，函數 y = a[[sup:x]] 在實數上嚴格遞增。[1M]",
+          "因 [[f:1¦2]] > [[f:1¦3]]，故 a[[sup:[[f:1¦2]]]] > a[[sup:[[f:1¦3]]]]，選 B。[1A]"
+        ],
+        "common_trap": "A：誤以為 a > 1 時指數函數嚴格遞減；C：誤以為不同指數必得同值；D：忽略 a > 1 時單調性對所有此類 a 一致成立",
+        "distractor_notes": {
+          "A": "誤以為 a > 1 時指數函數嚴格遞減",
+          "C": "誤以為不同指數必得同值",
+          "D": "忽略 a > 1 時單調性對所有此類 a 一致成立"
+        }
+      },
+      "emi": {
+        "stem": "Let a > 1. Compare the magnitudes of a[[sup:[[f:1¦2]]]] and a[[sup:[[f:1¦3]]]].",
+        "options": {
+          "A": "a[[sup:[[f:1¦2]]]] < a[[sup:[[f:1¦3]]]]",
+          "B": "a[[sup:[[f:1¦2]]]] > a[[sup:[[f:1¦3]]]]",
+          "C": "a[[sup:[[f:1¦2]]]] = a[[sup:[[f:1¦3]]]]",
+          "D": "The relationship depends on the value of a"
+        },
+        "answer": "B",
+        "steps": [
+          "For a > 1, the function y = a[[sup:x]] is strictly increasing on ℝ. [1M]",
+          "Since [[f:1¦2]] > [[f:1¦3]], we have a[[sup:[[f:1¦2]]]] > a[[sup:[[f:1¦3]]]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL1.3-3",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.3",
+      "tags": [
+        "EL1.3"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 0 < a < 1。下列關於指數函數 y = a[[sup:x]] 圖像的敘述，何者正確？",
+        "options": {
+          "A": "圖像位於 x 軸上方，且由左至右上升",
+          "B": "圖像位於 x 軸上方，且由左至右下降",
+          "C": "圖像經過原點 (0, 0)",
+          "D": "圖像位於 x 軸下方"
+        },
+        "answer": "B",
+        "steps": [
+          "對任意 a > 0 且 a ≠ 1，恆有 a[[sup:x]] > 0，故圖像位於 x 軸上方。[1M]",
+          "當 0 < a < 1 時，y = a[[sup:x]] 在實數上嚴格遞減，故由左至右下降，選 B。[1A]"
+        ],
+        "common_trap": "A：誤以為 0 < a < 1 時指數函數嚴格遞增；C：誤以為指數函數過原點；D：忽略 a[[sup:x]] > 0 對任意實數 x 恆成立",
+        "distractor_notes": {
+          "A": "誤以為 0 < a < 1 時指數函數嚴格遞增",
+          "C": "誤以為指數函數過原點",
+          "D": "忽略 a[[sup:x]] > 0 對任意實數 x 恆成立"
+        }
+      },
+      "emi": {
+        "stem": "Let 0 < a < 1. Which of the following statements about the graph of y = a[[sup:x]] is correct?",
+        "options": {
+          "A": "The graph lies above the x-axis and rises from left to right",
+          "B": "The graph lies above the x-axis and falls from left to right",
+          "C": "The graph passes through the origin (0, 0)",
+          "D": "The graph lies below the x-axis"
+        },
+        "answer": "B",
+        "steps": [
+          "For any a > 0 with a ≠ 1, a[[sup:x]] > 0 always holds, so the graph lies above the x-axis. [1M]",
+          "When 0 < a < 1, y = a[[sup:x]] is strictly decreasing on ℝ, so the graph falls from left to right; B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL1.3-4",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.3",
+      "tags": [
+        "EL1.3"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = 3[[sup:x]] 及 g(x) = ([[f:1¦3]])[[sup:x]]。證明 y = f(x) 與 y = g(x) 的圖像關於 y 軸對稱。",
+        "options": null,
+        "answer": "The two graphs are symmetric about the y-axis.",
+        "steps": [
+          "改寫 g(x)：([[f:1¦3]])[[sup:x]] = 3[[sup:-x]]，即 g(x) = f(-x)。[1M]",
+          "y = f(-x) 的圖像為 y = f(x) 的圖像關於 y 軸反射而得。[1M]",
+          "故 y = f(x) 與 y = g(x) 關於 y 軸對稱。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = 3[[sup:x]] and g(x) = ([[f:1¦3]])[[sup:x]]. Show that the graphs of y = f(x) and y = g(x) are mirror images of each other about the y-axis.",
+        "options": null,
+        "answer": "The two graphs are symmetric about the y-axis.",
+        "steps": [
+          "Rewrite g(x): ([[f:1¦3]])[[sup:x]] = 3[[sup:-x]], so g(x) = f(-x). [1M]",
+          "The graph of y = f(-x) is the reflection of y = f(x) about the y-axis. [1M]",
+          "Hence y = f(x) and y = g(x) are symmetric about the y-axis. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.3-5",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.3",
+      "tags": [
+        "EL1.3"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "指數函數 y = a[[sup:x]]（a > 0 且 a ≠ 1）的圖像經過 (0, 1) 及 (2, 9)。求 a 的值，並判斷該函數的單調性。",
+        "options": null,
+        "answer": "a = 3; the function is strictly increasing.",
+        "steps": [
+          "代入 (0, 1)：a[[sup:0]] = 1，與已知一致，確認圖像過 (0, 1)。[1M]",
+          "代入 (2, 9)：a[[sup:2]] = 9，因 a > 0 且 a ≠ 1，故 a = 3。[1M]",
+          "由於 a = 3 > 1，[1M]",
+          "函數 y = 3[[sup:x]] 在實數上嚴格遞增。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The graph of y = a[[sup:x]] (a > 0 and a ≠ 1) passes through (0, 1) and (2, 9). Find the value of a and state the monotonicity of the function.",
+        "options": null,
+        "answer": "a = 3; the function is strictly increasing.",
+        "steps": [
+          "Substituting (0, 1): a[[sup:0]] = 1, consistent with the given point, confirming the graph passes through (0, 1). [1M]",
+          "Substituting (2, 9): a[[sup:2]] = 9, and since a > 0 with a ≠ 1, we have a = 3. [1M]",
+          "Since a = 3 > 1, [1M]",
+          "the function y = 3[[sup:x]] is strictly increasing on ℝ. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.3-6",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.3",
+      "tags": [
+        "EL1.3"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "比較 2[[sup:[[f:1¦2]]]] 與 ([[f:1¦2]])[[sup:[[f:1¦2]]]] 的大小，並簡述理由。",
+        "options": null,
+        "answer": "2^(1/2) > (1/2)^(1/2)",
+        "steps": [
+          "2[[sup:[[f:1¦2]]]] = [[r:2]]，因底數 2 > 1 且指數為正，故 [[r:2]] > 1。[1M]",
+          "([[f:1¦2]])[[sup:[[f:1¦2]]]] = [[f:1¦[[r:2]]]]，因底數 0 < [[f:1¦2]] < 1 且指數為正，故 [[f:1¦[[r:2]]]] < 1。[1M]",
+          "故 2[[sup:[[f:1¦2]]]] > 1 > ([[f:1¦2]])[[sup:[[f:1¦2]]]]，即 2[[sup:[[f:1¦2]]]] > ([[f:1¦2]])[[sup:[[f:1¦2]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Compare the magnitudes of 2[[sup:[[f:1¦2]]]] and ([[f:1¦2]])[[sup:[[f:1¦2]]]], briefly stating the reason.",
+        "options": null,
+        "answer": "2^(1/2) > (1/2)^(1/2)",
+        "steps": [
+          "2[[sup:[[f:1¦2]]]] = [[r:2]]; since the base 2 > 1 and the exponent is positive, [[r:2]] > 1. [1M]",
+          "([[f:1¦2]])[[sup:[[f:1¦2]]]] = [[f:1¦[[r:2]]]]; since 0 < [[f:1¦2]] < 1 and the exponent is positive, [[f:1¦[[r:2]]]] < 1. [1M]",
+          "Hence 2[[sup:[[f:1¦2]]]] > 1 > ([[f:1¦2]])[[sup:[[f:1¦2]]]], so 2[[sup:[[f:1¦2]]]] > ([[f:1¦2]])[[sup:[[f:1¦2]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL1.3-7",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL1.3",
+      "tags": [
+        "EL1.3"
+      ],
+      "l3_tab_id": "CPEXP-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設指數函數 f(x) = a[[sup:x]]（a > 0 且 a ≠ 1）的圖像經過 (0, 1) 及 (-1, [[f:1¦4]])。\n(a) 求 a 的值。\n(b) 判斷 f(x) 的單調性。\n(c) 寫出 y = f(-x) 必經的一個點，並說明 y = f(x) 與 y = f(-x) 兩圖像之間的對稱關係。",
+        "options": null,
+        "answer": "(a) a = 4; (b) strictly increasing; (c) (0,1) and symmetric about the y-axis.",
+        "steps": [
+          "(a) 代入 (0, 1)：a[[sup:0]] = 1，確認無誤。[1M]",
+          "代入 (-1, [[f:1¦4]])：a[[sup:-1]] = [[f:1¦4]]，故 a = 4。[1M]",
+          "(b) 因 a = 4 > 1，函數 f(x) = 4[[sup:x]] 在實數上嚴格遞增。[1A]",
+          "(c) y = f(-x) = 4[[sup:-x]]，[1M]",
+          "代入 x = 0 得 y = 4[[sup:0]] = 1，故 y = f(-x) 必過 (0, 1)。[1M]",
+          "由於 f(-x) 為 f(x) 以 y 軸反射所得，兩圖像關於 y 軸對稱。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The graph of the exponential function f(x) = a[[sup:x]] (a > 0 and a ≠ 1) passes through (0, 1) and (-1, [[f:1¦4]]).\n(a) Find the value of a.\n(b) State the monotonicity of f(x).\n(c) Write down one point that y = f(-x) must pass through, and describe the symmetry between the graphs of y = f(x) and y = f(-x).",
+        "options": null,
+        "answer": "(a) a = 4; (b) strictly increasing; (c) (0,1) and symmetric about the y-axis.",
+        "steps": [
+          "(a) Substituting (0, 1): a[[sup:0]] = 1, which is consistent. [1M]",
+          "Substituting (-1, [[f:1¦4]]): a[[sup:-1]] = [[f:1¦4]], so a = 4. [1M]",
+          "(b) Since a = 4 > 1, the function f(x) = 4[[sup:x]] is strictly increasing on ℝ. [1A]",
+          "(c) y = f(-x) = 4[[sup:-x]], [1M]",
+          "substituting x = 0 gives y = 4[[sup:0]] = 1, so y = f(-x) must pass through (0, 1). [1M]",
+          "Since f(-x) is the reflection of f(x) about the y-axis, the two graphs are symmetric about the y-axis. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.1-1",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.1",
+      "tags": [
+        "EL2.1"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 log[[sub:a]] 2 = p 且 log[[sub:a]] 3 = q，以 p 及 q 表示 log[[sub:a]] 6。",
+        "options": {
+          "A": "p + q",
+          "B": "pq",
+          "C": "p - q",
+          "D": "q - p"
+        },
+        "answer": "A",
+        "steps": [
+          "log[[sub:a]] 6 = log[[sub:a]] (2 × 3) = log[[sub:a]] 2 + log[[sub:a]] 3 = p + q。[1M]",
+          "故選 A。[1A]"
+        ],
+        "common_trap": "B：誤將積的對數當作對數的積；C：誤用商的法則，把加寫成減；D：減法方向顛倒",
+        "distractor_notes": {
+          "B": "誤將積的對數當作對數的積",
+          "C": "誤用商的法則，把加寫成減",
+          "D": "減法方向顛倒"
+        }
+      },
+      "emi": {
+        "stem": "Given log[[sub:a]] 2 = p and log[[sub:a]] 3 = q, express log[[sub:a]] 6 in terms of p and q.",
+        "options": {
+          "A": "p + q",
+          "B": "pq",
+          "C": "p - q",
+          "D": "q - p"
+        },
+        "answer": "A",
+        "steps": [
+          "log[[sub:a]] 6 = log[[sub:a]] (2 × 3) = log[[sub:a]] 2 + log[[sub:a]] 3 = p + q. [1M]",
+          "Hence A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.1-2",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.1",
+      "tags": [
+        "EL2.1"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 log[[sub:10]] 2 = a，以 a 表示 log[[sub:10]] 5。",
+        "options": {
+          "A": "1 + a",
+          "B": "1 - a",
+          "C": "a - 1",
+          "D": "[[f:1¦a]]"
+        },
+        "answer": "B",
+        "steps": [
+          "log[[sub:10]] 5 = log[[sub:10]] [[f:10¦2]] = log[[sub:10]] 10 - log[[sub:10]] 2 = 1 - a。[1M]",
+          "故選 B。[1A]"
+        ],
+        "common_trap": "A：誤把商的法則中減號寫成加號；C：相減次序顛倒；D：誤用換底倒數關係，混淆 log[[sub:10]] 5 與 log[[sub:5]] 10",
+        "distractor_notes": {
+          "A": "誤把商的法則中減號寫成加號",
+          "C": "相減次序顛倒",
+          "D": "誤用換底倒數關係，混淆 log[[sub:10]] 5 與 log[[sub:5]] 10"
+        }
+      },
+      "emi": {
+        "stem": "Given log[[sub:10]] 2 = a, express log[[sub:10]] 5 in terms of a.",
+        "options": {
+          "A": "1 + a",
+          "B": "1 - a",
+          "C": "a - 1",
+          "D": "[[f:1¦a]]"
+        },
+        "answer": "B",
+        "steps": [
+          "log[[sub:10]] 5 = log[[sub:10]] [[f:10¦2]] = log[[sub:10]] 10 - log[[sub:10]] 2 = 1 - a. [1M]",
+          "Hence B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.1-3",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.1",
+      "tags": [
+        "EL2.1"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 a > 0 且 a ≠ 1。若 log[[sub:a]] x = k，則 log[[sub:a]] (x[[sup:3]]) 等於",
+        "options": {
+          "A": "3k",
+          "B": "k[[sup:3]]",
+          "C": "[[f:k¦3]]",
+          "D": "k + 3"
+        },
+        "answer": "A",
+        "steps": [
+          "由冪的法則 log[[sub:a]] (x[[sup:3]]) = 3 log[[sub:a]] x = 3k。[1M]",
+          "故選 A。[1A]"
+        ],
+        "common_trap": "B：誤把冪的法則中乘以指數當作取冪；C：誤把乘以指數寫成除以指數；D：誤把係數乘法當作加法",
+        "distractor_notes": {
+          "B": "誤把冪的法則中乘以指數當作取冪",
+          "C": "誤把乘以指數寫成除以指數",
+          "D": "誤把係數乘法當作加法"
+        }
+      },
+      "emi": {
+        "stem": "Let a > 0 and a ≠ 1. If log[[sub:a]] x = k, then log[[sub:a]] (x[[sup:3]]) =",
+        "options": {
+          "A": "3k",
+          "B": "k[[sup:3]]",
+          "C": "[[f:k¦3]]",
+          "D": "k + 3"
+        },
+        "answer": "A",
+        "steps": [
+          "By the power law, log[[sub:a]] (x[[sup:3]]) = 3 log[[sub:a]] x = 3k. [1M]",
+          "Hence A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.1-4",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.1",
+      "tags": [
+        "EL2.1"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "計算 log[[sub:2]] 5 · log[[sub:5]] 8 的值。",
+        "options": null,
+        "answer": "3",
+        "steps": [
+          "由換底公式 log[[sub:5]] 8 = [[f:log[[sub:2]] 8¦log[[sub:2]] 5]]。[1M]",
+          "故 log[[sub:2]] 5 · log[[sub:5]] 8 = log[[sub:2]] 5 · [[f:log[[sub:2]] 8¦log[[sub:2]] 5]] = log[[sub:2]] 8 = 3。[1M]",
+          "其值為 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Evaluate log[[sub:2]] 5 · log[[sub:5]] 8.",
+        "options": null,
+        "answer": "3",
+        "steps": [
+          "By the change of base formula, log[[sub:5]] 8 = [[f:log[[sub:2]] 8¦log[[sub:2]] 5]]. [1M]",
+          "Thus log[[sub:2]] 5 · log[[sub:5]] 8 = log[[sub:2]] 5 · [[f:log[[sub:2]] 8¦log[[sub:2]] 5]] = log[[sub:2]] 8 = 3. [1M]",
+          "The value is 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.1-5",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.1",
+      "tags": [
+        "EL2.1"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 log[[sub:3]] 2 = a，以 a 表示 log[[sub:3]] 24 - log[[sub:3]] 4。",
+        "options": null,
+        "answer": "a + 1",
+        "steps": [
+          "log[[sub:3]] 24 - log[[sub:3]] 4 = log[[sub:3]] [[f:24¦4]] = log[[sub:3]] 6。[1M]",
+          "log[[sub:3]] 6 = log[[sub:3]] (2 × 3) = log[[sub:3]] 2 + log[[sub:3]] 3 = a + 1。[1M]",
+          "故答案為 a + 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given log[[sub:3]] 2 = a, express log[[sub:3]] 24 - log[[sub:3]] 4 in terms of a.",
+        "options": null,
+        "answer": "a + 1",
+        "steps": [
+          "log[[sub:3]] 24 - log[[sub:3]] 4 = log[[sub:3]] [[f:24¦4]] = log[[sub:3]] 6. [1M]",
+          "log[[sub:3]] 6 = log[[sub:3]] (2 × 3) = log[[sub:3]] 2 + log[[sub:3]] 3 = a + 1. [1M]",
+          "Hence the answer is a + 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.1-6",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.1",
+      "tags": [
+        "EL2.1"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 log[[sub:2]] x + log[[sub:2]] (x - 3) = 2。",
+        "options": null,
+        "answer": "x = 4",
+        "steps": [
+          "合併對數：log[[sub:2]] [x(x - 3)] = 2。[1M]",
+          "化為指數式：x(x - 3) = 2[[sup:2]] = 4，即 x[[sup:2]] - 3x - 4 = 0。[1M]",
+          "因式分解：(x - 4)(x + 1) = 0，故 x = 4 或 x = -1。[1M]",
+          "因定義域要求 x > 0 且 x - 3 > 0，即 x > 3，故捨去 x = -1，答案為 x = 4。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation log[[sub:2]] x + log[[sub:2]] (x - 3) = 2.",
+        "options": null,
+        "answer": "x = 4",
+        "steps": [
+          "Combine the logarithms: log[[sub:2]] [x(x - 3)] = 2. [1M]",
+          "Convert to exponential form: x(x - 3) = 2[[sup:2]] = 4, i.e. x[[sup:2]] - 3x - 4 = 0. [1M]",
+          "Factorise: (x - 4)(x + 1) = 0, so x = 4 or x = -1. [1M]",
+          "Since the domain requires x > 0 and x - 3 > 0, i.e. x > 3, reject x = -1; the answer is x = 4. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.1-7",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.1",
+      "tags": [
+        "EL2.1"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 log[[sub:2]] 3 = a 及 log[[sub:3]] 5 = b。試以 a、b 表示 log[[sub:5]] 12。",
+        "options": null,
+        "answer": "[[f:a + 2¦ab]]",
+        "steps": [
+          "以 3 為底換底：log[[sub:5]] 12 = [[f:log[[sub:3]] 12¦log[[sub:3]] 5]] = [[f:log[[sub:3]] 12¦b]]。[1M]",
+          "由換底公式 log[[sub:3]] 2 = [[f:1¦log[[sub:2]] 3]] = [[f:1¦a]]，故 log[[sub:3]] 4 = 2 log[[sub:3]] 2 = [[f:2¦a]]。[1M]",
+          "log[[sub:3]] 12 = log[[sub:3]] (3 × 4) = log[[sub:3]] 3 + log[[sub:3]] 4 = 1 + [[f:2¦a]] = [[f:a + 2¦a]]。[2M]",
+          "故 log[[sub:5]] 12 = [[f:[[f:a + 2¦a]]¦b]] = [[f:a + 2¦ab]]。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let log[[sub:2]] 3 = a and log[[sub:3]] 5 = b. Express log[[sub:5]] 12 in terms of a and b.",
+        "options": null,
+        "answer": "[[f:a + 2¦ab]]",
+        "steps": [
+          "Change to base 3: log[[sub:5]] 12 = [[f:log[[sub:3]] 12¦log[[sub:3]] 5]] = [[f:log[[sub:3]] 12¦b]]. [1M]",
+          "By the change of base formula, log[[sub:3]] 2 = [[f:1¦log[[sub:2]] 3]] = [[f:1¦a]], so log[[sub:3]] 4 = 2 log[[sub:3]] 2 = [[f:2¦a]]. [1M]",
+          "log[[sub:3]] 12 = log[[sub:3]] (3 × 4) = log[[sub:3]] 3 + log[[sub:3]] 4 = 1 + [[f:2¦a]] = [[f:a + 2¦a]]. [2M]",
+          "Hence log[[sub:5]] 12 = [[f:[[f:a + 2¦a]]¦b]] = [[f:a + 2¦ab]]. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL2.2-1",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.2",
+      "tags": [
+        "EL2.2"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 log[[sub:3]](x+2) = 2，並檢驗真數為正。",
+        "options": {
+          "A": "x = 7",
+          "B": "x = 9",
+          "C": "x = 11",
+          "D": "x = 3"
+        },
+        "answer": "A",
+        "steps": [
+          "脫去對數：x + 2 = 3[[sup:2]] = 9。[1M]",
+          "解得 x = 7，且真數 x + 2 = 9 > 0，故選 A。[1A]"
+        ],
+        "common_trap": "B：未減 2，誤取 x = 9；C：符號方向錯，誤作 x = 9 + 2；D：誤取底數 3 作為解",
+        "distractor_notes": {
+          "B": "未減 2，誤取 x = 9",
+          "C": "符號方向錯，誤作 x = 9 + 2",
+          "D": "誤取底數 3 作為解"
+        }
+      },
+      "emi": {
+        "stem": "Solve the equation log[[sub:3]](x+2) = 2 and verify that the argument stays valid.",
+        "options": {
+          "A": "x = 7",
+          "B": "x = 9",
+          "C": "x = 11",
+          "D": "x = 3"
+        },
+        "answer": "A",
+        "steps": [
+          "Remove the logarithm: x + 2 = 3[[sup:2]] = 9. [1M]",
+          "Hence x = 7, and the argument x + 2 = 9 > 0 is valid, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.2-2",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.2",
+      "tags": [
+        "EL2.2"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 log[[sub:4]](16x) = 3。",
+        "options": {
+          "A": "x = 16",
+          "B": "x = 4",
+          "C": "x = 48",
+          "D": "x = 64"
+        },
+        "answer": "B",
+        "steps": [
+          "脫去對數：16x = 4[[sup:3]] = 64。[1M]",
+          "解得 x = 4，且真數 16x = 64 > 0，故選 B。[1A]"
+        ],
+        "common_trap": "A：誤用 4[[sup:2]] = 16 作為 x；C：誤作 64 - 16 = 48；D：未除以 16，誤取 x = 64",
+        "distractor_notes": {
+          "A": "誤用 4[[sup:2]] = 16 作為 x",
+          "C": "誤作 64 - 16 = 48",
+          "D": "未除以 16，誤取 x = 64"
+        }
+      },
+      "emi": {
+        "stem": "Solve the equation log[[sub:4]](16x) = 3.",
+        "options": {
+          "A": "x = 16",
+          "B": "x = 4",
+          "C": "x = 48",
+          "D": "x = 64"
+        },
+        "answer": "B",
+        "steps": [
+          "Remove the logarithm: 16x = 4[[sup:3]] = 64. [1M]",
+          "Hence x = 4, and the argument 16x = 64 > 0 is valid, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.2-3",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.2",
+      "tags": [
+        "EL2.2"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解不等式 log[[sub:[[f:1¦2]]]] x < log[[sub:[[f:1¦2]]]] 4，注意不等號方向。",
+        "options": {
+          "A": "x < 4",
+          "B": "x > 0",
+          "C": "x > 4",
+          "D": "0 < x < 4"
+        },
+        "answer": "C",
+        "steps": [
+          "因 0 < [[f:1¦2]] < 1，不等號反轉：x > 4。[1M]",
+          "檢驗真數 x > 0，與 x > 4 取交集仍為 x > 4，故選 C。[1A]"
+        ],
+        "common_trap": "A：未考慮底數 0 < a < 1 須反轉不等號；B：僅記真數條件，遺漏與 4 的比較；D：反轉方向並誤加上界",
+        "distractor_notes": {
+          "A": "未考慮底數 0 < a < 1 須反轉不等號",
+          "B": "僅記真數條件，遺漏與 4 的比較",
+          "D": "反轉方向並誤加上界"
+        }
+      },
+      "emi": {
+        "stem": "Solve the inequality log[[sub:[[f:1¦2]]]] x < log[[sub:[[f:1¦2]]]] 4, noting the direction of the inequality.",
+        "options": {
+          "A": "x < 4",
+          "B": "x > 0",
+          "C": "x > 4",
+          "D": "0 < x < 4"
+        },
+        "answer": "C",
+        "steps": [
+          "Since 0 < [[f:1¦2]] < 1, the inequality reverses: x > 4. [1M]",
+          "Check the argument x > 0; intersecting with x > 4 still gives x > 4, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL2.2-4",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.2",
+      "tags": [
+        "EL2.2"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 log[[sub:2]] x + log[[sub:2]](x-2) = 3，並捨去增根。",
+        "options": null,
+        "answer": "x = 4",
+        "steps": [
+          "合併對數：log[[sub:2]](x(x-2)) = 3。[1M]",
+          "脫去對數並整理：x[[sup:2]] - 2x - 8 = 0，因式分解得 (x-4)(x+2) = 0，故 x = 4 或 x = -2。[1M]",
+          "檢驗真數需 x > 0 且 x - 2 > 0，拒絕 x = -2，得 x = 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation log[[sub:2]] x + log[[sub:2]](x-2) = 3, rejecting any extraneous root.",
+        "options": null,
+        "answer": "x = 4",
+        "steps": [
+          "Combine the logarithms: log[[sub:2]](x(x-2)) = 3. [1M]",
+          "Remove the logarithm and rearrange: x[[sup:2]] - 2x - 8 = 0, factorising to (x-4)(x+2) = 0, so x = 4 or x = -2. [1M]",
+          "The arguments require x > 0 and x - 2 > 0; reject x = -2, giving x = 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.2-5",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.2",
+      "tags": [
+        "EL2.2"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 log[[sub:3]](2x-1) = log[[sub:3]](x+5)。",
+        "options": null,
+        "answer": "x = 6",
+        "steps": [
+          "化同底後兩邊相減：log[[sub:3]](2x-1) - log[[sub:3]](x+5) = 0。[1M]",
+          "脫去對數：2x - 1 = x + 5。[1M]",
+          "解得 x = 6。[1M]",
+          "檢驗真數：2(6)-1 = 11 > 0 且 6 + 5 = 11 > 0，故 x = 6 為解。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation log[[sub:3]](2x-1) = log[[sub:3]](x+5).",
+        "options": null,
+        "answer": "x = 6",
+        "steps": [
+          "Subtract after matching the base: log[[sub:3]](2x-1) - log[[sub:3]](x+5) = 0. [1M]",
+          "Remove the logarithm: 2x - 1 = x + 5. [1M]",
+          "Hence x = 6. [1M]",
+          "Check the arguments: 2(6)-1 = 11 > 0 and 6 + 5 = 11 > 0, so x = 6 is valid. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.2-6",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.2",
+      "tags": [
+        "EL2.2"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解不等式 log[[sub:[[f:1¦3]]]](x-2) ≥ -1。",
+        "options": null,
+        "answer": "2 < x ≤ 5",
+        "steps": [
+          "將 -1 化為同底對數：-1 = log[[sub:[[f:1¦3]]]] 3（因 ([[f:1¦3]])[[sup:-1]] = 3）。[1M]",
+          "因 0 < [[f:1¦3]] < 1，不等號反轉：x - 2 ≤ 3。[1M]",
+          "解得 x ≤ 5。[1M]",
+          "檢驗真數：x - 2 > 0，即 x > 2。[1M]",
+          "取交集得 2 < x ≤ 5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the inequality log[[sub:[[f:1¦3]]]](x-2) ≥ -1.",
+        "options": null,
+        "answer": "2 < x ≤ 5",
+        "steps": [
+          "Rewrite -1 with the same base: -1 = log[[sub:[[f:1¦3]]]] 3 since ([[f:1¦3]])[[sup:-1]] = 3. [1M]",
+          "Because 0 < [[f:1¦3]] < 1, the inequality reverses: x - 2 ≤ 3. [1M]",
+          "Hence x ≤ 5. [1M]",
+          "Check the argument: x - 2 > 0, i.e. x > 2. [1M]",
+          "Intersecting gives 2 < x ≤ 5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.2-7",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.2",
+      "tags": [
+        "EL2.2"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 x 為正實數。先解方程 log[[sub:2]] x + log[[sub:2]](x+3) = 2，再判斷所得的 x 是否滿足 log[[sub:[[f:1¦2]]]] x > -2。",
+        "options": null,
+        "answer": "x = 1，且滿足 log[[sub:[[f:1¦2]]]] x > -2",
+        "steps": [
+          "合併對數：log[[sub:2]](x(x+3)) = 2。[1M]",
+          "脫去對數：x(x+3) = 4，即 x[[sup:2]] + 3x - 4 = 0。[1M]",
+          "因式分解：(x+4)(x-1) = 0，故 x = -4 或 x = 1。[1M]",
+          "檢驗真數需 x > 0 且 x + 3 > 0，拒絕 x = -4，得 x = 1。[1A]",
+          "計算 log[[sub:[[f:1¦2]]]] 1 = 0，而 -2 = log[[sub:[[f:1¦2]]]] 4。[1M]",
+          "因 0 < [[f:1¦2]] < 1，1 < 4 對應 0 > -2，故 x = 1 滿足條件。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let x be a positive real number. First solve the equation log[[sub:2]] x + log[[sub:2]](x+3) = 2, then determine whether the resulting x satisfies log[[sub:[[f:1¦2]]]] x > -2.",
+        "options": null,
+        "answer": "x = 1，且滿足 log[[sub:[[f:1¦2]]]] x > -2",
+        "steps": [
+          "Combine the logarithms: log[[sub:2]](x(x+3)) = 2. [1M]",
+          "Remove the logarithm: x(x+3) = 4, i.e. x[[sup:2]] + 3x - 4 = 0. [1M]",
+          "Factorise: (x+4)(x-1) = 0, so x = -4 or x = 1. [1M]",
+          "The arguments require x > 0 and x + 3 > 0; reject x = -4, giving x = 1. [1A]",
+          "Compute log[[sub:[[f:1¦2]]]] 1 = 0, while -2 = log[[sub:[[f:1¦2]]]] 4. [1M]",
+          "Since 0 < [[f:1¦2]] < 1 and 1 < 4 corresponds to 0 > -2, x = 1 satisfies the condition. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL2.3-1",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.3",
+      "tags": [
+        "EL2.3"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求滿足 2[[sup:n]] > 1000 的最小整數 n。",
+        "options": {
+          "A": "n = 10",
+          "B": "n = 9",
+          "C": "n = 11",
+          "D": "n = 8"
+        },
+        "answer": "A",
+        "steps": [
+          "兩邊取常用對數：n log 2 > log 1000 = 3。[1M]",
+          "故 n > [[f:3¦log 2]] ≈ 9.97，最小整數 n = 10，選 A。[1A]"
+        ],
+        "common_trap": "B：取下界 9.97 誤向下取整為 9；C：向上取整後再多加一；D：計算 log 2 時誤用 0.38 致低估",
+        "distractor_notes": {
+          "B": "取下界 9.97 誤向下取整為 9",
+          "C": "向上取整後再多加一",
+          "D": "計算 log 2 時誤用 0.38 致低估"
+        }
+      },
+      "emi": {
+        "stem": "Find the least integer n such that 2[[sup:n]] > 1000.",
+        "options": {
+          "A": "n = 10",
+          "B": "n = 9",
+          "C": "n = 11",
+          "D": "n = 8"
+        },
+        "answer": "A",
+        "steps": [
+          "Take common logarithm on both sides: n log 2 > log 1000 = 3. [1M]",
+          "Hence n > [[f:3¦log 2]] ≈ 9.97, so the least integer is n = 10; choose A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL2.3-2",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.3",
+      "tags": [
+        "EL2.3"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在解不等式 0.8[[sup:n]] < 0.5 時，兩邊取常用對數後，下列哪一步正確？",
+        "options": {
+          "A": "n > [[f:log 0.5¦log 0.8]]",
+          "B": "n < [[f:log 0.5¦log 0.8]]",
+          "C": "n > [[f:log 0.8¦log 0.5]]",
+          "D": "n < [[f:log 0.8¦log 0.5]]"
+        },
+        "answer": "A",
+        "steps": [
+          "取對數後得 n log 0.8 < log 0.5。[1M]",
+          "因 0 < 0.8 < 1，故 log 0.8 < 0；除以負數時不等號反轉，得 n > [[f:log 0.5¦log 0.8]]，選 A。[1A]"
+        ],
+        "common_trap": "B：未察覺 log 0.8 < 0 而未反轉不等號；C：正確反轉不等號但分子分母倒置；D：未反轉不等號且分子分母倒置",
+        "distractor_notes": {
+          "B": "未察覺 log 0.8 < 0 而未反轉不等號",
+          "C": "正確反轉不等號但分子分母倒置",
+          "D": "未反轉不等號且分子分母倒置"
+        }
+      },
+      "emi": {
+        "stem": "When solving 0.8[[sup:n]] < 0.5, after taking common logarithm on both sides, which of the following steps is correct?",
+        "options": {
+          "A": "n > [[f:log 0.5¦log 0.8]]",
+          "B": "n < [[f:log 0.5¦log 0.8]]",
+          "C": "n > [[f:log 0.8¦log 0.5]]",
+          "D": "n < [[f:log 0.8¦log 0.5]]"
+        },
+        "answer": "A",
+        "steps": [
+          "After taking logarithm: n log 0.8 < log 0.5. [1M]",
+          "Since 0 < 0.8 < 1, we have log 0.8 < 0; dividing by a negative number reverses the inequality, so n > [[f:log 0.5¦log 0.8]]; choose A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL2.3-3",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.3",
+      "tags": [
+        "EL2.3"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某量每年增長為原來的 1.2 倍。求最少經多少年後該量超過原來的 5 倍。",
+        "options": {
+          "A": "8 年",
+          "B": "7 年",
+          "C": "9 年",
+          "D": "10 年"
+        },
+        "answer": "C",
+        "steps": [
+          "列式 1.2[[sup:n]] > 5，取對數得 n log 1.2 > log 5，故 n > [[f:log 5¦log 1.2]] ≈ 8.83。[1M]",
+          "最小整數 n = 9，選 C。[1A]"
+        ],
+        "common_trap": "A：取下界 8.83 誤向下取整為 8；B：計算 log 5 / log 1.2 時漏項致低估；D：向上取整後再多加一",
+        "distractor_notes": {
+          "A": "取下界 8.83 誤向下取整為 8",
+          "B": "計算 log 5 / log 1.2 時漏項致低估",
+          "D": "向上取整後再多加一"
+        }
+      },
+      "emi": {
+        "stem": "A quantity grows to 1.2 times its value each year. Find the least number of years after which it exceeds five times its original value.",
+        "options": {
+          "A": "8 years",
+          "B": "7 years",
+          "C": "9 years",
+          "D": "10 years"
+        },
+        "answer": "C",
+        "steps": [
+          "Form 1.2[[sup:n]] > 5; taking logarithm gives n log 1.2 > log 5, so n > [[f:log 5¦log 1.2]] ≈ 8.83. [1M]",
+          "The least integer is n = 9; choose C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL2.3-4",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.3",
+      "tags": [
+        "EL2.3"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求滿足 0.9[[sup:n]] < 0.01 的最小整數 n。",
+        "options": null,
+        "answer": "n = 44",
+        "steps": [
+          "兩邊取常用對數：n log 0.9 < log 0.01 = -2。[1M]",
+          "因 log 0.9 < 0，除過去時不等號反轉：n > [[f:-2¦log 0.9]] ≈ 43.7。[1M]",
+          "故最小整數 n = 44。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the least integer n satisfying 0.9[[sup:n]] < 0.01.",
+        "options": null,
+        "answer": "n = 44",
+        "steps": [
+          "Take common logarithm on both sides: n log 0.9 < log 0.01 = -2. [1M]",
+          "Since log 0.9 < 0, dividing reverses the inequality: n > [[f:-2¦log 0.9]] ≈ 43.7. [1M]",
+          "Hence the least integer is n = 44. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL2.3-5",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.3",
+      "tags": [
+        "EL2.3"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求滿足 3[[sup:2n - 1]] > 200 的最小整數 n。",
+        "options": null,
+        "answer": "n = 3",
+        "steps": [
+          "取常用對數：(2n - 1) log 3 > log 200。[1M]",
+          "化簡得 2n - 1 > [[f:log 200¦log 3]] ≈ 4.82。[1M]",
+          "解得 2n > 5.82，即 n > 2.91。[1M]",
+          "故最小整數 n = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the least integer n such that 3[[sup:2n - 1]] > 200.",
+        "options": null,
+        "answer": "n = 3",
+        "steps": [
+          "Take common logarithm: (2n - 1) log 3 > log 200. [1M]",
+          "Simplify to 2n - 1 > [[f:log 200¦log 3]] ≈ 4.82. [1M]",
+          "Solve: 2n > 5.82, i.e. n > 2.91. [1M]",
+          "Hence the least integer is n = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL2.3-6",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.3",
+      "tags": [
+        "EL2.3"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求滿足 0.5[[sup:n + 2]] < [[f:1¦100]] 的最小整數 n。",
+        "options": null,
+        "answer": "n = 5",
+        "steps": [
+          "取常用對數：(n + 2) log 0.5 < log 0.01 = -2。[1M]",
+          "因 log 0.5 < 0，除過去時不等號反轉：n + 2 > [[f:-2¦log 0.5]] ≈ 6.64。[1M]",
+          "解得 n > 4.64。[1M]",
+          "故最小整數 n = 5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the least integer n such that 0.5[[sup:n + 2]] < [[f:1¦100]].",
+        "options": null,
+        "answer": "n = 5",
+        "steps": [
+          "Take common logarithm: (n + 2) log 0.5 < log 0.01 = -2. [1M]",
+          "Since log 0.5 < 0, dividing reverses the inequality: n + 2 > [[f:-2¦log 0.5]] ≈ 6.64. [1M]",
+          "Solve: n > 4.64. [1M]",
+          "Hence the least integer is n = 5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL2.3-7",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL2.3",
+      "tags": [
+        "EL2.3"
+      ],
+      "l3_tab_id": "CPEXP-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某藥物在體內每小時衰減為原來的 0.85 倍。初始質量為 50 mg。\n(a) 列出經 n 小時後剩餘質量少於 10 mg 的不等式。\n(b) 求滿足該不等式的最小整數 n，並解釋為何兩邊取對數後不等號必須反轉。",
+        "options": null,
+        "answer": "n = 10",
+        "steps": [
+          "(a) 經 n 小時後剩餘質量為 50 × 0.85[[sup:n]] mg，故不等式為 50 × 0.85[[sup:n]] < 10。[1M]",
+          "化簡得 0.85[[sup:n]] < 0.2。[1M]",
+          "兩邊取常用對數：n log 0.85 < log 0.2。[1M]",
+          "因 0 < 0.85 < 1，故 log 0.85 < 0；除以負數時不等號反轉，得 n > [[f:log 0.2¦log 0.85]]。[1M]",
+          "計算 n > [[f:-0.699¦-0.071]] ≈ 9.90。[1M]",
+          "(b) 故最小整數 n = 10。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A drug in the body decays to 0.85 of its mass each hour. The initial mass is 50 mg.\n(a) Write down the inequality for the remaining mass after n hours being less than 10 mg.\n(b) Find the least integer n satisfying the inequality, and explain why the inequality sign must reverse after taking logarithms on both sides.",
+        "options": null,
+        "answer": "n = 10",
+        "steps": [
+          "(a) The remaining mass after n hours is 50 × 0.85[[sup:n]] mg, so the inequality is 50 × 0.85[[sup:n]] < 10. [1M]",
+          "Simplify to 0.85[[sup:n]] < 0.2. [1M]",
+          "Take common logarithm on both sides: n log 0.85 < log 0.2. [1M]",
+          "Since 0 < 0.85 < 1, we have log 0.85 < 0; dividing by a negative number reverses the inequality, giving n > [[f:log 0.2¦log 0.85]]. [1M]",
+          "Compute n > [[f:-0.699¦-0.071]] ≈ 9.90. [1M]",
+          "(b) Hence the least integer is n = 10. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL3.1-1",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.1",
+      "tags": [
+        "EL3.1"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "下列何者最大？",
+        "options": {
+          "A": "log[[sub:2]] 3",
+          "B": "log[[sub:3]] 2",
+          "C": "log[[sub:4]] 8",
+          "D": "log[[sub:8]] 4"
+        },
+        "answer": "A",
+        "steps": [
+          "比較各值：2 < 3 < 4 = 2[[sup:2]]，故 1 < log[[sub:2]] 3 < 2，即 log[[sub:2]] 3 ≈ 1.585。[1M]",
+          "log[[sub:4]] 8 = [[f:3¦2]]，log[[sub:8]] 4 = [[f:2¦3]]，log[[sub:3]] 2 < 1；故最大者為 log[[sub:2]] 3，選 A。[1A]"
+        ],
+        "common_trap": "B：混淆底數與真數，誤判 log[[sub:3]] 2 大於 1；C：未細算 log[[sub:4]] 8 = [[f:3¦2]] < log[[sub:2]] 3 ≈ 1.585；D：誤將 log[[sub:8]] 4 當作 log[[sub:4]] 8，得 [[f:3¦2]] 而非 [[f:2¦3]]",
+        "distractor_notes": {
+          "B": "混淆底數與真數，誤判 log[[sub:3]] 2 大於 1",
+          "C": "未細算 log[[sub:4]] 8 = [[f:3¦2]] < log[[sub:2]] 3 ≈ 1.585",
+          "D": "誤將 log[[sub:8]] 4 當作 log[[sub:4]] 8，得 [[f:3¦2]] 而非 [[f:2¦3]]"
+        }
+      },
+      "emi": {
+        "stem": "Which of the following is the largest?",
+        "options": {
+          "A": "log[[sub:2]] 3",
+          "B": "log[[sub:3]] 2",
+          "C": "log[[sub:4]] 8",
+          "D": "log[[sub:8]] 4"
+        },
+        "answer": "A",
+        "steps": [
+          "Compare: 2 < 3 < 4 = 2[[sup:2]], so 1 < log[[sub:2]] 3 < 2, giving log[[sub:2]] 3 ≈ 1.585. [1M]",
+          "log[[sub:4]] 8 = [[f:3¦2]], log[[sub:8]] 4 = [[f:2¦3]], log[[sub:3]] 2 < 1; the largest is log[[sub:2]] 3, hence A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL3.1-2",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.1",
+      "tags": [
+        "EL3.1"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 0 < a < 1，關於函數 y = log[[sub:a]] x，下列何者正確？",
+        "options": {
+          "A": "當 x > 0 時函數遞增",
+          "B": "當 x > 0 時函數遞減",
+          "C": "函數圖像通過原點 (0, 0)",
+          "D": "函數在 x < 0 時有定義"
+        },
+        "answer": "B",
+        "steps": [
+          "當 0 < a < 1 時，y = log[[sub:a]] x 為遞減函數。[1M]",
+          "故選 B。[1A]"
+        ],
+        "common_trap": "A：誤將 0 < a < 1 的情況與 a > 1 混淆；C：對數函數圖像通過 (1, 0) 而非原點 (0, 0)；D：對數函數的定義域為 x > 0，x < 0 時無定義",
+        "distractor_notes": {
+          "A": "誤將 0 < a < 1 的情況與 a > 1 混淆",
+          "C": "對數函數圖像通過 (1, 0) 而非原點 (0, 0)",
+          "D": "對數函數的定義域為 x > 0，x < 0 時無定義"
+        }
+      },
+      "emi": {
+        "stem": "Let 0 < a < 1. Which of the following statements about y = log[[sub:a]] x is correct?",
+        "options": {
+          "A": "The function is increasing for x > 0",
+          "B": "The function is decreasing for x > 0",
+          "C": "The graph passes through the origin (0, 0)",
+          "D": "The function is defined for x < 0"
+        },
+        "answer": "B",
+        "steps": [
+          "When 0 < a < 1, y = log[[sub:a]] x is a decreasing function. [1M]",
+          "Hence B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL3.1-3",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.1",
+      "tags": [
+        "EL3.1"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 log[[sub:a]] 3 > log[[sub:b]] 3 > 0，其中 a, b > 1。下列何者正確？",
+        "options": {
+          "A": "a > b > 1",
+          "B": "a = b",
+          "C": "1 < a < b",
+          "D": "0 < a < b < 1"
+        },
+        "answer": "C",
+        "steps": [
+          "由 log[[sub:a]] 3 > log[[sub:b]] 3 > 0 及 a, b > 1，得 [[f:ln 3¦ln a]] > [[f:ln 3¦ln b]]，即 [[f:1¦ln a]] > [[f:1¦ln b]]。[1M]",
+          "因 ln a, ln b > 0，故 ln a < ln b，即 1 < a < b，選 C。[1A]"
+        ],
+        "common_trap": "A：不等式方向寫反，誤以為較大的對數值對應較大的底數；B：錯誤推斷兩對數值相近時底數相等；D：忽略條件 a, b > 1，誤判底數在 0 與 1 之間",
+        "distractor_notes": {
+          "A": "不等式方向寫反，誤以為較大的對數值對應較大的底數",
+          "B": "錯誤推斷兩對數值相近時底數相等",
+          "D": "忽略條件 a, b > 1，誤判底數在 0 與 1 之間"
+        }
+      },
+      "emi": {
+        "stem": "Given log[[sub:a]] 3 > log[[sub:b]] 3 > 0 where a, b > 1, which of the following is correct?",
+        "options": {
+          "A": "a > b > 1",
+          "B": "a = b",
+          "C": "1 < a < b",
+          "D": "0 < a < b < 1"
+        },
+        "answer": "C",
+        "steps": [
+          "From log[[sub:a]] 3 > log[[sub:b]] 3 > 0 with a, b > 1: [[f:ln 3¦ln a]] > [[f:ln 3¦ln b]], so [[f:1¦ln a]] > [[f:1¦ln b]]. [1M]",
+          "Since ln a, ln b > 0, we get ln a < ln b, hence 1 < a < b, so C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL3.1-4",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.1",
+      "tags": [
+        "EL3.1"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = log[[sub:2]] x 及 g(x) = log[[sub:10]] x。當 x > 1 時，何者的函數值較大？試解釋。",
+        "options": null,
+        "answer": "log[[sub:2]] x > log[[sub:10]] x for x > 1 (f(x) is larger)",
+        "steps": [
+          "當 x > 1 時 ln x > 0，且 2 < 10 故 ln 2 < ln 10，即 [[f:1¦ln 2]] > [[f:1¦ln 10]]。[1M]",
+          "因此 log[[sub:2]] x = [[f:ln x¦ln 2]] > [[f:ln x¦ln 10]] = log[[sub:10]] x，即 f(x) 較大。[1A]",
+          "底數越小（2 < 10），在 x > 1 時對數值越大。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = log[[sub:2]] x and g(x) = log[[sub:10]] x. For x > 1, which function has larger values? Explain.",
+        "options": null,
+        "answer": "log[[sub:2]] x > log[[sub:10]] x for x > 1 (f(x) is larger)",
+        "steps": [
+          "For x > 1, ln x > 0 and 2 < 10 so ln 2 < ln 10, giving [[f:1¦ln 2]] > [[f:1¦ln 10]]. [1M]",
+          "Hence log[[sub:2]] x = [[f:ln x¦ln 2]] > [[f:ln x¦ln 10]] = log[[sub:10]] x, so f(x) is larger. [1A]",
+          "The smaller base (2 < 10) yields a larger logarithmic value for x > 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL3.1-5",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.1",
+      "tags": [
+        "EL3.1"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "兩條遞增對數曲線 C[[sub:1]]: y = log[[sub:a]] x 及 C[[sub:2]]: y = log[[sub:b]] x（a, b > 1）。已知當 x > 1 時 C[[sub:1]] 在 C[[sub:2]] 上方，即 log[[sub:a]] x > log[[sub:b]] x > 0。\n(a) 判斷 a 與 b 的大小關係。\n(b) 若 log[[sub:a]] 16 = 4，求 a 的值。",
+        "options": null,
+        "answer": "(a) 1 < a < b; (b) a = 2",
+        "steps": [
+          "(a) 由 log[[sub:a]] x > log[[sub:b]] x > 0（x > 1, a, b > 1），得 [[f:ln x¦ln a]] > [[f:ln x¦ln b]]，即 [[f:1¦ln a]] > [[f:1¦ln b]]。[1M]",
+          "因 ln a, ln b > 0，故 ln a < ln b，得 1 < a < b。[1A]",
+          "(b) log[[sub:a]] 16 = 4 即 a[[sup:4]] = 16。[1M]",
+          "a = 2（因 a > 1）。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Two increasing logarithmic curves C[[sub:1]]: y = log[[sub:a]] x and C[[sub:2]]: y = log[[sub:b]] x (a, b > 1). For x > 1, C[[sub:1]] lies above C[[sub:2]], i.e. log[[sub:a]] x > log[[sub:b]] x > 0.\n(a) Determine the relationship between a and b.\n(b) If log[[sub:a]] 16 = 4, find the value of a.",
+        "options": null,
+        "answer": "(a) 1 < a < b; (b) a = 2",
+        "steps": [
+          "(a) From log[[sub:a]] x > log[[sub:b]] x > 0 (x > 1, a, b > 1): [[f:ln x¦ln a]] > [[f:ln x¦ln b]], so [[f:1¦ln a]] > [[f:1¦ln b]]. [1M]",
+          "Since ln a, ln b > 0, ln a < ln b, giving 1 < a < b. [1A]",
+          "(b) log[[sub:a]] 16 = 4 means a[[sup:4]] = 16. [1M]",
+          "a = 2 (since a > 1). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.1-6",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.1",
+      "tags": [
+        "EL3.1"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 log[[sub:a]] 8 = 3 及 log[[sub:b]] 8 = 6（a, b > 1）。求 a 和 b 的值，並由此判斷 a 與 b 的大小關係。",
+        "options": null,
+        "answer": "a = 2, b = [[r:2]], a > b",
+        "steps": [
+          "log[[sub:a]] 8 = 3 即 a[[sup:3]] = 8，故 a = 2。[1M]",
+          "log[[sub:b]] 8 = 6 即 b[[sup:6]] = 8，故 b = 8[[sup:[[f:1¦6]]]] = 2[[sup:[[f:1¦2]]]] = [[r:2]]。[1M]",
+          "因 2 > [[r:2]] > 1，故 a > b。[1A]",
+          "底數越大則對數值越小，與 log[[sub:2]] 8 = 3 < 6 = log[[sub:[[r:2]]]] 8 吻合。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given log[[sub:a]] 8 = 3 and log[[sub:b]] 8 = 6 (a, b > 1), find the values of a and b, and hence determine the relationship between a and b.",
+        "options": null,
+        "answer": "a = 2, b = [[r:2]], a > b",
+        "steps": [
+          "log[[sub:a]] 8 = 3 gives a[[sup:3]] = 8, so a = 2. [1M]",
+          "log[[sub:b]] 8 = 6 gives b[[sup:6]] = 8, so b = 8[[sup:[[f:1¦6]]]] = 2[[sup:[[f:1¦2]]]] = [[r:2]]. [1M]",
+          "Since 2 > [[r:2]] > 1, we have a > b. [1A]",
+          "A larger base yields a smaller logarithmic value, consistent with log[[sub:2]] 8 = 3 < 6 = log[[sub:[[r:2]]]] 8. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.1-7",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.1",
+      "tags": [
+        "EL3.1"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "三條遞增對數曲線 C[[sub:1]]: y = log[[sub:p]] x、C[[sub:2]]: y = log[[sub:q]] x 及 C[[sub:3]]: y = log[[sub:r]] x（p, q, r > 1）。已知：\n- C[[sub:1]] 通過 (10, 1)\n- C[[sub:2]] 通過 (10, 2)\n- C[[sub:3]] 通過 (10, [[f:1¦2]])\n(a) 求 p、q、r 的值。\n(b) 將 p、q、r 由小至大排列。\n(c) 寫出三條曲線的共同交點坐標。\n(d) 在 x > 1 時，哪條曲線上升最快？簡述理由。",
+        "options": null,
+        "answer": "(a) p = 10, q = [[r:10]], r = 100; (b) q < p < r; (c) (1, 0); (d) C[[sub:2]]",
+        "steps": [
+          "(a) log[[sub:p]] 10 = 1 即 p = 10。[1M]",
+          "log[[sub:q]] 10 = 2 即 q[[sup:2]] = 10，故 q = [[r:10]]。[1M]",
+          "log[[sub:r]] 10 = [[f:1¦2]] 即 r[[sup:[[f:1¦2]]]] = 10，故 r = 100。[1A]",
+          "(b) [[r:10]] < 10 < 100，故 q < p < r。[1A]",
+          "(c) 所有對數函數 y = log[[sub:a]] x 均通過 (1, 0)，故共同交點為 (1, 0)。[1A]",
+          "(d) q = [[r:10]] 最小；底數越小，在 x > 1 時曲線上升越快，故 C[[sub:2]] 上升最快。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Three increasing logarithmic curves C[[sub:1]]: y = log[[sub:p]] x, C[[sub:2]]: y = log[[sub:q]] x and C[[sub:3]]: y = log[[sub:r]] x (p, q, r > 1). Given:\n- C[[sub:1]] passes through (10, 1)\n- C[[sub:2]] passes through (10, 2)\n- C[[sub:3]] passes through (10, [[f:1¦2]])\n(a) Find the values of p, q and r.\n(b) Arrange p, q and r in ascending order.\n(c) State the coordinates of the common intersection of the three curves.\n(d) For x > 1, which curve rises the fastest? Briefly explain.",
+        "options": null,
+        "answer": "(a) p = 10, q = [[r:10]], r = 100; (b) q < p < r; (c) (1, 0); (d) C[[sub:2]]",
+        "steps": [
+          "(a) log[[sub:p]] 10 = 1 gives p = 10. [1M]",
+          "log[[sub:q]] 10 = 2 gives q[[sup:2]] = 10, so q = [[r:10]]. [1M]",
+          "log[[sub:r]] 10 = [[f:1¦2]] gives r[[sup:[[f:1¦2]]]] = 10, so r = 100. [1A]",
+          "(b) [[r:10]] < 10 < 100, so q < p < r. [1A]",
+          "(c) All logarithmic functions y = log[[sub:a]] x pass through (1, 0), so the common intersection is (1, 0). [1A]",
+          "(d) q = [[r:10]] is the smallest; the smaller the base, the faster the curve rises for x > 1, so C[[sub:2]] rises the fastest. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.2-1",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.2",
+      "tags": [
+        "EL3.2"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = ab[[sup:x]]（a > 0，b > 0）。以 log[[sub:10]] y 為縱軸、x 為橫軸作圖，得一直線，其斜率為 2 且通過點 (0, 1)。求 a 與 b。",
+        "options": {
+          "A": "a = 10，b = 100",
+          "B": "a = 100，b = 10",
+          "C": "a = 10，b = 2",
+          "D": "a = 1，b = 100"
+        },
+        "answer": "A",
+        "steps": [
+          "直線斜率 = log[[sub:10]] b = 2，故 b = 10[[sup:2]] = 100；又 (0, 1) 給出 log[[sub:10]] a = 1，故 a = 10。[1M]",
+          "因此 a = 10，b = 100，選 A。[1A]"
+        ],
+        "common_trap": "B：將 a 與 b 對調；C：誤把斜率 2 直接當作 b；D：誤把截距 1 直接當作 a",
+        "distractor_notes": {
+          "B": "將 a 與 b 對調",
+          "C": "誤把斜率 2 直接當作 b",
+          "D": "誤把截距 1 直接當作 a"
+        }
+      },
+      "emi": {
+        "stem": "Given y = ab[[sup:x]] with a > 0 and b > 0. When log[[sub:10]] y is plotted against x, the resulting straight line has slope 2 and passes through (0, 1). Find a and b.",
+        "options": {
+          "A": "a = 10, b = 100",
+          "B": "a = 100, b = 10",
+          "C": "a = 10, b = 2",
+          "D": "a = 1, b = 100"
+        },
+        "answer": "A",
+        "steps": [
+          "The slope equals log[[sub:10]] b = 2, so b = 10[[sup:2]] = 100; the point (0, 1) gives log[[sub:10]] a = 1, so a = 10. [1M]",
+          "Hence a = 10 and b = 100, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.2-2",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.2",
+      "tags": [
+        "EL3.2"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = ax[[sup:b]]（a > 0，b > 0，x > 0）。以 log[[sub:10]] y 為縱軸、log[[sub:10]] x 為橫軸作圖，得一直線，其斜率為 3 且於 log[[sub:10]] x = 0 時 log[[sub:10]] y = 2。求 a 與 b。",
+        "options": {
+          "A": "a = 3，b = 100",
+          "B": "a = 100，b = 3",
+          "C": "a = 100，b = 0",
+          "D": "a = 2，b = 3"
+        },
+        "answer": "B",
+        "steps": [
+          "斜率 = b = 3；又 log[[sub:10]] x = 0 時 log[[sub:10]] a = 2，故 a = 10[[sup:2]] = 100。[1M]",
+          "因此 a = 100，b = 3，選 B。[1A]"
+        ],
+        "common_trap": "A：將 a 與 b 對調；C：誤把橫軸截距 0 當作 b；D：誤把縱軸截距 2 直接當作 a",
+        "distractor_notes": {
+          "A": "將 a 與 b 對調",
+          "C": "誤把橫軸截距 0 當作 b",
+          "D": "誤把縱軸截距 2 直接當作 a"
+        }
+      },
+      "emi": {
+        "stem": "Let y = ax[[sup:b]] with a > 0, b > 0 and x > 0. When log[[sub:10]] y is plotted against log[[sub:10]] x, the resulting straight line has slope 3 and, at log[[sub:10]] x = 0, log[[sub:10]] y = 2. Find a and b.",
+        "options": {
+          "A": "a = 3, b = 100",
+          "B": "a = 100, b = 3",
+          "C": "a = 100, b = 0",
+          "D": "a = 2, b = 3"
+        },
+        "answer": "B",
+        "steps": [
+          "The slope equals b = 3; at log[[sub:10]] x = 0, log[[sub:10]] a = 2, so a = 10[[sup:2]] = 100. [1M]",
+          "Hence a = 100 and b = 3, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.2-3",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.2",
+      "tags": [
+        "EL3.2"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = ab[[sup:x]]（a > 0，b > 0）。已知當 x = 0 時 y = 5，當 x = 2 時 y = 45。求 a 與 b。",
+        "options": {
+          "A": "a = 3，b = 5",
+          "B": "a = 5，b = 9",
+          "C": "a = 5，b = 3",
+          "D": "a = 9，b = 5"
+        },
+        "answer": "C",
+        "steps": [
+          "x = 0 得 a = 5；x = 2 得 5b[[sup:2]] = 45，即 b[[sup:2]] = 9，故 b = 3。[1M]",
+          "因此 a = 5，b = 3，選 C。[1A]"
+        ],
+        "common_trap": "A：將 a 與 b 對調；B：誤把 45 ÷ 5 = 9 直接當作 b，未察應為 b[[sup:2]] = 9；D：誤以 45 ÷ 5 = 9 為 a",
+        "distractor_notes": {
+          "A": "將 a 與 b 對調",
+          "B": "誤把 45 ÷ 5 = 9 直接當作 b，未察應為 b[[sup:2]] = 9",
+          "D": "誤以 45 ÷ 5 = 9 為 a"
+        }
+      },
+      "emi": {
+        "stem": "Let y = ab[[sup:x]] with a > 0 and b > 0. When x = 0, y = 5; when x = 2, y = 45. Find a and b.",
+        "options": {
+          "A": "a = 3, b = 5",
+          "B": "a = 5, b = 9",
+          "C": "a = 5, b = 3",
+          "D": "a = 9, b = 5"
+        },
+        "answer": "C",
+        "steps": [
+          "At x = 0: a = 5; at x = 2: 5b[[sup:2]] = 45, so b[[sup:2]] = 9 and b = 3. [1M]",
+          "Hence a = 5 and b = 3, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.2-4",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.2",
+      "tags": [
+        "EL3.2"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = ab[[sup:x]]（a > 0，b > 0）。以 log[[sub:10]] y 對 x 作圖得一直線，該直線通過 (1, 4) 及 (3, 6) 兩點。求 a 與 b。",
+        "options": null,
+        "answer": "a = 1000, b = 10",
+        "steps": [
+          "斜率 = [[f:6 - 4¦3 - 1]] = 1，故 log[[sub:10]] b = 1，即 b = 10。[1M]",
+          "代入 (1, 4)：log[[sub:10]] a + 1 · 1 = 4，得 log[[sub:10]] a = 3。[1M]",
+          "故 a = 10[[sup:3]] = 1000，b = 10。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given y = ab[[sup:x]] with a > 0 and b > 0. The straight line obtained by plotting log[[sub:10]] y against x passes through (1, 4) and (3, 6). Find a and b.",
+        "options": null,
+        "answer": "a = 1000, b = 10",
+        "steps": [
+          "The slope is [[f:6 - 4¦3 - 1]] = 1, so log[[sub:10]] b = 1 and b = 10. [1M]",
+          "Substituting (1, 4): log[[sub:10]] a + 1 · 1 = 4, giving log[[sub:10]] a = 3. [1M]",
+          "Hence a = 10[[sup:3]] = 1000 and b = 10. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.2-5",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.2",
+      "tags": [
+        "EL3.2"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = ax[[sup:b]]（a > 0，b > 0，x > 0）。以 log[[sub:10]] y 對 log[[sub:10]] x 作圖得一直線，該直線通過 (1, 3) 及 (4, 9) 兩點。求 a 與 b。",
+        "options": null,
+        "answer": "a = 10, b = 2",
+        "steps": [
+          "斜率 = [[f:9 - 3¦4 - 1]] = 2，故 b = 2。[1M]",
+          "代入 (1, 3)：log[[sub:10]] a + 2 · 1 = 3，得 log[[sub:10]] a = 1。[1M]",
+          "解得 a = 10。[1M]",
+          "故 a = 10，b = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = ax[[sup:b]] with a > 0, b > 0 and x > 0. The straight line obtained by plotting log[[sub:10]] y against log[[sub:10]] x passes through (1, 3) and (4, 9). Find a and b.",
+        "options": null,
+        "answer": "a = 10, b = 2",
+        "steps": [
+          "The slope is [[f:9 - 3¦4 - 1]] = 2, so b = 2. [1M]",
+          "Substituting (1, 3): log[[sub:10]] a + 2 · 1 = 3, giving log[[sub:10]] a = 1. [1M]",
+          "Solving gives a = 10. [1M]",
+          "Hence a = 10 and b = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.2-6",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.2",
+      "tags": [
+        "EL3.2"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = ab[[sup:x]]（a > 0，b > 0）。以 log[[sub:2]] y 對 x 作圖得一直線，其斜率為 2，縱軸截距為 3。求 a 與 b。",
+        "options": null,
+        "answer": "a = 8, b = 4",
+        "steps": [
+          "縱軸截距 = log[[sub:2]] a = 3，故 a = 2[[sup:3]] = 8。[1M]",
+          "因此 a = 8。[1A]",
+          "斜率 = log[[sub:2]] b = 2，故 b = 2[[sup:2]] = 4。[1M]",
+          "因此 b = 4；最終 a = 8，b = 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given y = ab[[sup:x]] with a > 0 and b > 0. The straight line obtained by plotting log[[sub:2]] y against x has slope 2 and vertical intercept 3. Find a and b.",
+        "options": null,
+        "answer": "a = 8, b = 4",
+        "steps": [
+          "The vertical intercept equals log[[sub:2]] a = 3, so a = 2[[sup:3]] = 8. [1M]",
+          "Hence a = 8. [1A]",
+          "The slope equals log[[sub:2]] b = 2, so b = 2[[sup:2]] = 4. [1M]",
+          "Hence b = 4; overall a = 8 and b = 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.2-7",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.2",
+      "tags": [
+        "EL3.2"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知正數 y 滿足 y = ab[[sup:x]]（a > 0，b > 0）。以 log[[sub:2]] y 對 x 作圖得一直線，該直線通過 (0, 3) 及 (2, 7) 兩點。\n(a) 求 a 與 b。\n(b) 由此求當 x = 4 時 y 的值。",
+        "options": null,
+        "answer": "a = 8, b = 4; y = 2048 when x = 4",
+        "steps": [
+          "(a) 代入 (0, 3)：log[[sub:2]] a = 3，故 a = 2[[sup:3]] = 8。[1M]",
+          "得 a = 8。[1A]",
+          "斜率 = [[f:7 - 3¦2 - 0]] = 2，故 log[[sub:2]] b = 2，得 b = 2[[sup:2]] = 4。[1M]",
+          "故 a = 8，b = 4。[1A]",
+          "(b) y = 8 × 4[[sup:4]] = 8 × 256。[1M]",
+          "故 y = 2048。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A positive quantity y satisfies y = ab[[sup:x]] with a > 0 and b > 0. The straight line obtained by plotting log[[sub:2]] y against x passes through (0, 3) and (2, 7).\n(a) Find a and b.\n(b) Hence, find the value of y when x = 4.",
+        "options": null,
+        "answer": "a = 8, b = 4; y = 2048 when x = 4",
+        "steps": [
+          "(a) Substituting (0, 3): log[[sub:2]] a = 3, so a = 2[[sup:3]] = 8. [1M]",
+          "Thus a = 8. [1A]",
+          "The slope is [[f:7 - 3¦2 - 0]] = 2, so log[[sub:2]] b = 2 and b = 2[[sup:2]] = 4. [1M]",
+          "Hence a = 8 and b = 4. [1A]",
+          "(b) y = 8 × 4[[sup:4]] = 8 × 256. [1M]",
+          "Therefore y = 2048. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.3-1",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.3",
+      "tags": [
+        "EL3.3"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "聲音 P 比聲音 Q 響 30 dB。求強度比 [[f:I[[sub:P]]¦I[[sub:Q]]]]。",
+        "options": {
+          "A": "1000",
+          "B": "30",
+          "C": "300",
+          "D": "10000"
+        },
+        "answer": "A",
+        "steps": [
+          "分貝級差 Δ L = 30 dB，故 [[f:I[[sub:P]]¦I[[sub:Q]]]] = 10[[sup:Δ L/10]] = 10[[sup:30/10]] = 10[[sup:3]]。[1M]",
+          "因此 [[f:I[[sub:P]]¦I[[sub:Q]]]] = 1000，選 A。[1A]"
+        ],
+        "common_trap": "B：誤將分貝差值直接當作強度倍數；C：誤用 10 × 30 計算倍數；D：誤以分貝差為 40 dB 得 10[[sup:4]]",
+        "distractor_notes": {
+          "B": "誤將分貝差值直接當作強度倍數",
+          "C": "誤用 10 × 30 計算倍數",
+          "D": "誤以分貝差為 40 dB 得 10[[sup:4]]"
+        }
+      },
+      "emi": {
+        "stem": "Sound P is 30 dB louder than sound Q. Find the intensity ratio [[f:I[[sub:P]]¦I[[sub:Q]]]].",
+        "options": {
+          "A": "1000",
+          "B": "30",
+          "C": "300",
+          "D": "10000"
+        },
+        "answer": "A",
+        "steps": [
+          "The decibel difference is Δ L = 30 dB, so [[f:I[[sub:P]]¦I[[sub:Q]]]] = 10[[sup:Δ L/10]] = 10[[sup:30/10]] = 10[[sup:3]]. [1M]",
+          "Hence [[f:I[[sub:P]]¦I[[sub:Q]]]] = 1000, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.3-2",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.3",
+      "tags": [
+        "EL3.3"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "地震 X 的黎克特制級數為 6.2，地震 Y 的級數為 4.2。求地震波振幅之比 [[f:I[[sub:X]]¦I[[sub:Y]]]]。",
+        "options": {
+          "A": "10",
+          "B": "100",
+          "C": "2",
+          "D": "20"
+        },
+        "answer": "B",
+        "steps": [
+          "級差 Δ M = 6.2 - 4.2 = 2.0，故 [[f:I[[sub:X]]¦I[[sub:Y]]]] = 10[[sup:Δ M]] = 10[[sup:2]]。[1M]",
+          "因此 [[f:I[[sub:X]]¦I[[sub:Y]]]] = 100，選 B。[1A]"
+        ],
+        "common_trap": "A：誤用 [[r:10[[sup:Δ M]]]] 即 [[r:100]]；C：誤以級差本身作為倍數；D：誤乘以 10 得 20",
+        "distractor_notes": {
+          "A": "誤用 [[r:10[[sup:Δ M]]]] 即 [[r:100]]",
+          "C": "誤以級差本身作為倍數",
+          "D": "誤乘以 10 得 20"
+        }
+      },
+      "emi": {
+        "stem": "Earthquake X has Richter magnitude 6.2 and earthquake Y has magnitude 4.2. Determine the ratio of seismic wave amplitudes [[f:I[[sub:X]]¦I[[sub:Y]]]].",
+        "options": {
+          "A": "10",
+          "B": "100",
+          "C": "2",
+          "D": "20"
+        },
+        "answer": "B",
+        "steps": [
+          "The magnitude difference is Δ M = 6.2 - 4.2 = 2.0, so [[f:I[[sub:X]]¦I[[sub:Y]]]] = 10[[sup:Δ M]] = 10[[sup:2]]. [1M]",
+          "Hence [[f:I[[sub:X]]¦I[[sub:Y]]]] = 100, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.3-3",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.3",
+      "tags": [
+        "EL3.3"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "兩聲音的強度分別為 I 與 100I。求以分貝表示的聲強級差。",
+        "options": null,
+        "answer": "20 dB",
+        "steps": [
+          "聲強級差 Δ L = 10 log[[sub:10]][[f:100I¦I]] = 10 log[[sub:10]] 100。[1M]",
+          "由於 log[[sub:10]] 100 = 2。[1M]",
+          "故 Δ L = 20 dB。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Two sounds have intensities I and 100I respectively. Calculate the difference in decibel levels.",
+        "options": null,
+        "answer": "20 dB",
+        "steps": [
+          "The decibel difference is Δ L = 10 log[[sub:10]][[f:100I¦I]] = 10 log[[sub:10]] 100. [1M]",
+          "Since log[[sub:10]] 100 = 2. [1M]",
+          "Hence Δ L = 20 dB. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "EL3.3-4",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.3",
+      "tags": [
+        "EL3.3"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某細菌族群每年增長 8%。利用對數求族群數目增加一倍所需年數（準確至最近的整數年）。",
+        "options": {
+          "A": "6 年",
+          "B": "8 年",
+          "C": "9 年",
+          "D": "12 年"
+        },
+        "answer": "C",
+        "steps": [
+          "設所需年數為 n，則 (1.08)[[sup:n]] = 2，取對數得 n = [[f:log 2¦log 1.08]] ≈ 9.006。[1M]",
+          "故約為 9 年，選 C。[1A]"
+        ],
+        "common_trap": "A：誤用簡單除法 [[f:100¦8]] 後取過低估值；B：捨去小數時誤得 8 年；D：誤用增長率 6% 得 [[f:log 2¦log 1.06]] ≈ 11.9 年",
+        "distractor_notes": {
+          "A": "誤用簡單除法 [[f:100¦8]] 後取過低估值",
+          "B": "捨去小數時誤得 8 年",
+          "D": "誤用增長率 6% 得 [[f:log 2¦log 1.06]] ≈ 11.9 年"
+        }
+      },
+      "emi": {
+        "stem": "A bacterial population increases at 8% per year. Using logarithms, find the number of years required for the population to double, correct to the nearest whole year.",
+        "options": {
+          "A": "6 years",
+          "B": "8 years",
+          "C": "9 years",
+          "D": "12 years"
+        },
+        "answer": "C",
+        "steps": [
+          "Let n be the required number of years; then (1.08)[[sup:n]] = 2, so taking logarithms gives n = [[f:log 2¦log 1.08]] ≈ 9.006. [1M]",
+          "Hence about 9 years, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL3.3-5",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.3",
+      "tags": [
+        "EL3.3"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一聲音的強度為 10[[sup:-5]] W/m[[sup:2]]，參考強度 I[[sub:0]] = 10[[sup:-12]] W/m[[sup:2]]。\n(a) 求該聲音的聲強級（以 dB 表示）。\n(b) 另一聲音比上述聲音響 14 dB，求兩聲音的強度比。",
+        "options": null,
+        "answer": "(a) 70 dB; (b) 25.1",
+        "steps": [
+          "(a) L = 10 log[[sub:10]][[f:10[[sup:-5]]¦10[[sup:-12]]]] = 10 log[[sub:10]] 10[[sup:7]]。[1M]",
+          "故 L = 70 dB。[1A]",
+          "(b) 強度比 = 10[[sup:Δ L/10]] = 10[[sup:14/10]] = 10[[sup:1.4]]。[1M]",
+          "10[[sup:1.4]] ≈ 25.1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A sound has intensity 10[[sup:-5]] W/m[[sup:2]] and the reference intensity is I[[sub:0]] = 10[[sup:-12]] W/m[[sup:2]].\n(a) Find the decibel level of the sound.\n(b) A second sound is 14 dB louder than the sound above. Find the ratio of their intensities.",
+        "options": null,
+        "answer": "(a) 70 dB; (b) 25.1",
+        "steps": [
+          "(a) L = 10 log[[sub:10]][[f:10[[sup:-5]]¦10[[sup:-12]]]] = 10 log[[sub:10]] 10[[sup:7]]. [1M]",
+          "Hence L = 70 dB. [1A]",
+          "(b) The intensity ratio = 10[[sup:Δ L/10]] = 10[[sup:14/10]] = 10[[sup:1.4]]. [1M]",
+          "10[[sup:1.4]] ≈ 25.1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL3.3-6",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.3",
+      "tags": [
+        "EL3.3"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一筆 ＄＄50000＄ 的投資以每年 6% 複利增長。\n(a) 以 n 表示 n 年後投資的價值 V。\n(b) 求投資價值達到 ＄＄100000＄ 所需的最小整數年數。\n(c) 求投資價值達到 ＄＄150000 所需的最小整數年數。",
+        "options": null,
+        "answer": "(a) V = 50000(1.06)[[sup:n]]; (b) 12 years; (c) 19 years",
+        "steps": [
+          "(a) V = 50000(1.06)[[sup:n]]。[1M]",
+          "(b) 令 50000(1.06)[[sup:n]] = 100000，即 (1.06)[[sup:n]] = 2。[1M]",
+          "n = [[f:log 2¦log 1.06]] ≈ 11.90，故最小整數年數為 12 年。[1A]",
+          "(c) 令 (1.06)[[sup:n]] = 3，n = [[f:log 3¦log 1.06]] ≈ 18.86。[1M]",
+          "故最小整數年數為 19 年。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "An investment of ＄＄50000grows at6%＄ compounded annually.\n(a) Express the value V after n years in terms of n.\n(b) Find the smallest whole number of years for the value to reach ＄＄100000＄.\n(c) Find the smallest whole number of years for the value to reach ＄＄150000.",
+        "options": null,
+        "answer": "(a) V = 50000(1.06)[[sup:n]]; (b) 12 years; (c) 19 years",
+        "steps": [
+          "(a) V = 50000(1.06)[[sup:n]]. [1M]",
+          "(b) Set 50000(1.06)[[sup:n]] = 100000, so (1.06)[[sup:n]] = 2. [1M]",
+          "n = [[f:log 2¦log 1.06]] ≈ 11.90, hence the smallest whole number of years is 12. [1A]",
+          "(c) Set (1.06)[[sup:n]] = 3; then n = [[f:log 3¦log 1.06]] ≈ 18.86. [1M]",
+          "Hence the smallest whole number of years is 19. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "EL3.3-7",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "EL3.3",
+      "tags": [
+        "EL3.3"
+      ],
+      "l3_tab_id": "CPEXP-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "城市 A 錄得黎克特制地震級數 6.5，城市 B 錄得 5.8。\n(a) 求 A 與 B 的地震波振幅之比 [[f:I[[sub:A]]¦I[[sub:B]]]]。\n(b) 建築物受損程度與振幅的平方成正比，求 A 與 B 的受損程度之比。\n(c) 城市 A 的一次餘震級數為 5.0，求城市 B 與該餘震的振幅之比 [[f:I[[sub:B]]¦I[[sub:aft]]]]。",
+        "options": null,
+        "answer": "(a) 5.01; (b) 25.1; (c) 6.31",
+        "steps": [
+          "(a) Δ M = 6.5 - 5.8 = 0.7，故 [[f:I[[sub:A]]¦I[[sub:B]]]] = 10[[sup:0.7]]。[1M]",
+          "10[[sup:0.7]] ≈ 5.01。[1A]",
+          "(b) 受損比 = ([[f:I[[sub:A]]¦I[[sub:B]]]])[[sup:2]] = (10[[sup:0.7]])[[sup:2]] = 10[[sup:1.4]]。[1M]",
+          "10[[sup:1.4]] ≈ 25.1。[1A]",
+          "(c) Δ M = 5.8 - 5.0 = 0.8，故 [[f:I[[sub:B]]¦I[[sub:aft]]]] = 10[[sup:0.8]]。[1M]",
+          "10[[sup:0.8]] ≈ 6.31。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "City A records a Richter magnitude of 6.5 and City B records 5.8.\n(a) Find the ratio of seismic wave amplitudes [[f:I[[sub:A]]¦I[[sub:B]]]].\n(b) Building damage is proportional to the square of the amplitude. Find the ratio of damage in City A to City B.\n(c) An aftershock in City A has magnitude 5.0. Find the ratio of amplitudes of City B to the aftershock, [[f:I[[sub:B]]¦I[[sub:aft]]]].",
+        "options": null,
+        "answer": "(a) 5.01; (b) 25.1; (c) 6.31",
+        "steps": [
+          "(a) Δ M = 6.5 - 5.8 = 0.7, so [[f:I[[sub:A]]¦I[[sub:B]]]] = 10[[sup:0.7]]. [1M]",
+          "10[[sup:0.7]] ≈ 5.01. [1A]",
+          "(b) The damage ratio = ([[f:I[[sub:A]]¦I[[sub:B]]]])[[sup:2]] = (10[[sup:0.7]])[[sup:2]] = 10[[sup:1.4]]. [1M]",
+          "10[[sup:1.4]] ≈ 25.1. [1A]",
+          "(c) Δ M = 5.8 - 5.0 = 0.8, so [[f:I[[sub:B]]¦I[[sub:aft]]]] = 10[[sup:0.8]]. [1M]",
+          "10[[sup:0.8]] ≈ 6.31. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPEXP-INT-1",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T1",
+      "tags": [
+        "CPEXP-T1",
+        "CPEXP-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 3[[sup:x+1]] = 81。",
+        "options": {
+          "A": "x = 3",
+          "B": "x = 2",
+          "C": "x = 4",
+          "D": "x = 5"
+        },
+        "answer": "A",
+        "steps": [
+          "因為 81 = 3[[sup:4]]，故 3[[sup:x+1]] = 3[[sup:4]]。[1M]",
+          "比較指數得 x+1 = 4，所以 x = 3，選 A。[1A]"
+        ],
+        "common_trap": "B：誤認 81 = 3[[sup:3]]，得 x+1 = 3 故取 x = 2；C：未減 1，直接以指數 4 為 x；D：將 x+1 = 4 誤解為 x = 5",
+        "distractor_notes": {
+          "B": "誤認 81 = 3[[sup:3]]，得 x+1 = 3 故取 x = 2",
+          "C": "未減 1，直接以指數 4 為 x",
+          "D": "將 x+1 = 4 誤解為 x = 5"
+        }
+      },
+      "emi": {
+        "stem": "Solve the equation 3[[sup:x+1]] = 81.",
+        "options": {
+          "A": "x = 3",
+          "B": "x = 2",
+          "C": "x = 4",
+          "D": "x = 5"
+        },
+        "answer": "A",
+        "steps": [
+          "Since 81 = 3[[sup:4]], we have 3[[sup:x+1]] = 3[[sup:4]]. [1M]",
+          "Equating exponents gives x+1 = 4, so x = 3; the answer is A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPEXP-INT-2",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T1",
+      "tags": [
+        "CPEXP-T1",
+        "CPEXP-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 5[[sup:x-2]] = 125。",
+        "options": {
+          "A": "x = 2",
+          "B": "x = 3",
+          "C": "x = 6",
+          "D": "x = 5"
+        },
+        "answer": "D",
+        "steps": [
+          "因為 125 = 5[[sup:3]]，故 5[[sup:x-2]] = 5[[sup:3]]。[1M]",
+          "比較指數得 x-2 = 3，所以 x = 5，選 D。[1A]"
+        ],
+        "common_trap": "A：將指數中的常數 2 直接當作 x；B：取 log[[sub:5]] 125 = 3 之值為 x；C：由 x-2 = 3 誤算為 x = 6",
+        "distractor_notes": {
+          "A": "將指數中的常數 2 直接當作 x",
+          "B": "取 log[[sub:5]] 125 = 3 之值為 x",
+          "C": "由 x-2 = 3 誤算為 x = 6"
+        }
+      },
+      "emi": {
+        "stem": "Solve the equation 5[[sup:x-2]] = 125.",
+        "options": {
+          "A": "x = 2",
+          "B": "x = 3",
+          "C": "x = 6",
+          "D": "x = 5"
+        },
+        "answer": "D",
+        "steps": [
+          "Since 125 = 5[[sup:3]], we have 5[[sup:x-2]] = 5[[sup:3]]. [1M]",
+          "Equating exponents gives x-2 = 3, so x = 5; the answer is D. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPEXP-INT-3",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T2",
+      "tags": [
+        "CPEXP-T2",
+        "CPEXP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 log[[sub:2]] x + log[[sub:2]] 4 = 5。",
+        "options": null,
+        "answer": "x = 8",
+        "steps": [
+          "利用積法則：log[[sub:2]] x + log[[sub:2]] 4 = log[[sub:2]](4x)。[1M]",
+          "故 log[[sub:2]](4x) = 5，即 4x = 2[[sup:5]] = 32。[1M]",
+          "所以 x = 8。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation log[[sub:2]] x + log[[sub:2]] 4 = 5.",
+        "options": null,
+        "answer": "x = 8",
+        "steps": [
+          "By the product rule: log[[sub:2]] x + log[[sub:2]] 4 = log[[sub:2]](4x). [1M]",
+          "Hence log[[sub:2]](4x) = 5, so 4x = 2[[sup:5]] = 32. [1M]",
+          "Therefore x = 8. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPEXP-INT-4",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T1",
+      "tags": [
+        "CPEXP-T1",
+        "CPEXP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 4[[sup:x]] = 8[[sup:x-1]]。",
+        "options": null,
+        "answer": "x = 3",
+        "steps": [
+          "改寫底數：4 = 2[[sup:2]]，8 = 2[[sup:3]]。[1M]",
+          "故 2[[sup:2x]] = 2[[sup:3(x-1)]]，比較指數得 2x = 3(x-1)。[1M]",
+          "解得 x = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation 4[[sup:x]] = 8[[sup:x-1]].",
+        "options": null,
+        "answer": "x = 3",
+        "steps": [
+          "Rewrite the bases: 4 = 2[[sup:2]] and 8 = 2[[sup:3]]. [1M]",
+          "Then 2[[sup:2x]] = 2[[sup:3(x-1)]], so 2x = 3(x-1). [1M]",
+          "Solving gives x = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPEXP-INT-5",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T1",
+      "tags": [
+        "CPEXP-T1",
+        "CPEXP-T2",
+        "CPEXP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 log[[sub:2]] a = 3 且 log[[sub:2]] b = 6。(a) 求 a 與 b 的值。(b) 解方程 a[[sup:x]] = b。",
+        "options": null,
+        "answer": "(a) a = 8, b = 64; (b) x = 2",
+        "steps": [
+          "由 log[[sub:2]] a = 3 得 a = 2[[sup:3]] = 8。[1M]",
+          "由 log[[sub:2]] b = 6 得 b = 2[[sup:6]] = 64。[1M]",
+          "代入 a[[sup:x]] = b 得 8[[sup:x]] = 64。[1M]",
+          "因為 8 = 2[[sup:3]]，64 = 2[[sup:6]]，故 2[[sup:3x]] = 2[[sup:6]]，x = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given log[[sub:2]] a = 3 and log[[sub:2]] b = 6. (a) Find the values of a and b. (b) Solve the equation a[[sup:x]] = b.",
+        "options": null,
+        "answer": "(a) a = 8, b = 64; (b) x = 2",
+        "steps": [
+          "From log[[sub:2]] a = 3, a = 2[[sup:3]] = 8. [1M]",
+          "From log[[sub:2]] b = 6, b = 2[[sup:6]] = 64. [1M]",
+          "Substituting into a[[sup:x]] = b gives 8[[sup:x]] = 64. [1M]",
+          "Since 8 = 2[[sup:3]] and 64 = 2[[sup:6]], 2[[sup:3x]] = 2[[sup:6]], so x = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPEXP-INT-6",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T1",
+      "tags": [
+        "CPEXP-T1",
+        "CPEXP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 3[[sup:x+1]] · 9[[sup:x-1]] = 243。",
+        "options": null,
+        "answer": "x = 2",
+        "steps": [
+          "因為 9 = 3[[sup:2]]，故 9[[sup:x-1]] = 3[[sup:2(x-1)]] = 3[[sup:2x-2]]。[1M]",
+          "所以 3[[sup:x+1]] · 3[[sup:2x-2]] = 3[[sup:3x-1]]。[1M]",
+          "又 243 = 3[[sup:5]]，故 3[[sup:3x-1]] = 3[[sup:5]]。[1M]",
+          "比較指數得 3x - 1 = 5，所以 x = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation 3[[sup:x+1]] · 9[[sup:x-1]] = 243.",
+        "options": null,
+        "answer": "x = 2",
+        "steps": [
+          "Since 9 = 3[[sup:2]], 9[[sup:x-1]] = 3[[sup:2(x-1)]] = 3[[sup:2x-2]]. [1M]",
+          "Thus 3[[sup:x+1]] · 3[[sup:2x-2]] = 3[[sup:3x-1]]. [1M]",
+          "Also 243 = 3[[sup:5]], so 3[[sup:3x-1]] = 3[[sup:5]]. [1M]",
+          "Equating exponents gives 3x - 1 = 5, so x = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPEXP-INT-7",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T2",
+      "tags": [
+        "CPEXP-T2",
+        "CPEXP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "(a) 化簡 log[[sub:2]] 6 + log[[sub:2]] 4 - log[[sub:2]] 3。(b) 解方程 log[[sub:2]] x + log[[sub:2]] 3 = log[[sub:2]] 15。",
+        "options": null,
+        "answer": "(a) 3; (b) x = 5",
+        "steps": [
+          "(a) 利用積與商法則：log[[sub:2]] 6 + log[[sub:2]] 4 - log[[sub:2]] 3 = log[[sub:2]]([[f:6 · 4¦3]])。[1M]",
+          "化簡括號內：[[f:6 · 4¦3]] = 8，故原式 = log[[sub:2]] 8。[1M]",
+          "所以 log[[sub:2]] 8 = 3。[1A]",
+          "(b) 利用積法則：log[[sub:2]] x + log[[sub:2]] 3 = log[[sub:2]](3x)。[1M]",
+          "故 log[[sub:2]](3x) = log[[sub:2]] 15，即 3x = 15，所以 x = 5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Simplify log[[sub:2]] 6 + log[[sub:2]] 4 - log[[sub:2]] 3. (b) Solve the equation log[[sub:2]] x + log[[sub:2]] 3 = log[[sub:2]] 15.",
+        "options": null,
+        "answer": "(a) 3; (b) x = 5",
+        "steps": [
+          "(a) By the product and quotient rules: log[[sub:2]] 6 + log[[sub:2]] 4 - log[[sub:2]] 3 = log[[sub:2]]([[f:6 · 4¦3]]). [1M]",
+          "Simplifying: [[f:6 · 4¦3]] = 8, so the expression equals log[[sub:2]] 8. [1M]",
+          "Hence log[[sub:2]] 8 = 3. [1A]",
+          "(b) By the product rule: log[[sub:2]] x + log[[sub:2]] 3 = log[[sub:2]](3x). [1M]",
+          "Thus log[[sub:2]](3x) = log[[sub:2]] 15, so 3x = 15 and x = 5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPEXP-INT-8",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T1",
+      "tags": [
+        "CPEXP-T1",
+        "CPEXP-T2",
+        "CPEXP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "(a) 解方程 9[[sup:x]] - 10 · 3[[sup:x]] + 9 = 0。(b) 設 u 為 (a) 中 3[[sup:x]] 較大的值，求 log[[sub:3]] u。",
+        "options": null,
+        "answer": "(a) x = 0 or x = 2; (b) 2",
+        "steps": [
+          "(a) 設 u = 3[[sup:x]]（其中 u > 0），則 9[[sup:x]] = (3[[sup:x]])[[sup:2]] = u[[sup:2]]。[1M]",
+          "原方程化為 u[[sup:2]] - 10u + 9 = 0。[1M]",
+          "因式分解得 (u-1)(u-9) = 0。[1M]",
+          "故 u = 1 或 u = 9。[1M]",
+          "由 3[[sup:x]] = 1 得 x = 0；由 3[[sup:x]] = 9 = 3[[sup:2]] 得 x = 2。[1A]",
+          "(b) 較大的 u 值為 9，故 log[[sub:3]] u = log[[sub:3]] 9 = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Solve the equation 9[[sup:x]] - 10 · 3[[sup:x]] + 9 = 0. (b) Let u be the larger value of 3[[sup:x]] found in (a). Find log[[sub:3]] u.",
+        "options": null,
+        "answer": "(a) x = 0 or x = 2; (b) 2",
+        "steps": [
+          "(a) Let u = 3[[sup:x]] (where u > 0); then 9[[sup:x]] = (3[[sup:x]])[[sup:2]] = u[[sup:2]]. [1M]",
+          "The equation becomes u[[sup:2]] - 10u + 9 = 0. [1M]",
+          "Factorising gives (u-1)(u-9) = 0. [1M]",
+          "Hence u = 1 or u = 9. [1M]",
+          "From 3[[sup:x]] = 1, x = 0; from 3[[sup:x]] = 9 = 3[[sup:2]], x = 2. [1A]",
+          "(b) The larger value of u is 9, so log[[sub:3]] u = log[[sub:3]] 9 = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPEXP-INT-9",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T1",
+      "tags": [
+        "CPEXP-T1",
+        "CPEXP-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 log[[sub:2]] a = 3 及 log[[sub:2]] b = 5。求 ab 與 [[f:a[[sup:2]]¦b]] 之值。",
+        "options": null,
+        "answer": "ab = 256, a[[sup:2]]/b = 2",
+        "steps": [
+          "由 log[[sub:2]] a = 3 及 log[[sub:2]] b = 5，得 a = 2[[sup:3]] = 8，b = 2[[sup:5]] = 32。[1M]",
+          "ab = 2[[sup:3]] · 2[[sup:5]] = 2[[sup:8]] = 256。[1M]",
+          "[[f:a[[sup:2]]¦b]] = [[f:2[[sup:6]]¦2[[sup:5]]]] = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given log[[sub:2]] a = 3 and log[[sub:2]] b = 5. Find the values of ab and [[f:a[[sup:2]]¦b]].",
+        "options": null,
+        "answer": "ab = 256, a[[sup:2]]/b = 2",
+        "steps": [
+          "From log[[sub:2]] a = 3 and log[[sub:2]] b = 5, we get a = 2[[sup:3]] = 8 and b = 2[[sup:5]] = 32. [1M]",
+          "ab = 2[[sup:3]] · 2[[sup:5]] = 2[[sup:8]] = 256. [1M]",
+          "[[f:a[[sup:2]]¦b]] = [[f:2[[sup:6]]¦2[[sup:5]]]] = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPEXP-INT-10",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T2",
+      "tags": [
+        "CPEXP-T2",
+        "CPEXP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "地震 A 的能量為地震 B 的 100 倍。已知黎克特制地震級 M = log[[sub:10]] E（E 為能量）。地震 A 的級數比地震 B 高多少？",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "10",
+          "D": "100"
+        },
+        "answer": "B",
+        "steps": [
+          "Δ M = log[[sub:10]][[f:E[[sub:A]]¦E[[sub:B]]]] = log[[sub:10]] 100 = 2，故選 B。[1M][1A]"
+        ],
+        "common_trap": "A：誤認 log[[sub:10]] 10 = 1，誤將比值當作 10；C：混淆對數底數與結果之關係；D：未取對數，直接回報能量比值",
+        "distractor_notes": {
+          "A": "誤認 log[[sub:10]] 10 = 1，誤將比值當作 10",
+          "C": "混淆對數底數與結果之關係",
+          "D": "未取對數，直接回報能量比值"
+        }
+      },
+      "emi": {
+        "stem": "Earthquake A releases 100 times the energy of earthquake B. Given the Richter magnitude M = log[[sub:10]] E where E is the energy, by how many units is the magnitude of A greater than that of B?",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "10",
+          "D": "100"
+        },
+        "answer": "B",
+        "steps": [
+          "Δ M = log[[sub:10]][[f:E[[sub:A]]¦E[[sub:B]]]] = log[[sub:10]] 100 = 2, so B is correct. [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPEXP-INT-11",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T1",
+      "tags": [
+        "CPEXP-T1",
+        "CPEXP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設函數 f(x) = 3 · 2[[sup:x]]。(a) 求 f(4)。(b) 解 f(x) = 48。",
+        "options": null,
+        "answer": "f(4) = 48; x = 4",
+        "steps": [
+          "f(4) = 3 · 2[[sup:4]] = 3 × 16 = 48。[1M]",
+          "3 · 2[[sup:x]] = 48 ⇒ 2[[sup:x]] = 16 = 2[[sup:4]]。[1M]",
+          "故 x = 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = 3 · 2[[sup:x]]. (a) Find f(4). (b) Solve f(x) = 48.",
+        "options": null,
+        "answer": "f(4) = 48; x = 4",
+        "steps": [
+          "f(4) = 3 · 2[[sup:4]] = 3 × 16 = 48. [1M]",
+          "3 · 2[[sup:x]] = 48 ⇒ 2[[sup:x]] = 16 = 2[[sup:4]]. [1M]",
+          "Hence x = 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPEXP-INT-12",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T1",
+      "tags": [
+        "CPEXP-T1",
+        "CPEXP-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 log[[sub:3]] x = 2。(a) 求 x。(b) 化簡 [[f:x[[sup:2]] · 3[[sup:x-1]]¦3[[sup:x+2]]]] 並求其值。",
+        "options": null,
+        "answer": "x = 9; value = 3",
+        "steps": [
+          "(a) x = 3[[sup:2]] = 9。[1M]",
+          "(b) [[f:x[[sup:2]] · 3[[sup:x-1]]¦3[[sup:x+2]]]] = x[[sup:2]] · 3[[sup:(x-1)-(x+2)]] = x[[sup:2]] · 3[[sup:-3]] = [[f:x[[sup:2]]¦27]]。[1M]",
+          "代入 x = 9：[[f:81¦27]] = 3。[1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given log[[sub:3]] x = 2. (a) Find x. (b) Simplify [[f:x[[sup:2]] · 3[[sup:x-1]]¦3[[sup:x+2]]]] and evaluate it.",
+        "options": null,
+        "answer": "x = 9; value = 3",
+        "steps": [
+          "(a) x = 3[[sup:2]] = 9. [1M]",
+          "(b) [[f:x[[sup:2]] · 3[[sup:x-1]]¦3[[sup:x+2]]]] = x[[sup:2]] · 3[[sup:(x-1)-(x+2)]] = x[[sup:2]] · 3[[sup:-3]] = [[f:x[[sup:2]]¦27]]. [1M]",
+          "Substituting x = 9: [[f:81¦27]] = 3. [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPEXP-INT-13",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T2",
+      "tags": [
+        "CPEXP-T2",
+        "CPEXP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設函數 f(x) = log[[sub:10]](x + 9)。(a) 求 f 的定義域。(b) 若 f(x) = 2，求 x。(c) 求 f(1)。",
+        "options": null,
+        "answer": "x > -9; x = 91; f(1) = 1",
+        "steps": [
+          "(a) x + 9 > 0 ⇒ x > -9。[1M]",
+          "(b) x + 9 = 10[[sup:2]] = 100 ⇒ x = 91。[1M][1A]",
+          "(c) f(1) = log[[sub:10]] 10 = 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = log[[sub:10]](x + 9). (a) Find the domain of f. (b) If f(x) = 2, find x. (c) Find f(1).",
+        "options": null,
+        "answer": "x > -9; x = 91; f(1) = 1",
+        "steps": [
+          "(a) x + 9 > 0 ⇒ x > -9. [1M]",
+          "(b) x + 9 = 10[[sup:2]] = 100 ⇒ x = 91. [1M][1A]",
+          "(c) f(1) = log[[sub:10]] 10 = 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPEXP-INT-14",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T1",
+      "tags": [
+        "CPEXP-T1",
+        "CPEXP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "challenge",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 ([[f:a[[sup:3]] b[[sup:-2]]¦a[[sup:-1]] b[[sup:4]]]])[[sup:-2]]。",
+        "options": {
+          "A": "[[f:a[[sup:8]]¦b[[sup:12]]]]",
+          "B": "[[f:b[[sup:6]]¦a[[sup:4]]]]",
+          "C": "[[f:b[[sup:8]]¦a[[sup:12]]]]",
+          "D": "[[f:b[[sup:12]]¦a[[sup:8]]]]"
+        },
+        "answer": "D",
+        "steps": [
+          "內部化簡：a[[sup:3-(-1)]] b[[sup:-2-4]] = a[[sup:4]] b[[sup:-6]]。[1M]",
+          "取 -2 次方：a[[sup:-8]] b[[sup:12]] = [[f:b[[sup:12]]¦a[[sup:8]]]]，故選 D。[1A]"
+        ],
+        "common_trap": "A：外層 -2 次方未正確施加（取倒數時符號錯誤）；B：外層指數未平方，僅將內部指數直接保留；C：化簡時將 a 與 b 之指數次序顛倒",
+        "distractor_notes": {
+          "A": "外層 -2 次方未正確施加（取倒數時符號錯誤）",
+          "B": "外層指數未平方，僅將內部指數直接保留",
+          "C": "化簡時將 a 與 b 之指數次序顛倒"
+        }
+      },
+      "emi": {
+        "stem": "Simplify ([[f:a[[sup:3]] b[[sup:-2]]¦a[[sup:-1]] b[[sup:4]]]])[[sup:-2]].",
+        "options": {
+          "A": "[[f:a[[sup:8]]¦b[[sup:12]]]]",
+          "B": "[[f:b[[sup:6]]¦a[[sup:4]]]]",
+          "C": "[[f:b[[sup:8]]¦a[[sup:12]]]]",
+          "D": "[[f:b[[sup:12]]¦a[[sup:8]]]]"
+        },
+        "answer": "D",
+        "steps": [
+          "Inner part: a[[sup:3-(-1)]] b[[sup:-2-4]] = a[[sup:4]] b[[sup:-6]]. [1M]",
+          "Raising to the -2 power: a[[sup:-8]] b[[sup:12]] = [[f:b[[sup:12]]¦a[[sup:8]]]], so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPEXP-INT-15",
+      "unit_code": "S4_MATH_EXP_LOG",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPEXP-T2",
+      "tags": [
+        "CPEXP-T2",
+        "CPEXP-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 log[[sub:2]] x + log[[sub:2]] y = 7 且 x = 2y，其中 x, y > 0。(a) 證明 xy = 128。(b) 求 y 與 x。",
+        "options": null,
+        "answer": "y = 8; x = 16",
+        "steps": [
+          "(a) log[[sub:2]](xy) = 7 ⇒ xy = 2[[sup:7]] = 128。[1M]",
+          "(b) 代入 x = 2y：2y[[sup:2]] = 128 ⇒ y[[sup:2]] = 64。[1M]",
+          "因 y > 0，y = 8。[1A]",
+          "x = 2y = 2 × 8 = 16。[1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given log[[sub:2]] x + log[[sub:2]] y = 7 and x = 2y, where x, y > 0. (a) Show that xy = 128. (b) Find y and x.",
+        "options": null,
+        "answer": "y = 8; x = 16",
+        "steps": [
+          "(a) log[[sub:2]](xy) = 7 ⇒ xy = 2[[sup:7]] = 128. [1M]",
+          "(b) Substituting x = 2y: 2y[[sup:2]] = 128 ⇒ y[[sup:2]] = 64. [1M]",
+          "Since y > 0, y = 8. [1A]",
+          "x = 2y = 2 × 8 = 16. [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    }
+  ]
+}

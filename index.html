@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>知星數理 | AstraSight Academy — 香港中學 S1–S6 數理精品奪星學院</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Crect width='160' height='160' rx='36' fill='%230B1930'/%3E%3Cg transform='translate(80 80)'%3E%3Cpath d='M-60 0C-36-38 36-38 60 0 36 38-36 38-60 0Z' fill='none' stroke='%23E8C66A' stroke-width='8' stroke-linejoin='round'/%3E%3Ccircle r='24' fill='%23102A4E'/%3E%3Cpath d='M0-18C2-5 5-2 18 0 5 2 2 5 0 18-2 5-5 2-18 0-5-2-2-5 0-18Z' fill='%23E8C66A'/%3E%3Ccircle r='3' fill='%23FFFFFF'/%3E%3C/g%3E%3C/svg%3E">
+  <meta name="description" content="知星數理 AstraSight Academy（ASA）專注香港中一至中六數學、M1 與 M2 精品輔導。中數 CMI 與英數 EMI 雙軌獨立解耦，每堂 12 小時內提交弱點報告與詳解，並配 ≤10 題精練及每 5 堂週期總結。">
+  <link rel="stylesheet" href="shared/css/tokens.css">
+  <link rel="stylesheet" href="shared/css/website.css">
+  <link rel="stylesheet" href="shared/css/question-hub.css">
+  <script defer src="shared/js/math-render.js"></script>
+  <script defer src="shared/js/store.js"></script>
+  <script defer src="shared/js/question-hub.js"></script>
+  <script defer src="shared/js/website.js"></script>
+</head>
+<body id="top">
+  <a class="asa-skip-link" href="#main-content" data-i18n="skip_main">跳至主要內容</a>
+
+  <!-- ═══════ Sticky Frosted Header (64px, unified with canvas) ═══════ -->
+  <header id="asa-header" class="asa-header">
+    <div class="asa-header-inner">
+      <a class="asa-brand" href="#top" aria-label="知星數理首頁" data-i18n-aria="brand_home_aria">
+        <svg class="asa-brand-mark" viewBox="0 0 160 160" width="34" height="34" aria-hidden="true">
+          <defs>
+            <linearGradient id="asa-logo-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#E8C66A"/>
+              <stop offset="50%" stop-color="#D4A843"/>
+              <stop offset="100%" stop-color="#B88928"/>
+            </linearGradient>
+            <linearGradient id="asa-logo-lens" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1A3E70"/>
+              <stop offset="100%" stop-color="#0B1930"/>
+            </linearGradient>
+          </defs>
+          <g transform="translate(80, 80)">
+            <path class="asa-logo-rim" d="M -68 0 C -42 -44, 42 -44, 68 0 C 42 44, -42 44, -68 0 Z" fill="none" stroke="url(#asa-logo-lens)" stroke-width="8" stroke-linejoin="round"/>
+            <circle class="asa-logo-core" cx="0" cy="0" r="27" fill="url(#asa-logo-lens)"/>
+            <circle cx="0" cy="0" r="34" fill="none" stroke="url(#asa-logo-gold)" stroke-width="1.9" stroke-dasharray="14 6 4 6"/>
+            <path d="M 0 -19 C 2 -5.5, 5.5 -2, 19 0 C 5.5 2, 2 5.5, 0 19 C -2 5.5, -5.5 2, -19 0 C -5.5 -2, -2 -5.5, 0 -19 Z" fill="url(#asa-logo-gold)"/>
+            <path d="M 36 -23 C 37 -18.5, 39 -16.5, 43.5 -15.5 C 39 -14.5, 37 -12.5, 36 -8 C 35 -12.5, 33 -14.5, 28.5 -15.5 C 33 -16.5, 35 -18.5, 36 -23 Z" fill="url(#asa-logo-gold)"/>
+            <circle cx="0" cy="0" r="2.5" fill="#FFFFFF"/>
+          </g>
+        </svg>
+        <span class="asa-brand-text">
+          <span class="asa-brand-name" data-i18n="brand_name">知星數理</span>
+          <span class="asa-brand-sub" data-i18n="brand_sub">ACADEMY</span>
+        </span>
+      </a>
+
+      <nav class="asa-nav" aria-label="主導航" data-i18n-aria="nav_primary_aria">
+        <a class="asa-nav-link is-active" href="#bank" data-section="bank" data-i18n="nav_bank">題庫</a>
+        <a class="asa-nav-link" href="#loop" data-section="loop" data-i18n="nav_loop">閉環</a>
+        <a class="asa-nav-link" href="#tutors" data-section="tutors" data-i18n="nav_tutors">導師</a>
+        <a class="asa-nav-link" href="#results" data-section="results" data-i18n="nav_results">成績</a>
+        <a class="asa-nav-link" href="#tuition" data-section="tuition" data-i18n="nav_tuition">學費</a>
+        <span id="asa-nav-indicator" class="asa-nav-indicator" aria-hidden="true"></span>
+      </nav>
+
+      <div class="asa-header-actions">
+        <div class="asa-lang-pill" role="group" aria-label="介面語言" data-i18n-aria="lang_group_aria">
+          <button type="button" class="asa-lang-btn is-active" data-lang="zh-Hant" aria-pressed="true">繁</button>
+          <button type="button" class="asa-lang-btn" data-lang="zh-Hans" aria-pressed="false">简</button>
+          <button type="button" class="asa-lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <div class="asa-theme-wrap">
+          <button id="asa-theme-btn" type="button" class="asa-icon-pill asa-pressable" aria-expanded="false" aria-controls="asa-theme-popover" aria-label="預覽主題" data-i18n-aria="theme_btn_aria">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 3v2M12 19v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M3 12h2M19 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+            </svg>
+          </button>
+          <div id="asa-theme-popover" class="asa-theme-popover asa-popover-anim" role="dialog" aria-label="主題預覽" data-i18n-aria="theme_dialog_aria" hidden>
+            <div class="asa-popover-heading" data-i18n="theme_heading">預覽主題</div>
+            <div class="asa-theme-options">
+              <button type="button" class="asa-theme-opt is-active" data-theme-opt="default" aria-pressed="true">
+                <span class="asa-swatch asa-swatch-a" aria-hidden="true"></span>
+                <span data-i18n="theme_default">星軌觀測所</span>
+              </button>
+              <button type="button" class="asa-theme-opt" data-theme-opt="botanical-paper" aria-pressed="false">
+                <span class="asa-swatch asa-swatch-b" aria-hidden="true"></span>
+                <span data-i18n="theme_botanical">松墨書院</span>
+              </button>
+              <button type="button" class="asa-theme-opt" data-theme-opt="aqua-prism" aria-pressed="false">
+                <span class="asa-swatch asa-swatch-c" aria-hidden="true"></span>
+                <span data-i18n="theme_aqua">海霧青紙</span>
+              </button>
+            </div>
+            <div class="asa-popover-divider"></div>
+            <div class="asa-appearance-row" role="group" aria-label="深淺外觀" data-i18n-aria="appearance_group_aria">
+              <button type="button" class="asa-appearance-btn is-active" data-appearance-opt="light" aria-pressed="true" data-i18n="appearance_light">淺色</button>
+              <button type="button" class="asa-appearance-btn" data-appearance-opt="dark" aria-pressed="false" data-i18n="appearance_dark">深色觀測儀</button>
+            </div>
+          </div>
+        </div>
+
+        <a class="asa-btn asa-btn-outline asa-btn-header asa-pressable asa-desktop-only" href="platform/index.html" data-i18n="btn_enter_platform">進入平台</a>
+        <button type="button" class="asa-btn asa-btn-accent asa-btn-header asa-pressable asa-desktop-only" data-open-book="trial_booking" data-i18n="btn_book_trial">預約試堂</button>
+
+        <button id="asa-mobile-menu-btn" type="button" class="asa-menu-toggle asa-pressable" aria-expanded="false" aria-controls="asa-mobile-drawer" aria-label="開啟選單" data-i18n-aria="menu_open_aria">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile slide-down drawer -->
+    <div id="asa-mobile-drawer" class="asa-mobile-drawer" hidden>
+      <div class="asa-mobile-drawer-links">
+        <a href="#bank" data-mobile-close data-i18n="nav_bank_full">真實題庫</a>
+        <a href="#loop" data-mobile-close data-i18n="nav_loop_full">教學閉環</a>
+        <a href="#tutors" data-mobile-close data-i18n="nav_tutors_full">認證導師</a>
+        <a href="#results" data-mobile-close data-i18n="nav_results_full">學生成績</a>
+        <a href="#tuition" data-mobile-close data-i18n="nav_tuition_full">學費與班制</a>
+      </div>
+      <div class="asa-mobile-theme-bar">
+        <span class="asa-mobile-theme-label" data-i18n="theme_heading">預覽主題</span>
+        <div class="asa-mobile-theme-chips">
+          <button type="button" class="asa-theme-opt is-active" data-theme-opt="default" aria-pressed="true" data-i18n="theme_default">星軌觀測所</button>
+          <button type="button" class="asa-theme-opt" data-theme-opt="botanical-paper" aria-pressed="false" data-i18n="theme_botanical">松墨書院</button>
+          <button type="button" class="asa-theme-opt" data-theme-opt="aqua-prism" aria-pressed="false" data-i18n="theme_aqua">海霧青紙</button>
+        </div>
+        <div class="asa-appearance-row">
+          <button type="button" class="asa-appearance-btn is-active" data-appearance-opt="light" aria-pressed="true" data-i18n="appearance_light">淺色</button>
+          <button type="button" class="asa-appearance-btn" data-appearance-opt="dark" aria-pressed="false" data-i18n="appearance_dark">深色觀測儀</button>
+        </div>
+      </div>
+      <div class="asa-mobile-drawer-ctas">
+        <a class="asa-btn asa-btn-outline asa-pressable" href="platform/index.html" data-i18n="btn_enter_platform">進入平台</a>
+        <button type="button" class="asa-btn asa-btn-accent asa-pressable" data-open-book="trial_booking" data-mobile-close data-i18n="btn_book_trial">預約試堂</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ═══════ 1. Hero Deep-Space Observatory Stage ═══════ -->
+    <section id="hero" class="asa-hero" data-surface="dark">
+      <div id="hero-orbit-layer" class="asa-hero-bg" aria-hidden="true">
+        <svg class="asa-hero-reticle" viewBox="0 0 920 920" width="920" height="920" fill="none">
+          <g transform="translate(460 460)">
+            <circle r="410" stroke="rgba(232,198,106,0.08)" stroke-width="1"/>
+            <circle r="332" stroke="rgba(232,198,106,0.14)" stroke-width="1" stroke-dasharray="10 14" class="asa-orbit-slow"/>
+            <circle r="248" stroke="rgba(182,197,220,0.12)" stroke-width="1" stroke-dasharray="2 10" class="asa-orbit-rev"/>
+            <circle r="154" stroke="rgba(232,198,106,0.16)" stroke-width="1"/>
+            <path d="M -430 0 L 430 0 M 0 -430 L 0 430" stroke="rgba(182,197,220,0.08)" stroke-width="1"/>
+            <path d="M -300 -300 L 300 300 M -300 300 L 300 -300" stroke="rgba(182,197,220,0.04)" stroke-width="1"/>
+            <path d="M -180 0 C -110 -116, 110 -116, 180 0 C 110 116, -110 116, -180 0 Z" stroke="rgba(232,198,106,0.18)" stroke-width="1.2"/>
+            <g class="asa-orbit-slow">
+              <circle cx="332" cy="0" r="3.5" fill="#E8C66A" opacity="0.65"/>
+              <circle cx="-166" cy="287.5" r="2.2" fill="#B6C5DC" opacity="0.5"/>
+            </g>
+            <g class="asa-orbit-rev">
+              <circle cx="0" cy="-248" r="2.8" fill="#67C5D9" opacity="0.55"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="asa-container asa-hero-inner">
+        <div class="asa-hero-copy">
+          <p class="asa-hero-kicker">
+            <span class="asa-kicker-rule" aria-hidden="true"></span>
+            <span data-i18n="hero_kicker_text">香港中學數理精品奪星學院 · S1–S6 數學 / M1 / M2</span>
+          </p>
+          <h1 class="asa-hero-title" data-i18n="hero_title">看清每一步得分邏輯，穩步走向 5**</h1>
+          <p class="asa-hero-lead" data-i18n="hero_lead">零黑箱交付：每堂 12 小時內提交弱點報告、必交評分詳解 MS、當日 10 題以內精練，並按「學生 × 科目」每 5 堂出具週期總結。介面語言與中數／英數教材完全獨立。</p>
+          <div class="asa-hero-ctas">
+            <button type="button" class="asa-btn asa-btn-accent asa-btn-lg asa-pressable" data-open-book="trial_booking" data-i18n="hero_cta_primary">免費預約試堂</button>
+            <a class="asa-btn asa-btn-gold-ghost asa-btn-lg asa-pressable" href="platform/index.html" data-i18n="hero_cta_platform">進入內部平台</a>
+            <a class="asa-text-link-dark" href="#bank" data-i18n="hero_cta_bank">瀏覽真實題庫</a>
+          </div>
+          <p class="asa-hero-modes" data-i18n="hero_modes">授課形態：線上 1 對 1 / 遠程小班 / 上門私補</p>
+        </div>
+
+        <!-- Tactile Graph-Paper Quick Bank Locator -->
+        <aside class="asa-hero-picker" aria-labelledby="hero-picker-title">
+          <span class="asa-corner-tick asa-tick-tl" aria-hidden="true"></span>
+          <span class="asa-corner-tick asa-tick-tr" aria-hidden="true"></span>
+          <span class="asa-corner-tick asa-tick-bl" aria-hidden="true"></span>
+          <span class="asa-corner-tick asa-tick-br" aria-hidden="true"></span>
+
+          <div class="asa-picker-head">
+            <span class="asa-picker-badge asa-num" data-i18n="picker_badge">真實題庫直達</span>
+            <h2 id="hero-picker-title" class="asa-picker-title" data-i18n="picker_title">快速定位年級與雙語試題</h2>
+            <p class="asa-picker-desc" data-i18n="picker_desc">中數 CMI 與英數 EMI 獨立切換，不會隨網站介面語言強綁。</p>
+          </div>
+
+          <form id="hero-picker-form" class="asa-picker-form" novalidate>
+            <div class="asa-field-row">
+              <div class="asa-field">
+                <label for="hero-grade" data-i18n="lbl_grade">年級</label>
+                <select id="hero-grade" name="grade"></select>
+              </div>
+              <div class="asa-field">
+                <label for="hero-track" data-i18n="lbl_subject">科目</label>
+                <select id="hero-track" name="track"></select>
+              </div>
+            </div>
+
+            <p id="hero-grade-fallback-note" class="asa-inline-notice" role="status" aria-live="polite" hidden></p>
+
+            <div class="asa-field">
+              <span class="asa-field-label" data-i18n="lbl_moi_decoupled">教材語言（獨立於介面）</span>
+              <div class="asa-moi-segmented" role="group" aria-label="教材語言" data-i18n-aria="moi_group_aria">
+                <button type="button" class="asa-moi-btn is-active" data-moi-scope="hero" data-moi="CMI" aria-pressed="true" data-i18n="moi_cmi_short">中數 CMI</button>
+                <button type="button" class="asa-moi-btn" data-moi-scope="hero" data-moi="EMI" aria-pressed="false" data-i18n="moi_emi_short">英數 EMI</button>
+              </div>
+            </div>
+
+            <button type="submit" class="asa-btn asa-btn-brand asa-btn-block asa-pressable" data-i18n="picker_submit">立即進入真實題庫</button>
+          </form>
+
+          <div class="asa-quick-row">
+            <span class="asa-quick-label" data-i18n="quick_label">快捷預覽：</span>
+            <button type="button" class="asa-quick-chip asa-pressable" data-qgrade="S5" data-qtrack="Core" data-qmoi="CMI" data-i18n="quick_1">S5 必修 · CMI</button>
+            <button type="button" class="asa-quick-chip asa-pressable" data-qgrade="S6" data-qtrack="M1" data-qmoi="EMI" data-i18n="quick_2">S6 M1 · EMI</button>
+            <button type="button" class="asa-quick-chip asa-pressable" data-qgrade="S6" data-qtrack="M2" data-qmoi="EMI" data-i18n="quick_3">S6 M2 · EMI</button>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Commitment Strip (Strictly teaching rules, ZERO fake grades) -->
+      <div class="asa-container">
+        <div class="asa-commitment-strip" role="list" aria-label="教學交付承諾" data-i18n-aria="commit_aria">
+          <div class="asa-commit-item" role="listitem">
+            <span class="asa-commit-val asa-num">12h</span>
+            <span class="asa-commit-lbl" data-i18n="commit_1_lbl">課後弱點報告</span>
+          </div>
+          <div class="asa-commit-item" role="listitem">
+            <span class="asa-commit-val asa-num">≤10</span>
+            <span class="asa-commit-lbl" data-i18n="commit_2_lbl">當日精練題上限</span>
+          </div>
+          <div class="asa-commit-item" role="listitem">
+            <span class="asa-commit-val asa-num" data-i18n="commit_3_val">5 堂</span>
+            <span class="asa-commit-lbl" data-i18n="commit_3_lbl">獨立週期總結</span>
+          </div>
+          <div class="asa-commit-item" role="listitem">
+            <span class="asa-commit-val asa-num">CMI / EMI</span>
+            <span class="asa-commit-lbl" data-i18n="commit_4_lbl">雙軌獨立解耦</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ 2. Closed-Loop Interactive Showcase ═══════ -->
+    <section id="loop" class="asa-section asa-section-surface">
+      <div class="asa-container">
+        <div class="asa-section-head asa-reveal">
+          <div>
+            <h2 class="asa-section-title" data-i18n="loop_title">零黑箱教學閉環，每堂皆有憑據</h2>
+            <p class="asa-section-sub" data-i18n="loop_sub">切換四項核心交付規格，預覽真實工作台報告結構與評分標準排版（僅為格式示意，不含真實學生數據）。</p>
+          </div>
+          <div id="asa-bank-coverage-badge" class="asa-coverage-pill asa-num">34 個高中單元 · 2,864 道雙語真題</div>
+        </div>
+
+        <div class="asa-loop-grid asa-reveal">
+          <div class="asa-loop-tabs-wrap">
+            <div class="asa-loop-tabs" role="tablist" aria-label="教學閉環預覽" data-i18n-aria="loop_tabs_aria">
+              <span id="asa-loop-slider" class="asa-tab-slider" aria-hidden="true"></span>
+              <button type="button" class="asa-loop-tab is-active" role="tab" aria-selected="true" data-loop-tab="report" data-i18n="loop_tab_report">12h 弱點報告</button>
+              <button type="button" class="asa-loop-tab" role="tab" aria-selected="false" data-loop-tab="ms" data-i18n="loop_tab_ms">必交詳解 MS</button>
+              <button type="button" class="asa-loop-tab" role="tab" aria-selected="false" data-loop-tab="pack" data-i18n="loop_tab_pack">≤10 題精練</button>
+              <button type="button" class="asa-loop-tab" role="tab" aria-selected="false" data-loop-tab="cycle" data-i18n="loop_tab_cycle">5 堂總結</button>
+            </div>
+            <div id="asa-loop-copy" class="asa-loop-copy"></div>
+          </div>
+
+          <div id="asa-loop-stage" class="asa-loop-stage" role="tabpanel" aria-live="polite"></div>
+        </div>
+
+        <!-- Genuine 4-step sequence -->
+        <ol class="asa-steps-flow asa-reveal" aria-label="四步教學流程" data-i18n-aria="flow_aria">
+          <li class="asa-flow-step">
+            <span class="asa-flow-num asa-num" aria-hidden="true">1</span>
+            <h3 data-i18n="flow_1_t">診斷與匹配</h3>
+            <p data-i18n="flow_1_d">確認年級、科目、CMI/EMI 教材與口語偏好，配對合適認證導師。</p>
+          </li>
+          <li class="asa-flow-step">
+            <span class="asa-flow-num asa-num" aria-hidden="true">2</span>
+            <h3 data-i18n="flow_2_t">線上／上門授課</h3>
+            <p data-i18n="flow_2_d">同一位導師跟進；上門私補嚴守 SCRC 查核，考前可彈性切換線上。</p>
+          </li>
+          <li class="asa-flow-step">
+            <span class="asa-flow-num asa-num" aria-hidden="true">3</span>
+            <h3 data-i18n="flow_3_t">12h 報告與 MS</h3>
+            <p data-i18n="flow_3_d">準時提交掌握度報告與完整評分步驟詳解，清晰標註關鍵易錯點。</p>
+          </li>
+          <li class="asa-flow-step">
+            <span class="asa-flow-num asa-num" aria-hidden="true">4</span>
+            <h3 data-i18n="flow_4_t">≤10 題精練與總結</h3>
+            <p data-i18n="flow_4_d">按弱點組卷鞏固，每 5 堂依科目獨立產出階段複盤。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ═══════ 3. Real DSE Bilingual Question Bank Hub ═══════ -->
+    <section id="bank" class="asa-section asa-section-grid">
+      <div class="asa-container">
+        <div class="asa-section-head asa-reveal">
+          <div>
+            <h2 class="asa-section-title" data-i18n="bank_title">真實 DSE 雙語題庫檢索中心</h2>
+            <p class="asa-section-sub" data-i18n="bank_sub">支援中數 CMI / 英數 EMI 獨立切換、公式清晰排版、Common Trap 易錯提示及 ≤10 題組卷籃即時預覽。</p>
+          </div>
+          <a class="asa-btn asa-btn-outline asa-pressable" href="platform/index.html" data-i18n="bank_platform_link">前往平台管理出題包</a>
+        </div>
+
+        <!-- Dedicated mount point for Subagent 2B question-hub.js -->
+        <div id="asa-question-hub-mount" class="asa-hub-mount">
+          <div class="asa-hub-fallback" aria-live="polite">
+            <div class="asa-skeleton" style="height:52px;width:100%;margin-bottom:14px"></div>
+            <div class="asa-skeleton" style="height:180px;width:100%;margin-bottom:12px"></div>
+            <p class="asa-hub-loading-text" data-i18n="bank_loading">正在載入真實題庫索引…</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ 4. Star-Track Tutors & PDPO ASA-T- Verification ═══════ -->
+    <section id="tutors" class="asa-section asa-section-dots">
+      <div class="asa-container">
+        <div class="asa-section-head asa-reveal">
+          <div>
+            <h2 class="asa-section-title" data-i18n="tutors_title">認證星軌導師團隊</h2>
+            <p class="asa-section-sub" data-i18n="tutors_sub">簡介保持克制直白；點擊任一導師右上角的官方編號，即可直連下方防偽核驗台查證在職資格。</p>
+          </div>
+        </div>
+
+        <div id="asa-tutors-grid" class="asa-tutors-grid asa-reveal"></div>
+
+        <!-- PDPO-Compliant Official Verification Console -->
+        <div id="verify-console" class="asa-verify-console asa-reveal">
+          <div class="asa-verify-scan-track" aria-hidden="true">
+            <span id="verify-scan" class="asa-verify-scan-bar"></span>
+          </div>
+          <div class="asa-verify-head">
+            <div>
+              <h3 class="asa-verify-title" data-i18n="verify_title">官方導師編號防偽核驗（PDPO 合規）</h3>
+              <p class="asa-verify-desc" data-i18n="verify_desc">僅供公開查驗在職認證導師（ASA-T- 開頭），絕不提供任何學生個人資料查詢。</p>
+            </div>
+            <div class="asa-verify-quick-chips" aria-label="快捷核驗編號" data-i18n-aria="verify_chips_aria">
+              <button type="button" class="asa-verify-chip asa-num asa-pressable" data-verify-code="ASA-T-2601">ASA-T-2601</button>
+              <button type="button" class="asa-verify-chip asa-num asa-pressable" data-verify-code="ASA-T-2602">ASA-T-2602</button>
+              <button type="button" class="asa-verify-chip asa-num asa-pressable" data-verify-code="ASA-T-2603">ASA-T-2603</button>
+            </div>
+          </div>
+
+          <form id="verify-form" class="asa-verify-form" novalidate>
+            <label for="verify-input" class="asa-sr-only" data-i18n="verify_input_label">輸入導師官方編號</label>
+            <input id="verify-input" class="asa-verify-input asa-num" type="text" placeholder="ASA-T-2601" autocomplete="off" spellcheck="false">
+            <button id="verify-submit-btn" type="submit" class="asa-btn asa-btn-accent asa-pressable" data-i18n="verify_btn">核驗編號</button>
+          </form>
+
+          <div id="verify-result" class="asa-verify-result" role="status" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ 5. Student Results — Refined Coming Soon Blueprint ═══════ -->
+    <section id="results" class="asa-section asa-section-surface">
+      <div class="asa-container">
+        <div class="asa-section-head asa-reveal">
+          <div>
+            <h2 class="asa-section-title" data-i18n="results_title">學生成績</h2>
+            <p class="asa-section-sub" data-i18n="results_sub">零誇大、零編造，堅持只公開經完整週期與家長書面授權的真實記錄。</p>
+          </div>
+        </div>
+
+        <div class="asa-coming-blueprint asa-reveal">
+          <!-- Abstract unlabeled SVG coordinate blueprint (zero numbers, zero fake data) -->
+          <div class="asa-blueprint-bg" aria-hidden="true">
+            <svg viewBox="0 0 960 360" width="960" height="360" fill="none" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <pattern id="asa-bp-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+                  <path d="M 32 0 L 0 0 0 32" stroke="currentColor" stroke-width="0.7" opacity="0.16"/>
+                </pattern>
+              </defs>
+              <rect width="960" height="360" fill="url(#asa-bp-grid)"/>
+              <line x1="90" y1="290" x2="870" y2="290" stroke="currentColor" stroke-width="1.2" opacity="0.28"/>
+              <line x1="90" y1="60" x2="90" y2="290" stroke="currentColor" stroke-width="1.2" opacity="0.28"/>
+              <path d="M 110 250 C 260 236, 380 185, 530 162 C 670 140, 760 112, 850 92" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 8" opacity="0.28"/>
+              <circle cx="850" cy="92" r="6" stroke="currentColor" stroke-width="1.4" opacity="0.32"/>
+              <circle cx="530" cy="162" r="5" stroke="currentColor" stroke-width="1.4" opacity="0.25"/>
+              <rect x="130" y="218" width="54" height="72" rx="6" fill="currentColor" opacity="0.06"/>
+              <rect x="260" y="190" width="54" height="100" rx="6" fill="currentColor" opacity="0.06"/>
+              <rect x="390" y="168" width="54" height="122" rx="6" fill="currentColor" opacity="0.06"/>
+              <rect x="650" y="132" width="54" height="158" rx="6" fill="currentColor" opacity="0.06"/>
+              <rect x="780" y="114" width="54" height="176" rx="6" fill="currentColor" opacity="0.06"/>
+            </svg>
+          </div>
+
+          <div class="asa-coming-card">
+            <span class="asa-coming-badge">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 2"/>
+              </svg>
+              <span data-i18n="coming_badge">尚未開放 · 敬請期待</span>
+            </span>
+            <h3 class="asa-coming-title" data-i18n="results_coming_title">首批真實學生成績，正在嚴格核驗中</h3>
+            <p class="asa-coming-desc" data-i18n="results_coming_desc">我們不在網站展示虛構分數或未經查證的提升比例。待首批學員完成完整學習週期並獲家長書面授權脫敏後，將公開可核驗紀錄。</p>
+            <div class="asa-coming-actions">
+              <button type="button" class="asa-btn asa-btn-accent asa-pressable" data-open-book="trial_booking" data-i18n="results_cta_trial">預約試堂體驗報告格式</button>
+              <button type="button" class="asa-btn asa-btn-outline asa-pressable" data-open-book="notify_cases" data-i18n="results_cta_notify">開放時通知我</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ 6. Tuition & Formats — 3-Track Skeleton Coming Soon ═══════ -->
+    <section id="tuition" class="asa-section asa-section-paper">
+      <div class="asa-container">
+        <div class="asa-section-head asa-reveal">
+          <div>
+            <h2 class="asa-section-title" data-i18n="tuition_title">學費與班制</h2>
+            <p class="asa-section-sub" data-i18n="tuition_sub">三種授課形態統一採用零黑箱交付標準，具體收費方案將於正式季別開放前書面公佈。</p>
+          </div>
+        </div>
+
+        <div class="asa-tuition-grid asa-reveal">
+          <!-- Online 1-on-1 -->
+          <article class="asa-tuition-card asa-tuition-featured">
+            <div class="asa-tuition-top">
+              <span class="asa-track-tag asa-tag-optic">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="12" rx="2"/>
+                  <path d="M8 20h8M12 16v4"/>
+                </svg>
+                <span data-i18n="tuition_1_tag">彈性首選</span>
+              </span>
+              <h3 data-i18n="tuition_1_title">線上 1 對 1</h3>
+              <p class="asa-tuition-note" data-i18n="tuition_1_desc">專屬導師一對一線上推導，配合學校進度與測驗節奏。</p>
+            </div>
+            <div class="asa-price-placeholder">
+              <span class="asa-price-pill" data-i18n="price_coming_pill">方案擬定中 · 敬請期待</span>
+            </div>
+            <ul class="asa-check-list">
+              <li data-i18n="spec_duration">每堂 90 分鐘起</li>
+              <li data-i18n="spec_report">課後 12h 弱點報告</li>
+              <li data-i18n="spec_ms">必交詳解 MS 與易錯提示</li>
+              <li data-i18n="spec_pack">當日 ≤10 題針對精練</li>
+              <li data-i18n="spec_cycle">每 5 堂獨立週期總結</li>
+            </ul>
+            <button type="button" class="asa-btn asa-btn-accent asa-btn-block asa-pressable asa-tuition-btn" data-open-book="notify_tuition" data-tuition-plan-key="tuition_1_title" data-i18n="tuition_cta_notify">登記開放通知</button>
+          </article>
+
+          <!-- Online Small Group -->
+          <article class="asa-tuition-card">
+            <div class="asa-tuition-top">
+              <span class="asa-track-tag asa-tag-core">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <circle cx="9" cy="9" r="3"/>
+                  <circle cx="16.5" cy="10" r="2.5"/>
+                  <path d="M3.5 19c.6-3 2.8-5 5.5-5s4.9 2 5.5 5M15 14.5c2.2.2 4 1.8 4.5 4.5"/>
+                </svg>
+                <span data-i18n="tuition_2_tag">分軌同進度</span>
+              </span>
+              <h3 data-i18n="tuition_2_title">遠程小班</h3>
+              <p class="asa-tuition-note" data-i18n="tuition_2_desc">按年級與中數／英數嚴格分班，保留互動討論與個人化跟進。</p>
+            </div>
+            <div class="asa-price-placeholder">
+              <span class="asa-price-pill" data-i18n="price_coming_pill">方案擬定中 · 敬請期待</span>
+            </div>
+            <ul class="asa-check-list">
+              <li data-i18n="spec_duration">每堂 90 分鐘起</li>
+              <li data-i18n="spec_moi_split">CMI / EMI 獨立開班</li>
+              <li data-i18n="spec_report">課後 12h 弱點報告</li>
+              <li data-i18n="spec_ms">必交詳解 MS 與易錯提示</li>
+              <li data-i18n="spec_pack">當日 ≤10 題針對精練</li>
+            </ul>
+            <button type="button" class="asa-btn asa-btn-outline asa-btn-block asa-pressable asa-tuition-btn" data-open-book="notify_tuition" data-tuition-plan-key="tuition_2_title" data-i18n="tuition_cta_notify">登記開放通知</button>
+          </article>
+
+          <!-- Home-Visit Private Tutoring -->
+          <article class="asa-tuition-card">
+            <div class="asa-tuition-top">
+              <span class="asa-track-tag asa-tag-ok">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M12 3l7 3v5c0 4.8-3 8.4-7 10-4-1.6-7-5.2-7-10V6l7-3z"/>
+                  <path d="M9.5 12.5l1.8 1.8 3.5-3.8"/>
+                </svg>
+                <span data-i18n="tuition_3_tag">嚴守 SCRC 認證</span>
+              </span>
+              <h3 data-i18n="tuition_3_title">上門私補</h3>
+              <p class="asa-tuition-note" data-i18n="tuition_3_desc">導師親臨住所單對單授課，全員完成 SCRC 查核，考前可切換線上。</p>
+            </div>
+            <div class="asa-price-placeholder">
+              <span class="asa-price-pill" data-i18n="price_coming_pill">方案擬定中 · 敬請期待</span>
+            </div>
+            <ul class="asa-check-list">
+              <li data-i18n="spec_scrc">上門導師必備 SCRC 查核</li>
+              <li data-i18n="spec_duration">每堂 90 分鐘起</li>
+              <li data-i18n="spec_report">課後 12h 弱點報告</li>
+              <li data-i18n="spec_ms">必交詳解 MS 與易錯提示</li>
+              <li data-i18n="spec_pack">當日 ≤10 題針對精練</li>
+            </ul>
+            <button type="button" class="asa-btn asa-btn-outline asa-btn-block asa-pressable asa-tuition-btn" data-open-book="notify_tuition" data-tuition-plan-key="tuition_3_title" data-i18n="tuition_cta_notify">登記開放通知</button>
+          </article>
+        </div>
+
+        <p class="asa-honesty-note asa-reveal">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 8h.01M11 12h1v4h1"/>
+          </svg>
+          <span data-i18n="tuition_honesty">試堂前必先書面確認細則與收費，絕無隱藏條件或強制捆綁。</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══════ 7. Embedded Trial Booking / Notification Form ═══════ -->
+    <section id="book-section" class="asa-section asa-section-surface">
+      <div class="asa-container">
+        <div class="asa-book-grid asa-reveal">
+          <div class="asa-book-info">
+            <h2 class="asa-section-title" data-i18n="book_sec_title">預約診斷試堂，或訂閱開放通知</h2>
+            <p class="asa-section-sub" data-i18n="book_sec_sub">留下聯絡方式與學習需求，資料會即時寫入本機共享留資看板，方便直接跳轉內部平台檢視 CRM 流程。</p>
+            <ul class="asa-trust-list">
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12l4 4L19 7"/></svg>
+                <span data-i18n="trust_1">試堂前必先書面確認課時與收費細則</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12l4 4L19 7"/></svg>
+                <span data-i18n="trust_2">嚴格區分中數 CMI / 英數 EMI 教材與授課口語</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12l4 4L19 7"/></svg>
+                <span data-i18n="trust_3">遵循 PDPO 私隱原則，僅用於試堂安排或開放通知</span>
+              </li>
+            </ul>
+            <a class="asa-btn asa-btn-outline asa-pressable" href="platform/index.html" data-i18n="book_view_crm">前往內部平台檢視留資 CRM</a>
+          </div>
+
+          <div class="asa-form-card">
+            <form id="inline-lead-form" class="asa-lead-form" novalidate data-form-prefix="inline">
+              <input type="hidden" id="inline-tag" name="tag" value="trial_booking">
+              <div class="asa-field-row">
+                <div class="asa-field">
+                  <label for="inline-name" data-i18n="fld_name">學生或家長姓名 *</label>
+                  <input id="inline-name" name="name" type="text" required autocomplete="name" data-i18n-ph="ph_name" placeholder="例如：陳同學 / 陳太">
+                </div>
+                <div class="asa-field">
+                  <label for="inline-contact" data-i18n="fld_contact">聯絡方式（WhatsApp / 電郵 / 微信） *</label>
+                  <input id="inline-contact" name="contact" type="text" required data-i18n-ph="ph_contact" placeholder="例如：+852 9XXX XXXX">
+                </div>
+              </div>
+              <div class="asa-field-row">
+                <div class="asa-field">
+                  <label for="inline-grade" data-i18n="lbl_grade">年級</label>
+                  <select id="inline-grade" name="grade"></select>
+                </div>
+                <div class="asa-field">
+                  <label for="inline-track" data-i18n="lbl_subject">科目</label>
+                  <select id="inline-track" name="subject"></select>
+                </div>
+              </div>
+              <p id="inline-grade-hint" class="asa-inline-notice" role="status" aria-live="polite" hidden></p>
+              <div class="asa-field-row">
+                <div class="asa-field">
+                  <label for="inline-moi" data-i18n="fld_moi">教材語言</label>
+                  <select id="inline-moi" name="moi">
+                    <option value="CMI">CMI</option>
+                    <option value="EMI">EMI</option>
+                  </select>
+                </div>
+                <div class="asa-field">
+                  <label for="inline-spoken" data-i18n="fld_spoken">授課口語偏好</label>
+                  <select id="inline-spoken" name="spoken"></select>
+                </div>
+              </div>
+              <div class="asa-field">
+                <label for="inline-note" data-i18n="fld_note">備註（選填）</label>
+                <textarea id="inline-note" name="note" rows="3" data-i18n-ph="ph_note" placeholder="可填寫希望強化的課題或期望授課形態（線上 / 小班 / 上門）"></textarea>
+              </div>
+              <p id="inline-error" class="asa-form-error" role="alert" hidden></p>
+              <button type="submit" class="asa-btn asa-btn-accent asa-btn-block asa-pressable" data-i18n="btn_submit_inline">提交預約試堂</button>
+            </form>
+            <div id="inline-lead-success" class="asa-lead-success" role="status" aria-live="polite" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════ 8. Deep-Indigo Closing Banner & Footer (same #0B1930 anchor as Hero) ═══════ -->
+  <footer id="footer" class="asa-footer" data-surface="dark">
+    <div class="asa-container">
+      <div class="asa-closing-band">
+        <div class="asa-closing-copy">
+          <h2 data-i18n="closing_title">先體驗真實題庫與交付規格，再決定是否開課</h2>
+          <p data-i18n="closing_desc">線上 1 對 1 / 遠程小班 / 上門私補，均附 12h 弱點報告、必交 MS 與 ≤10 題精練。</p>
+        </div>
+        <div class="asa-closing-actions">
+          <button type="button" class="asa-btn asa-btn-accent asa-btn-lg asa-pressable" data-open-book="trial_booking" data-i18n="hero_cta_primary">免費預約試堂</button>
+          <a class="asa-btn asa-btn-gold-ghost asa-btn-lg asa-pressable" href="platform/index.html" data-i18n="hero_cta_platform">進入內部平台</a>
+        </div>
+      </div>
+
+      <div class="asa-footer-grid">
+        <div class="asa-footer-brand">
+          <div class="asa-footer-brand-row">
+            <svg viewBox="0 0 160 160" width="32" height="32" aria-hidden="true">
+              <g transform="translate(80, 80)">
+                <path d="M -68 0 C -42 -44, 42 -44, 68 0 C 42 44, -42 44, -68 0 Z" fill="none" stroke="#E8C66A" stroke-width="7.5" stroke-linejoin="round"/>
+                <circle cx="0" cy="0" r="26" fill="#102A4E"/>
+                <circle cx="0" cy="0" r="34" fill="none" stroke="#D4A843" stroke-width="1.9" stroke-dasharray="14 6 4 6"/>
+                <path d="M 0 -18 C 2 -5, 5 -2, 18 0 C 5 2, 2 5, 0 18 C -2 5, -5 2, -18 0 C -5 -2, -2 -5, 0 -18 Z" fill="#E8C66A"/>
+                <circle cx="0" cy="0" r="2.4" fill="#FFFFFF"/>
+              </g>
+            </svg>
+            <strong data-i18n="footer_brand_full">知星數理 | AstraSight Academy</strong>
+          </div>
+          <p class="asa-footer-scope" data-i18n="footer_scope">專注香港中一至中六數學、M1 與 M2 · 線上 1 對 1 / 遠程小班 / 上門私補 · 中數（CMI）與英數（EMI）獨立雙軌。</p>
+          <p class="asa-footer-pdpo" data-i18n="footer_pdpo">私隱聲明：本平台依循香港 PDPO 原則，官方核驗僅限在職認證導師編號（ASA-T-），不提供任何學生個人資料查詢。</p>
+        </div>
+
+        <div class="asa-footer-col">
+          <h3 data-i18n="footer_nav_head">站內導覽</h3>
+          <a href="#bank" data-i18n="nav_bank_full">真實題庫</a>
+          <a href="#loop" data-i18n="nav_loop_full">教學閉環</a>
+          <a href="#tutors" data-i18n="nav_tutors_full">認證導師</a>
+          <a href="#results" data-i18n="nav_results_full">學生成績</a>
+          <a href="#tuition" data-i18n="nav_tuition_full">學費與班制</a>
+          <a href="platform/index.html" data-i18n="btn_enter_platform">進入平台</a>
+        </div>
+
+        <div class="asa-footer-col">
+          <h3 data-i18n="footer_contact_head">聯絡與預覽</h3>
+          <div class="asa-footer-contact-btns">
+            <button id="copy-wechat-btn" type="button" class="asa-footer-btn asa-pressable" data-i18n="btn_copy_wechat">複製微信號：astrasight_hk</button>
+            <a id="footer-wa-link" class="asa-footer-btn asa-pressable" href="https://wa.me/85200000000" target="_blank" rel="noopener noreferrer" data-i18n="btn_wa_placeholder">WhatsApp（占位號碼）</a>
+          </div>
+          <div class="asa-footer-theme-switcher" aria-label="主題切換" data-i18n-aria="theme_group_aria">
+            <span class="asa-footer-theme-title" data-i18n="theme_heading">預覽主題</span>
+            <div class="asa-footer-theme-row">
+              <button type="button" class="asa-theme-chip is-active" data-theme-opt="default" aria-pressed="true" data-i18n="theme_default">星軌觀測所</button>
+              <button type="button" class="asa-theme-chip" data-theme-opt="botanical-paper" aria-pressed="false" data-i18n="theme_botanical">松墨書院</button>
+              <button type="button" class="asa-theme-chip" data-theme-opt="aqua-prism" aria-pressed="false" data-i18n="theme_aqua">海霧青紙</button>
+            </div>
+            <div class="asa-footer-theme-row">
+              <button type="button" class="asa-appearance-chip is-active" data-appearance-opt="light" aria-pressed="true" data-i18n="appearance_light">淺色</button>
+              <button type="button" class="asa-appearance-chip" data-appearance-opt="dark" aria-pressed="false" data-i18n="appearance_dark">深色觀測儀</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="asa-footer-bottom">
+        <span data-i18n="footer_copyright">© 2026 AstraSight Academy. All rights reserved.</span>
+        <span class="asa-num" data-i18n="footer_tag">S1–S6 · Maths / M1 / M2</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════ Mobile Fixed Bottom Bar (<= 4 items, safe-area inset) ═══════ -->
+  <nav id="asa-bottom-bar" class="asa-bottom-bar" aria-label="行動捷徑導航" data-i18n-aria="mobile_bar_aria">
+    <a class="asa-bottom-item" href="#bank">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+      </svg>
+      <span data-i18n="nav_bank">題庫</span>
+    </a>
+    <a class="asa-bottom-item" href="#tutors">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M12 3l7 3v5c0 4.8-3 8.4-7 10-4-1.6-7-5.2-7-10V6l7-3z"/>
+        <path d="M9.5 12.5l1.8 1.8 3.5-3.8"/>
+      </svg>
+      <span data-i18n="nav_tutors">導師</span>
+    </a>
+    <button type="button" class="asa-bottom-item asa-bottom-accent" data-open-book="trial_booking">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="16" rx="2"/>
+        <path d="M8 3v4M16 3v4M3 10h18"/>
+      </svg>
+      <span data-i18n="mob_book">預約</span>
+    </button>
+    <a class="asa-bottom-item" href="platform/index.html">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+      <span data-i18n="mob_platform">平台</span>
+    </a>
+  </nav>
+
+  <!-- ═══════ Reusable Booking / Notify Modal ═══════ -->
+  <div id="asa-book-modal" class="asa-modal-backdrop" hidden>
+    <div class="asa-modal-card asa-sheet-anim" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-subtitle">
+      <button id="modal-close-btn" type="button" class="asa-modal-close asa-pressable" aria-label="關閉彈窗" data-i18n-aria="modal_close_aria">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+      <h2 id="modal-title" class="asa-modal-title" data-i18n="modal_title_trial">預約診斷試堂</h2>
+      <p id="modal-subtitle" class="asa-modal-subtitle" data-i18n="modal_sub_trial">填寫基本資料，即時同步寫入本機共享留資看板。</p>
+
+      <form id="modal-lead-form" class="asa-lead-form" novalidate data-form-prefix="modal">
+        <input type="hidden" id="modal-tag" name="tag" value="trial_booking">
+        <div class="asa-field-row">
+          <div class="asa-field">
+            <label for="modal-name" data-i18n="fld_name">學生或家長姓名 *</label>
+            <input id="modal-name" name="name" type="text" required autocomplete="name" data-i18n-ph="ph_name" placeholder="例如：陳同學 / 陳太">
+          </div>
+          <div class="asa-field">
+            <label for="modal-contact" data-i18n="fld_contact">聯絡方式（WhatsApp / 電郵 / 微信） *</label>
+            <input id="modal-contact" name="contact" type="text" required data-i18n-ph="ph_contact" placeholder="例如：+852 9XXX XXXX">
+          </div>
+        </div>
+        <div class="asa-field-row">
+          <div class="asa-field">
+            <label for="modal-grade" data-i18n="lbl_grade">年級</label>
+            <select id="modal-grade" name="grade"></select>
+          </div>
+          <div class="asa-field">
+            <label for="modal-track" data-i18n="lbl_subject">科目</label>
+            <select id="modal-track" name="subject"></select>
+          </div>
+        </div>
+        <p id="modal-grade-hint" class="asa-inline-notice" role="status" aria-live="polite" hidden></p>
+        <div class="asa-field-row">
+          <div class="asa-field">
+            <label for="modal-moi" data-i18n="fld_moi">教材語言</label>
+            <select id="modal-moi" name="moi">
+              <option value="CMI">CMI</option>
+              <option value="EMI">EMI</option>
+            </select>
+          </div>
+          <div class="asa-field">
+            <label for="modal-spoken" data-i18n="fld_spoken">授課口語偏好</label>
+            <select id="modal-spoken" name="spoken"></select>
+          </div>
+        </div>
+        <div class="asa-field">
+          <label for="modal-note" data-i18n="fld_note">備註（選填）</label>
+          <textarea id="modal-note" name="note" rows="3" data-i18n-ph="ph_note" placeholder="可填寫希望強化的課題或期望授課形態（線上 / 小班 / 上門）"></textarea>
+        </div>
+        <p id="modal-error" class="asa-form-error" role="alert" hidden></p>
+        <button id="modal-submit-btn" type="submit" class="asa-btn asa-btn-accent asa-btn-block asa-pressable" data-i18n="btn_submit_modal">提交預約試堂</button>
+      </form>
+      <div id="modal-lead-success" class="asa-lead-success" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+
+  <!-- ═══════ Toast Feedback ═══════ -->
+  <div id="asa-toast" class="asa-toast" role="status" aria-live="polite"></div>
+</body>
+</html>

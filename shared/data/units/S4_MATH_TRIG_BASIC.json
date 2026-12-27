@@ -1,0 +1,3912 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "S4_MATH_TRIG_BASIC",
+  "track": "Core",
+  "domain_zh": "度量、圖形與空間",
+  "domain_en": "Measures, Shape and Space",
+  "title_zh": "續三角學（一）：任意角三角函數、圖像與方程",
+  "title_en": "More about Trigonometry I: Trig Functions, Graphs and Equations",
+  "grade_range": [
+    "S4",
+    "S5"
+  ],
+  "status": "ready",
+  "question_count": 78,
+  "stats": {
+    "question_count": 78,
+    "cmi_count": 78,
+    "emi_count": 78,
+    "bilingual_count": 78,
+    "mc_count": 30,
+    "short_count": 33,
+    "long_count": 15,
+    "structured_count": 0,
+    "steps_cmi_count": 78,
+    "steps_emi_count": 78,
+    "trap_cmi_count": 30,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 27,
+      "challenge": 3,
+      "integrated": 14,
+      "standard": 34
+    }
+  },
+  "questions": [
+    {
+      "id": "T1.1-1",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.1",
+      "tags": [
+        "T1.1"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sin θ = [[f:3¦5]] 且 θ 屬於第二象限，求 cos θ 的精確值。",
+        "options": {
+          "A": "-[[f:4¦5]]",
+          "B": "[[f:4¦5]]",
+          "C": "-[[f:3¦4]]",
+          "D": "[[f:4¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由 sin[[sup:2]] θ + cos[[sup:2]] θ = 1，得 cos[[sup:2]] θ = 1 - ([[f:3¦5]])[[sup:2]] = [[f:16¦25]]。[1M]",
+          "因 θ 屬第二象限，cos θ < 0，故 cos θ = -[[f:4¦5]]，選 A。[1A]"
+        ],
+        "common_trap": "B：未考慮第二象限 cos 為負的符號；C：誤將 sin 與 cos 之比當成 cos；D：錯取倒數 sec 而非 cos",
+        "distractor_notes": {
+          "B": "未考慮第二象限 cos 為負的符號",
+          "C": "誤將 sin 與 cos 之比當成 cos",
+          "D": "錯取倒數 sec 而非 cos"
+        }
+      },
+      "emi": {
+        "stem": "Given that sin θ = [[f:3¦5]] and θ lies in the second quadrant, find the exact value of cos θ.",
+        "options": {
+          "A": "-[[f:4¦5]]",
+          "B": "[[f:4¦5]]",
+          "C": "-[[f:3¦4]]",
+          "D": "[[f:4¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "From sin[[sup:2]] θ + cos[[sup:2]] θ = 1, we have cos[[sup:2]] θ = 1 - ([[f:3¦5]])[[sup:2]] = [[f:16¦25]]. [1M]",
+          "Since θ lies in the second quadrant, cos θ < 0, so cos θ = -[[f:4¦5]] and A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.1-2",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.1",
+      "tags": [
+        "T1.1"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 cos θ = -[[f:5¦13]] 且 θ 屬於第三象限，求 sin θ 的精確值。",
+        "options": {
+          "A": "[[f:12¦13]]",
+          "B": "-[[f:12¦13]]",
+          "C": "[[f:12¦5]]",
+          "D": "-[[f:12¦5]]"
+        },
+        "answer": "B",
+        "steps": [
+          "由 sin[[sup:2]] θ + cos[[sup:2]] θ = 1，得 sin[[sup:2]] θ = 1 - (-[[f:5¦13]])[[sup:2]] = [[f:144¦169]]。[1M]",
+          "因 θ 屬第三象限，sin θ < 0，故 sin θ = -[[f:12¦13]]，選 B。[1A]"
+        ],
+        "common_trap": "A：未考慮第三象限 sin 為負的符號；C：誤以分母 5 配 12 並取正值；D：誤將 cos 的分母 13 寫成 5",
+        "distractor_notes": {
+          "A": "未考慮第三象限 sin 為負的符號",
+          "C": "誤以分母 5 配 12 並取正值",
+          "D": "誤將 cos 的分母 13 寫成 5"
+        }
+      },
+      "emi": {
+        "stem": "It is given that cos θ = -[[f:5¦13]] and θ is in the third quadrant. Find the exact value of sin θ.",
+        "options": {
+          "A": "[[f:12¦13]]",
+          "B": "-[[f:12¦13]]",
+          "C": "[[f:12¦5]]",
+          "D": "-[[f:12¦5]]"
+        },
+        "answer": "B",
+        "steps": [
+          "From sin[[sup:2]] θ + cos[[sup:2]] θ = 1, we have sin[[sup:2]] θ = 1 - (-[[f:5¦13]])[[sup:2]] = [[f:144¦169]]. [1M]",
+          "Since θ lies in the third quadrant, sin θ < 0, so sin θ = -[[f:12¦13]] and B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.1-3",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.1",
+      "tags": [
+        "T1.1"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 tan θ = [[f:3¦4]] 且 θ 屬於第三象限，求 sin θ 與 cos θ 的精確值。",
+        "options": null,
+        "answer": "sin θ = -3/5, cos θ = -4/5",
+        "steps": [
+          "設 x、y、r 滿足 tan θ = [[f:y¦x]]；由 tan θ = [[f:3¦4]] 且 θ 屬第三象限，取 x = -4、y = -3，故 r = [[r:(-4)[[sup:2]] + (-3)[[sup:2]]]] = 5。[1M]",
+          "因此 sin θ = [[f:y¦r]] = -[[f:3¦5]]。[1M]",
+          "及 cos θ = [[f:x¦r]] = -[[f:4¦5]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given that tan θ = [[f:3¦4]] and θ lies in the third quadrant, find the exact values of sin θ and cos θ.",
+        "options": null,
+        "answer": "sin θ = -3/5, cos θ = -4/5",
+        "steps": [
+          "Let x, y, r satisfy tan θ = [[f:y¦x]]; since tan θ = [[f:3¦4]] and θ is in the third quadrant, take x = -4, y = -3, so r = [[r:(-4)[[sup:2]] + (-3)[[sup:2]]]] = 5. [1M]",
+          "Hence sin θ = [[f:y¦r]] = -[[f:3¦5]]. [1M]",
+          "and cos θ = [[f:x¦r]] = -[[f:4¦5]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.1-4",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.1",
+      "tags": [
+        "T1.1"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 csc θ = -[[f:13¦12]] 且 θ 屬於第四象限，求 tan θ 的精確值。",
+        "options": {
+          "A": "[[f:12¦5]]",
+          "B": "-[[f:5¦12]]",
+          "C": "[[f:5¦12]]",
+          "D": "-[[f:12¦5]]"
+        },
+        "answer": "D",
+        "steps": [
+          "由 csc θ = -[[f:13¦12]]，得 sin θ = -[[f:12¦13]]；再由 sin[[sup:2]] θ + cos[[sup:2]] θ = 1 及第四象限 cos θ > 0，得 cos θ = [[f:5¦13]]。[1M]",
+          "故 tan θ = [[f:sin θ¦cos θ]] = [[f:-12/13¦5/13]] = -[[f:12¦5]]，選 D。[1A]"
+        ],
+        "common_trap": "A：未考慮第四象限 tan 為負的符號；B：誤取 tan 的倒數 cot 並加負號；C：倒數與符號同時出錯",
+        "distractor_notes": {
+          "A": "未考慮第四象限 tan 為負的符號",
+          "B": "誤取 tan 的倒數 cot 並加負號",
+          "C": "倒數與符號同時出錯"
+        }
+      },
+      "emi": {
+        "stem": "Suppose csc θ = -[[f:13¦12]] and θ lies in the fourth quadrant. Determine the exact value of tan θ.",
+        "options": {
+          "A": "[[f:12¦5]]",
+          "B": "-[[f:5¦12]]",
+          "C": "[[f:5¦12]]",
+          "D": "-[[f:12¦5]]"
+        },
+        "answer": "D",
+        "steps": [
+          "From csc θ = -[[f:13¦12]], we get sin θ = -[[f:12¦13]]; then by sin[[sup:2]] θ + cos[[sup:2]] θ = 1 and cos θ > 0 in the fourth quadrant, cos θ = [[f:5¦13]]. [1M]",
+          "Thus tan θ = [[f:sin θ¦cos θ]] = [[f:-12/13¦5/13]] = -[[f:12¦5]], so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.1-5",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.1",
+      "tags": [
+        "T1.1"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sin θ = [[f:1¦3]] 且 θ 屬於第二象限。試以根式表示 cos θ、tan θ 及 cot θ 的精確值。",
+        "options": null,
+        "answer": "cos θ = -2√2/3, tan θ = -√2/4, cot θ = -2√2",
+        "steps": [
+          "由 cos[[sup:2]] θ = 1 - ([[f:1¦3]])[[sup:2]] = [[f:8¦9]]，第二象限 cos θ < 0，故 cos θ = -[[f:2[[r:2]]¦3]]。[1M]",
+          "tan θ = [[f:sin θ¦cos θ]] = [[f:1/3¦-2[[r:2]]/3]] = -[[f:1¦2[[r:2]]]] = -[[f:[[r:2]]¦4]]。[1M]",
+          "cot θ = [[f:1¦tan θ]] = -2[[r:2]]。[1M]",
+          "故 cos θ = -[[f:2[[r:2]]¦3]]、tan θ = -[[f:[[r:2]]¦4]]、cot θ = -2[[r:2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given that sin θ = [[f:1¦3]] and θ is in the second quadrant, express cos θ, tan θ and cot θ as exact surds.",
+        "options": null,
+        "answer": "cos θ = -2√2/3, tan θ = -√2/4, cot θ = -2√2",
+        "steps": [
+          "From cos[[sup:2]] θ = 1 - ([[f:1¦3]])[[sup:2]] = [[f:8¦9]] and cos θ < 0 in the second quadrant, cos θ = -[[f:2[[r:2]]¦3]]. [1M]",
+          "tan θ = [[f:sin θ¦cos θ]] = [[f:1/3¦-2[[r:2]]/3]] = -[[f:1¦2[[r:2]]]] = -[[f:[[r:2]]¦4]]. [1M]",
+          "cot θ = [[f:1¦tan θ]] = -2[[r:2]]. [1M]",
+          "Hence cos θ = -[[f:2[[r:2]]¦3]], tan θ = -[[f:[[r:2]]¦4]] and cot θ = -2[[r:2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.1-6",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.1",
+      "tags": [
+        "T1.1"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 4.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 tan θ = -2 且 θ 屬於第二象限。以根式表示 sin θ、cos θ 與 sec θ 的精確值。",
+        "options": null,
+        "answer": "sin θ = 2√5/5, cos θ = -√5/5, sec θ = -√5",
+        "steps": [
+          "由 tan θ = [[f:y¦x]] = -2 且第二象限 x < 0、y > 0，取 x = -1、y = 2，得 r = [[r:1 + 4]] = [[r:5]]。[1M]",
+          "sin θ = [[f:y¦r]] = [[f:2¦[[r:5]]]] = [[f:2[[r:5]]¦5]]。[1M]",
+          "cos θ = [[f:x¦r]] = [[f:-1¦[[r:5]]]] = -[[f:[[r:5]]¦5]]。[1M]",
+          "sec θ = [[f:1¦cos θ]] = -[[r:5]]。[1A]",
+          "故 sin θ = [[f:2[[r:5]]¦5]]、cos θ = -[[f:[[r:5]]¦5]]、sec θ = -[[r:5]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "It is given that tan θ = -2 and θ lies in the second quadrant. Express sin θ, cos θ and sec θ in exact surd form.",
+        "options": null,
+        "answer": "sin θ = 2√5/5, cos θ = -√5/5, sec θ = -√5",
+        "steps": [
+          "From tan θ = [[f:y¦x]] = -2 with x < 0, y > 0 in the second quadrant, take x = -1, y = 2, giving r = [[r:1 + 4]] = [[r:5]]. [1M]",
+          "sin θ = [[f:y¦r]] = [[f:2¦[[r:5]]]] = [[f:2[[r:5]]¦5]]. [1M]",
+          "cos θ = [[f:x¦r]] = [[f:-1¦[[r:5]]]] = -[[f:[[r:5]]¦5]]. [1M]",
+          "sec θ = [[f:1¦cos θ]] = -[[r:5]]. [1A]",
+          "Hence sin θ = [[f:2[[r:5]]¦5]], cos θ = -[[f:[[r:5]]¦5]] and sec θ = -[[r:5]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.1-7",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.1",
+      "tags": [
+        "T1.1"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sec θ = -[[f:25¦24]] 且 θ 屬於第三象限。求 sin θ、cos θ、tan θ、csc θ 與 cot θ 的精確值，並驗證 sin[[sup:2]] θ + cos[[sup:2]] θ = 1 成立。",
+        "options": null,
+        "answer": "sin θ = -7/25, cos θ = -24/25, tan θ = 7/24, csc θ = -25/7, cot θ = 24/7",
+        "steps": [
+          "由 sec θ = -[[f:25¦24]]，得 cos θ = [[f:1¦sec θ]] = -[[f:24¦25]]。[1M]",
+          "由 sin[[sup:2]] θ + cos[[sup:2]] θ = 1 得 sin[[sup:2]] θ = 1 - (-[[f:24¦25]])[[sup:2]] = [[f:49¦625]]，第三象限 sin θ < 0，故 sin θ = -[[f:7¦25]]。[1M]",
+          "tan θ = [[f:sin θ¦cos θ]] = [[f:-7/25¦-24/25]] = [[f:7¦24]]。[1M]",
+          "csc θ = [[f:1¦sin θ]] = -[[f:25¦7]]，及 cot θ = [[f:1¦tan θ]] = [[f:24¦7]]。[1M]",
+          "驗證：sin[[sup:2]] θ + cos[[sup:2]] θ = (-[[f:7¦25]])[[sup:2]] + (-[[f:24¦25]])[[sup:2]] = [[f:49+576¦625]] = 1，成立。[1A]",
+          "綜合：sin θ = -[[f:7¦25]]、cos θ = -[[f:24¦25]]、tan θ = [[f:7¦24]]、csc θ = -[[f:25¦7]]、cot θ = [[f:24¦7]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given that sec θ = -[[f:25¦24]] and θ lies in the third quadrant, find the exact values of sin θ, cos θ, tan θ, csc θ and cot θ, and verify that sin[[sup:2]] θ + cos[[sup:2]] θ = 1.",
+        "options": null,
+        "answer": "sin θ = -7/25, cos θ = -24/25, tan θ = 7/24, csc θ = -25/7, cot θ = 24/7",
+        "steps": [
+          "From sec θ = -[[f:25¦24]], we have cos θ = [[f:1¦sec θ]] = -[[f:24¦25]]. [1M]",
+          "By sin[[sup:2]] θ + cos[[sup:2]] θ = 1, sin[[sup:2]] θ = 1 - (-[[f:24¦25]])[[sup:2]] = [[f:49¦625]]; since sin θ < 0 in the third quadrant, sin θ = -[[f:7¦25]]. [1M]",
+          "tan θ = [[f:sin θ¦cos θ]] = [[f:-7/25¦-24/25]] = [[f:7¦24]]. [1M]",
+          "csc θ = [[f:1¦sin θ]] = -[[f:25¦7]] and cot θ = [[f:1¦tan θ]] = [[f:24¦7]]. [1M]",
+          "Verification: sin[[sup:2]] θ + cos[[sup:2]] θ = (-[[f:7¦25]])[[sup:2]] + (-[[f:24¦25]])[[sup:2]] = [[f:49+576¦625]] = 1, which holds. [1A]",
+          "Overall: sin θ = -[[f:7¦25]], cos θ = -[[f:24¦25]], tan θ = [[f:7¦24]], csc θ = -[[f:25¦7]] and cot θ = [[f:24¦7]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.2-1",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.2",
+      "tags": [
+        "T1.2"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡三角分式 [[f:sin(180°+θ)¦cos(90°-θ)]]。",
+        "options": {
+          "A": "1",
+          "B": "-1",
+          "C": "sinθ",
+          "D": "-sinθ"
+        },
+        "answer": "B",
+        "steps": [
+          "由奇變偶不變、符號看象限，sin(180°+θ) = -sinθ，cos(90°-θ) = sinθ。[1M]",
+          "故原式 = [[f:-sinθ¦sinθ]] = -1，選 B。[1A]"
+        ],
+        "common_trap": "A：忽略第三象限的負號，誤得 +1；C：未完成最後約分即停止；D：只化簡分子，漏除分母 sinθ",
+        "distractor_notes": {
+          "A": "忽略第三象限的負號，誤得 +1",
+          "C": "未完成最後約分即停止",
+          "D": "只化簡分子，漏除分母 sinθ"
+        }
+      },
+      "emi": {
+        "stem": "Simplify the trigonometric fraction [[f:sin(180°+θ)¦cos(90°-θ)]].",
+        "options": {
+          "A": "1",
+          "B": "-1",
+          "C": "sinθ",
+          "D": "-sinθ"
+        },
+        "answer": "B",
+        "steps": [
+          "By odd-change/even-keep with the quadrant sign rule, sin(180°+θ) = -sinθ and cos(90°-θ) = sinθ. [1M]",
+          "Hence the expression = [[f:-sinθ¦sinθ]] = -1, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.2-2",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.2",
+      "tags": [
+        "T1.2"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 cos(270°-θ)，其中 θ 為銳角。",
+        "options": {
+          "A": "-sinθ",
+          "B": "sinθ",
+          "C": "-cosθ",
+          "D": "cosθ"
+        },
+        "answer": "A",
+        "steps": [
+          "270° 為 90° 的奇數倍，餘弦變正弦；270°-θ 落在第三象限，餘弦取負號，故 cos(270°-θ) = -sinθ。[1M]",
+          "選 A。[1A]"
+        ],
+        "common_trap": "B：漏看第三象限的負號；C：誤以偶數倍處理，未變名為正弦；D：既未變名又漏負號",
+        "distractor_notes": {
+          "B": "漏看第三象限的負號",
+          "C": "誤以偶數倍處理，未變名為正弦",
+          "D": "既未變名又漏負號"
+        }
+      },
+      "emi": {
+        "stem": "Simplify cos(270°-θ), where θ is an acute angle.",
+        "options": {
+          "A": "-sinθ",
+          "B": "sinθ",
+          "C": "-cosθ",
+          "D": "cosθ"
+        },
+        "answer": "A",
+        "steps": [
+          "Since 270° is an odd multiple of 90°, cosine changes to sine; 270°-θ lies in the third quadrant where cosine is negative, so cos(270°-θ) = -sinθ. [1M]",
+          "A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.2-3",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.2",
+      "tags": [
+        "T1.2"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡分式 [[f:sin(180°-θ) cos(360°-θ)¦sin(90°+θ)]]。",
+        "options": {
+          "A": "cosθ",
+          "B": "-sinθ",
+          "C": "sinθ",
+          "D": "1"
+        },
+        "answer": "C",
+        "steps": [
+          "逐一化簡：sin(180°-θ)=sinθ，cos(360°-θ)=cosθ，sin(90°+θ)=cosθ。[1M]",
+          "原式 = [[f:sinθ cosθ¦cosθ]] = sinθ，選 C。[1A]"
+        ],
+        "common_trap": "A：誤將分母當作 sinθ 而得 cosθ；B：象限符號判斷錯誤；D：誤把 sinθ 與 cosθ 直接約成 1",
+        "distractor_notes": {
+          "A": "誤將分母當作 sinθ 而得 cosθ",
+          "B": "象限符號判斷錯誤",
+          "D": "誤把 sinθ 與 cosθ 直接約成 1"
+        }
+      },
+      "emi": {
+        "stem": "Simplify [[f:sin(180°-θ) cos(360°-θ)¦sin(90°+θ)]].",
+        "options": {
+          "A": "cosθ",
+          "B": "-sinθ",
+          "C": "sinθ",
+          "D": "1"
+        },
+        "answer": "C",
+        "steps": [
+          "Reduce each factor: sin(180°-θ)=sinθ, cos(360°-θ)=cosθ, sin(90°+θ)=cosθ. [1M]",
+          "The expression = [[f:sinθ cosθ¦cosθ]] = sinθ, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.2-4",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.2",
+      "tags": [
+        "T1.2"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡三角分式 [[f:sin(90°+θ)-cos(180°+θ)¦cos(270°+θ)]]，其中 θ 為銳角。",
+        "options": null,
+        "answer": "2cotθ",
+        "steps": [
+          "化簡各項：sin(90°+θ)=cosθ，cos(180°+θ)=-cosθ，cos(270°+θ)=sinθ。[1M]",
+          "分子 = cosθ - (-cosθ) = 2 cosθ，分母 = sinθ。[1M]",
+          "故原式 = [[f:2 cosθ¦sinθ]] = 2 cotθ。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify [[f:sin(90°+θ)-cos(180°+θ)¦cos(270°+θ)]], where θ is acute.",
+        "options": null,
+        "answer": "2cotθ",
+        "steps": [
+          "Reduce each term: sin(90°+θ)=cosθ, cos(180°+θ)=-cosθ, cos(270°+θ)=sinθ. [1M]",
+          "Numerator = cosθ - (-cosθ) = 2 cosθ; denominator = sinθ. [1M]",
+          "Hence the expression = [[f:2 cosθ¦sinθ]] = 2 cotθ. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.2-5",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.2",
+      "tags": [
+        "T1.2"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 θ 為銳角。試化簡 cos(360°-θ) tan(90°-θ) + tan(180°-θ) sin(270°+θ)，並寫出最簡結果。",
+        "options": null,
+        "answer": "cscθ",
+        "steps": [
+          "化簡各因子：cos(360°-θ)=cosθ，tan(90°-θ)=cotθ，tan(180°-θ)=-tanθ，sin(270°+θ)=-cosθ。[1M]",
+          "第一項 = cosθ·cotθ = [[f:cos[[sup:2]]θ¦sinθ]]；第二項 = (-tanθ)(-cosθ) = sinθ。[1M]",
+          "合併：[[f:cos[[sup:2]]θ¦sinθ]] + sinθ = [[f:cos[[sup:2]]θ + sin[[sup:2]]θ¦sinθ]] = [[f:1¦sinθ]]。[1M]",
+          "故最簡結果為 cscθ。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let θ be acute. Simplify cos(360°-θ) tan(90°-θ) + tan(180°-θ) sin(270°+θ) and state the result in simplest form.",
+        "options": null,
+        "answer": "cscθ",
+        "steps": [
+          "Reduce each factor: cos(360°-θ)=cosθ, tan(90°-θ)=cotθ, tan(180°-θ)=-tanθ, sin(270°+θ)=-cosθ. [1M]",
+          "First term = cosθ·cotθ = [[f:cos[[sup:2]]θ¦sinθ]]; second term = (-tanθ)(-cosθ) = sinθ. [1M]",
+          "Combining: [[f:cos[[sup:2]]θ¦sinθ]] + sinθ = [[f:cos[[sup:2]]θ + sin[[sup:2]]θ¦sinθ]] = [[f:1¦sinθ]]. [1M]",
+          "Hence the simplest form is cscθ. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.2-6",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.2",
+      "tags": [
+        "T1.2"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 θ 滿足 0° ≤ θ ≤ 360°。已知 cos(270°+θ) = [[f:1¦2]]。(a) 將 cos(270°+θ) 化簡為 sinθ 或 cosθ 的形式。[2M] (b) 由此求 θ 的所有可能值。[3M]",
+        "options": null,
+        "answer": "30^°, 150^°",
+        "steps": [
+          "(a) 270° 為 90° 的奇數倍，餘弦變正弦；270°+θ 落在第四象限，餘弦取正號，故 cos(270°+θ)=sinθ。[2M]",
+          "(b) 由 (a)，方程化為 sinθ=[[f:1¦2]]，參考角為 30°。[1M]",
+          "因 sinθ>0，θ 屬第一或第二象限；在 0°≤θ≤360° 內，θ=30° 或 150°。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let θ satisfy 0° ≤ θ ≤ 360°. Given cos(270°+θ) = [[f:1¦2]]. (a) Reduce cos(270°+θ) to a form in sinθ or cosθ. [2M] (b) Hence find all possible values of θ. [3M]",
+        "options": null,
+        "answer": "30^°, 150^°",
+        "steps": [
+          "(a) Since 270° is an odd multiple of 90°, cosine changes to sine; 270°+θ lies in the fourth quadrant where cosine is positive, so cos(270°+θ)=sinθ. [2M]",
+          "(b) From (a), the equation becomes sinθ=[[f:1¦2]] with reference angle 30°. [1M]",
+          "Since sinθ>0, θ lies in the first or second quadrant; within 0°≤θ≤360°, θ=30° or 150°. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.2-7",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.2",
+      "tags": [
+        "T1.2"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 θ 為銳角。先化簡 [[f:sin(90°+θ) cos(270°-θ)¦sin[[sup:2]](360°-θ)]]，再代入 θ = 30°，求該式的值。",
+        "options": null,
+        "answer": "-[[r:3]]",
+        "steps": [
+          "化簡各因子：sin(90°+θ)=cosθ，cos(270°-θ)=-sinθ，sin(360°-θ)=-sinθ。[1M]",
+          "分子 = cosθ·(-sinθ) = -sinθ cosθ。[1M]",
+          "分母 = sin[[sup:2]](360°-θ) = (-sinθ)[[sup:2]] = sin[[sup:2]]θ。[1M]",
+          "原式 = [[f:-sinθ cosθ¦sin[[sup:2]]θ]] = -[[f:cosθ¦sinθ]] = -cotθ。[1M]",
+          "代入 θ = 30°，得 -cot 30°。[1M]",
+          "因 cot 30° = [[r:3]]，故該式的值為 -[[r:3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let θ be acute. First simplify [[f:sin(90°+θ) cos(270°-θ)¦sin[[sup:2]](360°-θ)]], then substitute θ = 30° to find its value.",
+        "options": null,
+        "answer": "-[[r:3]]",
+        "steps": [
+          "Reduce each factor: sin(90°+θ)=cosθ, cos(270°-θ)=-sinθ, sin(360°-θ)=-sinθ. [1M]",
+          "Numerator = cosθ·(-sinθ) = -sinθ cosθ. [1M]",
+          "Denominator = sin[[sup:2]](360°-θ) = (-sinθ)[[sup:2]] = sin[[sup:2]]θ. [1M]",
+          "The expression = [[f:-sinθ cosθ¦sin[[sup:2]]θ]] = -[[f:cosθ¦sinθ]] = -cotθ. [1M]",
+          "Substituting θ = 30° gives -cot 30°. [1M]",
+          "Since cot 30° = [[r:3]], the value is -[[r:3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.3-1",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.3",
+      "tags": [
+        "T1.3"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sinθ = [[f:3¦5]]，且 θ 為銳角，求 cosθ 的值。",
+        "options": {
+          "A": "[[f:4¦5]]",
+          "B": "[[f:5¦4]]",
+          "C": "[[f:3¦4]]",
+          "D": "[[f:5¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由 sin[[sup:2]]θ + cos[[sup:2]]θ = 1，得 cos[[sup:2]]θ = 1 - ([[f:3¦5]])[[sup:2]] = [[f:16¦25]]。[1M]",
+          "因 θ 為銳角，cosθ > 0，故 cosθ = [[f:4¦5]]，選 A。[1A]"
+        ],
+        "common_trap": "B：取倒數；C：將 sin 除以 cos 誤算；D：取 sin 的分子分母反轉",
+        "distractor_notes": {
+          "B": "取倒數",
+          "C": "將 sin 除以 cos 誤算",
+          "D": "取 sin 的分子分母反轉"
+        }
+      },
+      "emi": {
+        "stem": "Given that sinθ = [[f:3¦5]] and θ is acute, determine cosθ.",
+        "options": {
+          "A": "[[f:4¦5]]",
+          "B": "[[f:5¦4]]",
+          "C": "[[f:3¦4]]",
+          "D": "[[f:5¦3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "From sin[[sup:2]]θ + cos[[sup:2]]θ = 1, we obtain cos[[sup:2]]θ = 1 - ([[f:3¦5]])[[sup:2]] = [[f:16¦25]]. [1M]",
+          "Since θ is acute, cosθ > 0, so cosθ = [[f:4¦5]] and A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.3-2",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.3",
+      "tags": [
+        "T1.3"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若 tanθ = [[f:12¦5]]，其中 θ 為銳角，求 sinθ 的值。",
+        "options": {
+          "A": "[[f:5¦13]]",
+          "B": "[[f:12¦13]]",
+          "C": "[[f:13¦12]]",
+          "D": "[[f:12¦5]]"
+        },
+        "answer": "B",
+        "steps": [
+          "由 tanθ = [[f:sinθ¦cosθ]] = [[f:12¦5]]，設 sinθ = 12k、cosθ = 5k，代入 sin[[sup:2]]θ + cos[[sup:2]]θ = 1 得 169k[[sup:2]] = 1。[1M]",
+          "故 k = [[f:1¦13]]，sinθ = [[f:12¦13]]，選 B。[1A]"
+        ],
+        "common_trap": "A：誤取 cos 值；C：取倒數；D：直接取 tan 值",
+        "distractor_notes": {
+          "A": "誤取 cos 值",
+          "C": "取倒數",
+          "D": "直接取 tan 值"
+        }
+      },
+      "emi": {
+        "stem": "If tanθ = [[f:12¦5]] where θ is an acute angle, find sinθ.",
+        "options": {
+          "A": "[[f:5¦13]]",
+          "B": "[[f:12¦13]]",
+          "C": "[[f:13¦12]]",
+          "D": "[[f:12¦5]]"
+        },
+        "answer": "B",
+        "steps": [
+          "From tanθ = [[f:sinθ¦cosθ]] = [[f:12¦5]], let sinθ = 12k and cosθ = 5k; substituting into sin[[sup:2]]θ + cos[[sup:2]]θ = 1 gives 169k[[sup:2]] = 1. [1M]",
+          "Hence k = [[f:1¦13]] and sinθ = [[f:12¦13]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.3-3",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.3",
+      "tags": [
+        "T1.3"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:1 - cos[[sup:2]]θ¦sin[[sup:2]]θ]]。",
+        "options": {
+          "A": "0",
+          "B": "sin[[sup:2]]θ",
+          "C": "1",
+          "D": "tan[[sup:2]]θ"
+        },
+        "answer": "C",
+        "steps": [
+          "由 sin[[sup:2]]θ + cos[[sup:2]]θ = 1，得 1 - cos[[sup:2]]θ = sin[[sup:2]]θ。[1M]",
+          "故 [[f:sin[[sup:2]]θ¦sin[[sup:2]]θ]] = 1，選 C。[1A]"
+        ],
+        "common_trap": "A：誤認分子為 0；B：未完成約分；D：錯誤地以 tan 表示",
+        "distractor_notes": {
+          "A": "誤認分子為 0",
+          "B": "未完成約分",
+          "D": "錯誤地以 tan 表示"
+        }
+      },
+      "emi": {
+        "stem": "Simplify [[f:1 - cos[[sup:2]]θ¦sin[[sup:2]]θ]].",
+        "options": {
+          "A": "0",
+          "B": "sin[[sup:2]]θ",
+          "C": "1",
+          "D": "tan[[sup:2]]θ"
+        },
+        "answer": "C",
+        "steps": [
+          "From sin[[sup:2]]θ + cos[[sup:2]]θ = 1, we have 1 - cos[[sup:2]]θ = sin[[sup:2]]θ. [1M]",
+          "Thus [[f:sin[[sup:2]]θ¦sin[[sup:2]]θ]] = 1, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.3-4",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.3",
+      "tags": [
+        "T1.3"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sinθ = -[[f:1¦2]] 且 θ 在第四象限，求 cosθ 與 tanθ 的值。",
+        "options": null,
+        "answer": "cosθ = [[f:[[r:3]]¦2]]，tanθ = -[[f:[[r:3]]¦3]]",
+        "steps": [
+          "由 sin[[sup:2]]θ + cos[[sup:2]]θ = 1，得 cos[[sup:2]]θ = 1 - (-[[f:1¦2]])[[sup:2]] = [[f:3¦4]]。[1M]",
+          "第四象限中 cosθ > 0，故 cosθ = [[f:[[r:3]]¦2]]；又 tanθ = [[f:sinθ¦cosθ]] = [[f:-1/2¦[[r:3]]/2]] = -[[f:[[r:3]]¦3]]。[1M]",
+          "所以 cosθ = [[f:[[r:3]]¦2]]，tanθ = -[[f:[[r:3]]¦3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given sinθ = -[[f:1¦2]] and θ lies in the fourth quadrant, find the values of cosθ and tanθ.",
+        "options": null,
+        "answer": "cosθ = [[f:[[r:3]]¦2]]，tanθ = -[[f:[[r:3]]¦3]]",
+        "steps": [
+          "From sin[[sup:2]]θ + cos[[sup:2]]θ = 1, we have cos[[sup:2]]θ = 1 - (-[[f:1¦2]])[[sup:2]] = [[f:3¦4]]. [1M]",
+          "In the fourth quadrant cosθ > 0, so cosθ = [[f:[[r:3]]¦2]]; also tanθ = [[f:sinθ¦cosθ]] = [[f:-1/2¦[[r:3]]/2]] = -[[f:[[r:3]]¦3]]. [1M]",
+          "Therefore cosθ = [[f:[[r:3]]¦2]] and tanθ = -[[f:[[r:3]]¦3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T1.3-5",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.3",
+      "tags": [
+        "T1.3"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sinθ + cosθ = [[f:7¦5]]，求 sinθ cosθ 的值。",
+        "options": null,
+        "answer": "[[f:12¦25]]",
+        "steps": [
+          "將 sinθ + cosθ = [[f:7¦5]] 兩邊平方，得 sin[[sup:2]]θ + 2 sinθ cosθ + cos[[sup:2]]θ = [[f:49¦25]]。[1M]",
+          "由 sin[[sup:2]]θ + cos[[sup:2]]θ = 1，故 1 + 2 sinθ cosθ = [[f:49¦25]]，即 2 sinθ cosθ = [[f:24¦25]]。[2M]",
+          "所以 sinθ cosθ = [[f:12¦25]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given sinθ + cosθ = [[f:7¦5]], find the value of sinθ cosθ.",
+        "options": null,
+        "answer": "[[f:12¦25]]",
+        "steps": [
+          "Squaring both sides of sinθ + cosθ = [[f:7¦5]] gives sin[[sup:2]]θ + 2 sinθ cosθ + cos[[sup:2]]θ = [[f:49¦25]]. [1M]",
+          "Since sin[[sup:2]]θ + cos[[sup:2]]θ = 1, we have 1 + 2 sinθ cosθ = [[f:49¦25]], so 2 sinθ cosθ = [[f:24¦25]]. [2M]",
+          "Therefore sinθ cosθ = [[f:12¦25]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.3-6",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.3",
+      "tags": [
+        "T1.3"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 4.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 tanθ = 2 且 cosθ ≠ 0，求 [[f:sinθ + cosθ¦sinθ - cosθ]] 的值。",
+        "options": null,
+        "answer": "3",
+        "steps": [
+          "由 tanθ = [[f:sinθ¦cosθ]] = 2，得 sinθ = 2 cosθ。[2M]",
+          "代入分式：[[f:sinθ + cosθ¦sinθ - cosθ]] = [[f:2 cosθ + cosθ¦2 cosθ - cosθ]] = [[f:3 cosθ¦cosθ]]。[2M]",
+          "因 cosθ ≠ 0，故 [[f:3 cosθ¦cosθ]] = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given tanθ = 2 and cosθ ≠ 0, evaluate [[f:sinθ + cosθ¦sinθ - cosθ]].",
+        "options": null,
+        "answer": "3",
+        "steps": [
+          "From tanθ = [[f:sinθ¦cosθ]] = 2, we obtain sinθ = 2 cosθ. [2M]",
+          "Substituting into the fraction: [[f:sinθ + cosθ¦sinθ - cosθ]] = [[f:2 cosθ + cosθ¦2 cosθ - cosθ]] = [[f:3 cosθ¦cosθ]]. [2M]",
+          "Since cosθ ≠ 0, we have [[f:3 cosθ¦cosθ]] = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T1.3-7",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T1.3",
+      "tags": [
+        "T1.3"
+      ],
+      "l3_tab_id": "CPTRG1-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 cosθ = [[f:5¦13]] 且 θ 在第四象限。(a) 求 sinθ 與 tanθ 的值。(b) 由此化簡 [[f:1 - sin[[sup:2]]θ¦cos[[sup:2]]θ]] + tan[[sup:2]]θ 並求其值。",
+        "options": null,
+        "answer": "(a) sinθ = -[[f:12¦13]]，tanθ = -[[f:12¦5]]；(b) [[f:169¦25]]",
+        "steps": [
+          "(a) 由 sin[[sup:2]]θ + cos[[sup:2]]θ = 1，sin[[sup:2]]θ = 1 - [[f:25¦169]] = [[f:144¦169]]。[1M]",
+          "(a) 第四象限 sinθ < 0，故 sinθ = -[[f:12¦13]]；tanθ = [[f:sinθ¦cosθ]] = -[[f:12¦5]]。[2A]",
+          "(b) [[f:1 - sin[[sup:2]]θ¦cos[[sup:2]]θ]] = [[f:cos[[sup:2]]θ¦cos[[sup:2]]θ]] = 1。[1M]",
+          "(b) tan[[sup:2]]θ = (-[[f:12¦5]])[[sup:2]] = [[f:144¦25]]。[1M]",
+          "(b) 故原式 = 1 + [[f:144¦25]] = [[f:169¦25]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given cosθ = [[f:5¦13]] and θ lies in the fourth quadrant. (a) Find the values of sinθ and tanθ. (b) Hence simplify [[f:1 - sin[[sup:2]]θ¦cos[[sup:2]]θ]] + tan[[sup:2]]θ and evaluate it.",
+        "options": null,
+        "answer": "(a) sinθ = -[[f:12¦13]]，tanθ = -[[f:12¦5]]；(b) [[f:169¦25]]",
+        "steps": [
+          "(a) From sin[[sup:2]]θ + cos[[sup:2]]θ = 1, sin[[sup:2]]θ = 1 - [[f:25¦169]] = [[f:144¦169]]. [1M]",
+          "(a) In the fourth quadrant sinθ < 0, so sinθ = -[[f:12¦13]]; tanθ = [[f:sinθ¦cosθ]] = -[[f:12¦5]]. [2A]",
+          "(b) [[f:1 - sin[[sup:2]]θ¦cos[[sup:2]]θ]] = [[f:cos[[sup:2]]θ¦cos[[sup:2]]θ]] = 1. [1M]",
+          "(b) tan[[sup:2]]θ = (-[[f:12¦5]])[[sup:2]] = [[f:144¦25]]. [1M]",
+          "(b) Hence the expression equals 1 + [[f:144¦25]] = [[f:169¦25]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.1-1",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.1",
+      "tags": [
+        "T2.1"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "函數 y = a sin(bx) + d 的最大值為 8，最小值為 2，其中 a > 0。求 a。",
+        "options": {
+          "A": "3",
+          "B": "5",
+          "C": "6",
+          "D": "8"
+        },
+        "answer": "A",
+        "steps": [
+          "最大值 a + d = 8，最小值 -a + d = 2。[1M]",
+          "兩式相減得 2a = 6，故 a = 3，選 A。[1A]"
+        ],
+        "common_trap": "B：誤取 [[f:8+2¦2]] = 5，此為 d 而非 a；C：誤取最大值減最小值 = 6，此為 2a 而非 a；D：誤取最大值本身",
+        "distractor_notes": {
+          "B": "誤取 [[f:8+2¦2]] = 5，此為 d 而非 a",
+          "C": "誤取最大值減最小值 = 6，此為 2a 而非 a",
+          "D": "誤取最大值本身"
+        }
+      },
+      "emi": {
+        "stem": "The function y = a sin(bx) + d has maximum value 8 and minimum value 2, where a > 0. Find a.",
+        "options": {
+          "A": "3",
+          "B": "5",
+          "C": "6",
+          "D": "8"
+        },
+        "answer": "A",
+        "steps": [
+          "The maximum gives a + d = 8 and the minimum gives -a + d = 2. [1M]",
+          "Subtracting yields 2a = 6, so a = 3 and A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.1-2",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.1",
+      "tags": [
+        "T2.1"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "函數 y = 4 cos(bx) 的週期為 [[f:π¦3]]。求正數 b。",
+        "options": {
+          "A": "3",
+          "B": "6",
+          "C": "12",
+          "D": "[[f:π¦3]]"
+        },
+        "answer": "B",
+        "steps": [
+          "週期 = [[f:2π¦b]] = [[f:π¦3]]。[1M]",
+          "解得 b = 6，選 B。[1A]"
+        ],
+        "common_trap": "A：誤用 [[f:π¦b]] 為週期，遺漏因子 2；C：誤用 [[f:4π¦b]] 為週期，多乘因子 2；D：誤取週期值本身為 b",
+        "distractor_notes": {
+          "A": "誤用 [[f:π¦b]] 為週期，遺漏因子 2",
+          "C": "誤用 [[f:4π¦b]] 為週期，多乘因子 2",
+          "D": "誤取週期值本身為 b"
+        }
+      },
+      "emi": {
+        "stem": "The period of y = 4 cos(bx) is [[f:π¦3]]. Find the positive value of b.",
+        "options": {
+          "A": "3",
+          "B": "6",
+          "C": "12",
+          "D": "[[f:π¦3]]"
+        },
+        "answer": "B",
+        "steps": [
+          "The period is [[f:2π¦b]] = [[f:π¦3]]. [1M]",
+          "Solving gives b = 6, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.1-3",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.1",
+      "tags": [
+        "T2.1"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "函數 y = a sin(bx) + d 的最大值為 7，最小值為 1，週期為 [[f:π¦2]]，其中 a、b 為正數。求 a、b、d。",
+        "options": null,
+        "answer": "a = 3, b = 4, d = 4",
+        "steps": [
+          "由最大值與最小值：a + d = 7，-a + d = 1。[1M]",
+          "相減得 2a = 6，故 a = 3，d = 4。[1M]",
+          "由週期 [[f:2π¦b]] = [[f:π¦2]] 得 b = 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The function y = a sin(bx) + d has maximum 7, minimum 1 and period [[f:π¦2]], where a and b are positive. Find a, b and d.",
+        "options": null,
+        "answer": "a = 3, b = 4, d = 4",
+        "steps": [
+          "From the maximum and minimum: a + d = 7 and -a + d = 1. [1M]",
+          "Subtracting gives 2a = 6, so a = 3 and d = 4. [1M]",
+          "From the period [[f:2π¦b]] = [[f:π¦2]], we get b = 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.1-4",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.1",
+      "tags": [
+        "T2.1"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "函數 y = 2 sin(3x + c) + 1 的相移為向左 [[f:π¦6]]。求 c，其中 c > 0。",
+        "options": {
+          "A": "[[f:π¦6]]",
+          "B": "[[f:π¦3]]",
+          "C": "π",
+          "D": "[[f:π¦2]]"
+        },
+        "answer": "D",
+        "steps": [
+          "相移 = -[[f:c¦b]] = -[[f:π¦6]]（向左）。[1M]",
+          "故 [[f:c¦3]] = [[f:π¦6]]，得 c = [[f:π¦2]]，選 D。[1A]"
+        ],
+        "common_trap": "A：忽略除以 b，直接取相移量為 c；B：誤將振幅 2 當作 b 值，得 [[f:c¦2]] = [[f:π¦6]]；C：誤用 ＄c = 相移 × 2b = [[f:π¦6]] × 6 = π",
+        "distractor_notes": {
+          "A": "忽略除以 b，直接取相移量為 c",
+          "B": "誤將振幅 2 當作 b 值，得 [[f:c¦2]] = [[f:π¦6]]",
+          "C": "誤用 ＄c = 相移 × 2b = [[f:π¦6]] × 6 = π"
+        }
+      },
+      "emi": {
+        "stem": "The function y = 2 sin(3x + c) + 1 has a phase shift of [[f:π¦6]] to the left. Find c, where c > 0.",
+        "options": {
+          "A": "[[f:π¦6]]",
+          "B": "[[f:π¦3]]",
+          "C": "π",
+          "D": "[[f:π¦2]]"
+        },
+        "answer": "D",
+        "steps": [
+          "The phase shift is -[[f:c¦b]] = -[[f:π¦6]] (to the left). [1M]",
+          "Thus [[f:c¦3]] = [[f:π¦6]], giving c = [[f:π¦2]], so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.1-5",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.1",
+      "tags": [
+        "T2.1"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "函數 y = a cos(bx) + d 的最大值為 5，最小值為 -1，週期為 [[f:2π¦5]]，其中 a、b 為正數。求 a、b、d，並寫出該函數。",
+        "options": null,
+        "answer": "a = 3, b = 5, d = 2; y = 3cos(5x) + 2",
+        "steps": [
+          "由最大值與最小值：a + d = 5，-a + d = -1。[1M]",
+          "解得 a = 3，d = 2。[1M]",
+          "由週期 [[f:2π¦b]] = [[f:2π¦5]] 得 b = 5。[1M]",
+          "故 y = 3 cos(5x) + 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The function y = a cos(bx) + d has maximum 5, minimum -1 and period [[f:2π¦5]], where a and b are positive. Find a, b, d and write down the function.",
+        "options": null,
+        "answer": "a = 3, b = 5, d = 2; y = 3cos(5x) + 2",
+        "steps": [
+          "From the maximum and minimum: a + d = 5 and -a + d = -1. [1M]",
+          "Solving gives a = 3 and d = 2. [1M]",
+          "From the period [[f:2π¦b]] = [[f:2π¦5]], we get b = 5. [1M]",
+          "Hence y = 3 cos(5x) + 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.1-6",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.1",
+      "tags": [
+        "T2.1"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知函數 y = a sin(bx + c) + d（a, b > 0）的振幅為 4，週期為 π，相移為向左 [[f:π¦6]]。若 d = 1，求 a、b、c，並核驗相移。",
+        "options": null,
+        "answer": "a = 4, b = 2, c = [[f:π¦3]]",
+        "steps": [
+          "振幅 = |a| = 4，故 a = 4。[1M]",
+          "週期 [[f:2π¦b]] = π，得 b = 2。[1M]",
+          "相移 = -[[f:c¦b]] = -[[f:π¦6]]（向左），故 [[f:c¦2]] = [[f:π¦6]]。[1M]",
+          "解得 c = [[f:π¦3]]。[1M]",
+          "核驗：-[[f:c¦b]] = -[[f:π/3¦2]] = -[[f:π¦6]]，與題意相符。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given y = a sin(bx + c) + d (a, b > 0) with amplitude 4, period π and phase shift [[f:π¦6]] to the left. If d = 1, find a, b, c and verify the phase shift.",
+        "options": null,
+        "answer": "a = 4, b = 2, c = [[f:π¦3]]",
+        "steps": [
+          "The amplitude is |a| = 4, so a = 4. [1M]",
+          "The period [[f:2π¦b]] = π gives b = 2. [1M]",
+          "The phase shift is -[[f:c¦b]] = -[[f:π¦6]] (to the left), so [[f:c¦2]] = [[f:π¦6]]. [1M]",
+          "Solving gives c = [[f:π¦3]]. [1M]",
+          "Verification: -[[f:c¦b]] = -[[f:π/3¦2]] = -[[f:π¦6]], which matches the given phase shift. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.1-7",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.1",
+      "tags": [
+        "T2.1"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "函數 y = a sin(bx + c) + d（a, b > 0，0 ≤ c < 2π）的最大值為 6，最小值為 0，且相鄰兩個最大值點的 x 坐標相差 [[f:2π¦3]]。已知當 x = 0 時 y 取最大值。(a) 求 a、d、b；(b) 求 c 並寫出該函數；(c) 核驗相移。",
+        "options": null,
+        "answer": "(a) a = 3, d = 3, b = 3; (b) c = [[f:π¦2]], y = 3sin(3x + [[f:π¦2]]) + 3",
+        "steps": [
+          "(a) 由最大值與最小值：a + d = 6，-a + d = 0，解得 a = 3，d = 3。[1M]",
+          "相鄰最大值點之距離即週期，故 [[f:2π¦b]] = [[f:2π¦3]]，得 b = 3。[1A]",
+          "(b) 當 x = 0 時取最大值：＄3sin(c) + 3 = 6＄，故 ＄sin(c) = 1。[1M]",
+          "因 0 ≤ c < 2π，得 c = [[f:π¦2]]，故 y = 3 sin(3x + [[f:π¦2]]) + 3。[1A]",
+          "(c) 相移 = -[[f:c¦b]] = -[[f:π/2¦3]] = -[[f:π¦6]]，即向左平移 [[f:π¦6]]。[1M]",
+          "核驗：當 x = 0 時 y = 3 sin([[f:π¦2]]) + 3 = 6 為最大值，與相移一致，核驗正確。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The function y = a sin(bx + c) + d (a, b > 0, 0 ≤ c < 2π) has maximum 6 and minimum 0. The x-coordinates of two adjacent maxima differ by [[f:2π¦3]]. It is given that y attains its maximum when x = 0. (a) Find a, d, b. (b) Find c and write down the function. (c) Verify the phase shift.",
+        "options": null,
+        "answer": "(a) a = 3, d = 3, b = 3; (b) c = [[f:π¦2]], y = 3sin(3x + [[f:π¦2]]) + 3",
+        "steps": [
+          "(a) From the maximum and minimum: a + d = 6 and -a + d = 0, giving a = 3 and d = 3. [1M]",
+          "The distance between adjacent maxima equals the period, so [[f:2π¦b]] = [[f:2π¦3]], giving b = 3. [1A]",
+          "(b) At x = 0 the function attains its maximum: ＄3sin(c) + 3 = 6, sosin(c) = 1. [1M]",
+          "Since 0 ≤ c < 2π, we have c = [[f:π¦2]], hence y = 3 sin(3x + [[f:π¦2]]) + 3. [1A]",
+          "(c) The phase shift is -[[f:c¦b]] = -[[f:π/2¦3]] = -[[f:π¦6]], i.e. a left shift of [[f:π¦6]]. [1M]",
+          "Verification: at x = 0, y = 3 sin([[f:π¦2]]) + 3 = 6, which is the maximum, consistent with the phase shift. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.2-1",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.2",
+      "tags": [
+        "T2.2"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 5 - 3 cosθ 的最大值。",
+        "options": {
+          "A": "8",
+          "B": "2",
+          "C": "5",
+          "D": "-8"
+        },
+        "answer": "A",
+        "steps": [
+          "因為 -1 ≤ cosθ ≤ 1，所以 -3 ≤ -3 cosθ ≤ 3。[1M]",
+          "因此 5 - 3 cosθ 的最大值為 5 + 3 = 8，選 A。[1A]"
+        ],
+        "common_trap": "B：將最小值誤當最大值；C：忽略 -3 cosθ 一項的貢獻；D：符號處理錯誤，誤得負值",
+        "distractor_notes": {
+          "B": "將最小值誤當最大值",
+          "C": "忽略 -3 cosθ 一項的貢獻",
+          "D": "符號處理錯誤，誤得負值"
+        }
+      },
+      "emi": {
+        "stem": "Find the maximum value of 5 - 3 cosθ.",
+        "options": {
+          "A": "8",
+          "B": "2",
+          "C": "5",
+          "D": "-8"
+        },
+        "answer": "A",
+        "steps": [
+          "Since -1 ≤ cosθ ≤ 1, we have -3 ≤ -3 cosθ ≤ 3. [1M]",
+          "Hence the maximum value of 5 - 3 cosθ is 5 + 3 = 8, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.2-2",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.2",
+      "tags": [
+        "T2.2"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 4 + 2 sinθ 的最小值。",
+        "options": {
+          "A": "6",
+          "B": "2",
+          "C": "4",
+          "D": "-2"
+        },
+        "answer": "B",
+        "steps": [
+          "因為 -1 ≤ sinθ ≤ 1，所以 -2 ≤ 2 sinθ ≤ 2。[1M]",
+          "因此 4 + 2 sinθ 的最小值為 4 - 2 = 2，選 B。[1A]"
+        ],
+        "common_trap": "A：將最大值誤當最小值；C：忽略 2 sinθ 一項的貢獻；D：符號處理錯誤，誤得負值",
+        "distractor_notes": {
+          "A": "將最大值誤當最小值",
+          "C": "忽略 2 sinθ 一項的貢獻",
+          "D": "符號處理錯誤，誤得負值"
+        }
+      },
+      "emi": {
+        "stem": "Find the minimum value of 4 + 2 sinθ.",
+        "options": {
+          "A": "6",
+          "B": "2",
+          "C": "4",
+          "D": "-2"
+        },
+        "answer": "B",
+        "steps": [
+          "Since -1 ≤ sinθ ≤ 1, we have -2 ≤ 2 sinθ ≤ 2. [1M]",
+          "Hence the minimum value of 4 + 2 sinθ is 4 - 2 = 2, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.2-3",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.2",
+      "tags": [
+        "T2.2"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 [[f:1¦3 + cosθ]] 的最小值。",
+        "options": {
+          "A": "[[f:1¦2]]",
+          "B": "[[f:1¦3]]",
+          "C": "[[f:1¦4]]",
+          "D": "[[f:1¦6]]"
+        },
+        "answer": "C",
+        "steps": [
+          "因為 -1 ≤ cosθ ≤ 1，所以 2 ≤ 3 + cosθ ≤ 4，取倒數後 [[f:1¦4]] ≤ [[f:1¦3+cosθ]] ≤ [[f:1¦2]]。[1M]",
+          "因此最小值為 [[f:1¦4]]，選 C。[1A]"
+        ],
+        "common_trap": "A：將最大值誤當最小值；B：誤以為 cosθ = 0 時取最小值；D：誤把分母最大當作分式最小",
+        "distractor_notes": {
+          "A": "將最大值誤當最小值",
+          "B": "誤以為 cosθ = 0 時取最小值",
+          "D": "誤把分母最大當作分式最小"
+        }
+      },
+      "emi": {
+        "stem": "Find the minimum value of [[f:1¦3 + cosθ]].",
+        "options": {
+          "A": "[[f:1¦2]]",
+          "B": "[[f:1¦3]]",
+          "C": "[[f:1¦4]]",
+          "D": "[[f:1¦6]]"
+        },
+        "answer": "C",
+        "steps": [
+          "Since -1 ≤ cosθ ≤ 1, we have 2 ≤ 3 + cosθ ≤ 4, and taking reciprocals gives [[f:1¦4]] ≤ [[f:1¦3+cosθ]] ≤ [[f:1¦2]]. [1M]",
+          "Hence the minimum value is [[f:1¦4]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.2-4",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.2",
+      "tags": [
+        "T2.2"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 [[f:10¦4 - cosθ]] 的最大值，並寫出相應的 cosθ 值。",
+        "options": null,
+        "answer": "max = 10/3, cos θ = 1",
+        "steps": [
+          "因為 -1 ≤ cosθ ≤ 1，所以 3 ≤ 4 - cosθ ≤ 5。[1M]",
+          "取倒數後乘以 10，得 [[f:10¦5]] ≤ [[f:10¦4-cosθ]] ≤ [[f:10¦3]]，故最大值為 [[f:10¦3]]。[1M]",
+          "此最大值於分母取最小值 3 時取得，即 4 - cosθ = 3，解得 cosθ = 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the maximum value of [[f:10¦4 - cosθ]] and state the corresponding value of cosθ.",
+        "options": null,
+        "answer": "max = 10/3, cos θ = 1",
+        "steps": [
+          "Since -1 ≤ cosθ ≤ 1, we have 3 ≤ 4 - cosθ ≤ 5. [1M]",
+          "Taking reciprocals and multiplying by 10 gives [[f:10¦5]] ≤ [[f:10¦4-cosθ]] ≤ [[f:10¦3]], so the maximum value is [[f:10¦3]]. [1M]",
+          "This occurs when the denominator is minimal, i.e. 4 - cosθ = 3, giving cosθ = 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.2-5",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.2",
+      "tags": [
+        "T2.2"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 [[f:12¦5 - 3 cosθ]] 的最小值，並求相應的 cosθ 值。",
+        "options": null,
+        "answer": "min = 3/2, cos θ = -1",
+        "steps": [
+          "因為 -1 ≤ cosθ ≤ 1，所以 -3 ≤ -3 cosθ ≤ 3，故 2 ≤ 5 - 3 cosθ ≤ 8。[1M]",
+          "取倒數並乘以 12，得 [[f:12¦8]] ≤ [[f:12¦5-3 cosθ]] ≤ [[f:12¦2]]，即 [[f:3¦2]] ≤ [[f:12¦5-3 cosθ]] ≤ 6。[1M]",
+          "因此最小值為 [[f:3¦2]]。[1A]",
+          "最小值於分母最大時取得，即 5 - 3 cosθ = 8，解得 cosθ = -1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the minimum value of [[f:12¦5 - 3 cosθ]] and the corresponding value of cosθ.",
+        "options": null,
+        "answer": "min = 3/2, cos θ = -1",
+        "steps": [
+          "Since -1 ≤ cosθ ≤ 1, we have -3 ≤ -3 cosθ ≤ 3, so 2 ≤ 5 - 3 cosθ ≤ 8. [1M]",
+          "Taking reciprocals and multiplying by 12 gives [[f:12¦8]] ≤ [[f:12¦5-3 cosθ]] ≤ [[f:12¦2]], i.e. [[f:3¦2]] ≤ [[f:12¦5-3 cosθ]] ≤ 6. [1M]",
+          "Hence the minimum value is [[f:3¦2]]. [1A]",
+          "The minimum occurs when the denominator is maximal, i.e. 5 - 3 cosθ = 8, giving cosθ = -1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.2-6",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.2",
+      "tags": [
+        "T2.2"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(θ) = (3 + sinθ)[[sup:2]]。求 f(θ) 的最大值與最小值，並寫出相應的 sinθ 值。",
+        "options": null,
+        "answer": "max = 16 (sin θ = 1), min = 4 (sin θ = -1)",
+        "steps": [
+          "因為 -1 ≤ sinθ ≤ 1，所以 2 ≤ 3 + sinθ ≤ 4。[1M]",
+          "由於 3 + sinθ > 0，平方後不等號方向不變，故 4 ≤ (3+sinθ)[[sup:2]] ≤ 16。[1M]",
+          "因此最大值為 16，於 sinθ = 1 時取得。[1M]",
+          "最小值為 4，於 sinθ = -1 時取得。[1A]",
+          "所以 f(θ) 的最大值為 16，最小值為 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(θ) = (3 + sinθ)[[sup:2]]. Find the maximum and minimum values of f(θ) and the corresponding values of sinθ.",
+        "options": null,
+        "answer": "max = 16 (sin θ = 1), min = 4 (sin θ = -1)",
+        "steps": [
+          "Since -1 ≤ sinθ ≤ 1, we have 2 ≤ 3 + sinθ ≤ 4. [1M]",
+          "As 3 + sinθ > 0, squaring preserves the inequalities, so 4 ≤ (3+sinθ)[[sup:2]] ≤ 16. [1M]",
+          "Thus the maximum value is 16, attained when sinθ = 1. [1M]",
+          "The minimum value is 4, attained when sinθ = -1. [1A]",
+          "Therefore f(θ) has maximum 16 and minimum 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.2-7",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.2",
+      "tags": [
+        "T2.2"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮函數 g(θ) = [[f:15¦4 + 3 sinθ]]。求 g(θ) 的最小值，並求相應的 θ 值（其中 0° ≤ θ < 360°）。",
+        "options": null,
+        "answer": "min = 15/7, θ = 90°",
+        "steps": [
+          "因為 -1 ≤ sinθ ≤ 1，所以 -3 ≤ 3 sinθ ≤ 3，故 1 ≤ 4 + 3 sinθ ≤ 7。[1M]",
+          "取倒數並乘以 15，得 [[f:15¦7]] ≤ [[f:15¦4+3 sinθ]] ≤ 15。[1M]",
+          "因此最小值為 [[f:15¦7]]，此時分母取最大值 7。[1A]",
+          "由 4 + 3 sinθ = 7 得 sinθ = 1。[1M]",
+          "在 0° ≤ θ < 360° 內，sinθ = 1 給出 θ = 90°。[1A]",
+          "所以 g(θ) 的最小值為 [[f:15¦7]]，相應 θ = 90°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider g(θ) = [[f:15¦4 + 3 sinθ]]. Find the minimum value of g(θ) and the corresponding value of θ for 0° ≤ θ < 360°.",
+        "options": null,
+        "answer": "min = 15/7, θ = 90°",
+        "steps": [
+          "Since -1 ≤ sinθ ≤ 1, we have -3 ≤ 3 sinθ ≤ 3, so 1 ≤ 4 + 3 sinθ ≤ 7. [1M]",
+          "Taking reciprocals and multiplying by 15 gives [[f:15¦7]] ≤ [[f:15¦4+3 sinθ]] ≤ 15. [1M]",
+          "Hence the minimum value is [[f:15¦7]], attained when the denominator is maximal at 7. [1A]",
+          "Solving 4 + 3 sinθ = 7 gives sinθ = 1. [1M]",
+          "Within 0° ≤ θ < 360°, sinθ = 1 yields θ = 90°. [1A]",
+          "Therefore the minimum value of g(θ) is [[f:15¦7]], with θ = 90°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.3-1",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.3",
+      "tags": [
+        "T2.3"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "把 f(θ) = 2 sin[[sup:2]]θ - 4 sinθ + 5 寫成 2(sinθ - h)[[sup:2]] + k 的形式，並求 h 與 k。",
+        "options": {
+          "A": "h = 1，k = 3",
+          "B": "h = -1，k = 3",
+          "C": "h = 1，k = 5",
+          "D": "h = 2，k = 1"
+        },
+        "answer": "A",
+        "steps": [
+          "提出 2 後配方：2(sin[[sup:2]]θ - 2 sinθ) + 5 = 2(sinθ - 1)[[sup:2]] - 2 + 5。[1M]",
+          "故 h = 1，k = 3，選 A。[1A]"
+        ],
+        "common_trap": "B：配方時線性項符號寫反，誤得 sinθ + 1。；C：完成平方後遺漏減去 2 · 1[[sup:2]] = 2 的修正項。；D：求 h 時漏除係數 2，誤取 h = [[f:4¦2]] 後再錯算為 2。",
+        "distractor_notes": {
+          "B": "配方時線性項符號寫反，誤得 sinθ + 1。",
+          "C": "完成平方後遺漏減去 2 · 1[[sup:2]] = 2 的修正項。",
+          "D": "求 h 時漏除係數 2，誤取 h = [[f:4¦2]] 後再錯算為 2。"
+        }
+      },
+      "emi": {
+        "stem": "Express f(θ) = 2 sin[[sup:2]]θ - 4 sinθ + 5 in the form 2(sinθ - h)[[sup:2]] + k and state h and k.",
+        "options": {
+          "A": "h = 1, k = 3",
+          "B": "h = -1, k = 3",
+          "C": "h = 1, k = 5",
+          "D": "h = 2, k = 1"
+        },
+        "answer": "A",
+        "steps": [
+          "Factor out 2 then complete the square: 2(sin[[sup:2]]θ - 2 sinθ) + 5 = 2(sinθ - 1)[[sup:2]] - 2 + 5. [1M]",
+          "Hence h = 1 and k = 3, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.3-2",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.3",
+      "tags": [
+        "T2.3"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "對 g(θ) = cos[[sup:2]]θ + 4 cosθ + 7，下列關於其頂點的描述何者正確？",
+        "options": {
+          "A": "cosθ = 2，在 [-1, 1] 內",
+          "B": "cosθ = 4，不在 [-1, 1] 內",
+          "C": "cosθ = -2，不在 [-1, 1] 內",
+          "D": "cosθ = -2，在 [-1, 1] 內"
+        },
+        "answer": "C",
+        "steps": [
+          "頂點橫坐標 = -[[f:b¦2a]] = -[[f:4¦2(1)]] = -2。[1M]",
+          "因 -2 < -1，故 cosθ = -2 不在 [-1, 1] 內，選 C。[1A]"
+        ],
+        "common_trap": "A：計算 -[[f:b¦2a]] 時遺漏負號，誤得 +2，並誤判其落在區間內。；B：誤以線性項係數 b = 4 直接作頂點橫坐標。；D：頂點橫坐標正確，但誤判 -2 仍在 [-1, 1] 內。",
+        "distractor_notes": {
+          "A": "計算 -[[f:b¦2a]] 時遺漏負號，誤得 +2，並誤判其落在區間內。",
+          "B": "誤以線性項係數 b = 4 直接作頂點橫坐標。",
+          "D": "頂點橫坐標正確，但誤判 -2 仍在 [-1, 1] 內。"
+        }
+      },
+      "emi": {
+        "stem": "For g(θ) = cos[[sup:2]]θ + 4 cosθ + 7, which of the following statements about its vertex is correct?",
+        "options": {
+          "A": "cosθ = 2, which lies in [-1, 1]",
+          "B": "cosθ = 4, which does not lie in [-1, 1]",
+          "C": "cosθ = -2, which does not lie in [-1, 1]",
+          "D": "cosθ = -2, which lies in [-1, 1]"
+        },
+        "answer": "C",
+        "steps": [
+          "The vertex has horizontal coordinate -[[f:b¦2a]] = -[[f:4¦2(1)]] = -2. [1M]",
+          "Since -2 < -1, cosθ = -2 does not lie in [-1, 1], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.3-3",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.3",
+      "tags": [
+        "T2.3"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(θ) = sin[[sup:2]]θ - 2 sinθ + 5，其中 -1 ≤ sinθ ≤ 1。求 f(θ) 的最小值。",
+        "options": null,
+        "answer": "4",
+        "steps": [
+          "配方：f(θ) = (sinθ - 1)[[sup:2]] + 4。[1M]",
+          "頂點對應 sinθ = 1，且 1 ∈ [-1, 1]，故頂點可達。[1M]",
+          "最小值 = 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(θ) = sin[[sup:2]]θ - 2 sinθ + 5, where -1 ≤ sinθ ≤ 1, find the minimum value of f(θ).",
+        "options": null,
+        "answer": "4",
+        "steps": [
+          "Completing the square gives f(θ) = (sinθ - 1)[[sup:2]] + 4. [1M]",
+          "The vertex corresponds to sinθ = 1, and 1 ∈ [-1, 1], so the vertex is attainable. [1M]",
+          "The minimum value is 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.3-4",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.3",
+      "tags": [
+        "T2.3"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 h(θ) = -2 cos[[sup:2]]θ + 8 cosθ - 5（其中 -1 ≤ cosθ ≤ 1）的最大值。",
+        "options": {
+          "A": "3",
+          "B": "1",
+          "C": "-5",
+          "D": "8"
+        },
+        "answer": "B",
+        "steps": [
+          "配方：h(θ) = -2(cosθ - 2)[[sup:2]] + 3，頂點對應 cosθ = 2 ∉ [-1, 1]。[1M]",
+          "頂點不可達，拋物線開口向下，故在 cosθ = 1 處取最大值 h = -2 + 8 - 5 = 1，選 B。[1A]"
+        ],
+        "common_trap": "A：誤把頂點值 3 當最大值，但頂點 cosθ = 2 不在 [-1, 1] 內。；C：誤取原式常數項 -5 作最大值。；D：誤取線性項係數 8 作最大值。",
+        "distractor_notes": {
+          "A": "誤把頂點值 3 當最大值，但頂點 cosθ = 2 不在 [-1, 1] 內。",
+          "C": "誤取原式常數項 -5 作最大值。",
+          "D": "誤取線性項係數 8 作最大值。"
+        }
+      },
+      "emi": {
+        "stem": "Find the maximum value of h(θ) = -2 cos[[sup:2]]θ + 8 cosθ - 5 for -1 ≤ cosθ ≤ 1.",
+        "options": {
+          "A": "3",
+          "B": "1",
+          "C": "-5",
+          "D": "8"
+        },
+        "answer": "B",
+        "steps": [
+          "Completing the square gives h(θ) = -2(cosθ - 2)[[sup:2]] + 3, with vertex at cosθ = 2 ∉ [-1, 1]. [1M]",
+          "The vertex is unattainable; the parabola opens downward, so the maximum occurs at cosθ = 1, giving h = -2 + 8 - 5 = 1, hence B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.3-5",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.3",
+      "tags": [
+        "T2.3"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解三角方程 4 sin[[sup:2]]θ - 4 sinθ + 1 = 0，其中 0 ≤ θ ≤ 2π。",
+        "options": null,
+        "answer": "θ = [[f:π¦6]] 或 θ = [[f:5π¦6]]",
+        "steps": [
+          "把左式配方為完全平方：(2 sinθ - 1)[[sup:2]] = 0。[1M]",
+          "故 sinθ = [[f:1¦2]]，於 [0, 2π] 內得 θ = [[f:π¦6]] 或 θ = [[f:5π¦6]]。[1M]",
+          "解集為 θ = [[f:π¦6]] 或 θ = [[f:5π¦6]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the trigonometric equation 4 sin[[sup:2]]θ - 4 sinθ + 1 = 0 for 0 ≤ θ ≤ 2π.",
+        "options": null,
+        "answer": "θ = [[f:π¦6]] 或 θ = [[f:5π¦6]]",
+        "steps": [
+          "Rewrite the left-hand side as a perfect square: (2 sinθ - 1)[[sup:2]] = 0. [1M]",
+          "Hence sinθ = [[f:1¦2]], giving θ = [[f:π¦6]] or θ = [[f:5π¦6]] within [0, 2π]. [1M]",
+          "The solution set is θ = [[f:π¦6]] or θ = [[f:5π¦6]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.3-6",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.3",
+      "tags": [
+        "T2.3"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(θ) = -2 sin[[sup:2]]θ + 4 sinθ + 3，其中 -1 ≤ sinθ ≤ 1。求 f(θ) 的取值範圍。",
+        "options": null,
+        "answer": "-3 ≤ f(θ) ≤ 5",
+        "steps": [
+          "配方：f(θ) = -2(sinθ - 1)[[sup:2]] + 5。[1M]",
+          "頂點對應 sinθ = 1 ∈ [-1, 1]，故最大值 = 5。[1M]",
+          "當 sinθ = -1 時取最小值：檢驗端點 sinθ = -1 得 f = -2(1) + 4(-1) + 3 = -3，端點 sinθ = 1 得 5（即最大值）。[1M]",
+          "故取值範圍為 -3 ≤ f(θ) ≤ 5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(θ) = -2 sin[[sup:2]]θ + 4 sinθ + 3 with -1 ≤ sinθ ≤ 1, determine the range of f(θ).",
+        "options": null,
+        "answer": "-3 ≤ f(θ) ≤ 5",
+        "steps": [
+          "Completing the square gives f(θ) = -2(sinθ - 1)[[sup:2]] + 5. [1M]",
+          "The vertex corresponds to sinθ = 1 ∈ [-1, 1], so the maximum value is 5. [1M]",
+          "Checking the endpoint sinθ = -1 gives f = -2(1) - 4 + 3 = -3; the endpoint sinθ = 1 gives 5 (the maximum). [1M]",
+          "Therefore the range is -3 ≤ f(θ) ≤ 5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T2.3-7",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T2.3",
+      "tags": [
+        "T2.3"
+      ],
+      "l3_tab_id": "CPTRG1-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(θ) = cos[[sup:2]]θ + 2 cosθ + k，其中 k 為常數，且 -1 ≤ cosθ ≤ 1。\n(a) 把 f(θ) 寫成 (cosθ + p)[[sup:2]] + q 的形式。\n(b) 若 f(θ) 的最小值為 -3，求 k。\n(c) 採用 (b) 的 k 值，解 f(θ) = 0，其中 0 ≤ θ ≤ 2π。",
+        "options": null,
+        "answer": "(a) (cosθ + 1)[[sup:2]] + (k - 1); (b) k = -2; (c) θ = arccos([[r:3]] - 1) 或 θ = 2π - arccos([[r:3]] - 1)",
+        "steps": [
+          "(a) 配方：f(θ) = (cos[[sup:2]]θ + 2 cosθ + 1) + (k - 1) = (cosθ + 1)[[sup:2]] + (k - 1)。[1M]",
+          "故 p = 1，q = k - 1。[1A]",
+          "(b) 頂點對應 cosθ = -1 ∈ [-1, 1]，故最小值 = q = k - 1。[1M]",
+          "由 k - 1 = -3 得 k = -2。[1A]",
+          "(c) 代入 k = -2：cos[[sup:2]]θ + 2 cosθ - 2 = 0，解得 cosθ = [[f:-2 ± [[r:4 + 8]]¦2]] = -1 ± [[r:3]]。[1M]",
+          "因 -1 - [[r:3]] ∉ [-1, 1] 而 [[r:3]] - 1 ∈ [-1, 1]，故 θ = arccos([[r:3]] - 1) 或 θ = 2π - arccos([[r:3]] - 1)。[1M]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(θ) = cos[[sup:2]]θ + 2 cosθ + k, where k is a constant and -1 ≤ cosθ ≤ 1.\n(a) Express f(θ) in the form (cosθ + p)[[sup:2]] + q.\n(b) If the minimum value of f(θ) is -3, find k.\n(c) Using the value of k from (b), solve f(θ) = 0 for 0 ≤ θ ≤ 2π.",
+        "options": null,
+        "answer": "(a) (cosθ + 1)[[sup:2]] + (k - 1); (b) k = -2; (c) θ = arccos([[r:3]] - 1) 或 θ = 2π - arccos([[r:3]] - 1)",
+        "steps": [
+          "(a) Completing the square: f(θ) = (cos[[sup:2]]θ + 2 cosθ + 1) + (k - 1) = (cosθ + 1)[[sup:2]] + (k - 1). [1M]",
+          "Hence p = 1 and q = k - 1. [1A]",
+          "(b) The vertex corresponds to cosθ = -1 ∈ [-1, 1], so the minimum value is q = k - 1. [1M]",
+          "From k - 1 = -3, we obtain k = -2. [1A]",
+          "(c) Substituting k = -2: cos[[sup:2]]θ + 2 cosθ - 2 = 0, giving cosθ = [[f:-2 ± [[r:4 + 8]]¦2]] = -1 ± [[r:3]]. [1M]",
+          "Since -1 - [[r:3]] ∉ [-1, 1] but [[r:3]] - 1 ∈ [-1, 1], we have θ = arccos([[r:3]] - 1) or θ = 2π - arccos([[r:3]] - 1). [1M]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T3.1-1",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.1",
+      "tags": [
+        "T3.1"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求方程 sinθ = [[f:1¦2]] 在 0° ≤ θ ≤ 360° 內的所有解。",
+        "options": {
+          "A": "θ = 30° 或 θ = 150°",
+          "B": "θ = 30° 或 θ = 210°",
+          "C": "θ = 60° 或 θ = 120°",
+          "D": "θ = 150° 或 θ = 330°"
+        },
+        "answer": "A",
+        "steps": [
+          "由 sinθ = [[f:1¦2]]，參考角為 30°。[1M]",
+          "sinθ > 0，θ 屬第一、二象限，故 θ = 30° 或 150°。[1A]"
+        ],
+        "common_trap": "B：誤用 tan 的象限規律，將第二象限解寫成第三象限；C：參考角誤取 60° 而非 30°；D：漏掉第一象限解，錯以第四象限替代",
+        "distractor_notes": {
+          "B": "誤用 tan 的象限規律，將第二象限解寫成第三象限",
+          "C": "參考角誤取 60° 而非 30°",
+          "D": "漏掉第一象限解，錯以第四象限替代"
+        }
+      },
+      "emi": {
+        "stem": "Find all solutions of sinθ = [[f:1¦2]] in the interval 0° ≤ θ ≤ 360°.",
+        "options": {
+          "A": "θ = 30° or θ = 150°",
+          "B": "θ = 30° or θ = 210°",
+          "C": "θ = 60° or θ = 120°",
+          "D": "θ = 150° or θ = 330°"
+        },
+        "answer": "A",
+        "steps": [
+          "Since sinθ = [[f:1¦2]], the reference angle is 30°. [1M]",
+          "sinθ > 0, so θ lies in the first or second quadrant; hence θ = 30° or 150°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.1-2",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.1",
+      "tags": [
+        "T3.1"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 cosθ = -[[f:[[r:2]]¦2]] 在 0° ≤ θ ≤ 360° 中滿足的所有 θ 值。",
+        "options": {
+          "A": "θ = 45° 或 θ = 315°",
+          "B": "θ = 135° 或 θ = 315°",
+          "C": "θ = 135° 或 θ = 225°",
+          "D": "θ = 225° 或 θ = 315°"
+        },
+        "answer": "C",
+        "steps": [
+          "由 cosθ = -[[f:[[r:2]]¦2]]，參考角為 45°。[1M]",
+          "cosθ < 0，θ 屬第二、三象限，故 θ = 135° 或 225°。[1A]"
+        ],
+        "common_trap": "A：忽略負號，誤取第一、四象限；B：第二象限正確，但第三象限解誤取為第四象限；D：僅保留第三、四象限，遺漏第二象限解",
+        "distractor_notes": {
+          "A": "忽略負號，誤取第一、四象限",
+          "B": "第二象限正確，但第三象限解誤取為第四象限",
+          "D": "僅保留第三、四象限，遺漏第二象限解"
+        }
+      },
+      "emi": {
+        "stem": "Determine all values of θ satisfying cosθ = -[[f:[[r:2]]¦2]] for 0° ≤ θ ≤ 360°.",
+        "options": {
+          "A": "θ = 45° or θ = 315°",
+          "B": "θ = 135° or θ = 315°",
+          "C": "θ = 135° or θ = 225°",
+          "D": "θ = 225° or θ = 315°"
+        },
+        "answer": "C",
+        "steps": [
+          "Since cosθ = -[[f:[[r:2]]¦2]], the reference angle is 45°. [1M]",
+          "cosθ < 0, so θ lies in the second or third quadrant; hence θ = 135° or 225°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.1-3",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.1",
+      "tags": [
+        "T3.1"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在 [0°, 360°] 內，求 tanθ = [[r:3]] 的所有解。",
+        "options": {
+          "A": "θ = 60° 或 θ = 120°",
+          "B": "θ = 60° 或 θ = 240°",
+          "C": "θ = 120° 或 θ = 300°",
+          "D": "θ = 60° 或 θ = 300°"
+        },
+        "answer": "B",
+        "steps": [
+          "由 tanθ = [[r:3]]，參考角為 60°。[1M]",
+          "tanθ > 0，θ 屬第一、三象限，故 θ = 60° 或 240°。[1A]"
+        ],
+        "common_trap": "A：誤用 sin 的象限規律，第二解取第二象限；C：參考角與象限規律均判斷錯誤；D：誤用 cos 的象限規律，第二解取第四象限",
+        "distractor_notes": {
+          "A": "誤用 sin 的象限規律，第二解取第二象限",
+          "C": "參考角與象限規律均判斷錯誤",
+          "D": "誤用 cos 的象限規律，第二解取第四象限"
+        }
+      },
+      "emi": {
+        "stem": "Find all values of θ in [0°, 360°] such that tanθ = [[r:3]].",
+        "options": {
+          "A": "θ = 60° or θ = 120°",
+          "B": "θ = 60° or θ = 240°",
+          "C": "θ = 120° or θ = 300°",
+          "D": "θ = 60° or θ = 300°"
+        },
+        "answer": "B",
+        "steps": [
+          "Since tanθ = [[r:3]], the reference angle is 60°. [1M]",
+          "tanθ > 0, so θ lies in the first or third quadrant; hence θ = 60° or 240°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.1-4",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.1",
+      "tags": [
+        "T3.1"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 2 sinθ - 1 = 0，其中 0° ≤ θ ≤ 360°。",
+        "options": null,
+        "answer": "θ = 30° or 150°",
+        "steps": [
+          "移項得 sinθ = [[f:1¦2]]。[1M]",
+          "參考角為 30°，sinθ > 0 屬第一、二象限。[1M]",
+          "故 θ = 30° 或 150°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation 2 sinθ - 1 = 0 for 0° ≤ θ ≤ 360°.",
+        "options": null,
+        "answer": "θ = 30° or 150°",
+        "steps": [
+          "Rearranging gives sinθ = [[f:1¦2]]. [1M]",
+          "The reference angle is 30°; sinθ > 0 so θ is in the first or second quadrant. [1M]",
+          "Hence θ = 30° or 150°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.1-5",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.1",
+      "tags": [
+        "T3.1"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 cos[[sup:2]]θ = [[f:1¦4]] 在 0° ≤ θ ≤ 360° 範圍內的所有解。",
+        "options": null,
+        "answer": "θ = 60°, 120°, 240° or 300°",
+        "steps": [
+          "由 cos[[sup:2]]θ = [[f:1¦4]]，得 cosθ = [[f:1¦2]] 或 cosθ = -[[f:1¦2]]。[1M]",
+          "當 cosθ = [[f:1¦2]]：參考角 60°，θ 屬第一、四象限，θ = 60° 或 300°。[1M]",
+          "當 cosθ = -[[f:1¦2]]：參考角 60°，θ 屬第二、三象限，θ = 120° 或 240°。[1M]",
+          "故 θ = 60°, 120°, 240° 或 300°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find all solutions of cos[[sup:2]]θ = [[f:1¦4]] in the range 0° ≤ θ ≤ 360°.",
+        "options": null,
+        "answer": "θ = 60°, 120°, 240° or 300°",
+        "steps": [
+          "From cos[[sup:2]]θ = [[f:1¦4]], we have cosθ = [[f:1¦2]] or cosθ = -[[f:1¦2]]. [1M]",
+          "For cosθ = [[f:1¦2]]: reference angle 60°, θ in the first or fourth quadrant, so θ = 60° or 300°. [1M]",
+          "For cosθ = -[[f:1¦2]]: reference angle 60°, θ in the second or third quadrant, so θ = 120° or 240°. [1M]",
+          "Hence θ = 60°, 120°, 240° or 300°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.1-6",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.1",
+      "tags": [
+        "T3.1"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 tan[[sup:2]]θ = 3，求滿足 0° ≤ θ ≤ 360° 的所有 θ 值。",
+        "options": null,
+        "answer": "θ = 60°, 120°, 240° or 300°",
+        "steps": [
+          "由 tan[[sup:2]]θ = 3，得 tanθ = [[r:3]] 或 tanθ = -[[r:3]]。[1M]",
+          "當 tanθ = [[r:3]]：參考角 60°，θ 屬第一、三象限，θ = 60° 或 240°。[1M]",
+          "當 tanθ = -[[r:3]]：參考角 60°，θ 屬第二、四象限，θ = 120° 或 300°。[1M]",
+          "故 θ = 60°, 120°, 240° 或 300°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given tan[[sup:2]]θ = 3, find all values of θ satisfying 0° ≤ θ ≤ 360°.",
+        "options": null,
+        "answer": "θ = 60°, 120°, 240° or 300°",
+        "steps": [
+          "From tan[[sup:2]]θ = 3, we have tanθ = [[r:3]] or tanθ = -[[r:3]]. [1M]",
+          "For tanθ = [[r:3]]: reference angle 60°, θ in the first or third quadrant, so θ = 60° or 240°. [1M]",
+          "For tanθ = -[[r:3]]: reference angle 60°, θ in the second or fourth quadrant, so θ = 120° or 300°. [1M]",
+          "Hence θ = 60°, 120°, 240° or 300°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.1-7",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.1",
+      "tags": [
+        "T3.1"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求方程 2 sin[[sup:2]]θ + sinθ = 0 在 0° ≤ θ ≤ 360° 內的所有解。",
+        "options": null,
+        "answer": "θ = 0°, 180°, 210°, 330° or 360°",
+        "steps": [
+          "因式分解：sinθ(2 sinθ + 1) = 0。[1M]",
+          "當 sinθ = 0：在 [0°, 360°] 內，θ = 0°, 180° 或 360°（勿漏邊界解）。[1M]",
+          "當 sinθ = -[[f:1¦2]]：參考角為 30°。[1M]",
+          "sinθ < 0，θ 屬第三、四象限，故 θ = 210° 或 330°。[1M]",
+          "綜合兩種情況，θ = 0°, 180°, 210°, 330° 或 360°。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find all solutions of 2 sin[[sup:2]]θ + sinθ = 0 in 0° ≤ θ ≤ 360°.",
+        "options": null,
+        "answer": "θ = 0°, 180°, 210°, 330° or 360°",
+        "steps": [
+          "Factorising: sinθ(2 sinθ + 1) = 0. [1M]",
+          "When sinθ = 0: in [0°, 360°], θ = 0°, 180° or 360° (do not omit boundary solutions). [1M]",
+          "When sinθ = -[[f:1¦2]]: the reference angle is 30°. [1M]",
+          "sinθ < 0, so θ lies in the third or fourth quadrant; hence θ = 210° or 330°. [1M]",
+          "Combining both cases, θ = 0°, 180°, 210°, 330° or 360°. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.2-1",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.2",
+      "tags": [
+        "T3.2"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "方程 2 sin[[sup:2]]θ - sinθ = 0 在 [0°, 360°] 內共有多少個實根？",
+        "options": {
+          "A": "3 個",
+          "B": "4 個",
+          "C": "5 個",
+          "D": "6 個"
+        },
+        "answer": "C",
+        "steps": [
+          "因式分解：sinθ(2 sinθ - 1) = 0。[1M]",
+          "sinθ = 0 得 θ = 0°, 180°, 360°；sinθ = [[f:1¦2]] 得 θ = 30°, 150°，共 5 個實根，選 C。[1A]"
+        ],
+        "common_trap": "A：只計 sinθ = 0 的三個根，漏算 sinθ = [[f:1¦2]] 的兩個根；B：誤以為 sinθ = 0 在 [0°, 360°] 內僅得 0° 與 360°，漏掉 180°；D：把 sinθ = [[f:1¦2]] 誤算為三個根，多算一個",
+        "distractor_notes": {
+          "A": "只計 sinθ = 0 的三個根，漏算 sinθ = [[f:1¦2]] 的兩個根",
+          "B": "誤以為 sinθ = 0 在 [0°, 360°] 內僅得 0° 與 360°，漏掉 180°",
+          "D": "把 sinθ = [[f:1¦2]] 誤算為三個根，多算一個"
+        }
+      },
+      "emi": {
+        "stem": "How many real roots does the equation 2 sin[[sup:2]]θ - sinθ = 0 have for θ ∈ [0°, 360°]?",
+        "options": {
+          "A": "3 roots",
+          "B": "4 roots",
+          "C": "5 roots",
+          "D": "6 roots"
+        },
+        "answer": "C",
+        "steps": [
+          "Factorising: sinθ(2 sinθ - 1) = 0. [1M]",
+          "sinθ = 0 gives θ = 0°, 180°, 360°; sinθ = [[f:1¦2]] gives θ = 30°, 150°, so there are 5 real roots and C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T3.2-2",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.2",
+      "tags": [
+        "T3.2"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "方程 (2 sinθ + 1)(sinθ + 1) = 0 在 0° ≤ θ ≤ 360° 內的實根數目為何？",
+        "options": {
+          "A": "2 個",
+          "B": "3 個",
+          "C": "4 個",
+          "D": "5 個"
+        },
+        "answer": "B",
+        "steps": [
+          "因式分解已給：(2 sinθ + 1)(sinθ + 1) = 0。[1M]",
+          "sinθ = -[[f:1¦2]] 得 θ = 210°, 330°；sinθ = -1 得 θ = 270°，共 3 個實根，選 B。[1A]"
+        ],
+        "common_trap": "A：只計 sinθ = -[[f:1¦2]] 的兩個根，漏算 sinθ = -1 的 270°；C：把 sinθ = -1 誤算為兩個根，多算一個；D：把 sinθ = -[[f:1¦2]] 誤算為三個根，多算一個",
+        "distractor_notes": {
+          "A": "只計 sinθ = -[[f:1¦2]] 的兩個根，漏算 sinθ = -1 的 270°",
+          "C": "把 sinθ = -1 誤算為兩個根，多算一個",
+          "D": "把 sinθ = -[[f:1¦2]] 誤算為三個根，多算一個"
+        }
+      },
+      "emi": {
+        "stem": "Find the number of roots of (2 sinθ + 1)(sinθ + 1) = 0 lying in 0° ≤ θ ≤ 360°.",
+        "options": {
+          "A": "2 roots",
+          "B": "3 roots",
+          "C": "4 roots",
+          "D": "5 roots"
+        },
+        "answer": "B",
+        "steps": [
+          "The factorised form is given: (2 sinθ + 1)(sinθ + 1) = 0. [1M]",
+          "sinθ = -[[f:1¦2]] gives θ = 210°, 330°; sinθ = -1 gives θ = 270°, so there are 3 real roots and B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T3.2-3",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.2",
+      "tags": [
+        "T3.2"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 sin[[sup:2]]θ - sinθ = 0，其中 0° ≤ θ ≤ 360°。",
+        "options": null,
+        "answer": "θ = 0°, 90°, 180°, 360°",
+        "steps": [
+          "因式分解：sinθ(sinθ - 1) = 0。[1M]",
+          "sinθ = 0 得 θ = 0°, 180°, 360°；sinθ = 1 得 θ = 90°。[1M]",
+          "故 θ = 0°, 90°, 180°, 360°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve sin[[sup:2]]θ - sinθ = 0 for 0° ≤ θ ≤ 360°, listing all roots.",
+        "options": null,
+        "answer": "θ = 0°, 90°, 180°, 360°",
+        "steps": [
+          "Factorising: sinθ(sinθ - 1) = 0. [1M]",
+          "sinθ = 0 gives θ = 0°, 180°, 360°; sinθ = 1 gives θ = 90°. [1M]",
+          "Hence θ = 0°, 90°, 180°, 360°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T3.2-4",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.2",
+      "tags": [
+        "T3.2"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用恒等式 sin[[sup:2]]θ + cos[[sup:2]]θ = 1 將 2 sin[[sup:2]]θ + cosθ = 1 化為同一函數後，正確的因式分解形式為何？",
+        "options": {
+          "A": "(2 cosθ + 1)(cosθ - 1) = 0",
+          "B": "(2 cosθ - 1)(cosθ + 1) = 0",
+          "C": "(2 sinθ + 1)(sinθ - 1) = 0",
+          "D": "(2 sinθ - 1)(sinθ + 1) = 0"
+        },
+        "answer": "A",
+        "steps": [
+          "以 sin[[sup:2]]θ = 1 - cos[[sup:2]]θ 代入：2(1 - cos[[sup:2]]θ) + cosθ = 1，化簡得 2 cos[[sup:2]]θ - cosθ - 1 = 0。[1M]",
+          "因式分解得 (2 cosθ + 1)(cosθ - 1) = 0，選 A。[1A]"
+        ],
+        "common_trap": "B：交叉項符號錯誤，把 +1 與 -1 寫反；C：未用恒等式將 sin[[sup:2]]θ 轉為 cos[[sup:2]]θ，直接保留原變量作分解；D：未用恒等式且因式分解時符號與係數皆錯",
+        "distractor_notes": {
+          "B": "交叉項符號錯誤，把 +1 與 -1 寫反",
+          "C": "未用恒等式將 sin[[sup:2]]θ 轉為 cos[[sup:2]]θ，直接保留原變量作分解",
+          "D": "未用恒等式且因式分解時符號與係數皆錯"
+        }
+      },
+      "emi": {
+        "stem": "Using the identity sin[[sup:2]]θ + cos[[sup:2]]θ = 1 to unify the equation 2 sin[[sup:2]]θ + cosθ = 1, which expression is the correct factorised form?",
+        "options": {
+          "A": "(2 cosθ + 1)(cosθ - 1) = 0",
+          "B": "(2 cosθ - 1)(cosθ + 1) = 0",
+          "C": "(2 sinθ + 1)(sinθ - 1) = 0",
+          "D": "(2 sinθ - 1)(sinθ + 1) = 0"
+        },
+        "answer": "A",
+        "steps": [
+          "Substitute sin[[sup:2]]θ = 1 - cos[[sup:2]]θ: 2(1 - cos[[sup:2]]θ) + cosθ = 1, simplifying to 2 cos[[sup:2]]θ - cosθ - 1 = 0. [1M]",
+          "Factorising gives (2 cosθ + 1)(cosθ - 1) = 0, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T3.2-5",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.2",
+      "tags": [
+        "T3.2"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 sin[[sup:2]]θ + cosθ = 1，其中 θ ∈ [0°, 360°]。",
+        "options": null,
+        "answer": "θ = 0°, 90°, 270°, 360°",
+        "steps": [
+          "以 sin[[sup:2]]θ = 1 - cos[[sup:2]]θ 代入：(1 - cos[[sup:2]]θ) + cosθ = 1。[1M]",
+          "化簡得 cos[[sup:2]]θ - cosθ = 0。[1M]",
+          "因式分解：cosθ(cosθ - 1) = 0。[1M]",
+          "cosθ = 0 得 θ = 90°, 270°；cosθ = 1 得 θ = 0°, 360°。故 θ = 0°, 90°, 270°, 360°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve sin[[sup:2]]θ + cosθ = 1 for θ ∈ [0°, 360°].",
+        "options": null,
+        "answer": "θ = 0°, 90°, 270°, 360°",
+        "steps": [
+          "Substitute sin[[sup:2]]θ = 1 - cos[[sup:2]]θ: (1 - cos[[sup:2]]θ) + cosθ = 1. [1M]",
+          "Simplify to cos[[sup:2]]θ - cosθ = 0. [1M]",
+          "Factorise: cosθ(cosθ - 1) = 0. [1M]",
+          "cosθ = 0 gives θ = 90°, 270°; cosθ = 1 gives θ = 0°, 360°. Hence θ = 0°, 90°, 270°, 360°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T3.2-6",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.2",
+      "tags": [
+        "T3.2"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 2 cos[[sup:2]]θ + sinθ = 1，其中 θ ∈ [0°, 360°]，並列出所有實根。",
+        "options": null,
+        "answer": "θ = 90°, 210°, 330°",
+        "steps": [
+          "以 cos[[sup:2]]θ = 1 - sin[[sup:2]]θ 代入：2(1 - sin[[sup:2]]θ) + sinθ = 1。[1M]",
+          "化簡得 2 sin[[sup:2]]θ - sinθ - 1 = 0。[1M]",
+          "因式分解：(2 sinθ + 1)(sinθ - 1) = 0。[1M]",
+          "sinθ = -[[f:1¦2]] 得 θ = 210°, 330°；sinθ = 1 得 θ = 90°。[1M]",
+          "故 θ = 90°, 210°, 330°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve 2 cos[[sup:2]]θ + sinθ = 1 for θ ∈ [0°, 360°], giving all roots.",
+        "options": null,
+        "answer": "θ = 90°, 210°, 330°",
+        "steps": [
+          "Substitute cos[[sup:2]]θ = 1 - sin[[sup:2]]θ: 2(1 - sin[[sup:2]]θ) + sinθ = 1. [1M]",
+          "Simplify to 2 sin[[sup:2]]θ - sinθ - 1 = 0. [1M]",
+          "Factorise: (2 sinθ + 1)(sinθ - 1) = 0. [1M]",
+          "sinθ = -[[f:1¦2]] gives θ = 210°, 330°; sinθ = 1 gives θ = 90°. [1M]",
+          "Hence θ = 90°, 210°, 330°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T3.2-7",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.2",
+      "tags": [
+        "T3.2"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 3 sin[[sup:2]]θ - cos[[sup:2]]θ = 2，其中 0° ≤ θ ≤ 360°，並點算在區間內實根的個數。",
+        "options": null,
+        "answer": "θ = 60°, 120°, 240°, 300° (4 roots)",
+        "steps": [
+          "以 cos[[sup:2]]θ = 1 - sin[[sup:2]]θ 代入：3 sin[[sup:2]]θ - (1 - sin[[sup:2]]θ) = 2。[1M]",
+          "化簡得 4 sin[[sup:2]]θ - 3 = 0。[1M]",
+          "因式分解：(2 sinθ - [[r:3]])(2 sinθ + [[r:3]]) = 0。[1M]",
+          "sinθ = [[f:[[r:3]]¦2]] 得 θ = 60°, 120°；sinθ = -[[f:[[r:3]]¦2]] 得 θ = 240°, 300°。[1M]",
+          "故 θ = 60°, 120°, 240°, 300°。[1M]",
+          "實根個數為 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve 3 sin[[sup:2]]θ - cos[[sup:2]]θ = 2 for 0° ≤ θ ≤ 360° and state the total number of real roots.",
+        "options": null,
+        "answer": "θ = 60°, 120°, 240°, 300° (4 roots)",
+        "steps": [
+          "Substitute cos[[sup:2]]θ = 1 - sin[[sup:2]]θ: 3 sin[[sup:2]]θ - (1 - sin[[sup:2]]θ) = 2. [1M]",
+          "Simplify to 4 sin[[sup:2]]θ - 3 = 0. [1M]",
+          "Factorise: (2 sinθ - [[r:3]])(2 sinθ + [[r:3]]) = 0. [1M]",
+          "sinθ = [[f:[[r:3]]¦2]] gives θ = 60°, 120°; sinθ = -[[f:[[r:3]]¦2]] gives θ = 240°, 300°. [1M]",
+          "Hence θ = 60°, 120°, 240°, 300°. [1M]",
+          "The total number of real roots is 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "T3.3-1",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.3",
+      "tags": [
+        "T3.3"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 0° ≤ θ ≤ 360°，解方程 sin(2θ + 30°) = [[f:1¦2]]。",
+        "options": {
+          "A": "θ = 0°, 60°, 180°, 240°, 360°",
+          "B": "θ = 60°, 180°, 240°, 360°",
+          "C": "θ = 0°, 60°, 180°, 360°",
+          "D": "θ = 0°, 60°, 240°, 360°"
+        },
+        "answer": "A",
+        "steps": [
+          "令 u = 2θ + 30°，則 30° ≤ u ≤ 750°。[1M]",
+          "由 sin u = [[f:1¦2]] 得 u = 30°, 150°, 390°, 510°, 750°，故 θ = 0°, 60°, 180°, 240°, 360°，選 A。[1A]"
+        ],
+        "common_trap": "B：漏掉 u = 30° 對應的 θ = 0°；C：漏掉 u = 510° 對應的 θ = 240°；D：漏掉 u = 390° 對應的 θ = 180°",
+        "distractor_notes": {
+          "B": "漏掉 u = 30° 對應的 θ = 0°",
+          "C": "漏掉 u = 510° 對應的 θ = 240°",
+          "D": "漏掉 u = 390° 對應的 θ = 180°"
+        }
+      },
+      "emi": {
+        "stem": "Given 0° ≤ θ ≤ 360°, solve the equation sin(2θ + 30°) = [[f:1¦2]].",
+        "options": {
+          "A": "θ = 0°, 60°, 180°, 240°, 360°",
+          "B": "θ = 60°, 180°, 240°, 360°",
+          "C": "θ = 0°, 60°, 180°, 360°",
+          "D": "θ = 0°, 60°, 240°, 360°"
+        },
+        "answer": "A",
+        "steps": [
+          "Let u = 2θ + 30°, so 30° ≤ u ≤ 750°. [1M]",
+          "From sin u = [[f:1¦2]], u = 30°, 150°, 390°, 510°, 750°, giving θ = 0°, 60°, 180°, 240°, 360°, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.3-2",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.3",
+      "tags": [
+        "T3.3"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 0° ≤ θ ≤ 180°，解方程 cos(2θ - 60°) = 0。",
+        "options": {
+          "A": "θ = 45°, 135°",
+          "B": "θ = 75°, 105°",
+          "C": "θ = 75°, 165°",
+          "D": "θ = 15°, 105°"
+        },
+        "answer": "C",
+        "steps": [
+          "令 u = 2θ - 60°，則 -60° ≤ u ≤ 300°。[1M]",
+          "由 cos u = 0 得 u = 90°, 270°，故 θ = 75°, 165°，選 C。[1A]"
+        ],
+        "common_trap": "A：忘記把 60° 加回，直接以 u/2 為答案；B：第二個根的代回運算錯誤；D：代回時誤用 θ = (u - 60°)/2，方向相反",
+        "distractor_notes": {
+          "A": "忘記把 60° 加回，直接以 u/2 為答案",
+          "B": "第二個根的代回運算錯誤",
+          "D": "代回時誤用 θ = (u - 60°)/2，方向相反"
+        }
+      },
+      "emi": {
+        "stem": "Given 0° ≤ θ ≤ 180°, solve the equation cos(2θ - 60°) = 0.",
+        "options": {
+          "A": "θ = 45°, 135°",
+          "B": "θ = 75°, 105°",
+          "C": "θ = 75°, 165°",
+          "D": "θ = 15°, 105°"
+        },
+        "answer": "C",
+        "steps": [
+          "Let u = 2θ - 60°, so -60° ≤ u ≤ 300°. [1M]",
+          "From cos u = 0, u = 90°, 270°, giving θ = 75°, 165°, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.3-3",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.3",
+      "tags": [
+        "T3.3"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 0° ≤ θ ≤ 360°，解方程 2 sinθ cosθ = cosθ。",
+        "options": {
+          "A": "θ = 30°, 150°",
+          "B": "θ = 30°, 90°, 150°, 270°",
+          "C": "θ = 30°, 90°, 270°",
+          "D": "θ = 90°, 150°, 270°"
+        },
+        "answer": "B",
+        "steps": [
+          "因式分解得 cosθ(2 sinθ - 1) = 0，不可兩邊同除 cosθ。[1M]",
+          "故 cosθ = 0 或 sinθ = [[f:1¦2]]，得 θ = 30°, 90°, 150°, 270°，選 B。[1A]"
+        ],
+        "common_trap": "A：兩邊同除 cosθ，遺漏 cosθ = 0 的根 90°, 270°；C：漏算 sinθ = [[f:1¦2]] 的 θ = 150°；D：漏算 sinθ = [[f:1¦2]] 的 θ = 30°",
+        "distractor_notes": {
+          "A": "兩邊同除 cosθ，遺漏 cosθ = 0 的根 90°, 270°",
+          "C": "漏算 sinθ = [[f:1¦2]] 的 θ = 150°",
+          "D": "漏算 sinθ = [[f:1¦2]] 的 θ = 30°"
+        }
+      },
+      "emi": {
+        "stem": "Given 0° ≤ θ ≤ 360°, solve the equation 2 sinθ cosθ = cosθ.",
+        "options": {
+          "A": "θ = 30°, 150°",
+          "B": "θ = 30°, 90°, 150°, 270°",
+          "C": "θ = 30°, 90°, 270°",
+          "D": "θ = 90°, 150°, 270°"
+        },
+        "answer": "B",
+        "steps": [
+          "Factorising gives cosθ(2 sinθ - 1) = 0; never divide both sides by cosθ. [1M]",
+          "Hence cosθ = 0 or sinθ = [[f:1¦2]], giving θ = 30°, 90°, 150°, 270°, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.3-4",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.3",
+      "tags": [
+        "T3.3"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 0° ≤ θ ≤ 360°，解方程 sin(2θ + 45°) = -[[f:[[r:2]]¦2]]。",
+        "options": null,
+        "answer": "θ = 90°, 135°, 270°, 315°",
+        "steps": [
+          "令 u = 2θ + 45°，則 45° ≤ u ≤ 765°。[1M]",
+          "由 sin u = -[[f:[[r:2]]¦2]] 得 u = 225°, 315°, 585°, 675°。[1M]",
+          "故 θ = 90°, 135°, 270°, 315°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given 0° ≤ θ ≤ 360°, solve the equation sin(2θ + 45°) = -[[f:[[r:2]]¦2]].",
+        "options": null,
+        "answer": "θ = 90°, 135°, 270°, 315°",
+        "steps": [
+          "Let u = 2θ + 45°, so 45° ≤ u ≤ 765°. [1M]",
+          "From sin u = -[[f:[[r:2]]¦2]], u = 225°, 315°, 585°, 675°. [1M]",
+          "Hence θ = 90°, 135°, 270°, 315°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.3-5",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.3",
+      "tags": [
+        "T3.3"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 0° ≤ θ ≤ 360°，解方程 cos(2θ + 60°) = [[f:1¦2]]。",
+        "options": null,
+        "answer": "θ = 0°, 120°, 180°, 300°, 360°",
+        "steps": [
+          "令 u = 2θ + 60°，則 60° ≤ u ≤ 780°。[1M]",
+          "由 cos u = [[f:1¦2]] 得 u = 60° + 360° n 或 u = 300° + 360° n，n ∈ ℤ。[1M]",
+          "在區間內 u = 60°, 300°, 420°, 660°, 780°。[1M]",
+          "故 θ = 0°, 120°, 180°, 300°, 360°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given 0° ≤ θ ≤ 360°, solve the equation cos(2θ + 60°) = [[f:1¦2]].",
+        "options": null,
+        "answer": "θ = 0°, 120°, 180°, 300°, 360°",
+        "steps": [
+          "Let u = 2θ + 60°, so 60° ≤ u ≤ 780°. [1M]",
+          "From cos u = [[f:1¦2]], u = 60° + 360° n or u = 300° + 360° n, n ∈ ℤ. [1M]",
+          "Within the interval, u = 60°, 300°, 420°, 660°, 780°. [1M]",
+          "Hence θ = 0°, 120°, 180°, 300°, 360°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.3-6",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.3",
+      "tags": [
+        "T3.3"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 0° ≤ θ ≤ 360°，解方程 cos(2θ) = sinθ。",
+        "options": null,
+        "answer": "θ = 30°, 150°, 270°",
+        "steps": [
+          "利用倍角公式 cos(2θ) = 1 - 2 sin[[sup:2]]θ，原方程化為 1 - 2 sin[[sup:2]]θ = sinθ。[1M]",
+          "整理得 2 sin[[sup:2]]θ + sinθ - 1 = 0。[1M]",
+          "因式分解得 (2 sinθ - 1)(sinθ + 1) = 0，故 sinθ = [[f:1¦2]] 或 sinθ = -1。[1M]",
+          "由 sinθ = [[f:1¦2]] 得 θ = 30°, 150°；由 sinθ = -1 得 θ = 270°，故 θ = 30°, 150°, 270°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given 0° ≤ θ ≤ 360°, solve the equation cos(2θ) = sinθ.",
+        "options": null,
+        "answer": "θ = 30°, 150°, 270°",
+        "steps": [
+          "Using the double-angle identity cos(2θ) = 1 - 2 sin[[sup:2]]θ, the equation becomes 1 - 2 sin[[sup:2]]θ = sinθ. [1M]",
+          "Rearranging gives 2 sin[[sup:2]]θ + sinθ - 1 = 0. [1M]",
+          "Factorising gives (2 sinθ - 1)(sinθ + 1) = 0, so sinθ = [[f:1¦2]] or sinθ = -1. [1M]",
+          "From sinθ = [[f:1¦2]], θ = 30°, 150°; from sinθ = -1, θ = 270°. Hence θ = 30°, 150°, 270°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "T3.3-7",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "T3.3",
+      "tags": [
+        "T3.3"
+      ],
+      "l3_tab_id": "CPTRG1-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 0° ≤ θ ≤ 360°，解方程 sin(2θ + 30°)cos(2θ + 30°) = cos(2θ + 30°)。試說明為何不可兩邊同除 cos(2θ + 30°)，並求所有解。",
+        "options": null,
+        "answer": "θ = 30°, 120°, 210°, 300°",
+        "steps": [
+          "令 u = 2θ + 30°，則 30° ≤ u ≤ 750°。[1M]",
+          "因 cos u 可能為零，兩邊同除 cos u 會遺漏 cos u = 0 的根；應移項因式分解得 cos u(sin u - 1) = 0。[1M]",
+          "由 cos u = 0 得 u = 90°, 270°, 450°, 630°。[1M]",
+          "由 sin u = 1 得 u = 90°, 450°，與上列重複。[1M]",
+          "故 u = 90°, 270°, 450°, 630°，代回 θ = [[f:u - 30°¦2]] 得 θ = 30°, 120°, 210°, 300°。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given 0° ≤ θ ≤ 360°, solve the equation sin(2θ + 30°)cos(2θ + 30°) = cos(2θ + 30°). Explain why one must not divide both sides by cos(2θ + 30°), and find all solutions.",
+        "options": null,
+        "answer": "θ = 30°, 120°, 210°, 300°",
+        "steps": [
+          "Let u = 2θ + 30°, so 30° ≤ u ≤ 750°. [1M]",
+          "Since cos u may be zero, dividing both sides by cos u would discard the roots with cos u = 0; instead rearrange and factorise to obtain cos u(sin u - 1) = 0. [1M]",
+          "From cos u = 0, u = 90°, 270°, 450°, 630°. [1M]",
+          "From sin u = 1, u = 90°, 450°, which already appear above. [1M]",
+          "Hence u = 90°, 270°, 450°, 630°, and substituting back via θ = [[f:u - 30°¦2]] gives θ = 30°, 120°, 210°, 300°. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPTRG1-INT-1",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T1",
+      "tags": [
+        "CPTRG1-T1",
+        "CPTRG1-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:sinθ¦tanθ]] + cosθ。",
+        "options": {
+          "A": "2 cosθ",
+          "B": "2 sinθ",
+          "C": "cosθ",
+          "D": "0"
+        },
+        "answer": "A",
+        "steps": [
+          "[[f:sinθ¦tanθ]] = [[f:sinθ¦[[f:sinθ¦cosθ]]]] = cosθ。[1M]",
+          "故 cosθ + cosθ = 2 cosθ，選 A。[1A]"
+        ],
+        "common_trap": "B：將 cosθ 誤認為 sinθ；C：只化簡第一項，遺漏第二項 cosθ；D：誤以為兩項互相抵消",
+        "distractor_notes": {
+          "B": "將 cosθ 誤認為 sinθ",
+          "C": "只化簡第一項，遺漏第二項 cosθ",
+          "D": "誤以為兩項互相抵消"
+        }
+      },
+      "emi": {
+        "stem": "Simplify [[f:sinθ¦tanθ]] + cosθ.",
+        "options": {
+          "A": "2 cosθ",
+          "B": "2 sinθ",
+          "C": "cosθ",
+          "D": "0"
+        },
+        "answer": "A",
+        "steps": [
+          "[[f:sinθ¦tanθ]] = [[f:sinθ¦[[f:sinθ¦cosθ]]]] = cosθ. [1M]",
+          "Hence cosθ + cosθ = 2 cosθ, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPTRG1-INT-2",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T1",
+      "tags": [
+        "CPTRG1-T1",
+        "CPTRG1-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T3",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若 tanθ = -1 且 0° ≤ θ ≤ 180°，則 θ = ？",
+        "options": {
+          "A": "45°",
+          "B": "90°",
+          "C": "135°",
+          "D": "180°"
+        },
+        "answer": "C",
+        "steps": [
+          "tanθ = -1 < 0，在 0° ≤ θ ≤ 180° 範圍內 θ 屬第二象限。[1M]",
+          "參考角為 45°，故 θ = 180° - 45° = 135°，選 C。[1A]"
+        ],
+        "common_trap": "A：忽略 tanθ 為負值，直接取參考角；B：誤以為 tan 90° 有定義；D：混淆 tan 180° = 0 與 -1",
+        "distractor_notes": {
+          "A": "忽略 tanθ 為負值，直接取參考角",
+          "B": "誤以為 tan 90° 有定義",
+          "D": "混淆 tan 180° = 0 與 -1"
+        }
+      },
+      "emi": {
+        "stem": "If tanθ = -1 and 0° ≤ θ ≤ 180°, then θ = ?",
+        "options": {
+          "A": "45°",
+          "B": "90°",
+          "C": "135°",
+          "D": "180°"
+        },
+        "answer": "C",
+        "steps": [
+          "tanθ = -1 < 0; within 0° ≤ θ ≤ 180° the angle lies in the second quadrant. [1M]",
+          "The reference angle is 45°, so θ = 180° - 45° = 135°, hence C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPTRG1-INT-3",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T1",
+      "tags": [
+        "CPTRG1-T1",
+        "CPTRG1-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sinθ = [[f:7¦25]] 且 θ 為銳角，求 cosθ 及 tanθ 的值（答案以分數表示）。",
+        "options": null,
+        "answer": "cos θ = 24/25, tan θ = 7/24",
+        "steps": [
+          "由 sin[[sup:2]]θ + cos[[sup:2]]θ = 1 得 cos[[sup:2]]θ = 1 - ([[f:7¦25]])[[sup:2]] = 1 - [[f:49¦625]] = [[f:576¦625]]。[1M]",
+          "因 θ 為銳角，cosθ = [[f:24¦25]]；又 tanθ = [[f:sinθ¦cosθ]] = [[f:7/25¦24/25]] = [[f:7¦24]]。[1M]",
+          "故 cosθ = [[f:24¦25]]，tanθ = [[f:7¦24]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given sinθ = [[f:7¦25]] where θ is an acute angle, find the values of cosθ and tanθ (give answers as fractions).",
+        "options": null,
+        "answer": "cos θ = 24/25, tan θ = 7/24",
+        "steps": [
+          "From sin[[sup:2]]θ + cos[[sup:2]]θ = 1, cos[[sup:2]]θ = 1 - ([[f:7¦25]])[[sup:2]] = 1 - [[f:49¦625]] = [[f:576¦625]]. [1M]",
+          "Since θ is acute, cosθ = [[f:24¦25]]; also tanθ = [[f:sinθ¦cosθ]] = [[f:7/25¦24/25]] = [[f:7¦24]]. [1M]",
+          "Hence cosθ = [[f:24¦25]] and tanθ = [[f:7¦24]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPTRG1-INT-4",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T1",
+      "tags": [
+        "CPTRG1-T1",
+        "CPTRG1-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 (sinθ + cosθ)[[sup:2]] - 2 sinθ cosθ。",
+        "options": null,
+        "answer": "1",
+        "steps": [
+          "展開 (sinθ + cosθ)[[sup:2]] = sin[[sup:2]]θ + 2 sinθ cosθ + cos[[sup:2]]θ。[1M]",
+          "減去 2 sinθ cosθ 後得 sin[[sup:2]]θ + cos[[sup:2]]θ。[1M]",
+          "由 sin[[sup:2]]θ + cos[[sup:2]]θ = 1，化簡結果為 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify (sinθ + cosθ)[[sup:2]] - 2 sinθ cosθ.",
+        "options": null,
+        "answer": "1",
+        "steps": [
+          "Expand (sinθ + cosθ)[[sup:2]] = sin[[sup:2]]θ + 2 sinθ cosθ + cos[[sup:2]]θ. [1M]",
+          "Subtracting 2 sinθ cosθ gives sin[[sup:2]]θ + cos[[sup:2]]θ. [1M]",
+          "Since sin[[sup:2]]θ + cos[[sup:2]]θ = 1, the simplified result is 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPTRG1-INT-5",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T1",
+      "tags": [
+        "CPTRG1-T1",
+        "CPTRG1-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sinθ = [[f:12¦13]] 且 θ 為銳角。(a) 求 cosθ 及 tanθ 的值。（2 分） (b) 利用 (a) 的結果，求 [[f:sinθ - cosθ¦sinθ + cosθ]] 的值。（2 分）",
+        "options": null,
+        "answer": "(a) cos θ = 5/13, tan θ = 12/5; (b) 7/17",
+        "steps": [
+          "由 sin[[sup:2]]θ + cos[[sup:2]]θ = 1 得 cosθ = [[f:5¦13]]，且 tanθ = [[f:sinθ¦cosθ]] = [[f:12¦5]]。[1M]",
+          "故 cosθ = [[f:5¦13]]，tanθ = [[f:12¦5]]。[1M]",
+          "[[f:sinθ - cosθ¦sinθ + cosθ]] = [[f:[[f:12¦13]] - [[f:5¦13]]¦[[f:12¦13]] + [[f:5¦13]]]] = [[f:[[f:7¦13]]¦[[f:17¦13]]]] = [[f:7¦17]]。[1M]",
+          "故值為 [[f:7¦17]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given sinθ = [[f:12¦13]] where θ is an acute angle. (a) Find the values of cosθ and tanθ. (2 marks) (b) Using the results of (a), find the value of [[f:sinθ - cosθ¦sinθ + cosθ]]. (2 marks)",
+        "options": null,
+        "answer": "(a) cos θ = 5/13, tan θ = 12/5; (b) 7/17",
+        "steps": [
+          "From sin[[sup:2]]θ + cos[[sup:2]]θ = 1, cosθ = [[f:5¦13]], and tanθ = [[f:sinθ¦cosθ]] = [[f:12¦5]]. [1M]",
+          "Hence cosθ = [[f:5¦13]] and tanθ = [[f:12¦5]]. [1M]",
+          "[[f:sinθ - cosθ¦sinθ + cosθ]] = [[f:[[f:12¦13]] - [[f:5¦13]]¦[[f:12¦13]] + [[f:5¦13]]]] = [[f:[[f:7¦13]]¦[[f:17¦13]]]] = [[f:7¦17]]. [1M]",
+          "Therefore the value is [[f:7¦17]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPTRG1-INT-6",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T2",
+      "tags": [
+        "CPTRG1-T2",
+        "CPTRG1-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S4-T3",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "(a) 化簡 tanθ + [[f:1¦tanθ]]。（2 分） (b) 已知 sinθ + cosθ = [[f:5¦4]] 且 θ 為銳角，利用 (a) 的結果求 tanθ + [[f:1¦tanθ]] 的值。（3 分）",
+        "options": null,
+        "answer": "(a) 1/(sin θ cos θ); (b) 32/9",
+        "steps": [
+          "tanθ + [[f:1¦tanθ]] = [[f:sinθ¦cosθ]] + [[f:cosθ¦sinθ]] = [[f:sin[[sup:2]]θ + cos[[sup:2]]θ¦sinθ cosθ]]。[1M]",
+          "= [[f:1¦sinθ cosθ]]。[1M]",
+          "由 (sinθ + cosθ)[[sup:2]] = 1 + 2 sinθ cosθ = [[f:25¦16]]。[1M]",
+          "得 sinθ cosθ = [[f:9¦32]]。[1M]",
+          "故 tanθ + [[f:1¦tanθ]] = [[f:1¦[[f:9¦32]]]] = [[f:32¦9]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Simplify tanθ + [[f:1¦tanθ]]. (2 marks) (b) Given sinθ + cosθ = [[f:5¦4]] where θ is an acute angle, using the result of (a), find the value of tanθ + [[f:1¦tanθ]]. (3 marks)",
+        "options": null,
+        "answer": "(a) 1/(sin θ cos θ); (b) 32/9",
+        "steps": [
+          "tanθ + [[f:1¦tanθ]] = [[f:sinθ¦cosθ]] + [[f:cosθ¦sinθ]] = [[f:sin[[sup:2]]θ + cos[[sup:2]]θ¦sinθ cosθ]]. [1M]",
+          "= [[f:1¦sinθ cosθ]]. [1M]",
+          "From (sinθ + cosθ)[[sup:2]] = 1 + 2 sinθ cosθ = [[f:25¦16]]. [1M]",
+          "We obtain sinθ cosθ = [[f:9¦32]]. [1M]",
+          "Hence tanθ + [[f:1¦tanθ]] = [[f:1¦[[f:9¦32]]]] = [[f:32¦9]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPTRG1-INT-7",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T2",
+      "tags": [
+        "CPTRG1-T2",
+        "CPTRG1-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S4-T3",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 2 sin[[sup:2]]θ + sinθ - 1 = 0，其中 0° ≤ θ ≤ 180°。",
+        "options": null,
+        "answer": "θ = 30° or 150°",
+        "steps": [
+          "設 x = sinθ，則 2x[[sup:2]] + x - 1 = 0。[1M]",
+          "因式分解：(2x - 1)(x + 1) = 0，故 x = [[f:1¦2]] 或 x = -1。[1M]",
+          "sinθ = -1 在 0° ≤ θ ≤ 180° 內無解。[1M]",
+          "由 sinθ = [[f:1¦2]] 得 θ = 30° 或 150°。[1M]",
+          "故 θ = 30° 或 150°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation 2 sin[[sup:2]]θ + sinθ - 1 = 0, where 0° ≤ θ ≤ 180°.",
+        "options": null,
+        "answer": "θ = 30° or 150°",
+        "steps": [
+          "Let x = sinθ; then 2x[[sup:2]] + x - 1 = 0. [1M]",
+          "Factorising: (2x - 1)(x + 1) = 0, so x = [[f:1¦2]] or x = -1. [1M]",
+          "sinθ = -1 has no solution in 0° ≤ θ ≤ 180°. [1M]",
+          "From sinθ = [[f:1¦2]], θ = 30° or 150°. [1M]",
+          "Hence θ = 30° or 150°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPTRG1-INT-8",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T2",
+      "tags": [
+        "CPTRG1-T2",
+        "CPTRG1-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": "S4-T3",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sinθ + cosθ = [[f:7¦5]] 且 θ 為銳角（θ > 45°）。(a) 求 sinθ cosθ 的值。（2 分） (b) 求 sinθ - cosθ 的值。（2 分） (c) 由此求 sinθ 及 cosθ 的值。（2 分）",
+        "options": null,
+        "answer": "(a) 12/25; (b) 1/5; (c) sin θ = 4/5, cos θ = 3/5",
+        "steps": [
+          "(sinθ + cosθ)[[sup:2]] = 1 + 2 sinθ cosθ = [[f:49¦25]]。[1M]",
+          "故 sinθ cosθ = [[f:12¦25]]。[1A]",
+          "(sinθ - cosθ)[[sup:2]] = 1 - 2 sinθ cosθ = 1 - [[f:24¦25]] = [[f:1¦25]]。[1M]",
+          "因 θ > 45° 為銳角，故 sinθ > cosθ，從而 sinθ - cosθ = [[f:1¦5]]。[1A]",
+          "由 sinθ + cosθ = [[f:7¦5]] 及 sinθ - cosθ = [[f:1¦5]]，相加得 sinθ = [[f:4¦5]]。[1M]",
+          "相減得 cosθ = [[f:3¦5]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given sinθ + cosθ = [[f:7¦5]] where θ is an acute angle with θ > 45°. (a) Find the value of sinθ cosθ. (2 marks) (b) Find the value of sinθ - cosθ. (2 marks) (c) Hence find the values of sinθ and cosθ. (2 marks)",
+        "options": null,
+        "answer": "(a) 12/25; (b) 1/5; (c) sin θ = 4/5, cos θ = 3/5",
+        "steps": [
+          "(sinθ + cosθ)[[sup:2]] = 1 + 2 sinθ cosθ = [[f:49¦25]]. [1M]",
+          "Hence sinθ cosθ = [[f:12¦25]]. [1A]",
+          "(sinθ - cosθ)[[sup:2]] = 1 - 2 sinθ cosθ = 1 - [[f:24¦25]] = [[f:1¦25]]. [1M]",
+          "Since θ > 45° is acute, sinθ > cosθ, so sinθ - cosθ = [[f:1¦5]]. [1A]",
+          "From sinθ + cosθ = [[f:7¦5]] and sinθ - cosθ = [[f:1¦5]], adding gives sinθ = [[f:4¦5]]. [1M]",
+          "Subtracting gives cosθ = [[f:3¦5]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPTRG1-INT-9",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T1",
+      "tags": [
+        "CPTRG1-T1",
+        "CPTRG1-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sinθ = [[f:3¦5]]，其中 90° < θ < 180°。求 cosθ 與 tanθ 的值。",
+        "options": null,
+        "answer": "cos θ = -4/5, tan θ = -3/4",
+        "steps": [
+          "由 sin[[sup:2]]θ + cos[[sup:2]]θ = 1，得 cos[[sup:2]]θ = 1 - ([[f:3¦5]])[[sup:2]] = [[f:16¦25]]。[1M]",
+          "因 θ 在第二象限，cosθ < 0，故 cosθ = -[[f:4¦5]]。[1M]",
+          "因此 tanθ = [[f:sinθ¦cosθ]] = [[f:3/5¦-4/5]] = -[[f:3¦4]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given sinθ = [[f:3¦5]], where 90° < θ < 180°, find the values of cosθ and tanθ.",
+        "options": null,
+        "answer": "cos θ = -4/5, tan θ = -3/4",
+        "steps": [
+          "From sin[[sup:2]]θ + cos[[sup:2]]θ = 1, we have cos[[sup:2]]θ = 1 - ([[f:3¦5]])[[sup:2]] = [[f:16¦25]]. [1M]",
+          "Since θ is in the second quadrant, cosθ < 0, so cosθ = -[[f:4¦5]]. [1M]",
+          "Hence tanθ = [[f:sinθ¦cosθ]] = [[f:3/5¦-4/5]] = -[[f:3¦4]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPTRG1-INT-10",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T2",
+      "tags": [
+        "CPTRG1-T2",
+        "CPTRG1-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 2 cos[[sup:2]]θ - 1 = 0，其中 0° ≤ θ ≤ 360°。",
+        "options": null,
+        "answer": "θ = 45°, 135°, 225°, 315°",
+        "steps": [
+          "移項得 2 cos[[sup:2]]θ = 1，故 cos[[sup:2]]θ = [[f:1¦2]]。[1M]",
+          "cosθ = ±[[f:[[r:2]]¦2]]，參考角為 45°。[1M]",
+          "故 θ = 45°, 135°, 225°, 315°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation 2 cos[[sup:2]]θ - 1 = 0 for 0° ≤ θ ≤ 360°.",
+        "options": null,
+        "answer": "θ = 45°, 135°, 225°, 315°",
+        "steps": [
+          "Rearranging gives 2 cos[[sup:2]]θ = 1, so cos[[sup:2]]θ = [[f:1¦2]]. [1M]",
+          "cosθ = ±[[f:[[r:2]]¦2]], giving a reference angle of 45°. [1M]",
+          "Hence θ = 45°, 135°, 225°, 315°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPTRG1-INT-11",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T1",
+      "tags": [
+        "CPTRG1-T1",
+        "CPTRG1-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:sinθ · tanθ¦cosθ]]。",
+        "options": {
+          "A": "tan[[sup:2]]θ",
+          "B": "sin[[sup:2]]θ",
+          "C": "cos[[sup:2]]θ",
+          "D": "1"
+        },
+        "answer": "A",
+        "steps": [
+          "由 tanθ = [[f:sinθ¦cosθ]]，代入得 [[f:sinθ · [[f:sinθ¦cosθ]]¦cosθ]] = [[f:sin[[sup:2]]θ¦cos[[sup:2]]θ]]。[1M]",
+          "故 [[f:sin[[sup:2]]θ¦cos[[sup:2]]θ]] = tan[[sup:2]]θ，選 A。[1A]"
+        ],
+        "common_trap": "B：化簡時遺漏最後除以 cosθ；C：誤將分子分母的函數對調；D：誤以為 sin[[sup:2]]θ + cos[[sup:2]]θ = 1 可直接消去",
+        "distractor_notes": {
+          "B": "化簡時遺漏最後除以 cosθ",
+          "C": "誤將分子分母的函數對調",
+          "D": "誤以為 sin[[sup:2]]θ + cos[[sup:2]]θ = 1 可直接消去"
+        }
+      },
+      "emi": {
+        "stem": "Simplify [[f:sinθ · tanθ¦cosθ]].",
+        "options": {
+          "A": "tan[[sup:2]]θ",
+          "B": "sin[[sup:2]]θ",
+          "C": "cos[[sup:2]]θ",
+          "D": "1"
+        },
+        "answer": "A",
+        "steps": [
+          "Since tanθ = [[f:sinθ¦cosθ]], substituting gives [[f:sinθ · [[f:sinθ¦cosθ]]¦cosθ]] = [[f:sin[[sup:2]]θ¦cos[[sup:2]]θ]]. [1M]",
+          "Hence [[f:sin[[sup:2]]θ¦cos[[sup:2]]θ]] = tan[[sup:2]]θ, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPTRG1-INT-12",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T1",
+      "tags": [
+        "CPTRG1-T1",
+        "CPTRG1-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 tanθ = 2 且 θ 為銳角。求 sinθ cosθ 的值。",
+        "options": null,
+        "answer": "2/5",
+        "steps": [
+          "因 tanθ = 2，設對邊為 2、鄰邊為 1，則斜邊 = [[r:2[[sup:2]] + 1[[sup:2]]]] = [[r:5]]。[1M]",
+          "故 sinθ = [[f:2¦[[r:5]]]]，cosθ = [[f:1¦[[r:5]]]]。[1M]",
+          "sinθ cosθ = [[f:2¦[[r:5]]]] · [[f:1¦[[r:5]]]] = [[f:2¦5]]。[1M]",
+          "故所求值為 [[f:2¦5]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given tanθ = 2 and θ is acute, find the value of sinθ cosθ.",
+        "options": null,
+        "answer": "2/5",
+        "steps": [
+          "Since tanθ = 2, take opposite side 2 and adjacent side 1, so the hypotenuse = [[r:2[[sup:2]] + 1[[sup:2]]]] = [[r:5]]. [1M]",
+          "Thus sinθ = [[f:2¦[[r:5]]]] and cosθ = [[f:1¦[[r:5]]]]. [1M]",
+          "sinθ cosθ = [[f:2¦[[r:5]]]] · [[f:1¦[[r:5]]]] = [[f:2¦5]]. [1M]",
+          "Hence the required value is [[f:2¦5]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPTRG1-INT-13",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T2",
+      "tags": [
+        "CPTRG1-T2",
+        "CPTRG1-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 tan[[sup:2]]θ - [[r:3]]tanθ = 0，其中 0° ≤ θ < 360°。",
+        "options": null,
+        "answer": "θ = 0°, 60°, 180°, 240°",
+        "steps": [
+          "提取公因式：tanθ(tanθ - [[r:3]]) = 0，故 tanθ = 0 或 tanθ = [[r:3]]。[1M]",
+          "當 tanθ = 0 時，θ = 0° 或 180°。[1M]",
+          "當 tanθ = [[r:3]] 時，參考角為 60°；tanθ 在第一、三象限為正，故 θ = 60° 或 240°。[1M]",
+          "故 θ = 0°, 60°, 180°, 240°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Solve the equation tan[[sup:2]]θ - [[r:3]]tanθ = 0 for 0° ≤ θ < 360°.",
+        "options": null,
+        "answer": "θ = 0°, 60°, 180°, 240°",
+        "steps": [
+          "Factorising: tanθ(tanθ - [[r:3]]) = 0, so tanθ = 0 or tanθ = [[r:3]]. [1M]",
+          "When tanθ = 0, θ = 0° or 180°. [1M]",
+          "When tanθ = [[r:3]], the reference angle is 60°; tanθ is positive in the first and third quadrants, so θ = 60° or 240°. [1M]",
+          "Hence θ = 0°, 60°, 180°, 240°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPTRG1-INT-14",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T1",
+      "tags": [
+        "CPTRG1-T1",
+        "CPTRG1-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "challenge",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 sinθ = [[f:5¦13]] 且 θ 為第二象限角。\n(a) 求 cosθ 與 tanθ。\n(b) 化簡 [[f:sinθ¦1 + cosθ]] + [[f:sinθ¦1 - cosθ]] 並求其值。",
+        "options": null,
+        "answer": "(a) cos θ = -12/13, tan θ = -5/12; (b) 26/5",
+        "steps": [
+          "(a) cos[[sup:2]]θ = 1 - sin[[sup:2]]θ = 1 - [[f:25¦169]] = [[f:144¦169]]；第二象限故 cosθ = -[[f:12¦13]]。[1M]",
+          "tanθ = [[f:sinθ¦cosθ]] = [[f:5/13¦-12/13]] = -[[f:5¦12]]。[1A]",
+          "(b) 通分：[[f:sinθ(1-cosθ) + sinθ(1+cosθ)¦(1+cosθ)(1-cosθ)]] = [[f:2 sinθ¦1 - cos[[sup:2]]θ]] = [[f:2 sinθ¦sin[[sup:2]]θ]] = [[f:2¦sinθ]]。[1M]",
+          "代入 sinθ = [[f:5¦13]]：[[f:2¦5/13]] = [[f:26¦5]]。[1M]",
+          "故所求值為 [[f:26¦5]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given sinθ = [[f:5¦13]] and θ lies in the second quadrant.\n(a) Find cosθ and tanθ.\n(b) Simplify [[f:sinθ¦1 + cosθ]] + [[f:sinθ¦1 - cosθ]] and evaluate it.",
+        "options": null,
+        "answer": "(a) cos θ = -12/13, tan θ = -5/12; (b) 26/5",
+        "steps": [
+          "(a) cos[[sup:2]]θ = 1 - sin[[sup:2]]θ = 1 - [[f:25¦169]] = [[f:144¦169]]; in the second quadrant cosθ = -[[f:12¦13]]. [1M]",
+          "tanθ = [[f:sinθ¦cosθ]] = [[f:5/13¦-12/13]] = -[[f:5¦12]]. [1A]",
+          "(b) Combining: [[f:sinθ(1-cosθ) + sinθ(1+cosθ)¦(1+cosθ)(1-cosθ)]] = [[f:2 sinθ¦1 - cos[[sup:2]]θ]] = [[f:2 sinθ¦sin[[sup:2]]θ]] = [[f:2¦sinθ]]. [1M]",
+          "Substituting sinθ = [[f:5¦13]]: [[f:2¦5/13]] = [[f:26¦5]]. [1M]",
+          "Hence the required value is [[f:26¦5]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPTRG1-INT-15",
+      "unit_code": "S4_MATH_TRIG_BASIC",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPTRG1-T1",
+      "tags": [
+        "CPTRG1-T1",
+        "CPTRG1-T2",
+        "CPTRG1-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 0° ≤ θ ≤ 180°。\n(a) 證明 [[f:cos[[sup:2]]θ¦1 + sinθ]] = 1 - sinθ。\n(b) 由此解 [[f:cos[[sup:2]]θ¦1 + sinθ]] = [[f:1¦2]]，其中 0° ≤ θ ≤ 180°。",
+        "options": null,
+        "answer": "θ = 30°, 150°",
+        "steps": [
+          "(a) cos[[sup:2]]θ = 1 - sin[[sup:2]]θ = (1 - sinθ)(1 + sinθ)。[1M]",
+          "故 [[f:cos[[sup:2]]θ¦1 + sinθ]] = [[f:(1-sinθ)(1+sinθ)¦1+sinθ]] = 1 - sinθ，證畢。[1M]",
+          "(b) 由 (a)，1 - sinθ = [[f:1¦2]]，故 sinθ = [[f:1¦2]]。[1M]",
+          "參考角為 30°。[1M]",
+          "因 0° ≤ θ ≤ 180°，故 θ = 30° 或 150°。[1M]",
+          "檢驗：兩解皆 sinθ = [[f:1¦2]]，分母 1 + sinθ ≠ 0，故 θ = 30°, 150°。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let 0° ≤ θ ≤ 180°.\n(a) Prove that [[f:cos[[sup:2]]θ¦1 + sinθ]] = 1 - sinθ.\n(b) Hence solve [[f:cos[[sup:2]]θ¦1 + sinθ]] = [[f:1¦2]] for 0° ≤ θ ≤ 180°.",
+        "options": null,
+        "answer": "θ = 30°, 150°",
+        "steps": [
+          "(a) cos[[sup:2]]θ = 1 - sin[[sup:2]]θ = (1 - sinθ)(1 + sinθ). [1M]",
+          "Hence [[f:cos[[sup:2]]θ¦1 + sinθ]] = [[f:(1-sinθ)(1+sinθ)¦1+sinθ]] = 1 - sinθ, as required. [1M]",
+          "(b) From (a), 1 - sinθ = [[f:1¦2]], so sinθ = [[f:1¦2]]. [1M]",
+          "The reference angle is 30°. [1M]",
+          "Since 0° ≤ θ ≤ 180°, θ = 30° or 150°. [1M]",
+          "Check: both solutions give sinθ = [[f:1¦2]], so 1 + sinθ ≠ 0. Hence θ = 30°, 150°. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    }
+  ]
+}

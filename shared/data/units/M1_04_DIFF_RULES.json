@@ -1,0 +1,4970 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "M1_04_DIFF_RULES",
+  "track": "M1",
+  "domain_zh": "微積分",
+  "domain_en": "Calculus",
+  "title_zh": "微分法則（積、商、鏈式與指對微分）",
+  "title_en": "Rules of Differentiation (Product, Quotient, Chain, Exp & Log)",
+  "grade_range": [
+    "S5"
+  ],
+  "status": "ready",
+  "question_count": 99,
+  "stats": {
+    "question_count": 99,
+    "cmi_count": 99,
+    "emi_count": 99,
+    "bilingual_count": 99,
+    "mc_count": 39,
+    "short_count": 43,
+    "long_count": 17,
+    "structured_count": 0,
+    "steps_cmi_count": 99,
+    "steps_emi_count": 99,
+    "trap_cmi_count": 39,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 36,
+      "challenge": 3,
+      "integrated": 17,
+      "standard": 43
+    }
+  },
+  "questions": [
+    {
+      "id": "M1D1.1-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.1",
+      "tags": [
+        "M1D1.1"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = x(x + 3)，求 [[f:dy¦dx]]。",
+        "options": {
+          "A": "2x - 3",
+          "B": "2x + 1",
+          "C": "2x + 3",
+          "D": "x + 3"
+        },
+        "answer": "C",
+        "steps": [
+          "應用乘積法則：[[f:dy¦dx]] = 1 · (x + 3) + x · 1。[1M]",
+          "化簡得 [[f:dy¦dx]] = 2x + 3，故選 C。[1A]"
+        ],
+        "common_trap": "A：符號錯誤，將 (x + 3) 誤視為 (x - 3)；B：展開時誤算 x(x + 3) 為 x[[sup:2]] + x，漏掉 3x 項；D：只保留第一個因子的導數，遺漏乘積法則的第二項",
+        "distractor_notes": {
+          "A": "符號錯誤，將 (x + 3) 誤視為 (x - 3)",
+          "B": "展開時誤算 x(x + 3) 為 x[[sup:2]] + x，漏掉 3x 項",
+          "D": "只保留第一個因子的導數，遺漏乘積法則的第二項"
+        }
+      },
+      "emi": {
+        "stem": "Let y = x(x + 3). Find [[f:dy¦dx]].",
+        "options": {
+          "A": "2x - 3",
+          "B": "2x + 1",
+          "C": "2x + 3",
+          "D": "x + 3"
+        },
+        "answer": "C",
+        "steps": [
+          "Apply the product rule: [[f:dy¦dx]] = 1 · (x + 3) + x · 1. [1M]",
+          "Simplifying gives [[f:dy¦dx]] = 2x + 3, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.1-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.1",
+      "tags": [
+        "M1D1.1"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = x[[sup:2]](2x - 1)，求 [[f:dy¦dx]] 的因式形式。",
+        "options": {
+          "A": "2x(3x - 1)",
+          "B": "2x(3x + 1)",
+          "C": "x(5x - 2)",
+          "D": "2x(2x - 1)"
+        },
+        "answer": "A",
+        "steps": [
+          "應用乘積法則：[[f:dy¦dx]] = 2x(2x - 1) + x[[sup:2]] · 2。[1M]",
+          "提取公因式 2x：2x[(2x - 1) + x] = 2x(3x - 1)，故選 A。[1A]"
+        ],
+        "common_trap": "B：符號錯誤，將 (2x - 1) 誤視為 (2x + 1)；C：誤將 (2x - 1) 的導數取為 1 而非 2；D：只計算乘積法則的第一項 u'v，遺漏第二項 uv'",
+        "distractor_notes": {
+          "B": "符號錯誤，將 (2x - 1) 誤視為 (2x + 1)",
+          "C": "誤將 (2x - 1) 的導數取為 1 而非 2",
+          "D": "只計算乘積法則的第一項 u'v，遺漏第二項 uv'"
+        }
+      },
+      "emi": {
+        "stem": "Given y = x[[sup:2]](2x - 1), determine [[f:dy¦dx]] in factorised form.",
+        "options": {
+          "A": "2x(3x - 1)",
+          "B": "2x(3x + 1)",
+          "C": "x(5x - 2)",
+          "D": "2x(2x - 1)"
+        },
+        "answer": "A",
+        "steps": [
+          "Apply the product rule: [[f:dy¦dx]] = 2x(2x - 1) + x[[sup:2]] · 2. [1M]",
+          "Factorising out 2x: 2x[(2x - 1) + x] = 2x(3x - 1), so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.1-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.1",
+      "tags": [
+        "M1D1.1"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = x[[sup:2]](4x + 3)，求 [[f:dy¦dx]]，答案以因式形式表示。",
+        "options": null,
+        "answer": "dy/dx = 6x(2x + 1)",
+        "steps": [
+          "應用乘積法則：[[f:dy¦dx]] = 2x(4x + 3) + x[[sup:2]] · 4。[1M]",
+          "提取公因式 x：x[2(4x + 3) + 4x] = x(12x + 6)。[1M]",
+          "進一步化簡：[[f:dy¦dx]] = 6x(2x + 1)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For y = x[[sup:2]](4x + 3), find [[f:dy¦dx]], giving your answer in factorised form.",
+        "options": null,
+        "answer": "dy/dx = 6x(2x + 1)",
+        "steps": [
+          "Apply the product rule: [[f:dy¦dx]] = 2x(4x + 3) + x[[sup:2]] · 4. [1M]",
+          "Factorising out x: x[2(4x + 3) + 4x] = x(12x + 6). [1M]",
+          "Simplifying further: [[f:dy¦dx]] = 6x(2x + 1). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.1-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.1",
+      "tags": [
+        "M1D1.1"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = x[[sup:3]](x - 2)，求 [[f:dy¦dx]] 的因式形式。",
+        "options": {
+          "A": "3x[[sup:2]](x - 2)",
+          "B": "2x[[sup:2]](2x - 3)",
+          "C": "x[[sup:2]](4x - 3)",
+          "D": "2x[[sup:2]](2x + 3)"
+        },
+        "answer": "B",
+        "steps": [
+          "應用乘積法則：[[f:dy¦dx]] = 3x[[sup:2]](x - 2) + x[[sup:3]]。[1M]",
+          "提取公因式並化簡：x[[sup:2]][3(x - 2) + x] = x[[sup:2]](4x - 6) = 2x[[sup:2]](2x - 3)，故選 B。[1A]"
+        ],
+        "common_trap": "A：只計算乘積法則第一項 u'v，遺漏 uv'；C：括號內合併時漏加，誤算 3(x - 2) + x 為 4x - 3；D：符號錯誤，將 (x - 2) 視為 (x + 2)",
+        "distractor_notes": {
+          "A": "只計算乘積法則第一項 u'v，遺漏 uv'",
+          "C": "括號內合併時漏加，誤算 3(x - 2) + x 為 4x - 3",
+          "D": "符號錯誤，將 (x - 2) 視為 (x + 2)"
+        }
+      },
+      "emi": {
+        "stem": "Suppose y = x[[sup:3]](x - 2). Find [[f:dy¦dx]] in factorised form.",
+        "options": {
+          "A": "3x[[sup:2]](x - 2)",
+          "B": "2x[[sup:2]](2x - 3)",
+          "C": "x[[sup:2]](4x - 3)",
+          "D": "2x[[sup:2]](2x + 3)"
+        },
+        "answer": "B",
+        "steps": [
+          "Apply the product rule: [[f:dy¦dx]] = 3x[[sup:2]](x - 2) + x[[sup:3]]. [1M]",
+          "Factorising and simplifying: x[[sup:2]][3(x - 2) + x] = x[[sup:2]](4x - 6) = 2x[[sup:2]](2x - 3), so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.1-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.1",
+      "tags": [
+        "M1D1.1"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = [[r:x]](x + 3)，將 [[f:dy¦dx]] 化簡至最簡形式。",
+        "options": null,
+        "answer": "dy/dx = 3(x + 1) / (2*sqrt(x))",
+        "steps": [
+          "設 u = [[r:x]]，v = x + 3，則 u' = [[f:1¦2[[r:x]]]]，v' = 1。[1M]",
+          "乘積法則：[[f:dy¦dx]] = [[f:1¦2[[r:x]]]](x + 3) + [[r:x]]。[2M]",
+          "通分後化簡：[[f:(x + 3) + 2x¦2[[r:x]]]] = [[f:3(x + 1)¦2[[r:x]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = [[r:x]](x + 3). Express [[f:dy¦dx]] in simplified form.",
+        "options": null,
+        "answer": "dy/dx = 3(x + 1) / (2*sqrt(x))",
+        "steps": [
+          "Let u = [[r:x]] and v = x + 3, so u' = [[f:1¦2[[r:x]]]] and v' = 1. [1M]",
+          "By the product rule: [[f:dy¦dx]] = [[f:1¦2[[r:x]]]](x + 3) + [[r:x]]. [2M]",
+          "Combining over a common denominator: [[f:(x + 3) + 2x¦2[[r:x]]]] = [[f:3(x + 1)¦2[[r:x]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.1-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.1",
+      "tags": [
+        "M1D1.1"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = x[[sup:2]][[r:x]]，以乘積法則求 [[f:dy¦dx]]，並提取公因式化簡。",
+        "options": null,
+        "answer": "dy/dx = 5x*sqrt(x) / 2",
+        "steps": [
+          "設 u = x[[sup:2]]，v = [[r:x]]，則 u' = 2x，v' = [[f:1¦2[[r:x]]]]。[1M]",
+          "乘積法則：[[f:dy¦dx]] = 2x[[r:x]] + [[f:x[[sup:2]]¦2[[r:x]]]]。[2M]",
+          "將第二項改寫為 [[f:x[[r:x]]¦2]]，提取公因式 [[f:x[[r:x]]¦2]]。[1M]",
+          "合併得 [[f:dy¦dx]] = [[f:x[[r:x]]¦2]](4 + 1) = [[f:5x[[r:x]]¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given y = x[[sup:2]][[r:x]], find [[f:dy¦dx]] by the product rule, extracting the common factor.",
+        "options": null,
+        "answer": "dy/dx = 5x*sqrt(x) / 2",
+        "steps": [
+          "Let u = x[[sup:2]] and v = [[r:x]], so u' = 2x and v' = [[f:1¦2[[r:x]]]]. [1M]",
+          "By the product rule: [[f:dy¦dx]] = 2x[[r:x]] + [[f:x[[sup:2]]¦2[[r:x]]]]. [2M]",
+          "Rewrite the second term as [[f:x[[r:x]]¦2]] and extract the common factor [[f:x[[r:x]]¦2]]. [1M]",
+          "Combine: [[f:dy¦dx]] = [[f:x[[r:x]]¦2]](4 + 1) = [[f:5x[[r:x]]¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.1-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.1",
+      "tags": [
+        "M1D1.1"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮曲線 y = x[[r:x]](x - 1)。(a) 求 [[f:dy¦dx]]。(b) 求 [[f:dy¦dx]] = 0 時 x 的值。(c) 由此確定曲線之切線為水平時的 x 坐標。",
+        "options": null,
+        "answer": "(a) dy/dx = sqrt(x)*(5x - 3)/2; (b) x = 0 or x = 3/5; (c) x = 0 or x = 3/5",
+        "steps": [
+          "(a) 設 u = x[[r:x]]（即 x[[sup:[[f:3¦2]]]]），v = x - 1，則 u' = [[f:3¦2]][[r:x]]，v' = 1。[1M]",
+          "(a) 乘積法則：[[f:dy¦dx]] = [[f:3¦2]][[r:x]](x - 1) + x[[r:x]]。[1M]",
+          "(a) 提取公因式並化簡：[[f:[[r:x]]¦2]][3(x - 1) + 2x] = [[f:[[r:x]](5x - 3)¦2]]。[1A]",
+          "(b) 令 [[r:x]] = 0 或 5x - 3 = 0。[1M]",
+          "(b) 得 x = 0 或 x = [[f:3¦5]]。[1A]",
+          "(c) 切線水平處即 [[f:dy¦dx]] = 0，故 x = 0 或 x = [[f:3¦5]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the curve y = x[[r:x]](x - 1). (a) Find [[f:dy¦dx]]. (b) Find the values of x where [[f:dy¦dx]] = 0. (c) Hence determine the x-coordinates of the points at which the tangent to the curve is horizontal.",
+        "options": null,
+        "answer": "(a) dy/dx = sqrt(x)*(5x - 3)/2; (b) x = 0 or x = 3/5; (c) x = 0 or x = 3/5",
+        "steps": [
+          "(a) Let u = x[[r:x]] (i.e. x[[sup:[[f:3¦2]]]]) and v = x - 1, so u' = [[f:3¦2]][[r:x]] and v' = 1. [1M]",
+          "(a) By the product rule: [[f:dy¦dx]] = [[f:3¦2]][[r:x]](x - 1) + x[[r:x]]. [1M]",
+          "(a) Factorise out [[f:[[r:x]]¦2]]: [[f:[[r:x]]¦2]][3(x - 1) + 2x] = [[f:[[r:x]](5x - 3)¦2]]. [1A]",
+          "(b) Set each factor to zero: [[r:x]] = 0 or 5x - 3 = 0. [1M]",
+          "(b) Hence x = 0 or x = [[f:3¦5]]. [1A]",
+          "(c) The tangent is horizontal where [[f:dy¦dx]] = 0, so x = 0 or x = [[f:3¦5]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.2-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.2",
+      "tags": [
+        "M1D1.2"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 f(x) = [[f:x[[sup:2]] + 1¦x]] 的導數 f'(x)。",
+        "options": {
+          "A": "[[f:x[[sup:2]] - 1¦x[[sup:2]]]]",
+          "B": "[[f:1 - x[[sup:2]]¦x[[sup:2]]]]",
+          "C": "[[f:2x[[sup:2]] - 1¦x[[sup:2]]]]",
+          "D": "[[f:x[[sup:2]] - 1¦x]]"
+        },
+        "answer": "A",
+        "steps": [
+          "設 u = x[[sup:2]] + 1，v = x，則 u' = 2x，v' = 1。[1M]",
+          "由商法則，f'(x) = [[f:x · 2x - (x[[sup:2]]+1) · 1¦x[[sup:2]]]] = [[f:2x[[sup:2]] - x[[sup:2]] - 1¦x[[sup:2]]]] = [[f:x[[sup:2]] - 1¦x[[sup:2]]]]，故選 A。[1A]"
+        ],
+        "common_trap": "B：分子 vu' - uv' 相減順序顛倒，導致符號相反；C：遺漏 uv' 項，僅計算 vu'；D：分母忘記平方，誤用 v 而非 v[[sup:2]]",
+        "distractor_notes": {
+          "B": "分子 vu' - uv' 相減順序顛倒，導致符號相反",
+          "C": "遺漏 uv' 項，僅計算 vu'",
+          "D": "分母忘記平方，誤用 v 而非 v[[sup:2]]"
+        }
+      },
+      "emi": {
+        "stem": "Find the derivative of f(x) = [[f:x[[sup:2]] + 1¦x]].",
+        "options": {
+          "A": "[[f:x[[sup:2]] - 1¦x[[sup:2]]]]",
+          "B": "[[f:1 - x[[sup:2]]¦x[[sup:2]]]]",
+          "C": "[[f:2x[[sup:2]] - 1¦x[[sup:2]]]]",
+          "D": "[[f:x[[sup:2]] - 1¦x]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Let u = x[[sup:2]] + 1 and v = x, so u' = 2x and v' = 1. [1M]",
+          "By the quotient rule, f'(x) = [[f:x · 2x - (x[[sup:2]]+1) · 1¦x[[sup:2]]]] = [[f:x[[sup:2]] - 1¦x[[sup:2]]]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.2-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.2",
+      "tags": [
+        "M1D1.2"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 f(x) = [[f:3x - 2¦x + 1]] 的導數 f'(x)。",
+        "options": {
+          "A": "[[f:-5¦(x+1)[[sup:2]]]]",
+          "B": "[[f:5¦x+1]]",
+          "C": "[[f:5¦(x+1)[[sup:2]]]]",
+          "D": "[[f:1¦(x+1)[[sup:2]]]]"
+        },
+        "answer": "C",
+        "steps": [
+          "設 u = 3x - 2，v = x + 1，則 u' = 3，v' = 1。[1M]",
+          "f'(x) = [[f:(x+1)(3) - (3x-2)(1)¦(x+1)[[sup:2]]]] = [[f:3x+3-3x+2¦(x+1)[[sup:2]]]] = [[f:5¦(x+1)[[sup:2]]]]，故選 C。[1A]"
+        ],
+        "common_trap": "A：vu' - uv' 相減順序顛倒，符號相反；B：分母未平方；D：分子展開時常數項計算錯誤",
+        "distractor_notes": {
+          "A": "vu' - uv' 相減順序顛倒，符號相反",
+          "B": "分母未平方",
+          "D": "分子展開時常數項計算錯誤"
+        }
+      },
+      "emi": {
+        "stem": "Differentiate f(x) = [[f:3x - 2¦x + 1]].",
+        "options": {
+          "A": "[[f:-5¦(x+1)[[sup:2]]]]",
+          "B": "[[f:5¦x+1]]",
+          "C": "[[f:5¦(x+1)[[sup:2]]]]",
+          "D": "[[f:1¦(x+1)[[sup:2]]]]"
+        },
+        "answer": "C",
+        "steps": [
+          "Let u = 3x - 2 and v = x + 1, so u' = 3 and v' = 1. [1M]",
+          "f'(x) = [[f:(x+1)(3) - (3x-2)(1)¦(x+1)[[sup:2]]]] = [[f:5¦(x+1)[[sup:2]]]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.2-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.2",
+      "tags": [
+        "M1D1.2"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = [[f:2x[[sup:2]] - 3x¦x + 4]]，求 [[f:dy¦dx]]。",
+        "options": null,
+        "answer": "[[f:2x[[sup:2]] + 16x - 12¦(x+4)[[sup:2]]]]",
+        "steps": [
+          "設 u = 2x[[sup:2]] - 3x，v = x + 4，則 u' = 4x - 3，v' = 1。[1M]",
+          "分子 = (x+4)(4x-3) - (2x[[sup:2]]-3x)(1) = (4x[[sup:2]]+13x-12) - (2x[[sup:2]]-3x) = 2x[[sup:2]]+16x-12。[1M]",
+          "故 [[f:dy¦dx]] = [[f:2x[[sup:2]]+16x-12¦(x+4)[[sup:2]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given y = [[f:2x[[sup:2]] - 3x¦x + 4]], find [[f:dy¦dx]].",
+        "options": null,
+        "answer": "[[f:2x[[sup:2]] + 16x - 12¦(x+4)[[sup:2]]]]",
+        "steps": [
+          "Let u = 2x[[sup:2]] - 3x and v = x + 4, so u' = 4x - 3 and v' = 1. [1M]",
+          "The numerator = (x+4)(4x-3) - (2x[[sup:2]]-3x)(1) = (4x[[sup:2]]+13x-12) - (2x[[sup:2]]-3x) = 2x[[sup:2]]+16x-12. [1M]",
+          "Hence [[f:dy¦dx]] = [[f:2x[[sup:2]]+16x-12¦(x+4)[[sup:2]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.2-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.2",
+      "tags": [
+        "M1D1.2"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 f(x) = [[f:2x + 3¦x[[sup:2]] - 1]] 的導數 f'(x)。",
+        "options": {
+          "A": "[[f:2x[[sup:2]]+6x+2¦(x[[sup:2]]-1)[[sup:2]]]]",
+          "B": "[[f:-(2x[[sup:2]]+6x+2)¦(x[[sup:2]]-1)[[sup:2]]]]",
+          "C": "[[f:-(2x[[sup:2]]-6x-2)¦(x[[sup:2]]-1)[[sup:2]]]]",
+          "D": "[[f:-(2x[[sup:2]]+6x+2)¦x[[sup:2]]-1]]"
+        },
+        "answer": "B",
+        "steps": [
+          "設 u = 2x + 3，v = x[[sup:2]] - 1，則 u' = 2，v' = 2x。[1M]",
+          "f'(x) = [[f:(x[[sup:2]]-1)(2) - (2x+3)(2x)¦(x[[sup:2]]-1)[[sup:2]]]] = [[f:(2x[[sup:2]]-2) - (4x[[sup:2]]+6x)¦(x[[sup:2]]-1)[[sup:2]]]] = [[f:-2x[[sup:2]]-6x-2¦(x[[sup:2]]-1)[[sup:2]]]] = [[f:-(2x[[sup:2]]+6x+2)¦(x[[sup:2]]-1)[[sup:2]]]]，故選 B。[1A]"
+        ],
+        "common_trap": "A：vu' - uv' 相減順序顛倒，符號相反；C：uv' 展開時符號處理錯誤；D：分母未平方",
+        "distractor_notes": {
+          "A": "vu' - uv' 相減順序顛倒，符號相反",
+          "C": "uv' 展開時符號處理錯誤",
+          "D": "分母未平方"
+        }
+      },
+      "emi": {
+        "stem": "Differentiate f(x) = [[f:2x + 3¦x[[sup:2]] - 1]].",
+        "options": {
+          "A": "[[f:2x[[sup:2]]+6x+2¦(x[[sup:2]]-1)[[sup:2]]]]",
+          "B": "[[f:-(2x[[sup:2]]+6x+2)¦(x[[sup:2]]-1)[[sup:2]]]]",
+          "C": "[[f:-(2x[[sup:2]]-6x-2)¦(x[[sup:2]]-1)[[sup:2]]]]",
+          "D": "[[f:-(2x[[sup:2]]+6x+2)¦x[[sup:2]]-1]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Let u = 2x + 3 and v = x[[sup:2]] - 1, so u' = 2 and v' = 2x. [1M]",
+          "f'(x) = [[f:(x[[sup:2]]-1)(2) - (2x+3)(2x)¦(x[[sup:2]]-1)[[sup:2]]]] = [[f:-(2x[[sup:2]]+6x+2)¦(x[[sup:2]]-1)[[sup:2]]]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.2-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.2",
+      "tags": [
+        "M1D1.2"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = [[f:3x[[sup:2]] - 7¦x + 2]]，求 [[f:dy¦dx]]，並計算當 x = 1 時 [[f:dy¦dx]] 的值。",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = [[f:3x[[sup:2]]+12x+7¦(x+2)[[sup:2]]]]; [[f:22¦9]]",
+        "steps": [
+          "設 u = 3x[[sup:2]] - 7，v = x + 2，則 u' = 6x，v' = 1。[1M]",
+          "分子 = (x+2)(6x) - (3x[[sup:2]]-7)(1) = (6x[[sup:2]]+12x) - (3x[[sup:2]]-7) = 3x[[sup:2]]+12x+7。[1M]",
+          "故 [[f:dy¦dx]] = [[f:3x[[sup:2]]+12x+7¦(x+2)[[sup:2]]]]。[1A]",
+          "當 x = 1 時，[[f:dy¦dx]] = [[f:3(1)[[sup:2]]+12(1)+7¦(1+2)[[sup:2]]]] = [[f:3+12+7¦9]] = [[f:22¦9]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = [[f:3x[[sup:2]] - 7¦x + 2]]. Find [[f:dy¦dx]] and evaluate it at x = 1.",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = [[f:3x[[sup:2]]+12x+7¦(x+2)[[sup:2]]]]; [[f:22¦9]]",
+        "steps": [
+          "Let u = 3x[[sup:2]] - 7 and v = x + 2, so u' = 6x and v' = 1. [1M]",
+          "The numerator = (x+2)(6x) - (3x[[sup:2]]-7)(1) = (6x[[sup:2]]+12x) - (3x[[sup:2]]-7) = 3x[[sup:2]]+12x+7. [1M]",
+          "Hence [[f:dy¦dx]] = [[f:3x[[sup:2]]+12x+7¦(x+2)[[sup:2]]]]. [1A]",
+          "At x = 1, [[f:dy¦dx]] = [[f:3+12+7¦(1+2)[[sup:2]]]] = [[f:22¦9]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.2-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.2",
+      "tags": [
+        "M1D1.2"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = [[f:2x - 5¦x[[sup:2]] + 6]]，求 [[f:dy¦dx]]，並求使 [[f:dy¦dx]] = 0 的 x 值。",
+        "options": null,
+        "answer": "x = 6 or x = -1",
+        "steps": [
+          "設 u = 2x - 5，v = x[[sup:2]] + 6，則 u' = 2，v' = 2x。[1M]",
+          "分子 = (x[[sup:2]]+6)(2) - (2x-5)(2x) = (2x[[sup:2]]+12) - (4x[[sup:2]]-10x) = -2x[[sup:2]]+10x+12。[1M]",
+          "故 [[f:dy¦dx]] = [[f:-2x[[sup:2]]+10x+12¦(x[[sup:2]]+6)[[sup:2]]]]。[1A]",
+          "令 [[f:dy¦dx]] = 0，則 -2x[[sup:2]]+10x+12 = 0，即 x[[sup:2]]-5x-6 = 0。[1M]",
+          "因式分解 (x-6)(x+1) = 0，故 x = 6 或 x = -1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = [[f:2x - 5¦x[[sup:2]] + 6]]. Find [[f:dy¦dx]], and determine the values of x for which [[f:dy¦dx]] = 0.",
+        "options": null,
+        "answer": "x = 6 or x = -1",
+        "steps": [
+          "Let u = 2x - 5 and v = x[[sup:2]] + 6, so u' = 2 and v' = 2x. [1M]",
+          "The numerator = (x[[sup:2]]+6)(2) - (2x-5)(2x) = (2x[[sup:2]]+12) - (4x[[sup:2]]-10x) = -2x[[sup:2]]+10x+12. [1M]",
+          "Hence [[f:dy¦dx]] = [[f:-2x[[sup:2]]+10x+12¦(x[[sup:2]]+6)[[sup:2]]]]. [1A]",
+          "Setting [[f:dy¦dx]] = 0 gives -2x[[sup:2]]+10x+12 = 0, i.e. x[[sup:2]]-5x-6 = 0. [1M]",
+          "Factorising gives (x-6)(x+1) = 0, so x = 6 or x = -1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.2-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.2",
+      "tags": [
+        "M1D1.2"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知曲線 y = [[f:3x - 1¦x - 2]]，求 [[f:dy¦dx]]，並求該曲線在 x = 3 處的切線方程。",
+        "options": null,
+        "answer": "y = -5x + 23",
+        "steps": [
+          "設 u = 3x - 1，v = x - 2，則 u' = 3，v' = 1。[1M]",
+          "[[f:dy¦dx]] = [[f:(x-2)(3) - (3x-1)(1)¦(x-2)[[sup:2]]]] = [[f:3x-6-3x+1¦(x-2)[[sup:2]]]] = [[f:-5¦(x-2)[[sup:2]]]]。[1M]",
+          "當 x = 3 時，y = [[f:3(3)-1¦3-2]] = [[f:8¦1]] = 8。[1A]",
+          "當 x = 3 時，[[f:dy¦dx]] = [[f:-5¦(3-2)[[sup:2]]]] = -5。[1A]",
+          "切線方程為 y - 8 = -5(x - 3)。[1M]",
+          "化簡得 y = -5x + 23。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given the curve y = [[f:3x - 1¦x - 2]], find [[f:dy¦dx]] and the equation of the tangent to the curve at x = 3.",
+        "options": null,
+        "answer": "y = -5x + 23",
+        "steps": [
+          "Let u = 3x - 1 and v = x - 2, so u' = 3 and v' = 1. [1M]",
+          "[[f:dy¦dx]] = [[f:(x-2)(3) - (3x-1)(1)¦(x-2)[[sup:2]]]] = [[f:-5¦(x-2)[[sup:2]]]]. [1M]",
+          "At x = 3, y = [[f:3(3)-1¦3-2]] = 8. [1A]",
+          "At x = 3, [[f:dy¦dx]] = [[f:-5¦(3-2)[[sup:2]]]] = -5. [1A]",
+          "The tangent equation is y - 8 = -5(x - 3). [1M]",
+          "Simplifying gives y = -5x + 23. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.3-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.3",
+      "tags": [
+        "M1D1.3"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - 6x[[sup:2]] + 9x + 1。求 f(x) 的所有駐點的 x 坐標。",
+        "options": {
+          "A": "x = 1 或 x = 3",
+          "B": "x = -1 或 x = -3",
+          "C": "x = 2 或 x = 4",
+          "D": "x = 0 或 x = 3"
+        },
+        "answer": "A",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 12x + 9 = 3(x - 1)(x - 3)。[1M]",
+          "故 x = 1 或 x = 3，選 A。[1A]"
+        ],
+        "common_trap": "B：因式分解時正負號倒置，誤得 (x + 1)(x + 3)；C：誤以對稱軸 x = 2 附近之值為駐點；D：常數項錯算，誤把 x = 0 視為一根",
+        "distractor_notes": {
+          "B": "因式分解時正負號倒置，誤得 (x + 1)(x + 3)",
+          "C": "誤以對稱軸 x = 2 附近之值為駐點",
+          "D": "常數項錯算，誤把 x = 0 視為一根"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 6x[[sup:2]] + 9x + 1. Find the x-coordinates of all stationary points of f(x).",
+        "options": {
+          "A": "x = 1 or x = 3",
+          "B": "x = -1 or x = -3",
+          "C": "x = 2 or x = 4",
+          "D": "x = 0 or x = 3"
+        },
+        "answer": "A",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 12x + 9 = 3(x - 1)(x - 3). [1M]",
+          "Hence x = 1 or x = 3, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.3-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.3",
+      "tags": [
+        "M1D1.3"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - 3x[[sup:2]] - 9x + 5。求 f(x) 的駐點的 x 坐標。",
+        "options": {
+          "A": "x = -3 或 x = 1",
+          "B": "x = 3 或 x = -1",
+          "C": "x = 3 或 x = 1",
+          "D": "x = 0 或 x = -3"
+        },
+        "answer": "B",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 6x - 9 = 3(x - 3)(x + 1)。[1M]",
+          "故 x = 3 或 x = -1，選 B。[1A]"
+        ],
+        "common_trap": "A：因式分解時符號倒置，誤得 (x + 3)(x - 1)；C：漏算 x + 1 之因子，誤取 x = 1；D：常數項錯配，誤以 x = 0 為根",
+        "distractor_notes": {
+          "A": "因式分解時符號倒置，誤得 (x + 3)(x - 1)",
+          "C": "漏算 x + 1 之因子，誤取 x = 1",
+          "D": "常數項錯配，誤以 x = 0 為根"
+        }
+      },
+      "emi": {
+        "stem": "Given f(x) = x[[sup:3]] - 3x[[sup:2]] - 9x + 5, determine the x-coordinates of the stationary points.",
+        "options": {
+          "A": "x = -3 or x = 1",
+          "B": "x = 3 or x = -1",
+          "C": "x = 3 or x = 1",
+          "D": "x = 0 or x = -3"
+        },
+        "answer": "B",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 6x - 9 = 3(x - 3)(x + 1). [1M]",
+          "Hence x = 3 or x = -1, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.3-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.3",
+      "tags": [
+        "M1D1.3"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - 12x[[sup:2]] + 36x。求 f(x) 所有駐點的確實坐標。",
+        "options": null,
+        "answer": "(2, 32) and (6, 0)",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 24x + 36。[1M]",
+          "因式分解得 3(x - 2)(x - 6) = 0，故 x = 2 或 x = 6。[1M]",
+          "代入 x = 2：f(2) = 32；代入 x = 6：f(6) = 0。[1M]",
+          "駐點為 (2, 32) 及 (6, 0)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:3]] - 12x[[sup:2]] + 36x. Find the exact coordinates of all stationary points of f(x).",
+        "options": null,
+        "answer": "(2, 32) and (6, 0)",
+        "steps": [
+          "f'(x) = 3x[[sup:2]] - 24x + 36. [1M]",
+          "Factorising gives 3(x - 2)(x - 6) = 0, so x = 2 or x = 6. [1M]",
+          "Substituting x = 2: f(2) = 32; substituting x = 6: f(6) = 0. [1M]",
+          "The stationary points are (2, 32) and (6, 0). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.3-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.3",
+      "tags": [
+        "M1D1.3"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = (x + 1)(x - 2)[[sup:2]]。求 f(x) 的駐點的 x 坐標。",
+        "options": {
+          "A": "x = 0 或 x = -2",
+          "B": "x = 2 或 x = -2",
+          "C": "x = 0 或 x = 2",
+          "D": "x = 0 或 x = 4"
+        },
+        "answer": "C",
+        "steps": [
+          "由積法則 f'(x) = (x - 2)[[sup:2]] + (x + 1) · 2(x - 2) = (x - 2)(3x) = 3x(x - 2)。[1M]",
+          "故 x = 0 或 x = 2，選 C。[1A]"
+        ],
+        "common_trap": "A：漏算 (x + 1) 項之貢獻，誤取 x = -2；B：因式分解時將 (x - 2) 誤變為 (x + 2)；D：對 (x - 2) 因子理解錯誤，誤得 x = 4",
+        "distractor_notes": {
+          "A": "漏算 (x + 1) 項之貢獻，誤取 x = -2",
+          "B": "因式分解時將 (x - 2) 誤變為 (x + 2)",
+          "D": "對 (x - 2) 因子理解錯誤，誤得 x = 4"
+        }
+      },
+      "emi": {
+        "stem": "For f(x) = (x + 1)(x - 2)[[sup:2]], find the x-coordinates of the stationary points of f.",
+        "options": {
+          "A": "x = 0 or x = -2",
+          "B": "x = 2 or x = -2",
+          "C": "x = 0 or x = 2",
+          "D": "x = 0 or x = 4"
+        },
+        "answer": "C",
+        "steps": [
+          "By the product rule f'(x) = (x - 2)[[sup:2]] + (x + 1) · 2(x - 2) = (x - 2)(3x) = 3x(x - 2). [1M]",
+          "Hence x = 0 or x = 2, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.3-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.3",
+      "tags": [
+        "M1D1.3"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:x[[sup:3]]¦3]] - [[f:x[[sup:2]]¦2]] - 2x + 1。求 f(x) 所有駐點的確實坐標。",
+        "options": null,
+        "answer": "(2, -7/3) and (-1, 13/6)",
+        "steps": [
+          "f'(x) = x[[sup:2]] - x - 2。[1M]",
+          "因式分解 (x - 2)(x + 1) = 0，故 x = 2 或 x = -1。[1M]",
+          "代入 x = 2：f(2) = [[f:8¦3]] - 2 - 4 + 1 = -[[f:7¦3]]。[1M]",
+          "代入 x = -1：f(-1) = -[[f:1¦3]] - [[f:1¦2]] + 2 + 1 = [[f:13¦6]]。[1M]",
+          "駐點為 (2, -[[f:7¦3]]) 及 (-1, [[f:13¦6]])。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:x[[sup:3]]¦3]] - [[f:x[[sup:2]]¦2]] - 2x + 1. Determine the exact coordinates of every stationary point.",
+        "options": null,
+        "answer": "(2, -7/3) and (-1, 13/6)",
+        "steps": [
+          "f'(x) = x[[sup:2]] - x - 2. [1M]",
+          "Factorising (x - 2)(x + 1) = 0, so x = 2 or x = -1. [1M]",
+          "Substituting x = 2: f(2) = [[f:8¦3]] - 2 - 4 + 1 = -[[f:7¦3]]. [1M]",
+          "Substituting x = -1: f(-1) = -[[f:1¦3]] - [[f:1¦2]] + 2 + 1 = [[f:13¦6]]. [1M]",
+          "The stationary points are (2, -[[f:7¦3]]) and (-1, [[f:13¦6]]). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.3-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.3",
+      "tags": [
+        "M1D1.3"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:x[[sup:2]]¦x - 1]]，其中 x ≠ 1。求 f(x) 所有駐點的確實坐標。",
+        "options": null,
+        "answer": "(0, 0) and (2, 4)",
+        "steps": [
+          "由商法則 f'(x) = [[f:2x(x - 1) - x[[sup:2]]¦(x - 1)[[sup:2]]]] = [[f:x[[sup:2]] - 2x¦(x - 1)[[sup:2]]]]。[1M]",
+          "因式分解分子 x(x - 2) = 0，故 x = 0 或 x = 2。[1M]",
+          "代入 x = 0：f(0) = 0。[1M]",
+          "代入 x = 2：f(2) = [[f:4¦1]] = 4。[1M]",
+          "駐點為 (0, 0) 及 (2, 4)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:x[[sup:2]]¦x - 1]], where x ≠ 1. Find the exact coordinates of all stationary points of f.",
+        "options": null,
+        "answer": "(0, 0) and (2, 4)",
+        "steps": [
+          "By the quotient rule f'(x) = [[f:2x(x - 1) - x[[sup:2]]¦(x - 1)[[sup:2]]]] = [[f:x[[sup:2]] - 2x¦(x - 1)[[sup:2]]]]. [1M]",
+          "Factorising the numerator x(x - 2) = 0, so x = 0 or x = 2. [1M]",
+          "Substituting x = 0: f(0) = 0. [1M]",
+          "Substituting x = 2: f(2) = [[f:4¦1]] = 4. [1M]",
+          "The stationary points are (0, 0) and (2, 4). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D1.3-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D1.3",
+      "tags": [
+        "M1D1.3"
+      ],
+      "l3_tab_id": "M1DIF-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x(x - 2)[[sup:3]]。先以積法則求 f'(x)，再因式分解 f'(x)，並求 f(x) 所有駐點的確實坐標。",
+        "options": null,
+        "answer": "(1/2, -27/16) and (2, 0)",
+        "steps": [
+          "由積法則 f'(x) = (x - 2)[[sup:3]] + x · 3(x - 2)[[sup:2]]。[1M]",
+          "化簡並提取公因式 f'(x) = (x - 2)[[sup:2]][(x - 2) + 3x] = (x - 2)[[sup:2]](4x - 2)。[1M]",
+          "令 f'(x) = 0，因式分解得 2(x - 2)[[sup:2]](2x - 1) = 0，故 x = 2 或 x = [[f:1¦2]]。[1A]",
+          "代入 x = [[f:1¦2]]：f([[f:1¦2]]) = [[f:1¦2]](-[[f:3¦2]])[[sup:3]] = -[[f:27¦16]]。[1M]",
+          "代入 x = 2：f(2) = 0。[1M]",
+          "駐點為 ([[f:1¦2]], -[[f:27¦16]]) 及 (2, 0)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x(x - 2)[[sup:3]]. Apply the product rule to obtain f'(x), factorise f'(x), and hence find the exact coordinates of all stationary points of f.",
+        "options": null,
+        "answer": "(1/2, -27/16) and (2, 0)",
+        "steps": [
+          "By the product rule f'(x) = (x - 2)[[sup:3]] + x · 3(x - 2)[[sup:2]]. [1M]",
+          "Simplifying and taking the common factor f'(x) = (x - 2)[[sup:2]][(x - 2) + 3x] = (x - 2)[[sup:2]](4x - 2). [1M]",
+          "Setting f'(x) = 0 and factorising gives 2(x - 2)[[sup:2]](2x - 1) = 0, so x = 2 or x = [[f:1¦2]]. [1A]",
+          "Substituting x = [[f:1¦2]]: f([[f:1¦2]]) = [[f:1¦2]](-[[f:3¦2]])[[sup:3]] = -[[f:27¦16]]. [1M]",
+          "Substituting x = 2: f(2) = 0. [1M]",
+          "The stationary points are ([[f:1¦2]], -[[f:27¦16]]) and (2, 0). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.1-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.1",
+      "tags": [
+        "M1D2.1"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = (2x + 3)[[sup:6]]，求 [[f:dy¦dx]]。",
+        "options": {
+          "A": "12(2x + 3)[[sup:5]]",
+          "B": "6(2x + 3)[[sup:5]]",
+          "C": "12(2x + 3)[[sup:6]]",
+          "D": "2(2x + 3)[[sup:5]]"
+        },
+        "answer": "A",
+        "steps": [
+          "設 u = 2x + 3，則 [[f:du¦dx]] = 2 且 y = u[[sup:6]]。[1M]",
+          "由鏈式法則 [[f:dy¦dx]] = 6u[[sup:5]] · [[f:du¦dx]] = 12(2x + 3)[[sup:5]]，故選 A。[1A]"
+        ],
+        "common_trap": "B：只乘以指數前的 6，漏乘 [[f:du¦dx]] = 2；C：未把指數 6 減 1；D：只取 [[f:du¦dx]] 而漏乘 6u[[sup:5]]",
+        "distractor_notes": {
+          "B": "只乘以指數前的 6，漏乘 [[f:du¦dx]] = 2",
+          "C": "未把指數 6 減 1",
+          "D": "只取 [[f:du¦dx]] 而漏乘 6u[[sup:5]]"
+        }
+      },
+      "emi": {
+        "stem": "Given y = (2x + 3)[[sup:6]], find [[f:dy¦dx]].",
+        "options": {
+          "A": "12(2x + 3)[[sup:5]]",
+          "B": "6(2x + 3)[[sup:5]]",
+          "C": "12(2x + 3)[[sup:6]]",
+          "D": "2(2x + 3)[[sup:5]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Let u = 2x + 3; then [[f:du¦dx]] = 2 and y = u[[sup:6]]. [1M]",
+          "By the chain rule [[f:dy¦dx]] = 6u[[sup:5]] · [[f:du¦dx]] = 12(2x + 3)[[sup:5]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.1-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.1",
+      "tags": [
+        "M1D2.1"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "對 y = (1 - 4x)[[sup:3]] 關於 x 求導，得 [[f:dy¦dx]] 為何？",
+        "options": {
+          "A": "12(1 - 4x)[[sup:2]]",
+          "B": "-12(1 - 4x)[[sup:2]]",
+          "C": "-4(1 - 4x)[[sup:2]]",
+          "D": "3(1 - 4x)[[sup:2]]"
+        },
+        "answer": "B",
+        "steps": [
+          "設 u = 1 - 4x，則 [[f:du¦dx]] = -4 且 y = u[[sup:3]]。[1M]",
+          "由鏈式法則 [[f:dy¦dx]] = 3u[[sup:2]] · (-4) = -12(1 - 4x)[[sup:2]]，故選 B。[1A]"
+        ],
+        "common_trap": "A：漏掉內層導數的負號；C：只取內層導數 -4，漏乘 3u[[sup:2]]；D：漏乘內層導數 [[f:du¦dx]]",
+        "distractor_notes": {
+          "A": "漏掉內層導數的負號",
+          "C": "只取內層導數 -4，漏乘 3u[[sup:2]]",
+          "D": "漏乘內層導數 [[f:du¦dx]]"
+        }
+      },
+      "emi": {
+        "stem": "Differentiate y = (1 - 4x)[[sup:3]] with respect to x.",
+        "options": {
+          "A": "12(1 - 4x)[[sup:2]]",
+          "B": "-12(1 - 4x)[[sup:2]]",
+          "C": "-4(1 - 4x)[[sup:2]]",
+          "D": "3(1 - 4x)[[sup:2]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Let u = 1 - 4x; then [[f:du¦dx]] = -4 and y = u[[sup:3]]. [1M]",
+          "By the chain rule [[f:dy¦dx]] = 3u[[sup:2]] · (-4) = -12(1 - 4x)[[sup:2]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.1-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.1",
+      "tags": [
+        "M1D2.1"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若 y = (7x - 2)[[sup:4]]，求 [[f:dy¦dx]]。",
+        "options": null,
+        "answer": "dy/dx = 28(7x - 2)[[sup:3]]",
+        "steps": [
+          "設 u = 7x - 2，則 [[f:du¦dx]] = 7 且 y = u[[sup:4]]。[1M]",
+          "由鏈式法則 [[f:dy¦dx]] = 4u[[sup:3]] · [[f:du¦dx]]。[1M]",
+          "代入得 [[f:dy¦dx]] = 4(7x - 2)[[sup:3]] · 7 = 28(7x - 2)[[sup:3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "If y = (7x - 2)[[sup:4]], determine [[f:dy¦dx]].",
+        "options": null,
+        "answer": "dy/dx = 28(7x - 2)[[sup:3]]",
+        "steps": [
+          "Let u = 7x - 2; then [[f:du¦dx]] = 7 and y = u[[sup:4]]. [1M]",
+          "By the chain rule [[f:dy¦dx]] = 4u[[sup:3]] · [[f:du¦dx]]. [1M]",
+          "Substituting gives [[f:dy¦dx]] = 4(7x - 2)[[sup:3]] · 7 = 28(7x - 2)[[sup:3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.1-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.1",
+      "tags": [
+        "M1D2.1"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求函數 y = (x[[sup:2]] - 3x + 1)[[sup:5]] 的導數 [[f:dy¦dx]]。",
+        "options": {
+          "A": "5(x[[sup:2]] - 3x + 1)[[sup:4]]",
+          "B": "(2x - 3)(x[[sup:2]] - 3x + 1)[[sup:4]]",
+          "C": "5(2x - 3)(x[[sup:2]] - 3x + 1)[[sup:4]]",
+          "D": "5(2x + 3)(x[[sup:2]] - 3x + 1)[[sup:4]]"
+        },
+        "answer": "C",
+        "steps": [
+          "設 u = x[[sup:2]] - 3x + 1，則 [[f:du¦dx]] = 2x - 3 且 y = u[[sup:5]]。[1M]",
+          "由鏈式法則 [[f:dy¦dx]] = 5u[[sup:4]] · (2x - 3) = 5(2x - 3)(x[[sup:2]] - 3x + 1)[[sup:4]]，故選 C。[1A]"
+        ],
+        "common_trap": "A：漏乘內層導數 [[f:du¦dx]]；B：漏乘外層指數前的 5；D：內層導數符號寫反，誤得 2x + 3",
+        "distractor_notes": {
+          "A": "漏乘內層導數 [[f:du¦dx]]",
+          "B": "漏乘外層指數前的 5",
+          "D": "內層導數符號寫反，誤得 2x + 3"
+        }
+      },
+      "emi": {
+        "stem": "Determine the derivative [[f:dy¦dx]] of y = (x[[sup:2]] - 3x + 1)[[sup:5]].",
+        "options": {
+          "A": "5(x[[sup:2]] - 3x + 1)[[sup:4]]",
+          "B": "(2x - 3)(x[[sup:2]] - 3x + 1)[[sup:4]]",
+          "C": "5(2x - 3)(x[[sup:2]] - 3x + 1)[[sup:4]]",
+          "D": "5(2x + 3)(x[[sup:2]] - 3x + 1)[[sup:4]]"
+        },
+        "answer": "C",
+        "steps": [
+          "Let u = x[[sup:2]] - 3x + 1; then [[f:du¦dx]] = 2x - 3 and y = u[[sup:5]]. [1M]",
+          "By the chain rule [[f:dy¦dx]] = 5u[[sup:4]] · (2x - 3) = 5(2x - 3)(x[[sup:2]] - 3x + 1)[[sup:4]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.1-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.1",
+      "tags": [
+        "M1D2.1"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 y = [[r:4x[[sup:2]] + 1]] 對 x 的導數 [[f:dy¦dx]]。",
+        "options": null,
+        "answer": "dy/dx = 4x / sqrt(4x[[sup:2]] + 1)",
+        "steps": [
+          "改寫 y = (4x[[sup:2]] + 1)[[sup:[[f:1¦2]]]]。[1M]",
+          "設 u = 4x[[sup:2]] + 1，則 [[f:du¦dx]] = 8x。[1M]",
+          "由鏈式法則 [[f:dy¦dx]] = [[f:1¦2]]u[[sup:-[[f:1¦2]]]] · 8x = [[f:4x¦[[r:4x[[sup:2]] + 1]]]]。[1M]",
+          "整理得 [[f:dy¦dx]] = [[f:4x¦[[r:4x[[sup:2]] + 1]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find [[f:dy¦dx]] for y = [[r:4x[[sup:2]] + 1]].",
+        "options": null,
+        "answer": "dy/dx = 4x / sqrt(4x[[sup:2]] + 1)",
+        "steps": [
+          "Rewrite y = (4x[[sup:2]] + 1)[[sup:[[f:1¦2]]]]. [1M]",
+          "Let u = 4x[[sup:2]] + 1; then [[f:du¦dx]] = 8x. [1M]",
+          "By the chain rule [[f:dy¦dx]] = [[f:1¦2]]u[[sup:-[[f:1¦2]]]] · 8x = [[f:4x¦[[r:4x[[sup:2]] + 1]]]]. [1M]",
+          "Hence [[f:dy¦dx]] = [[f:4x¦[[r:4x[[sup:2]] + 1]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.1-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.1",
+      "tags": [
+        "M1D2.1"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = [[r:(x[[sup:2]] + 1)[[sup:3]]]]。(a) 求 [[f:dy¦dx]]；(b) 求 x = 2 時 [[f:dy¦dx]] 的值。",
+        "options": null,
+        "answer": "(a) dy/dx = 3x sqrt(x[[sup:2]] + 1); (b) 6 sqrt(5)",
+        "steps": [
+          "改寫 y = (x[[sup:2]] + 1)[[sup:[[f:3¦2]]]]。[1M]",
+          "設 u = x[[sup:2]] + 1，則 [[f:du¦dx]] = 2x。[1M]",
+          "由鏈式法則 [[f:dy¦dx]] = [[f:3¦2]]u[[sup:[[f:1¦2]]]] · 2x = 3x[[r:x[[sup:2]] + 1]]。[1A]",
+          "代入 x = 2：[[f:dy¦dx]] = 3(2)[[r:2[[sup:2]] + 1]] = 6[[r:5]]。[1M]",
+          "故 x = 2 時導數值為 6[[r:5]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = [[r:(x[[sup:2]] + 1)[[sup:3]]]]. (a) Find [[f:dy¦dx]]. (b) Evaluate [[f:dy¦dx]] at x = 2.",
+        "options": null,
+        "answer": "(a) dy/dx = 3x sqrt(x[[sup:2]] + 1); (b) 6 sqrt(5)",
+        "steps": [
+          "Rewrite y = (x[[sup:2]] + 1)[[sup:[[f:3¦2]]]]. [1M]",
+          "Let u = x[[sup:2]] + 1; then [[f:du¦dx]] = 2x. [1M]",
+          "By the chain rule [[f:dy¦dx]] = [[f:3¦2]]u[[sup:[[f:1¦2]]]] · 2x = 3x[[r:x[[sup:2]] + 1]]. [1A]",
+          "At x = 2: [[f:dy¦dx]] = 3(2)[[r:2[[sup:2]] + 1]] = 6[[r:5]]. [1M]",
+          "Hence the value of the derivative at x = 2 is 6[[r:5]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.1-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.1",
+      "tags": [
+        "M1D2.1"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮曲線 y = [[r:x[[sup:2]] + 9]]。(a) 求 [[f:dy¦dx]]；(b) 求曲線在 x = 4 處的切線方程。",
+        "options": null,
+        "answer": "(a) dy/dx = x / sqrt(x[[sup:2]] + 9); (b) 4x - 5y + 9 = 0",
+        "steps": [
+          "改寫 y = (x[[sup:2]] + 9)[[sup:[[f:1¦2]]]]，設 u = x[[sup:2]] + 9，則 [[f:du¦dx]] = 2x。[1M]",
+          "由鏈式法則 [[f:dy¦dx]] = [[f:1¦2]]u[[sup:-[[f:1¦2]]]] · 2x = [[f:x¦[[r:x[[sup:2]] + 9]]]]。[1A]",
+          "當 x = 4 時，y = [[r:16 + 9]] = 5，曲線上對應點為 (4, 5)。[1M]",
+          "切線斜率 m = [[f:dy¦dx]]|[[sub:x=4]] = [[f:4¦[[r:25]]]] = [[f:4¦5]]。[1M]",
+          "切線方程：y - 5 = [[f:4¦5]](x - 4)，化為 5(y - 5) = 4(x - 4)。[1M]",
+          "整理得 4x - 5y + 9 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the curve y = [[r:x[[sup:2]] + 9]]. (a) Find [[f:dy¦dx]]. (b) Find the equation of the tangent to the curve at x = 4.",
+        "options": null,
+        "answer": "(a) dy/dx = x / sqrt(x[[sup:2]] + 9); (b) 4x - 5y + 9 = 0",
+        "steps": [
+          "Rewrite y = (x[[sup:2]] + 9)[[sup:[[f:1¦2]]]]; let u = x[[sup:2]] + 9, so [[f:du¦dx]] = 2x. [1M]",
+          "By the chain rule [[f:dy¦dx]] = [[f:1¦2]]u[[sup:-[[f:1¦2]]]] · 2x = [[f:x¦[[r:x[[sup:2]] + 9]]]]. [1A]",
+          "At x = 4, y = [[r:16 + 9]] = 5, so the point on the curve is (4, 5). [1M]",
+          "The gradient of the tangent is m = [[f:dy¦dx]]|[[sub:x=4]] = [[f:4¦[[r:25]]]] = [[f:4¦5]]. [1M]",
+          "The tangent is y - 5 = [[f:4¦5]](x - 4), i.e. 5(y - 5) = 4(x - 4). [1M]",
+          "Simplifying gives 4x - 5y + 9 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.2-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.2",
+      "tags": [
+        "M1D2.2"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x(x - 1)[[sup:4]]。求 f'(x) 的最簡因式分解式。",
+        "options": {
+          "A": "(5x - 1)(x - 1)[[sup:3]]",
+          "B": "(5x + 1)(x - 1)[[sup:3]]",
+          "C": "(5x - 1)(x - 1)[[sup:4]]",
+          "D": "(5x - 1)(x + 1)[[sup:3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由乘積法則 f'(x) = (x - 1)[[sup:4]] + x · 4(x - 1)[[sup:3]]。[1M]",
+          "提取公因式 (x - 1)[[sup:3]] 並合併：(x - 1)[[sup:3]][(x - 1) + 4x] = (5x - 1)(x - 1)[[sup:3]]，選 A。[1A]"
+        ],
+        "common_trap": "B：線性因式常數項符號寫反，誤得 5x + 1；C：提取公因式後保留了錯誤的冪次 (x - 1)[[sup:4]]；D：將 (x - 1) 誤寫成 (x + 1)",
+        "distractor_notes": {
+          "B": "線性因式常數項符號寫反，誤得 5x + 1",
+          "C": "提取公因式後保留了錯誤的冪次 (x - 1)[[sup:4]]",
+          "D": "將 (x - 1) 誤寫成 (x + 1)"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x(x - 1)[[sup:4]]. Find f'(x) in factorised form.",
+        "options": {
+          "A": "(5x - 1)(x - 1)[[sup:3]]",
+          "B": "(5x + 1)(x - 1)[[sup:3]]",
+          "C": "(5x - 1)(x - 1)[[sup:4]]",
+          "D": "(5x - 1)(x + 1)[[sup:3]]"
+        },
+        "answer": "A",
+        "steps": [
+          "By the product rule, f'(x) = (x - 1)[[sup:4]] + x · 4(x - 1)[[sup:3]]. [1M]",
+          "Factor out (x - 1)[[sup:3]] and combine: (x - 1)[[sup:3]][(x - 1) + 4x] = (5x - 1)(x - 1)[[sup:3]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.2-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.2",
+      "tags": [
+        "M1D2.2"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[r:x + 1]]。求 f'(x)。",
+        "options": {
+          "A": "[[f:3x + 2¦[[r:x + 1]]]]",
+          "B": "[[f:3x + 2¦2[[r:x + 1]]]]",
+          "C": "[[f:x + 2¦2[[r:x + 1]]]]",
+          "D": "[[f:3x + 2¦2(x + 1)]]"
+        },
+        "answer": "B",
+        "steps": [
+          "改寫 f(x) = x(x + 1)[[sup:[[f:1¦2]]]]，由乘積法則 f'(x) = (x + 1)[[sup:[[f:1¦2]]]] + [[f:x¦2]](x + 1)[[sup:-[[f:1¦2]]]]。[1M]",
+          "通分合併得 [[f:(x + 1) + [[f:x¦2]]¦[[r:x + 1]]]] = [[f:3x + 2¦2[[r:x + 1]]]]，選 B。[1A]"
+        ],
+        "common_trap": "A：漏掉鏈式法則帶出的係數 [[f:1¦2]]；C：合併同類項時 x 的係數算錯；D：分母的根號冪次錯誤，誤為 x + 1",
+        "distractor_notes": {
+          "A": "漏掉鏈式法則帶出的係數 [[f:1¦2]]",
+          "C": "合併同類項時 x 的係數算錯",
+          "D": "分母的根號冪次錯誤，誤為 x + 1"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[r:x + 1]]. Find f'(x).",
+        "options": {
+          "A": "[[f:3x + 2¦[[r:x + 1]]]]",
+          "B": "[[f:3x + 2¦2[[r:x + 1]]]]",
+          "C": "[[f:x + 2¦2[[r:x + 1]]]]",
+          "D": "[[f:3x + 2¦2(x + 1)]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Rewrite f(x) = x(x + 1)[[sup:[[f:1¦2]]]]; by the product rule f'(x) = (x + 1)[[sup:[[f:1¦2]]]] + [[f:x¦2]](x + 1)[[sup:-[[f:1¦2]]]]. [1M]",
+          "Combining over a common denominator gives [[f:(x + 1) + [[f:x¦2]]¦[[r:x + 1]]]] = [[f:3x + 2¦2[[r:x + 1]]]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.2-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.2",
+      "tags": [
+        "M1D2.2"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:x¦[[r:2x + 1]]]]。求 f'(x) 的最簡式。",
+        "options": {
+          "A": "[[f:x + 1¦[[r:2x + 1]]]]",
+          "B": "[[f:3x + 1¦(2x + 1)[[sup:[[f:3¦2]]]]]]",
+          "C": "[[f:x + 1¦(2x + 1)[[sup:[[f:3¦2]]]]]]",
+          "D": "-[[f:x + 1¦(2x + 1)[[sup:[[f:3¦2]]]]]]"
+        },
+        "answer": "C",
+        "steps": [
+          "改寫 f(x) = x(2x + 1)[[sup:-[[f:1¦2]]]]，由乘積法則 f'(x) = (2x + 1)[[sup:-[[f:1¦2]]]] - x(2x + 1)[[sup:-[[f:3¦2]]]]。[1M]",
+          "提取 (2x + 1)[[sup:-[[f:3¦2]]]] 合併：(2x + 1)[[sup:-[[f:3¦2]]]][(2x + 1) - x] = [[f:x + 1¦(2x + 1)[[sup:[[f:3¦2]]]]]]，選 C。[1A]"
+        ],
+        "common_trap": "A：分母次數錯誤，未化為 (2x + 1)[[sup:[[f:3¦2]]]]；B：合併時誤把 -x 算成 +x，得 3x + 1；D：整體符號錯誤，誤認導數為負",
+        "distractor_notes": {
+          "A": "分母次數錯誤，未化為 (2x + 1)[[sup:[[f:3¦2]]]]",
+          "B": "合併時誤把 -x 算成 +x，得 3x + 1",
+          "D": "整體符號錯誤，誤認導數為負"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:x¦[[r:2x + 1]]]]. Find f'(x) in simplest form.",
+        "options": {
+          "A": "[[f:x + 1¦[[r:2x + 1]]]]",
+          "B": "[[f:3x + 1¦(2x + 1)[[sup:[[f:3¦2]]]]]]",
+          "C": "[[f:x + 1¦(2x + 1)[[sup:[[f:3¦2]]]]]]",
+          "D": "-[[f:x + 1¦(2x + 1)[[sup:[[f:3¦2]]]]]]"
+        },
+        "answer": "C",
+        "steps": [
+          "Rewrite f(x) = x(2x + 1)[[sup:-[[f:1¦2]]]]; by the product rule f'(x) = (2x + 1)[[sup:-[[f:1¦2]]]] - x(2x + 1)[[sup:-[[f:3¦2]]]]. [1M]",
+          "Factor out (2x + 1)[[sup:-[[f:3¦2]]]] and combine: (2x + 1)[[sup:-[[f:3¦2]]]][(2x + 1) - x] = [[f:x + 1¦(2x + 1)[[sup:[[f:3¦2]]]]]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.2-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.2",
+      "tags": [
+        "M1D2.2"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x(2x - 3)[[sup:4]]。求 f'(-1) 的值。",
+        "options": null,
+        "answer": "f'(-1) = 1625",
+        "steps": [
+          "由乘積法則 f'(x) = (2x - 3)[[sup:4]] + x · 8(2x - 3)[[sup:3]]。[1M]",
+          "提取 (2x - 3)[[sup:3]] 合併：(2x - 3)[[sup:3]][(2x - 3) + 8x] = (10x - 3)(2x - 3)[[sup:3]]。[1M]",
+          "代入 x = -1：f'(-1) = (-13)(-5)[[sup:3]]。[1M]",
+          "計算得 f'(-1) = (-13)(-125) = 1625。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x(2x - 3)[[sup:4]]. Find the value of f'(-1).",
+        "options": null,
+        "answer": "f'(-1) = 1625",
+        "steps": [
+          "By the product rule, f'(x) = (2x - 3)[[sup:4]] + x · 8(2x - 3)[[sup:3]]. [1M]",
+          "Factor out (2x - 3)[[sup:3]]: (2x - 3)[[sup:3]][(2x - 3) + 8x] = (10x - 3)(2x - 3)[[sup:3]]. [1M]",
+          "Substitute x = -1: f'(-1) = (-13)(-5)[[sup:3]]. [1M]",
+          "Hence f'(-1) = (-13)(-125) = 1625. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.2-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.2",
+      "tags": [
+        "M1D2.2"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:x¦[[r:x + 3]]]]。證明 f'(x) = [[f:x + 6¦2(x + 3)[[sup:[[f:3¦2]]]]]]，並寫出 x > 0 時 f'(x) > 0 的原因。",
+        "options": null,
+        "answer": "f'(x) = (x + 6) / [2(x + 3)^(3/2)]; for x > 0 both numerator and denominator are positive",
+        "steps": [
+          "改寫 f(x) = x(x + 3)[[sup:-[[f:1¦2]]]]，由乘積法則 f'(x) = (x + 3)[[sup:-[[f:1¦2]]]] - [[f:x¦2]](x + 3)[[sup:-[[f:3¦2]]]]。[1M]",
+          "提取 (x + 3)[[sup:-[[f:3¦2]]]] 合併：(x + 3)[[sup:-[[f:3¦2]]]][(x + 3) - [[f:x¦2]]] = [[f:x + 6¦2(x + 3)[[sup:[[f:3¦2]]]]]]。[1M]",
+          "因式分解完成，得證 f'(x) = [[f:x + 6¦2(x + 3)[[sup:[[f:3¦2]]]]]]。[1A]",
+          "當 x > 0 時，分子 x + 6 > 0 且分母 2(x + 3)[[sup:[[f:3¦2]]]] > 0，故 f'(x) > 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:x¦[[r:x + 3]]]]. Show that f'(x) = [[f:x + 6¦2(x + 3)[[sup:[[f:3¦2]]]]]] and state why f'(x) > 0 for x > 0.",
+        "options": null,
+        "answer": "f'(x) = (x + 6) / [2(x + 3)^(3/2)]; for x > 0 both numerator and denominator are positive",
+        "steps": [
+          "Rewrite f(x) = x(x + 3)[[sup:-[[f:1¦2]]]]; by the product rule f'(x) = (x + 3)[[sup:-[[f:1¦2]]]] - [[f:x¦2]](x + 3)[[sup:-[[f:3¦2]]]]. [1M]",
+          "Factor out (x + 3)[[sup:-[[f:3¦2]]]]: (x + 3)[[sup:-[[f:3¦2]]]][(x + 3) - [[f:x¦2]]] = [[f:x + 6¦2(x + 3)[[sup:[[f:3¦2]]]]]]. [1M]",
+          "The factorisation is complete, proving f'(x) = [[f:x + 6¦2(x + 3)[[sup:[[f:3¦2]]]]]]. [1A]",
+          "For x > 0, the numerator x + 6 > 0 and the denominator 2(x + 3)[[sup:[[f:3¦2]]]] > 0, so f'(x) > 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.2-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.2",
+      "tags": [
+        "M1D2.2"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x(3x + 1)[[sup:2]]。求所有滿足 f'(x) = 0 的實數 x。",
+        "options": null,
+        "answer": "x = -1/3 or x = -1/9",
+        "steps": [
+          "由乘積法則 f'(x) = (3x + 1)[[sup:2]] + x · 6(3x + 1)。[1M]",
+          "提取 (3x + 1) 合併：(3x + 1)[(3x + 1) + 6x] = (3x + 1)(9x + 1)。[1M]",
+          "解 f'(x) = 0 即 (3x + 1)(9x + 1) = 0。[1M]",
+          "故 x = -[[f:1¦3]] 或 x = -[[f:1¦9]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x(3x + 1)[[sup:2]]. Find all real values of x satisfying f'(x) = 0.",
+        "options": null,
+        "answer": "x = -1/3 or x = -1/9",
+        "steps": [
+          "By the product rule, f'(x) = (3x + 1)[[sup:2]] + x · 6(3x + 1). [1M]",
+          "Factor out (3x + 1): (3x + 1)[(3x + 1) + 6x] = (3x + 1)(9x + 1). [1M]",
+          "Solve f'(x) = 0, i.e. (3x + 1)(9x + 1) = 0. [1M]",
+          "Hence x = -[[f:1¦3]] or x = -[[f:1¦9]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.2-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.2",
+      "tags": [
+        "M1D2.2"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x(2x + 1)[[sup:3]]，定義域為 x > -[[f:1¦2]]。\n(a) 求 f'(x) 的最簡因式分解式。\n(b) 求曲線 y = f(x) 在 x = 0 處的切線方程。\n(c) 解 f'(x) = 0 並由此判斷 f 在 x = -[[f:1¦8]] 處是極大還是極小。",
+        "options": null,
+        "answer": "(a) f'(x) = (2x + 1)[[sup:2]](8x + 1); (b) y = x; (c) x = -1/2 or x = -1/8; minimum at x = -1/8",
+        "steps": [
+          "(a) 由乘積法則 f'(x) = (2x + 1)[[sup:3]] + x · 6(2x + 1)[[sup:2]]。[1M]",
+          "(a) 提取 (2x + 1)[[sup:2]] 合併：(2x + 1)[[sup:2]][(2x + 1) + 6x] = (2x + 1)[[sup:2]](8x + 1)。[1M]",
+          "(b) 代入 x = 0：f(0) = 0 且 f'(0) = 1[[sup:2]] · 1 = 1。[1M]",
+          "(b) 切線方程為 y - 0 = 1 · (x - 0)，即 y = x。[1A]",
+          "(c) 解 (2x + 1)[[sup:2]](8x + 1) = 0 得 x = -[[f:1¦2]]（重根，不在定義域內）或 x = -[[f:1¦8]]。[1M]",
+          "(c) 在 x = -[[f:1¦8]] 兩側 f'(x) 由負變正，故 f 在 x = -[[f:1¦8]] 處取極小值。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x(2x + 1)[[sup:3]] with domain x > -[[f:1¦2]].\n(a) Find f'(x) in factorised form.\n(b) Find the equation of the tangent to the curve y = f(x) at x = 0.\n(c) Solve f'(x) = 0 and hence determine whether f has a maximum or minimum at x = -[[f:1¦8]].",
+        "options": null,
+        "answer": "(a) f'(x) = (2x + 1)[[sup:2]](8x + 1); (b) y = x; (c) x = -1/2 or x = -1/8; minimum at x = -1/8",
+        "steps": [
+          "(a) By the product rule, f'(x) = (2x + 1)[[sup:3]] + x · 6(2x + 1)[[sup:2]]. [1M]",
+          "(a) Factor out (2x + 1)[[sup:2]]: (2x + 1)[[sup:2]][(2x + 1) + 6x] = (2x + 1)[[sup:2]](8x + 1). [1M]",
+          "(b) Substituting x = 0: f(0) = 0 and f'(0) = 1[[sup:2]] · 1 = 1. [1M]",
+          "(b) The tangent equation is y - 0 = 1 · (x - 0), i.e. y = x. [1A]",
+          "(c) Solving (2x + 1)[[sup:2]](8x + 1) = 0 gives x = -[[f:1¦2]] (double root, not in the domain) or x = -[[f:1¦8]]. [1M]",
+          "(c) Across x = -[[f:1¦8]], f'(x) changes from negative to positive, so f attains a minimum at x = -[[f:1¦8]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.3-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.3",
+      "tags": [
+        "M1D2.3"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = x[[sup:2]]，其中 y 與 x 均隨時間 t 變化。已知 [[f:dx¦dt]] = 3，求當 x = 2 時 [[f:dy¦dt]] 的值。",
+        "options": {
+          "A": "4",
+          "B": "12",
+          "C": "18",
+          "D": "6"
+        },
+        "answer": "B",
+        "steps": [
+          "由 y = x[[sup:2]] 得 [[f:dy¦dx]] = 2x，故當 x = 2 時 [[f:dy¦dx]] = 4。[1M]",
+          "由鏈式法則 [[f:dy¦dt]] = [[f:dy¦dx]] · [[f:dx¦dt]] = 4 × 3 = 12。[1A]"
+        ],
+        "common_trap": "A：漏乘 [[f:dx¦dt]]，誤取 [[f:dy¦dt]] = [[f:dy¦dx]] = 4；C：誤用 [[f:dy¦dx]] = 3x（當作 x[[sup:3]] 微分），得 3 × 2 × 3 = 18；D：誤用 [[f:dy¦dx]] = x（漏了係數 2），得 2 × 3 = 6",
+        "distractor_notes": {
+          "A": "漏乘 [[f:dx¦dt]]，誤取 [[f:dy¦dt]] = [[f:dy¦dx]] = 4",
+          "C": "誤用 [[f:dy¦dx]] = 3x（當作 x[[sup:3]] 微分），得 3 × 2 × 3 = 18",
+          "D": "誤用 [[f:dy¦dx]] = x（漏了係數 2），得 2 × 3 = 6"
+        }
+      },
+      "emi": {
+        "stem": "Let y = x[[sup:2]], where both y and x vary with time t. Given [[f:dx¦dt]] = 3, find [[f:dy¦dt]] when x = 2.",
+        "options": {
+          "A": "4",
+          "B": "12",
+          "C": "18",
+          "D": "6"
+        },
+        "answer": "B",
+        "steps": [
+          "From y = x[[sup:2]], [[f:dy¦dx]] = 2x, so when x = 2, [[f:dy¦dx]] = 4. [1M]",
+          "By the chain rule, [[f:dy¦dt]] = [[f:dy¦dx]] · [[f:dx¦dt]] = 4 × 3 = 12. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.3-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.3",
+      "tags": [
+        "M1D2.3"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一正立方體的邊長 x（以 cm 為單位）隨時間 t 增長，其體積 y 滿足 y = x[[sup:3]]。若邊長的增長率為 [[f:dx¦dt]] = 2，求當邊長 x = 1 時，體積 y 隨時間增加的速率 [[f:dy¦dt]]。",
+        "options": {
+          "A": "2",
+          "B": "3",
+          "C": "6",
+          "D": "12"
+        },
+        "answer": "C",
+        "steps": [
+          "由 y = x[[sup:3]] 得 [[f:dy¦dx]] = 3x[[sup:2]]，故當 x = 1 時 [[f:dy¦dx]] = 3。[1M]",
+          "由鏈式法則 [[f:dy¦dt]] = 3 × 2 = 6。[1A]"
+        ],
+        "common_trap": "A：誤用 [[f:dy¦dx]] = x[[sup:2]]，得 1 × 2 = 2；B：漏乘 [[f:dx¦dt]]，誤取 [[f:dy¦dt]] = [[f:dy¦dx]] = 3；D：誤將 [[f:dy¦dx]] 算成 6x[[sup:2]]（係數加倍），得 6 × 2 = 12",
+        "distractor_notes": {
+          "A": "誤用 [[f:dy¦dx]] = x[[sup:2]]，得 1 × 2 = 2",
+          "B": "漏乘 [[f:dx¦dt]]，誤取 [[f:dy¦dt]] = [[f:dy¦dx]] = 3",
+          "D": "誤將 [[f:dy¦dx]] 算成 6x[[sup:2]]（係數加倍），得 6 × 2 = 12"
+        }
+      },
+      "emi": {
+        "stem": "The side length x (in cm) of a cube grows with time t, and its volume y satisfies y = x[[sup:3]]. If the side length grows at rate [[f:dx¦dt]] = 2, find the rate [[f:dy¦dt]] at which the volume increases when x = 1.",
+        "options": {
+          "A": "2",
+          "B": "3",
+          "C": "6",
+          "D": "12"
+        },
+        "answer": "C",
+        "steps": [
+          "From y = x[[sup:3]], [[f:dy¦dx]] = 3x[[sup:2]], so when x = 1, [[f:dy¦dx]] = 3. [1M]",
+          "By the chain rule, [[f:dy¦dt]] = 3 × 2 = 6. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.3-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.3",
+      "tags": [
+        "M1D2.3"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = [[r:x]]，已知 [[f:dx¦dt]] = 8。求當 x = 16 時 [[f:dy¦dt]] 的值。",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "4",
+          "D": "8"
+        },
+        "answer": "A",
+        "steps": [
+          "由 y = [[r:x]] 得 [[f:dy¦dx]] = [[f:1¦2[[r:x]]]]，故當 x = 16 時 [[f:dy¦dx]] = [[f:1¦8]]。[1M]",
+          "由鏈式法則 [[f:dy¦dt]] = [[f:1¦8]] × 8 = 1。[1A]"
+        ],
+        "common_trap": "B：誤用 [[f:dy¦dx]] = [[f:1¦[[r:x]]]] = [[f:1¦4]]，得 [[f:1¦4]] × 8 = 2；C：誤取 [[f:dy¦dx]] = [[f:1¦2]]（視作常數），得 [[f:1¦2]] × 8 = 4；D：誤取 [[f:dy¦dx]] = 1，得 1 × 8 = 8",
+        "distractor_notes": {
+          "B": "誤用 [[f:dy¦dx]] = [[f:1¦[[r:x]]]] = [[f:1¦4]]，得 [[f:1¦4]] × 8 = 2",
+          "C": "誤取 [[f:dy¦dx]] = [[f:1¦2]]（視作常數），得 [[f:1¦2]] × 8 = 4",
+          "D": "誤取 [[f:dy¦dx]] = 1，得 1 × 8 = 8"
+        }
+      },
+      "emi": {
+        "stem": "Let y = [[r:x]]. Given [[f:dx¦dt]] = 8, find [[f:dy¦dt]] when x = 16.",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "4",
+          "D": "8"
+        },
+        "answer": "A",
+        "steps": [
+          "From y = [[r:x]], [[f:dy¦dx]] = [[f:1¦2[[r:x]]]], so when x = 16, [[f:dy¦dx]] = [[f:1¦8]]. [1M]",
+          "By the chain rule, [[f:dy¦dt]] = [[f:1¦8]] × 8 = 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.3-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.3",
+      "tags": [
+        "M1D2.3"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一氣球的體積 V 與半徑 r 的關係為 V = [[f:4¦3]]π r[[sup:3]]。已知半徑以每秒 2 cm 的速率增加，即 [[f:dr¦dt]] = 2。求當 r = 3 cm 時體積的瞬時變化率 [[f:dV¦dt]]。",
+        "options": null,
+        "answer": "72π cm[[sup:3]]/s",
+        "steps": [
+          "對 r 微分：[[f:dV¦dr]] = 4π r[[sup:2]]。[1M]",
+          "當 r = 3 時，[[f:dV¦dr]] = 4π(3)[[sup:2]] = 36π。[1M]",
+          "由鏈式法則 [[f:dV¦dt]] = [[f:dV¦dr]] · [[f:dr¦dt]] = 36π × 2。[1M]",
+          "故 [[f:dV¦dt]] = 72π cm[[sup:3]]/s。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The volume V and radius r of a balloon satisfy V = [[f:4¦3]]π r[[sup:3]]. The radius increases at 2 cm/s, i.e. [[f:dr¦dt]] = 2. Find the instantaneous rate of change of volume [[f:dV¦dt]] when r = 3 cm.",
+        "options": null,
+        "answer": "72π cm[[sup:3]]/s",
+        "steps": [
+          "Differentiate with respect to r: [[f:dV¦dr]] = 4π r[[sup:2]]. [1M]",
+          "When r = 3, [[f:dV¦dr]] = 4π(3)[[sup:2]] = 36π. [1M]",
+          "By the chain rule, [[f:dV¦dt]] = [[f:dV¦dr]] · [[f:dr¦dt]] = 36π × 2. [1M]",
+          "Hence [[f:dV¦dt]] = 72π cm[[sup:3]]/s. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.3-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.3",
+      "tags": [
+        "M1D2.3"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = 2x[[sup:2]] - 3x + 1，已知 [[f:dx¦dt]] = -1。求當 x = 2 時 [[f:dy¦dt]] 的值。",
+        "options": null,
+        "answer": "-5",
+        "steps": [
+          "[[f:dy¦dx]] = 4x - 3，當 x = 2 時 [[f:dy¦dx]] = 5。[1M]",
+          "由鏈式法則 [[f:dy¦dt]] = [[f:dy¦dx]] · [[f:dx¦dt]] = 5 × (-1)。[1M]",
+          "故 [[f:dy¦dt]] = -5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = 2x[[sup:2]] - 3x + 1. Given [[f:dx¦dt]] = -1, find [[f:dy¦dt]] when x = 2.",
+        "options": null,
+        "answer": "-5",
+        "steps": [
+          "[[f:dy¦dx]] = 4x - 3, so when x = 2, [[f:dy¦dx]] = 5. [1M]",
+          "By the chain rule, [[f:dy¦dt]] = [[f:dy¦dx]] · [[f:dx¦dt]] = 5 × (-1). [1M]",
+          "Hence [[f:dy¦dt]] = -5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.3-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.3",
+      "tags": [
+        "M1D2.3"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = x[[sup:2]] + 2x，其中 y 與 x 均隨時間 t 變化。已知當 x = 2 時，[[f:dy¦dt]] = 12。求此時 [[f:dx¦dt]] 的值。",
+        "options": null,
+        "answer": "2",
+        "steps": [
+          "[[f:dy¦dx]] = 2x + 2，當 x = 2 時 [[f:dy¦dx]] = 6。[1M]",
+          "由鏈式法則 [[f:dy¦dt]] = [[f:dy¦dx]] · [[f:dx¦dt]]，代入得 12 = 6 · [[f:dx¦dt]]。[2M]",
+          "解得 [[f:dx¦dt]] = 2。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = x[[sup:2]] + 2x, where both y and x vary with time t. When x = 2, [[f:dy¦dt]] = 12. Find [[f:dx¦dt]] at this instant.",
+        "options": null,
+        "answer": "2",
+        "steps": [
+          "[[f:dy¦dx]] = 2x + 2, so when x = 2, [[f:dy¦dx]] = 6. [1M]",
+          "By the chain rule, [[f:dy¦dt]] = [[f:dy¦dx]] · [[f:dx¦dt]]; substituting gives 12 = 6 · [[f:dx¦dt]]. [2M]",
+          "Solving yields [[f:dx¦dt]] = 2. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D2.3-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D2.3",
+      "tags": [
+        "M1D2.3"
+      ],
+      "l3_tab_id": "M1DIF-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = e[[sup:3x]]，其中 x 隨時間 t 變化，且 [[f:dx¦dt]] = 2。\n(a) 求當 x = 0 時 [[f:dy¦dt]] 的值。\n(b) 求當 x = 1 時 [[f:dy¦dt]] 的值（以 e 表示）。",
+        "options": null,
+        "answer": "(a) 6; (b) 6e[[sup:3]]",
+        "steps": [
+          "[[f:dy¦dx]] = 3e[[sup:3x]]。[1M]",
+          "(a) 當 x = 0 時，[[f:dy¦dx]] = 3e[[sup:0]] = 3。[1M]",
+          "由鏈式法則 [[f:dy¦dt]] = [[f:dy¦dx]] · [[f:dx¦dt]] = 3 × 2 = 6。[1A]",
+          "(b) 當 x = 1 時，[[f:dy¦dx]] = 3e[[sup:3]]。[1M]",
+          "由鏈式法則 [[f:dy¦dt]] = 3e[[sup:3]] × 2 = 6e[[sup:3]]。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = e[[sup:3x]], where x varies with time t and [[f:dx¦dt]] = 2.\n(a) Find [[f:dy¦dt]] when x = 0.\n(b) Find [[f:dy¦dt]] when x = 1, giving the answer in terms of e.",
+        "options": null,
+        "answer": "(a) 6; (b) 6e[[sup:3]]",
+        "steps": [
+          "[[f:dy¦dx]] = 3e[[sup:3x]]. [1M]",
+          "(a) When x = 0, [[f:dy¦dx]] = 3e[[sup:0]] = 3. [1M]",
+          "By the chain rule, [[f:dy¦dt]] = [[f:dy¦dx]] · [[f:dx¦dt]] = 3 × 2 = 6. [1A]",
+          "(b) When x = 1, [[f:dy¦dx]] = 3e[[sup:3]]. [1M]",
+          "By the chain rule, [[f:dy¦dt]] = 3e[[sup:3]] × 2 = 6e[[sup:3]]. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.1-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.1",
+      "tags": [
+        "M1D3.1"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 [[f:d¦dx]](e[[sup:3x]])。",
+        "options": {
+          "A": "3e[[sup:3x]]",
+          "B": "e[[sup:3x]]",
+          "C": "3x e[[sup:3x]]",
+          "D": "e[[sup:3x]]ln 3"
+        },
+        "answer": "A",
+        "steps": [
+          "設 u = 3x，則 [[f:du¦dx]] = 3。[1M]",
+          "由 [[f:d¦dx]](e[[sup:u]]) = u'e[[sup:u]]，得 [[f:d¦dx]](e[[sup:3x]]) = 3e[[sup:3x]]，選 A。[1A]"
+        ],
+        "common_trap": "B：漏乘指數 3x 的導數 3，僅保留 e[[sup:3x]]；C：誤將變量 x 併入鏈式係數，得多出 x 之 3x e[[sup:3x]]；D：誤用 a[[sup:x]] 公式 a[[sup:x]]ln a，錯寫成 e[[sup:3x]]ln 3",
+        "distractor_notes": {
+          "B": "漏乘指數 3x 的導數 3，僅保留 e[[sup:3x]]",
+          "C": "誤將變量 x 併入鏈式係數，得多出 x 之 3x e[[sup:3x]]",
+          "D": "誤用 a[[sup:x]] 公式 a[[sup:x]]ln a，錯寫成 e[[sup:3x]]ln 3"
+        }
+      },
+      "emi": {
+        "stem": "Find the derivative of e[[sup:3x]] with respect to x.",
+        "options": {
+          "A": "3e[[sup:3x]]",
+          "B": "e[[sup:3x]]",
+          "C": "3x e[[sup:3x]]",
+          "D": "e[[sup:3x]]ln 3"
+        },
+        "answer": "A",
+        "steps": [
+          "Let u = 3x, then [[f:du¦dx]] = 3. [1M]",
+          "Since [[f:d¦dx]](e[[sup:u]]) = u'e[[sup:u]], we have [[f:d¦dx]](e[[sup:3x]]) = 3e[[sup:3x]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.1-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.1",
+      "tags": [
+        "M1D3.1"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = e[[sup:2x]] + e[[sup:-x]]，求 [[f:dy¦dx]]。",
+        "options": null,
+        "answer": "dy/dx = 2e[[sup:2x]] - e[[sup:-x]]",
+        "steps": [
+          "逐項求導：[[f:d¦dx]](e[[sup:2x]]) = 2e[[sup:2x]]。[1M]",
+          "[[f:d¦dx]](e[[sup:-x]]) = -e[[sup:-x]]。[1M]",
+          "故 [[f:dy¦dx]] = 2e[[sup:2x]] - e[[sup:-x]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given y = e[[sup:2x]] + e[[sup:-x]], find [[f:dy¦dx]].",
+        "options": null,
+        "answer": "dy/dx = 2e[[sup:2x]] - e[[sup:-x]]",
+        "steps": [
+          "Differentiate term by term: [[f:d¦dx]](e[[sup:2x]]) = 2e[[sup:2x]]. [1M]",
+          "[[f:d¦dx]](e[[sup:-x]]) = -e[[sup:-x]]. [1M]",
+          "Hence [[f:dy¦dx]] = 2e[[sup:2x]] - e[[sup:-x]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.1-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.1",
+      "tags": [
+        "M1D3.1"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = 10[[sup:x]]。求 [[f:dy¦dx]]，並由此計算 x = 0 時 [[f:dy¦dx]] 之值。",
+        "options": null,
+        "answer": "dy/dx|_{x=0} = ln 10",
+        "steps": [
+          "由 [[f:d¦dx]](a[[sup:x]]) = a[[sup:x]]ln a，得 [[f:dy¦dx]] = 10[[sup:x]]ln 10。[1M]",
+          "代入 x = 0：[[f:dy¦dx]] = 10[[sup:0]]ln 10 = ln 10。[1M]",
+          "故 [[eval:[[f:dy¦dx]]¦x=0¦]]= ln 10。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = 10[[sup:x]]. Find [[f:dy¦dx]] and hence evaluate it at x = 0.",
+        "options": null,
+        "answer": "dy/dx|_{x=0} = ln 10",
+        "steps": [
+          "Using [[f:d¦dx]](a[[sup:x]]) = a[[sup:x]]ln a, we have [[f:dy¦dx]] = 10[[sup:x]]ln 10. [1M]",
+          "Substituting x = 0: [[f:dy¦dx]] = 10[[sup:0]]ln 10 = ln 10. [1M]",
+          "Hence [[eval:[[f:dy¦dx]]¦x=0¦]]= ln 10. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.1-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.1",
+      "tags": [
+        "M1D3.1"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 [[f:d¦dx]](e[[sup:x[[sup:2]]+1]])。",
+        "options": {
+          "A": "e[[sup:x[[sup:2]]+1]]",
+          "B": "2x e[[sup:x[[sup:2]]+1]]",
+          "C": "(2x+1) e[[sup:x[[sup:2]]]]",
+          "D": "2 e[[sup:x[[sup:2]]+1]]"
+        },
+        "answer": "B",
+        "steps": [
+          "設 u = x[[sup:2]] + 1，則 [[f:du¦dx]] = 2x。[1M]",
+          "故 [[f:d¦dx]](e[[sup:x[[sup:2]]+1]]) = 2x e[[sup:x[[sup:2]]+1]]，選 B。[1A]"
+        ],
+        "common_trap": "A：漏乘內函數 x[[sup:2]]+1 之導數，僅保留原式；C：指數求導錯誤（多出常數 1）且指數漏常數項；D：x[[sup:2]] 求導時漏乘 x，得 2 而非 2x",
+        "distractor_notes": {
+          "A": "漏乘內函數 x[[sup:2]]+1 之導數，僅保留原式",
+          "C": "指數求導錯誤（多出常數 1）且指數漏常數項",
+          "D": "x[[sup:2]] 求導時漏乘 x，得 2 而非 2x"
+        }
+      },
+      "emi": {
+        "stem": "Differentiate e[[sup:x[[sup:2]]+1]] with respect to x.",
+        "options": {
+          "A": "e[[sup:x[[sup:2]]+1]]",
+          "B": "2x e[[sup:x[[sup:2]]+1]]",
+          "C": "(2x+1) e[[sup:x[[sup:2]]]]",
+          "D": "2 e[[sup:x[[sup:2]]+1]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Let u = x[[sup:2]] + 1, then [[f:du¦dx]] = 2x. [1M]",
+          "Hence [[f:d¦dx]](e[[sup:x[[sup:2]]+1]]) = 2x e[[sup:x[[sup:2]]+1]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.1-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.1",
+      "tags": [
+        "M1D3.1"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 [[f:d¦dx]](3[[sup:2x]])。",
+        "options": {
+          "A": "3[[sup:2x]]ln 3",
+          "B": "2· 3[[sup:2x]]",
+          "C": "2· 3[[sup:2x]]ln 3",
+          "D": "3[[sup:2x]]ln 2"
+        },
+        "answer": "C",
+        "steps": [
+          "設 u = 2x，則 [[f:du¦dx]] = 2，且 [[f:d¦dx]](3[[sup:u]]) = 3[[sup:u]]ln 3。[1M]",
+          "由鏈式法則得 [[f:d¦dx]](3[[sup:2x]]) = 2· 3[[sup:2x]]ln 3，選 C。[1A]"
+        ],
+        "common_trap": "A：漏乘內函數 2x 之導數 2；B：漏乘 ln 3，僅保留鏈式係數 2；D：誤用 ln 2（取自係數 2）而非 ln 3（底數）",
+        "distractor_notes": {
+          "A": "漏乘內函數 2x 之導數 2",
+          "B": "漏乘 ln 3，僅保留鏈式係數 2",
+          "D": "誤用 ln 2（取自係數 2）而非 ln 3（底數）"
+        }
+      },
+      "emi": {
+        "stem": "Find [[f:d¦dx]](3[[sup:2x]]).",
+        "options": {
+          "A": "3[[sup:2x]]ln 3",
+          "B": "2· 3[[sup:2x]]",
+          "C": "2· 3[[sup:2x]]ln 3",
+          "D": "3[[sup:2x]]ln 2"
+        },
+        "answer": "C",
+        "steps": [
+          "Let u = 2x, then [[f:du¦dx]] = 2, and [[f:d¦dx]](3[[sup:u]]) = 3[[sup:u]]ln 3. [1M]",
+          "By the chain rule, [[f:d¦dx]](3[[sup:2x]]) = 2· 3[[sup:2x]]ln 3, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.1-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.1",
+      "tags": [
+        "M1D3.1"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = e[[sup:4x]] - 3· 2[[sup:x]]。求 [[f:dy¦dx]]，並由此計算 x = 0 時 [[f:dy¦dx]] 之值。",
+        "options": null,
+        "answer": "dy/dx|_{x=0} = 4 - 3 ln 2",
+        "steps": [
+          "求第一項：[[f:d¦dx]](e[[sup:4x]]) = 4e[[sup:4x]]。[1M]",
+          "求第二項：[[f:d¦dx]](2[[sup:x]]) = 2[[sup:x]]ln 2。[1M]",
+          "組合得 [[f:dy¦dx]] = 4e[[sup:4x]] - 3· 2[[sup:x]]ln 2。[1M]",
+          "代入 x = 0：[[f:dy¦dx]] = 4· 1 - 3· 1· ln 2 = 4 - 3 ln 2。[1M]",
+          "故 [[eval:[[f:dy¦dx]]¦x=0¦]]= 4 - 3 ln 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given y = e[[sup:4x]] - 3· 2[[sup:x]], find [[f:dy¦dx]] and hence evaluate it at x = 0.",
+        "options": null,
+        "answer": "dy/dx|_{x=0} = 4 - 3 ln 2",
+        "steps": [
+          "Differentiate the first term: [[f:d¦dx]](e[[sup:4x]]) = 4e[[sup:4x]]. [1M]",
+          "Differentiate the second term: [[f:d¦dx]](2[[sup:x]]) = 2[[sup:x]]ln 2. [1M]",
+          "Combining gives [[f:dy¦dx]] = 4e[[sup:4x]] - 3· 2[[sup:x]]ln 2. [1M]",
+          "Substituting x = 0: [[f:dy¦dx]] = 4· 1 - 3· 1· ln 2 = 4 - 3 ln 2. [1M]",
+          "Hence [[eval:[[f:dy¦dx]]¦x=0¦]]= 4 - 3 ln 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.1-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.1",
+      "tags": [
+        "M1D3.1"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = e[[sup:x]]· 4[[sup:x]]。利用積法則求 f'(x)，並求曲線 y = f(x) 在 x = 0 處之切線方程。",
+        "options": null,
+        "answer": "y = (1 + ln 4)x + 1",
+        "steps": [
+          "由積法則：f'(x) = e[[sup:x]]· [[f:d¦dx]](4[[sup:x]]) + 4[[sup:x]]· [[f:d¦dx]](e[[sup:x]])。[1M]",
+          "[[f:d¦dx]](e[[sup:x]]) = e[[sup:x]]。[1M]",
+          "[[f:d¦dx]](4[[sup:x]]) = 4[[sup:x]]ln 4。[1M]",
+          "代入得 f'(x) = e[[sup:x]]· 4[[sup:x]]ln 4 + 4[[sup:x]]· e[[sup:x]] = e[[sup:x]] 4[[sup:x]](1 + ln 4)。[1M]",
+          "計算 f(0) = e[[sup:0]]· 4[[sup:0]] = 1，f'(0) = 1·(1 + ln 4) = 1 + ln 4。[1M]",
+          "切線方程為 y - 1 = (1 + ln 4)(x - 0)，即 y = (1 + ln 4)x + 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = e[[sup:x]]· 4[[sup:x]]. Using the product rule, find f'(x) and the equation of the tangent to the curve y = f(x) at x = 0.",
+        "options": null,
+        "answer": "y = (1 + ln 4)x + 1",
+        "steps": [
+          "By the product rule: f'(x) = e[[sup:x]]· [[f:d¦dx]](4[[sup:x]]) + 4[[sup:x]]· [[f:d¦dx]](e[[sup:x]]). [1M]",
+          "[[f:d¦dx]](e[[sup:x]]) = e[[sup:x]]. [1M]",
+          "[[f:d¦dx]](4[[sup:x]]) = 4[[sup:x]]ln 4. [1M]",
+          "Substituting gives f'(x) = e[[sup:x]]· 4[[sup:x]]ln 4 + 4[[sup:x]]· e[[sup:x]] = e[[sup:x]] 4[[sup:x]](1 + ln 4). [1M]",
+          "Compute f(0) = e[[sup:0]]· 4[[sup:0]] = 1 and f'(0) = 1·(1 + ln 4) = 1 + ln 4. [1M]",
+          "The tangent is y - 1 = (1 + ln 4)(x - 0), i.e. y = (1 + ln 4)x + 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.2-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.2",
+      "tags": [
+        "M1D3.2"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = ln(x[[sup:4]] · x[[sup:3]])（其中 x > 0），求 [[f:dy¦dx]]。",
+        "options": {
+          "A": "[[f:7¦x]]",
+          "B": "[[f:12¦x]]",
+          "C": "[[f:1¦x]]",
+          "D": "[[f:7¦x[[sup:7]]]]"
+        },
+        "answer": "A",
+        "steps": [
+          "利用對數律拆項：ln(x[[sup:4]] · x[[sup:3]]) = ln(x[[sup:7]]) = 7 ln x。[1M]",
+          "求導得 [[f:dy¦dx]] = [[f:7¦x]]，故選 A。[1A]"
+        ],
+        "common_trap": "B：把兩個指數相乘成 4 × 3 = 12；C：未先合併指數，誤認導數為 [[f:1¦x]]；D：誤用鏈式法則，多除一次 x",
+        "distractor_notes": {
+          "B": "把兩個指數相乘成 4 × 3 = 12",
+          "C": "未先合併指數，誤認導數為 [[f:1¦x]]",
+          "D": "誤用鏈式法則，多除一次 x"
+        }
+      },
+      "emi": {
+        "stem": "Let y = ln(x[[sup:4]] · x[[sup:3]]) where x > 0. Find [[f:dy¦dx]].",
+        "options": {
+          "A": "[[f:7¦x]]",
+          "B": "[[f:12¦x]]",
+          "C": "[[f:1¦x]]",
+          "D": "[[f:7¦x[[sup:7]]]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Using log laws: ln(x[[sup:4]] · x[[sup:3]]) = ln(x[[sup:7]]) = 7 ln x. [1M]",
+          "Differentiating gives [[f:dy¦dx]] = [[f:7¦x]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.2-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.2",
+      "tags": [
+        "M1D3.2"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = ln(x[[sup:2]] [[r:x]])（x > 0）。先用對數律化簡，再求 [[f:dy¦dx]]。",
+        "options": null,
+        "answer": "5/(2x)",
+        "steps": [
+          "拆項：ln(x[[sup:2]] [[r:x]]) = 2 ln x + [[f:1¦2]] ln x = [[f:5¦2]] ln x。[1M]",
+          "求導：[[f:dy¦dx]] = [[f:5¦2]] · [[f:1¦x]]。[1M]",
+          "故 [[f:dy¦dx]] = [[f:5¦2x]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = ln(x[[sup:2]] [[r:x]]) with x > 0. Simplify using log laws first, then find [[f:dy¦dx]].",
+        "options": null,
+        "answer": "5/(2x)",
+        "steps": [
+          "Split: ln(x[[sup:2]] [[r:x]]) = 2 ln x + [[f:1¦2]] ln x = [[f:5¦2]] ln x. [1M]",
+          "Differentiate: [[f:dy¦dx]] = [[f:5¦2]] · [[f:1¦x]]. [1M]",
+          "Hence [[f:dy¦dx]] = [[f:5¦2x]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.2-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.2",
+      "tags": [
+        "M1D3.2"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = ln(e[[sup:x]] · x[[sup:2]])（x > 0），求 [[f:dy¦dx]]。",
+        "options": {
+          "A": "1 + [[f:2¦x]]",
+          "B": "[[f:2¦x]]",
+          "C": "1 + [[f:2¦x[[sup:2]]]]",
+          "D": "x + [[f:2¦x]]"
+        },
+        "answer": "A",
+        "steps": [
+          "拆項：ln(e[[sup:x]] · x[[sup:2]]) = ln(e[[sup:x]]) + ln(x[[sup:2]]) = x + 2 ln x。[1M]",
+          "求導得 [[f:dy¦dx]] = 1 + [[f:2¦x]]，故選 A。[1A]"
+        ],
+        "common_trap": "B：誤把 ln(e[[sup:x]]) 視為常數 ＄ln(e) = 1，未對其求導；C：誤把 2 ln x 的導數求成 [[f:2¦x[[sup:2]]]]；D：展開正確但未對 x 項求導",
+        "distractor_notes": {
+          "B": "誤把 ln(e[[sup:x]]) 視為常數 ＄ln(e) = 1，未對其求導",
+          "C": "誤把 2 ln x 的導數求成 [[f:2¦x[[sup:2]]]]",
+          "D": "展開正確但未對 x 項求導"
+        }
+      },
+      "emi": {
+        "stem": "Determine [[f:dy¦dx]] given y = ln(e[[sup:x]] · x[[sup:2]]) where x > 0.",
+        "options": {
+          "A": "1 + [[f:2¦x]]",
+          "B": "[[f:2¦x]]",
+          "C": "1 + [[f:2¦x[[sup:2]]]]",
+          "D": "x + [[f:2¦x]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Split: ln(e[[sup:x]] · x[[sup:2]]) = ln(e[[sup:x]]) + ln(x[[sup:2]]) = x + 2 ln x. [1M]",
+          "Differentiating gives [[f:dy¦dx]] = 1 + [[f:2¦x]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.2-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.2",
+      "tags": [
+        "M1D3.2"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = ln(x[[sup:2]] (x+1)[[sup:3]])（x > 0）。先用對數律拆項，再求 [[f:dy¦dx]]。",
+        "options": null,
+        "answer": "2/x + 3/(x+1)",
+        "steps": [
+          "拆項：ln(x[[sup:2]] (x+1)[[sup:3]]) = 2 ln x + 3 ln(x+1)。[1M]",
+          "求 2 ln x 的導數：[[f:2¦x]]。[1M]",
+          "求 3 ln(x+1) 的導數：[[f:3¦x+1]]。[1M]",
+          "合併得 [[f:dy¦dx]] = [[f:2¦x]] + [[f:3¦x+1]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = ln(x[[sup:2]] (x+1)[[sup:3]]) with x > 0. Split using log laws first, then find [[f:dy¦dx]].",
+        "options": null,
+        "answer": "2/x + 3/(x+1)",
+        "steps": [
+          "Split: ln(x[[sup:2]] (x+1)[[sup:3]]) = 2 ln x + 3 ln(x+1). [1M]",
+          "Differentiate 2 ln x: [[f:2¦x]]. [1M]",
+          "Differentiate 3 ln(x+1): [[f:3¦x+1]]. [1M]",
+          "Combine: [[f:dy¦dx]] = [[f:2¦x]] + [[f:3¦x+1]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.2-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.2",
+      "tags": [
+        "M1D3.2"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = ln([[f:(x+1)[[sup:2]]¦x[[sup:3]]]])（x > 0），求 [[f:dy¦dx]]。",
+        "options": {
+          "A": "[[f:2¦x+1]] + [[f:3¦x]]",
+          "B": "[[f:2¦x+1]] - [[f:3¦x[[sup:2]]]]",
+          "C": "[[f:2¦x+1]] - [[f:3¦x]]",
+          "D": "2 ln(x+1) - [[f:3¦x]]"
+        },
+        "answer": "C",
+        "steps": [
+          "拆項：ln([[f:(x+1)[[sup:2]]¦x[[sup:3]]]]) = 2 ln(x+1) - 3 ln x。[1M]",
+          "求導得 [[f:dy¦dx]] = [[f:2¦x+1]] - [[f:3¦x]]，故選 C。[1A]"
+        ],
+        "common_trap": "A：第二項符號錯誤，誤把減寫成加；B：誤對 ln x 套用冪次法則，多除一次 x；D：第一項 ln(x+1) 未求導，僅第二項正確",
+        "distractor_notes": {
+          "A": "第二項符號錯誤，誤把減寫成加",
+          "B": "誤對 ln x 套用冪次法則，多除一次 x",
+          "D": "第一項 ln(x+1) 未求導，僅第二項正確"
+        }
+      },
+      "emi": {
+        "stem": "Let y = ln([[f:(x+1)[[sup:2]]¦x[[sup:3]]]]) where x > 0. Find [[f:dy¦dx]].",
+        "options": {
+          "A": "[[f:2¦x+1]] + [[f:3¦x]]",
+          "B": "[[f:2¦x+1]] - [[f:3¦x[[sup:2]]]]",
+          "C": "[[f:2¦x+1]] - [[f:3¦x]]",
+          "D": "2 ln(x+1) - [[f:3¦x]]"
+        },
+        "answer": "C",
+        "steps": [
+          "Split: ln([[f:(x+1)[[sup:2]]¦x[[sup:3]]]]) = 2 ln(x+1) - 3 ln x. [1M]",
+          "Differentiating gives [[f:dy¦dx]] = [[f:2¦x+1]] - [[f:3¦x]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.2-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.2",
+      "tags": [
+        "M1D3.2"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = ln([[f:(x+1)[[sup:2]]¦x[[r:x[[sup:2]]+1]]]])（x > 0）。先以對數律展開，再求 [[f:dy¦dx]]。",
+        "options": null,
+        "answer": "2/(x+1) - 1/x - x/(x[[sup:2]]+1)",
+        "steps": [
+          "展開：ln([[f:(x+1)[[sup:2]]¦x[[r:x[[sup:2]]+1]]]]) = 2 ln(x+1) - ln x - [[f:1¦2]]ln(x[[sup:2]]+1)。[1M]",
+          "求 2 ln(x+1) 的導數：[[f:2¦x+1]]。[1M]",
+          "求 -ln x 的導數：-[[f:1¦x]]。[1M]",
+          "求 -[[f:1¦2]]ln(x[[sup:2]]+1) 的導數：-[[f:1¦2]] · [[f:2x¦x[[sup:2]]+1]] = -[[f:x¦x[[sup:2]]+1]]。[1M]",
+          "合併：[[f:dy¦dx]] = [[f:2¦x+1]] - [[f:1¦x]] - [[f:x¦x[[sup:2]]+1]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = ln([[f:(x+1)[[sup:2]]¦x[[r:x[[sup:2]]+1]]]]) with x > 0. Expand using log laws, then compute [[f:dy¦dx]].",
+        "options": null,
+        "answer": "2/(x+1) - 1/x - x/(x[[sup:2]]+1)",
+        "steps": [
+          "Expand: ln([[f:(x+1)[[sup:2]]¦x[[r:x[[sup:2]]+1]]]]) = 2 ln(x+1) - ln x - [[f:1¦2]]ln(x[[sup:2]]+1). [1M]",
+          "Differentiate 2 ln(x+1): [[f:2¦x+1]]. [1M]",
+          "Differentiate -ln x: -[[f:1¦x]]. [1M]",
+          "Differentiate -[[f:1¦2]]ln(x[[sup:2]]+1): -[[f:1¦2]] · [[f:2x¦x[[sup:2]]+1]] = -[[f:x¦x[[sup:2]]+1]]. [1M]",
+          "Combine: [[f:dy¦dx]] = [[f:2¦x+1]] - [[f:1¦x]] - [[f:x¦x[[sup:2]]+1]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.2-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.2",
+      "tags": [
+        "M1D3.2"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = ln([[f:x[[sup:2]] [[r:x+1]]¦(x-1)[[sup:3]]]])（x > 1）。先用對數律拆項，求 [[f:dy¦dx]]，並計算 [[eval:[[f:dy¦dx]]¦x=2¦]]。",
+        "options": null,
+        "answer": "dy/dx = 2/x + 1/(2(x+1)) - 3/(x-1); at x=2, -11/6",
+        "steps": [
+          "拆項：ln([[f:x[[sup:2]] [[r:x+1]]¦(x-1)[[sup:3]]]]) = 2 ln x + [[f:1¦2]] ln(x+1) - 3 ln(x-1)。[1M]",
+          "求 2 ln x 的導數：[[f:2¦x]]。[1M]",
+          "求 [[f:1¦2]] ln(x+1) 的導數：[[f:1¦2(x+1)]]。[1M]",
+          "求 -3 ln(x-1) 的導數：-[[f:3¦x-1]]。[1M]",
+          "合併：[[f:dy¦dx]] = [[f:2¦x]] + [[f:1¦2(x+1)]] - [[f:3¦x-1]]。[1M]",
+          "代入 x=2：1 + [[f:1¦6]] - 3 = -[[f:11¦6]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = ln([[f:x[[sup:2]] [[r:x+1]]¦(x-1)[[sup:3]]]]) with x > 1. Split using log laws, find [[f:dy¦dx]], and evaluate [[eval:[[f:dy¦dx]]¦x=2¦]].",
+        "options": null,
+        "answer": "dy/dx = 2/x + 1/(2(x+1)) - 3/(x-1); at x=2, -11/6",
+        "steps": [
+          "Split: ln([[f:x[[sup:2]] [[r:x+1]]¦(x-1)[[sup:3]]]]) = 2 ln x + [[f:1¦2]] ln(x+1) - 3 ln(x-1). [1M]",
+          "Differentiate 2 ln x: [[f:2¦x]]. [1M]",
+          "Differentiate [[f:1¦2]] ln(x+1): [[f:1¦2(x+1)]]. [1M]",
+          "Differentiate -3 ln(x-1): -[[f:3¦x-1]]. [1M]",
+          "Combine: [[f:dy¦dx]] = [[f:2¦x]] + [[f:1¦2(x+1)]] - [[f:3¦x-1]]. [1M]",
+          "Substitute x=2: 1 + [[f:1¦6]] - 3 = -[[f:11¦6]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.3-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.3",
+      "tags": [
+        "M1D3.3"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x e[[sup:-x]]，求 f'(x)。",
+        "options": {
+          "A": "e[[sup:-x]](1 - x)",
+          "B": "e[[sup:-x]](x - 1)",
+          "C": "e[[sup:-x]]",
+          "D": "-e[[sup:-x]]"
+        },
+        "answer": "A",
+        "steps": [
+          "運用乘積法則：f'(x) = [[f:d¦dx]](x)· e[[sup:-x]] + x· [[f:d¦dx]](e[[sup:-x]])。[1M]",
+          "代簡得 f'(x) = e[[sup:-x]] + x(-e[[sup:-x]]) = e[[sup:-x]](1 - x)，選 A。[1A]"
+        ],
+        "common_trap": "B：第二項指數鏈式符號寫反，誤得 +x e[[sup:-x]]；C：只對 x 求導而漏乘第二項；D：誤以為 e[[sup:-x]] 對 x 求導為 -e[[sup:-x]] 後漏加首項",
+        "distractor_notes": {
+          "B": "第二項指數鏈式符號寫反，誤得 +x e[[sup:-x]]",
+          "C": "只對 x 求導而漏乘第二項",
+          "D": "誤以為 e[[sup:-x]] 對 x 求導為 -e[[sup:-x]] 後漏加首項"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x e[[sup:-x]]. Find f'(x).",
+        "options": {
+          "A": "e[[sup:-x]](1 - x)",
+          "B": "e[[sup:-x]](x - 1)",
+          "C": "e[[sup:-x]]",
+          "D": "-e[[sup:-x]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Apply the product rule: f'(x) = [[f:d¦dx]](x)· e[[sup:-x]] + x· [[f:d¦dx]](e[[sup:-x]]). [1M]",
+          "Simplify: f'(x) = e[[sup:-x]] + x(-e[[sup:-x]]) = e[[sup:-x]](1 - x), so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.3-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.3",
+      "tags": [
+        "M1D3.3"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:2]] ln x（x > 0），求 f'(x)。",
+        "options": {
+          "A": "2x ln x",
+          "B": "x(2 ln x + 1)",
+          "C": "x",
+          "D": "2x ln x + x[[sup:2]]"
+        },
+        "answer": "B",
+        "steps": [
+          "乘積法則：f'(x) = 2x ln x + x[[sup:2]] · [[f:1¦x]]。[1M]",
+          "代簡得 f'(x) = 2x ln x + x = x(2 ln x + 1)，選 B。[1A]"
+        ],
+        "common_trap": "A：漏加鏈式後的第二項 x[[sup:2]] · [[f:1¦x]]；C：誤把 ln x 對 x 求導為 [[f:1¦x]] 後與 x[[sup:2]] 相約漏乘積；D：誤以為 ln x 對 x 求導為 1，未除以 x",
+        "distractor_notes": {
+          "A": "漏加鏈式後的第二項 x[[sup:2]] · [[f:1¦x]]",
+          "C": "誤把 ln x 對 x 求導為 [[f:1¦x]] 後與 x[[sup:2]] 相約漏乘積",
+          "D": "誤以為 ln x 對 x 求導為 1，未除以 x"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:2]] ln x for x > 0. Find f'(x).",
+        "options": {
+          "A": "2x ln x",
+          "B": "x(2 ln x + 1)",
+          "C": "x",
+          "D": "2x ln x + x[[sup:2]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Product rule: f'(x) = 2x ln x + x[[sup:2]] · [[f:1¦x]]. [1M]",
+          "Simplify to f'(x) = 2x ln x + x = x(2 ln x + 1), so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.3-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.3",
+      "tags": [
+        "M1D3.3"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:2]] e[[sup:-2x]]，求 f'(x) 並以因式分解式表示。",
+        "options": null,
+        "answer": "f'(x) = 2x e[[sup:-2x]](1 - x)",
+        "steps": [
+          "乘積法則：f'(x) = 2x e[[sup:-2x]] + x[[sup:2]](-2e[[sup:-2x]])。[1M]",
+          "代簡得 f'(x) = 2x e[[sup:-2x]] - 2x[[sup:2]] e[[sup:-2x]]。[1M]",
+          "因式分解得 f'(x) = 2x e[[sup:-2x]](1 - x)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:2]] e[[sup:-2x]]. Find f'(x) and express it in factorised form.",
+        "options": null,
+        "answer": "f'(x) = 2x e[[sup:-2x]](1 - x)",
+        "steps": [
+          "Product rule: f'(x) = 2x e[[sup:-2x]] + x[[sup:2]](-2e[[sup:-2x]]). [1M]",
+          "Simplify: f'(x) = 2x e[[sup:-2x]] - 2x[[sup:2]] e[[sup:-2x]]. [1M]",
+          "Factorising gives f'(x) = 2x e[[sup:-2x]](1 - x). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.3-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.3",
+      "tags": [
+        "M1D3.3"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x e[[sup:-x]]，求 f(x) 的駐點坐標。",
+        "options": {
+          "A": "(1, [[f:1¦e]])",
+          "B": "(1, e)",
+          "C": "(-1, e)",
+          "D": "(1, -[[f:1¦e]])"
+        },
+        "answer": "A",
+        "steps": [
+          "由 f'(x) = e[[sup:-x]](1 - x) = 0，因 e[[sup:-x]] > 0，得 x = 1。[1M]",
+          "代回 f(1) = 1 · e[[sup:-1]] = [[f:1¦e]]，駐點為 (1, [[f:1¦e]])，選 A。[1A]"
+        ],
+        "common_trap": "B：把 e[[sup:-1]] 誤算為 e，指數符號反轉；C：解 x = -1 並誤用 e[[sup:1]] = e，符號雙重出錯；D：正確 x 但 f(1) 取負值，誤認 e[[sup:-1]] 為 -[[f:1¦e]]",
+        "distractor_notes": {
+          "B": "把 e[[sup:-1]] 誤算為 e，指數符號反轉",
+          "C": "解 x = -1 並誤用 e[[sup:1]] = e，符號雙重出錯",
+          "D": "正確 x 但 f(1) 取負值，誤認 e[[sup:-1]] 為 -[[f:1¦e]]"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x e[[sup:-x]]. Determine the coordinates of the stationary point of f(x).",
+        "options": {
+          "A": "(1, [[f:1¦e]])",
+          "B": "(1, e)",
+          "C": "(-1, e)",
+          "D": "(1, -[[f:1¦e]])"
+        },
+        "answer": "A",
+        "steps": [
+          "Set f'(x) = e[[sup:-x]](1 - x) = 0; since e[[sup:-x]] > 0, we have x = 1. [1M]",
+          "Substitute: f(1) = 1 · e[[sup:-1]] = [[f:1¦e]], so the stationary point is (1, [[f:1¦e]]), hence A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.3-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.3",
+      "tags": [
+        "M1D3.3"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:e[[sup:3x]]¦x + 1]]（x ≠ -1），求 f'(x) 並以因式分解式表示。",
+        "options": null,
+        "answer": "f'(x) = e[[sup:3x]](3x + 2) / (x + 1)[[sup:2]]",
+        "steps": [
+          "設 u = e[[sup:3x]]，v = x + 1，則 u' = 3e[[sup:3x]]，v' = 1。[1M]",
+          "商法則：f'(x) = [[f:u' v - u v'¦v[[sup:2]]]] = [[f:3e[[sup:3x]](x + 1) - e[[sup:3x]]¦(x + 1)[[sup:2]]]]。[1M]",
+          "分子因式分解：3e[[sup:3x]](x + 1) - e[[sup:3x]] = e[[sup:3x]](3x + 2)。[1M]",
+          "故 f'(x) = [[f:e[[sup:3x]](3x + 2)¦(x + 1)[[sup:2]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:e[[sup:3x]]¦x + 1]] for x ≠ -1. Find f'(x) and express it in factorised form.",
+        "options": null,
+        "answer": "f'(x) = e[[sup:3x]](3x + 2) / (x + 1)[[sup:2]]",
+        "steps": [
+          "Let u = e[[sup:3x]] and v = x + 1, so u' = 3e[[sup:3x]] and v' = 1. [1M]",
+          "Quotient rule: f'(x) = [[f:u' v - u v'¦v[[sup:2]]]] = [[f:3e[[sup:3x]](x + 1) - e[[sup:3x]]¦(x + 1)[[sup:2]]]]. [1M]",
+          "Factorise the numerator: 3e[[sup:3x]](x + 1) - e[[sup:3x]] = e[[sup:3x]](3x + 2). [1M]",
+          "Hence f'(x) = [[f:e[[sup:3x]](3x + 2)¦(x + 1)[[sup:2]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.3-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.3",
+      "tags": [
+        "M1D3.3"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:2]] ln x（x > 0）。求 f'(x)，並求 f(x) 的駐點坐標。",
+        "options": null,
+        "answer": "Stationary point: (e[[sup:-1/2]], -1/(2e))",
+        "steps": [
+          "乘積法則：f'(x) = 2x ln x + x[[sup:2]] · [[f:1¦x]] = 2x ln x + x。[1M]",
+          "因式分解得 f'(x) = x(2 ln x + 1)。[1M]",
+          "令 f'(x) = 0，因 x > 0，故 2 ln x + 1 = 0，得 ln x = -[[f:1¦2]]，即 x = e[[sup:-[[f:1¦2]]]]。[1M]",
+          "代回 f(e[[sup:-[[f:1¦2]]]]) = (e[[sup:-[[f:1¦2]]]])[[sup:2]] ln(e[[sup:-[[f:1¦2]]]]) = e[[sup:-1]]·(-[[f:1¦2]]) = -[[f:1¦2e]]。[1M]",
+          "故駐點為 (e[[sup:-[[f:1¦2]]]], -[[f:1¦2e]])。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:2]] ln x for x > 0. Find f'(x) and determine the coordinates of the stationary point of f(x).",
+        "options": null,
+        "answer": "Stationary point: (e[[sup:-1/2]], -1/(2e))",
+        "steps": [
+          "Product rule: f'(x) = 2x ln x + x[[sup:2]] · [[f:1¦x]] = 2x ln x + x. [1M]",
+          "Factorising: f'(x) = x(2 ln x + 1). [1M]",
+          "Set f'(x) = 0; since x > 0, we have 2 ln x + 1 = 0, so ln x = -[[f:1¦2]], i.e. x = e[[sup:-[[f:1¦2]]]]. [1M]",
+          "Substitute: f(e[[sup:-[[f:1¦2]]]]) = (e[[sup:-[[f:1¦2]]]])[[sup:2]] ln(e[[sup:-[[f:1¦2]]]]) = e[[sup:-1]]·(-[[f:1¦2]]) = -[[f:1¦2e]]. [1M]",
+          "Hence the stationary point is (e[[sup:-[[f:1¦2]]]], -[[f:1¦2e]]). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D3.3-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D3.3",
+      "tags": [
+        "M1D3.3"
+      ],
+      "l3_tab_id": "M1DIF-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = (x + 1) e[[sup:-2x]]。求 f'(x)，並求 f(x) 的駐點坐標及其性質（極大或極小）。",
+        "options": null,
+        "answer": "Stationary point: (-1/2, e/2); it is a maximum",
+        "steps": [
+          "乘積法則：f'(x) = 1· e[[sup:-2x]] + (x + 1)(-2e[[sup:-2x]])。[1M]",
+          "代簡得 f'(x) = e[[sup:-2x]][1 - 2(x + 1)] = e[[sup:-2x]](-2x - 1) = -e[[sup:-2x]](2x + 1)。[1M]",
+          "令 f'(x) = 0，因 e[[sup:-2x]] > 0，得 2x + 1 = 0，即 x = -[[f:1¦2]]。[1M]",
+          "代回 f(-[[f:1¦2]]) = ([[f:1¦2]]) e[[sup:1]] = [[f:e¦2]]，駐點為 (-[[f:1¦2]], [[f:e¦2]])。[1M]",
+          "求二階導數：f''(x) = 2e[[sup:-2x]](2x + 1) - 2e[[sup:-2x]] = 4x e[[sup:-2x]]；代 x = -[[f:1¦2]] 得 f''(-[[f:1¦2]]) = 4(-[[f:1¦2]]) e[[sup:1]] = -2e < 0。[1M]",
+          "因 f'' < 0，故駐點 (-[[f:1¦2]], [[f:e¦2]]) 為極大點。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = (x + 1) e[[sup:-2x]]. Find f'(x), determine the stationary point of f(x), and state its nature (maximum or minimum).",
+        "options": null,
+        "answer": "Stationary point: (-1/2, e/2); it is a maximum",
+        "steps": [
+          "Product rule: f'(x) = 1· e[[sup:-2x]] + (x + 1)(-2e[[sup:-2x]]). [1M]",
+          "Simplify: f'(x) = e[[sup:-2x]][1 - 2(x + 1)] = e[[sup:-2x]](-2x - 1) = -e[[sup:-2x]](2x + 1). [1M]",
+          "Set f'(x) = 0; since e[[sup:-2x]] > 0, we have 2x + 1 = 0, so x = -[[f:1¦2]]. [1M]",
+          "Substitute: f(-[[f:1¦2]]) = ([[f:1¦2]]) e[[sup:1]] = [[f:e¦2]], giving the stationary point (-[[f:1¦2]], [[f:e¦2]]). [1M]",
+          "Second derivative: f''(x) = 2e[[sup:-2x]](2x + 1) - 2e[[sup:-2x]] = 4x e[[sup:-2x]]; at x = -[[f:1¦2]], f''(-[[f:1¦2]]) = 4(-[[f:1¦2]]) e[[sup:1]] = -2e < 0. [1M]",
+          "Since f'' < 0, the stationary point (-[[f:1¦2]], [[f:e¦2]]) is a maximum. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.1-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.1",
+      "tags": [
+        "M1D4.1"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = xe[[sup:x]]。求 f''(x) 並以因式乘積表示。",
+        "options": {
+          "A": "(x+1)e[[sup:x]]",
+          "B": "(x+2)e[[sup:x]]",
+          "C": "(x+3)e[[sup:x]]",
+          "D": "(x-1)e[[sup:x]]"
+        },
+        "answer": "B",
+        "steps": [
+          "由乘積法則，f'(x) = e[[sup:x]] + xe[[sup:x]] = (x+1)e[[sup:x]]。[1M]",
+          "再微分一次，f''(x) = e[[sup:x]] + (x+1)e[[sup:x]] = (x+2)e[[sup:x]]，故選 B。[1A]"
+        ],
+        "common_trap": "A：只求得一階導數便停止，誤將 f'(x) 當作 f''(x)；C：多微分一次，得到三階導數 (x+3)e[[sup:x]]；D：乘積法則運算中出現符號錯誤",
+        "distractor_notes": {
+          "A": "只求得一階導數便停止，誤將 f'(x) 當作 f''(x)",
+          "C": "多微分一次，得到三階導數 (x+3)e[[sup:x]]",
+          "D": "乘積法則運算中出現符號錯誤"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = xe[[sup:x]]. Find f''(x) and express your answer as a product of factors.",
+        "options": {
+          "A": "(x+1)e[[sup:x]]",
+          "B": "(x+2)e[[sup:x]]",
+          "C": "(x+3)e[[sup:x]]",
+          "D": "(x-1)e[[sup:x]]"
+        },
+        "answer": "B",
+        "steps": [
+          "By the product rule, f'(x) = e[[sup:x]] + xe[[sup:x]] = (x+1)e[[sup:x]]. [1M]",
+          "Differentiating once more, f''(x) = e[[sup:x]] + (x+1)e[[sup:x]] = (x+2)e[[sup:x]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.1-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.1",
+      "tags": [
+        "M1D4.1"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若 f(x) = e[[sup:3x]]，求 f''(x)。",
+        "options": {
+          "A": "3e[[sup:3x]]",
+          "B": "6e[[sup:3x]]",
+          "C": "9e[[sup:3x]]",
+          "D": "27e[[sup:3x]]"
+        },
+        "answer": "C",
+        "steps": [
+          "由鏈式法則，f'(x) = 3e[[sup:3x]]。[1M]",
+          "再微分得 f''(x) = 9e[[sup:3x]]，故選 C。[1A]"
+        ],
+        "common_trap": "A：只求一階導數便停止；B：將兩次鏈式係數相加 3 + 3 = 6 而非相乘；D：多微分一次，得到三階導數 27e[[sup:3x]]",
+        "distractor_notes": {
+          "A": "只求一階導數便停止",
+          "B": "將兩次鏈式係數相加 3 + 3 = 6 而非相乘",
+          "D": "多微分一次，得到三階導數 27e[[sup:3x]]"
+        }
+      },
+      "emi": {
+        "stem": "If f(x) = e[[sup:3x]], determine the second derivative f''(x).",
+        "options": {
+          "A": "3e[[sup:3x]]",
+          "B": "6e[[sup:3x]]",
+          "C": "9e[[sup:3x]]",
+          "D": "27e[[sup:3x]]"
+        },
+        "answer": "C",
+        "steps": [
+          "By the chain rule, f'(x) = 3e[[sup:3x]]. [1M]",
+          "Differentiating again gives f''(x) = 9e[[sup:3x]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.1-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.1",
+      "tags": [
+        "M1D4.1"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 x > 0 且 f(x) = x ln x。求 f''(x)。",
+        "options": {
+          "A": "[[f:1¦x]]",
+          "B": "ln x",
+          "C": "-[[f:1¦x[[sup:2]]]]",
+          "D": "[[f:1¦x[[sup:2]]]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由乘積法則，f'(x) = ln x + x · [[f:1¦x]] = ln x + 1。[1M]",
+          "故 f''(x) = [[f:1¦x]]，選 A。[1A]"
+        ],
+        "common_trap": "B：乘積法則中只保留 ln x 一項，遺漏第二項；C：誤將 f'(x) 當作 [[f:1¦x]] 再微分一次；D：符號與冪次同時出錯",
+        "distractor_notes": {
+          "B": "乘積法則中只保留 ln x 一項，遺漏第二項",
+          "C": "誤將 f'(x) 當作 [[f:1¦x]] 再微分一次",
+          "D": "符號與冪次同時出錯"
+        }
+      },
+      "emi": {
+        "stem": "For x > 0, define f(x) = x ln x. What is f''(x)?",
+        "options": {
+          "A": "[[f:1¦x]]",
+          "B": "ln x",
+          "C": "-[[f:1¦x[[sup:2]]]]",
+          "D": "[[f:1¦x[[sup:2]]]]"
+        },
+        "answer": "A",
+        "steps": [
+          "By the product rule, f'(x) = ln x + x · [[f:1¦x]] = ln x + 1. [1M]",
+          "Hence f''(x) = [[f:1¦x]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.1-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.1",
+      "tags": [
+        "M1D4.1"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 x > 0 且 f(x) = (ln x)[[sup:2]]。求 f''(x) 並寫成因式乘積形式。",
+        "options": null,
+        "answer": "f''(x) = 2(1 - ln x) / x[[sup:2]]",
+        "steps": [
+          "由鏈式法則，f'(x) = 2 ln x · [[f:1¦x]] = [[f:2 ln x¦x]]。[1M]",
+          "由商法則，f''(x) = [[f:[[f:2¦x]] · x - 2 ln x · 1¦x[[sup:2]]]] = [[f:2 - 2 ln x¦x[[sup:2]]]]。[1M]",
+          "因式分解得 f''(x) = [[f:2(1 - ln x)¦x[[sup:2]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = (ln x)[[sup:2]] where x > 0, find f''(x) and write it in factorised form.",
+        "options": null,
+        "answer": "f''(x) = 2(1 - ln x) / x[[sup:2]]",
+        "steps": [
+          "By the chain rule, f'(x) = 2 ln x · [[f:1¦x]] = [[f:2 ln x¦x]]. [1M]",
+          "By the quotient rule, f''(x) = [[f:[[f:2¦x]] · x - 2 ln x · 1¦x[[sup:2]]]] = [[f:2 - 2 ln x¦x[[sup:2]]]]. [1M]",
+          "Factorising gives f''(x) = [[f:2(1 - ln x)¦x[[sup:2]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.1-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.1",
+      "tags": [
+        "M1D4.1"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = (x[[sup:2]] + 1)e[[sup:x]]。先求 f'(x)，再求 f''(x) 並以因式乘積表示。",
+        "options": null,
+        "answer": "f''(x) = (x+1)(x+3)e[[sup:x]]",
+        "steps": [
+          "由乘積法則，f'(x) = 2xe[[sup:x]] + (x[[sup:2]]+1)e[[sup:x]] = (x[[sup:2]]+2x+1)e[[sup:x]]。[1M]",
+          "因式分解得 f'(x) = (x+1)[[sup:2]] e[[sup:x]]。[1A]",
+          "再由乘積法則，f''(x) = 2(x+1)e[[sup:x]] + (x+1)[[sup:2]] e[[sup:x]] = (x+1)e[[sup:x]][2 + (x+1)]。[1M]",
+          "化簡得 f''(x) = (x+1)(x+3)e[[sup:x]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = (x[[sup:2]] + 1)e[[sup:x]]. By first finding f'(x), determine f''(x) and express it as a product of factors.",
+        "options": null,
+        "answer": "f''(x) = (x+1)(x+3)e[[sup:x]]",
+        "steps": [
+          "By the product rule, f'(x) = 2xe[[sup:x]] + (x[[sup:2]]+1)e[[sup:x]] = (x[[sup:2]]+2x+1)e[[sup:x]]. [1M]",
+          "Factorising gives f'(x) = (x+1)[[sup:2]] e[[sup:x]]. [1A]",
+          "Applying the product rule again, f''(x) = 2(x+1)e[[sup:x]] + (x+1)[[sup:2]] e[[sup:x]] = (x+1)e[[sup:x]][2 + (x+1)]. [1M]",
+          "Simplifying gives f''(x) = (x+1)(x+3)e[[sup:x]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.1-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.1",
+      "tags": [
+        "M1D4.1"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 x > 0 且 f(x) = x[[sup:3]] ln x。求 f''(x) 並化簡為因式乘積。",
+        "options": null,
+        "answer": "f''(x) = x(6 ln x + 5)",
+        "steps": [
+          "由乘積法則，f'(x) = 3x[[sup:2]] ln x + x[[sup:3]] · [[f:1¦x]] = 3x[[sup:2]] ln x + x[[sup:2]]。[1M]",
+          "提取公因式得 f'(x) = x[[sup:2]](3 ln x + 1)。[1A]",
+          "再由乘積法則，f''(x) = 2x(3 ln x + 1) + x[[sup:2]] · [[f:3¦x]] = 2x(3 ln x + 1) + 3x。[1M]",
+          "因式分解得 f''(x) = x[2(3 ln x + 1) + 3] = x(6 ln x + 5)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "For x > 0, consider f(x) = x[[sup:3]] ln x. Find f''(x) and simplify it into a factorised product.",
+        "options": null,
+        "answer": "f''(x) = x(6 ln x + 5)",
+        "steps": [
+          "By the product rule, f'(x) = 3x[[sup:2]] ln x + x[[sup:3]] · [[f:1¦x]] = 3x[[sup:2]] ln x + x[[sup:2]]. [1M]",
+          "Factorising gives f'(x) = x[[sup:2]](3 ln x + 1). [1A]",
+          "Applying the product rule again, f''(x) = 2x(3 ln x + 1) + x[[sup:2]] · [[f:3¦x]] = 2x(3 ln x + 1) + 3x. [1M]",
+          "Factorising gives f''(x) = x[2(3 ln x + 1) + 3] = x(6 ln x + 5). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.1-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.1",
+      "tags": [
+        "M1D4.1"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = (x[[sup:2]] + 1)e[[sup:-x]]。\n(a) 證明 f'(x) = -e[[sup:-x]](x-1)[[sup:2]]。\n(b) 由此求 f''(x) 並以因式乘積表示。\n(c) 求使 f 的圖像向上凹的 x 值範圍。",
+        "options": null,
+        "answer": "(a) f'(x) = -e[[sup:-x]](x-1)[[sup:2]]; (b) f''(x) = e[[sup:-x]](x-1)(x-3); (c) x < 1 or x > 3",
+        "steps": [
+          "(a) 由乘積法則，f'(x) = 2xe[[sup:-x]] + (x[[sup:2]]+1)(-e[[sup:-x]]) = (2x - x[[sup:2]] - 1)e[[sup:-x]]。[1M]",
+          "因式分解得 f'(x) = -(x[[sup:2]] - 2x + 1)e[[sup:-x]] = -e[[sup:-x]](x-1)[[sup:2]]。[1A]",
+          "(b) 由乘積法則，f''(x) = e[[sup:-x]](x-1)[[sup:2]] + (-e[[sup:-x]]) · 2(x-1) = e[[sup:-x]](x-1)[(x-1) - 2]。[1M]",
+          "化簡得 f''(x) = e[[sup:-x]](x-1)(x-3)。[1A]",
+          "(c) 因 e[[sup:-x]] > 0，f''(x) 的符號由 (x-1)(x-3) 決定；解 f''(x) > 0 得 x < 1 或 x > 3。[1M]",
+          "故圖像在 x < 1 或 x > 3 處向上凹。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = (x[[sup:2]] + 1)e[[sup:-x]].\n(a) Show that f'(x) = -e[[sup:-x]](x-1)[[sup:2]].\n(b) Hence find f''(x) and express it as a product of factors.\n(c) Determine the range of x for which the graph of f is concave upward.",
+        "options": null,
+        "answer": "(a) f'(x) = -e[[sup:-x]](x-1)[[sup:2]]; (b) f''(x) = e[[sup:-x]](x-1)(x-3); (c) x < 1 or x > 3",
+        "steps": [
+          "(a) By the product rule, f'(x) = 2xe[[sup:-x]] + (x[[sup:2]]+1)(-e[[sup:-x]]) = (2x - x[[sup:2]] - 1)e[[sup:-x]]. [1M]",
+          "Factorising gives f'(x) = -(x[[sup:2]] - 2x + 1)e[[sup:-x]] = -e[[sup:-x]](x-1)[[sup:2]]. [1A]",
+          "(b) By the product rule, f''(x) = e[[sup:-x]](x-1)[[sup:2]] + (-e[[sup:-x]]) · 2(x-1) = e[[sup:-x]](x-1)[(x-1) - 2]. [1M]",
+          "Simplifying gives f''(x) = e[[sup:-x]](x-1)(x-3). [1A]",
+          "(c) Since e[[sup:-x]] > 0, the sign of f''(x) is determined by (x-1)(x-3); solving f''(x) > 0 gives x < 1 or x > 3. [1M]",
+          "Hence the graph is concave upward for x < 1 or x > 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.2-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.2",
+      "tags": [
+        "M1D4.2"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = 2x[[sup:3]]。求 y'' - 12x 的值。",
+        "options": {
+          "A": "0",
+          "B": "12x",
+          "C": "6x[[sup:2]]",
+          "D": "6x"
+        },
+        "answer": "A",
+        "steps": [
+          "因 y = 2x[[sup:3]]，故 y' = 6x[[sup:2]]，y'' = 12x。[1M]",
+          "y'' - 12x = 12x - 12x = 0，選 A。[1A]"
+        ],
+        "common_trap": "B：只算出 y'' = 12x 而未減去 12x；C：誤用一階導數 y' = 6x[[sup:2]] 作答；D：計算 y'' 時漏乘係數，得 6x",
+        "distractor_notes": {
+          "B": "只算出 y'' = 12x 而未減去 12x",
+          "C": "誤用一階導數 y' = 6x[[sup:2]] 作答",
+          "D": "計算 y'' 時漏乘係數，得 6x"
+        }
+      },
+      "emi": {
+        "stem": "Let y = 2x[[sup:3]]. Find the value of y'' - 12x.",
+        "options": {
+          "A": "0",
+          "B": "12x",
+          "C": "6x[[sup:2]]",
+          "D": "6x"
+        },
+        "answer": "A",
+        "steps": [
+          "Since y = 2x[[sup:3]], we have y' = 6x[[sup:2]] and y'' = 12x. [1M]",
+          "Thus y'' - 12x = 12x - 12x = 0, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.2-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.2",
+      "tags": [
+        "M1D4.2"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = x[[sup:4]] + 1。求 y'' - 12x[[sup:2]] 的值。",
+        "options": {
+          "A": "24x[[sup:2]]",
+          "B": "0",
+          "C": "12x[[sup:2]]",
+          "D": "4x[[sup:3]]"
+        },
+        "answer": "B",
+        "steps": [
+          "因 y = x[[sup:4]] + 1，故 y' = 4x[[sup:3]]，y'' = 12x[[sup:2]]。[1M]",
+          "y'' - 12x[[sup:2]] = 12x[[sup:2]] - 12x[[sup:2]] = 0，選 B。[1A]"
+        ],
+        "common_trap": "A：誤算 y'' 為 24x[[sup:2]]，例如連續降兩次冪時漏除；C：只算出 y'' = 12x[[sup:2]] 而未減去 12x[[sup:2]]；D：誤用一階導數 y' = 4x[[sup:3]] 作答",
+        "distractor_notes": {
+          "A": "誤算 y'' 為 24x[[sup:2]]，例如連續降兩次冪時漏除",
+          "C": "只算出 y'' = 12x[[sup:2]] 而未減去 12x[[sup:2]]",
+          "D": "誤用一階導數 y' = 4x[[sup:3]] 作答"
+        }
+      },
+      "emi": {
+        "stem": "For y = x[[sup:4]] + 1, evaluate y'' - 12x[[sup:2]].",
+        "options": {
+          "A": "24x[[sup:2]]",
+          "B": "0",
+          "C": "12x[[sup:2]]",
+          "D": "4x[[sup:3]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Since y = x[[sup:4]] + 1, we have y' = 4x[[sup:3]] and y'' = 12x[[sup:2]]. [1M]",
+          "Thus y'' - 12x[[sup:2]] = 12x[[sup:2]] - 12x[[sup:2]] = 0, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.2-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.2",
+      "tags": [
+        "M1D4.2"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若 y = x[[sup:3]] - 2x，則 y'' - 6x 等於",
+        "options": {
+          "A": "6x[[sup:2]]",
+          "B": "6x",
+          "C": "0",
+          "D": "3x[[sup:2]] - 2"
+        },
+        "answer": "C",
+        "steps": [
+          "因 y = x[[sup:3]] - 2x，故 y' = 3x[[sup:2]] - 2，y'' = 6x。[1M]",
+          "y'' - 6x = 6x - 6x = 0，選 C。[1A]"
+        ],
+        "common_trap": "A：誤算 y'' 為 6x[[sup:2]]，未正確降次；B：只算出 y'' = 6x 而未減去 6x；D：誤用一階導數 y' = 3x[[sup:2]] - 2 作答",
+        "distractor_notes": {
+          "A": "誤算 y'' 為 6x[[sup:2]]，未正確降次",
+          "B": "只算出 y'' = 6x 而未減去 6x",
+          "D": "誤用一階導數 y' = 3x[[sup:2]] - 2 作答"
+        }
+      },
+      "emi": {
+        "stem": "If y = x[[sup:3]] - 2x, determine y'' - 6x.",
+        "options": {
+          "A": "6x[[sup:2]]",
+          "B": "6x",
+          "C": "0",
+          "D": "3x[[sup:2]] - 2"
+        },
+        "answer": "C",
+        "steps": [
+          "Since y = x[[sup:3]] - 2x, we have y' = 3x[[sup:2]] - 2 and y'' = 6x. [1M]",
+          "Thus y'' - 6x = 6x - 6x = 0, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.2-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.2",
+      "tags": [
+        "M1D4.2"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = x e[[sup:2x]]。驗證 y'' - 4y' + 4y = 0。",
+        "options": null,
+        "answer": "Verified: y'' - 4y' + 4y = 0",
+        "steps": [
+          "先求 y' = e[[sup:2x]] + 2x e[[sup:2x]] = e[[sup:2x]](1 + 2x)。[1M]",
+          "再求 y'' = 2e[[sup:2x]](1 + 2x) + 2e[[sup:2x]] = e[[sup:2x]](4 + 4x)。[1M]",
+          "代入：y'' - 4y' + 4y = e[[sup:2x]](4 + 4x) - 4e[[sup:2x]](1 + 2x) + 4x e[[sup:2x]]。[1M]",
+          "化簡得 e[[sup:2x]](4 + 4x - 4 - 8x + 4x) = e[[sup:2x]] · 0 = 0，恆等式成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = x e[[sup:2x]]. Verify that y'' - 4y' + 4y = 0.",
+        "options": null,
+        "answer": "Verified: y'' - 4y' + 4y = 0",
+        "steps": [
+          "First, y' = e[[sup:2x]] + 2x e[[sup:2x]] = e[[sup:2x]](1 + 2x). [1M]",
+          "Then, y'' = 2e[[sup:2x]](1 + 2x) + 2e[[sup:2x]] = e[[sup:2x]](4 + 4x). [1M]",
+          "Substituting: y'' - 4y' + 4y = e[[sup:2x]](4 + 4x) - 4e[[sup:2x]](1 + 2x) + 4x e[[sup:2x]]. [1M]",
+          "Simplifying gives e[[sup:2x]](4 + 4x - 4 - 8x + 4x) = e[[sup:2x]] · 0 = 0, so the identity holds. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.2-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.2",
+      "tags": [
+        "M1D4.2"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = e[[sup:x[[sup:2]]]]。驗證 y'' - 2xy' - 2y = 0。",
+        "options": null,
+        "answer": "Verified: y'' - 2xy' - 2y = 0",
+        "steps": [
+          "由鏈式法則，y' = 2x e[[sup:x[[sup:2]]]]。[1M]",
+          "再微分：y'' = 2 e[[sup:x[[sup:2]]]] + 2x · 2x e[[sup:x[[sup:2]]]] = e[[sup:x[[sup:2]]]](2 + 4x[[sup:2]])。[1M]",
+          "代入 y'' - 2xy' - 2y = e[[sup:x[[sup:2]]]](2 + 4x[[sup:2]]) - 2x(2x e[[sup:x[[sup:2]]]]) - 2 e[[sup:x[[sup:2]]]]。[1M]",
+          "化簡得 e[[sup:x[[sup:2]]]](2 + 4x[[sup:2]] - 4x[[sup:2]] - 2) = 0，恆等式成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = e[[sup:x[[sup:2]]]]. Verify that y'' - 2xy' - 2y = 0.",
+        "options": null,
+        "answer": "Verified: y'' - 2xy' - 2y = 0",
+        "steps": [
+          "By the chain rule, y' = 2x e[[sup:x[[sup:2]]]]. [1M]",
+          "Differentiating again: y'' = 2 e[[sup:x[[sup:2]]]] + 2x · 2x e[[sup:x[[sup:2]]]] = e[[sup:x[[sup:2]]]](2 + 4x[[sup:2]]). [1M]",
+          "Substituting: y'' - 2xy' - 2y = e[[sup:x[[sup:2]]]](2 + 4x[[sup:2]]) - 2x(2x e[[sup:x[[sup:2]]]]) - 2 e[[sup:x[[sup:2]]]]. [1M]",
+          "Simplifying gives e[[sup:x[[sup:2]]]](2 + 4x[[sup:2]] - 4x[[sup:2]] - 2) = 0, so the identity holds. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.2-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.2",
+      "tags": [
+        "M1D4.2"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = x[[sup:2]] ln x（x > 0）。驗證 xy' - 2y = x[[sup:2]]。",
+        "options": null,
+        "answer": "Verified: xy' - 2y = x[[sup:2]]",
+        "steps": [
+          "由乘積法則，y' = 2x ln x + x[[sup:2]] · [[f:1¦x]] = 2x ln x + x。[1M]",
+          "代入 xy' - 2y = x(2x ln x + x) - 2x[[sup:2]] ln x = 2x[[sup:2]] ln x + x[[sup:2]] - 2x[[sup:2]] ln x。[1M]",
+          "化簡得 x[[sup:2]]，與右方相等，恆等式成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = x[[sup:2]] ln x (x > 0). Verify that xy' - 2y = x[[sup:2]].",
+        "options": null,
+        "answer": "Verified: xy' - 2y = x[[sup:2]]",
+        "steps": [
+          "By the product rule, y' = 2x ln x + x[[sup:2]] · [[f:1¦x]] = 2x ln x + x. [1M]",
+          "Substituting: xy' - 2y = x(2x ln x + x) - 2x[[sup:2]] ln x = 2x[[sup:2]] ln x + x[[sup:2]] - 2x[[sup:2]] ln x. [1M]",
+          "Simplifying gives x[[sup:2]], which equals the right-hand side, so the identity holds. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.2-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.2",
+      "tags": [
+        "M1D4.2"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = x[[sup:3]] e[[sup:-x]]。先求 y' 與 y''，再驗證 y'' + 2y' + y = 6x e[[sup:-x]]。",
+        "options": null,
+        "answer": "Verified: y'' + 2y' + y = 6x e[[sup:-x]]",
+        "steps": [
+          "由乘積法則，y' = 3x[[sup:2]] e[[sup:-x]] - x[[sup:3]] e[[sup:-x]] = e[[sup:-x]](3x[[sup:2]] - x[[sup:3]])。[1M]",
+          "再微分得 y'' = -e[[sup:-x]](3x[[sup:2]] - x[[sup:3]]) + e[[sup:-x]](6x - 3x[[sup:2]]) = e[[sup:-x]](x[[sup:3]] - 6x[[sup:2]] + 6x)。[2M]",
+          "代入左方：y'' + 2y' + y = e[[sup:-x]](x[[sup:3]] - 6x[[sup:2]] + 6x) + 2e[[sup:-x]](3x[[sup:2]] - x[[sup:3]]) + x[[sup:3]] e[[sup:-x]]。[1M]",
+          "化簡得 e[[sup:-x]][(x[[sup:3]] - 2x[[sup:3]] + x[[sup:3]]) + (-6x[[sup:2]] + 6x[[sup:2]]) + 6x] = e[[sup:-x]] · 6x = 6x e[[sup:-x]]。[1A]",
+          "與右方 6x e[[sup:-x]] 相等，恆等式成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = x[[sup:3]] e[[sup:-x]]. Find y' and y'', then verify that y'' + 2y' + y = 6x e[[sup:-x]].",
+        "options": null,
+        "answer": "Verified: y'' + 2y' + y = 6x e[[sup:-x]]",
+        "steps": [
+          "By the product rule, y' = 3x[[sup:2]] e[[sup:-x]] - x[[sup:3]] e[[sup:-x]] = e[[sup:-x]](3x[[sup:2]] - x[[sup:3]]). [1M]",
+          "Differentiating again: y'' = -e[[sup:-x]](3x[[sup:2]] - x[[sup:3]]) + e[[sup:-x]](6x - 3x[[sup:2]]) = e[[sup:-x]](x[[sup:3]] - 6x[[sup:2]] + 6x). [2M]",
+          "Substituting into the left-hand side: y'' + 2y' + y = e[[sup:-x]](x[[sup:3]] - 6x[[sup:2]] + 6x) + 2e[[sup:-x]](3x[[sup:2]] - x[[sup:3]]) + x[[sup:3]] e[[sup:-x]]. [1M]",
+          "Simplifying gives e[[sup:-x]][(x[[sup:3]] - 2x[[sup:3]] + x[[sup:3]]) + (-6x[[sup:2]] + 6x[[sup:2]]) + 6x] = e[[sup:-x]] · 6x = 6x e[[sup:-x]]. [1A]",
+          "This equals the right-hand side 6x e[[sup:-x]], so the identity holds. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.3-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.3",
+      "tags": [
+        "M1D4.3"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知函數 f(x) = ax[[sup:2]] + bx + 2 滿足 f(2) = 8 及 f'(2) = 7，求 a 及 b。",
+        "options": {
+          "A": "a = 2，b = -1",
+          "B": "a = 1，b = 1",
+          "C": "a = 2，b = 1",
+          "D": "a = 3，b = -3"
+        },
+        "answer": "A",
+        "steps": [
+          "由 f(2) = 8 得 4a + 2b + 2 = 8，即 2a + b = 3；由 f'(2) = 7 得 4a + b = 7，解聯立方程得 a = 2，b = -1。[1M]",
+          "故答案為 A。[1A]"
+        ],
+        "common_trap": "B：僅用 2a + b = 3 任取整數解；C：漏計 b 之負號；D：誤將 f'(2) 之值 7 讀為 9",
+        "distractor_notes": {
+          "B": "僅用 2a + b = 3 任取整數解",
+          "C": "漏計 b 之負號",
+          "D": "誤將 f'(2) 之值 7 讀為 9"
+        }
+      },
+      "emi": {
+        "stem": "Given f(x) = ax[[sup:2]] + bx + 2 satisfies f(2) = 8 and f'(2) = 7, find a and b.",
+        "options": {
+          "A": "a = 2, b = -1",
+          "B": "a = 1, b = 1",
+          "C": "a = 2, b = 1",
+          "D": "a = 3, b = -3"
+        },
+        "answer": "A",
+        "steps": [
+          "From f(2) = 8, 4a + 2b + 2 = 8 so 2a + b = 3; from f'(2) = 7, 4a + b = 7; solving simultaneously gives a = 2, b = -1. [1M]",
+          "Hence A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.3-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.3",
+      "tags": [
+        "M1D4.3"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知函數 f(x) = ae[[sup:x]] + bx 滿足 f(0) = 3 及 f'(0) = 5，求 a 及 b。",
+        "options": {
+          "A": "a = 2，b = 3",
+          "B": "a = 3，b = 2",
+          "C": "a = 5，b = 0",
+          "D": "a = 3，b = 5"
+        },
+        "answer": "B",
+        "steps": [
+          "由 f(0) = 3 得 a + 0 = 3，即 a = 3；由 f'(0) = 5 得 ae[[sup:0]] + b = a + b = 5，代入 a = 3 得 b = 2。[1M]",
+          "故答案為 B。[1A]"
+        ],
+        "common_trap": "A：a 與 b 之值對調；C：僅用 f'(0) = a + b = 5 並設 b = 0；D：誤將 f'(0) = 5 之值直接作為 b",
+        "distractor_notes": {
+          "A": "a 與 b 之值對調",
+          "C": "僅用 f'(0) = a + b = 5 並設 b = 0",
+          "D": "誤將 f'(0) = 5 之值直接作為 b"
+        }
+      },
+      "emi": {
+        "stem": "Given f(x) = ae[[sup:x]] + bx satisfies f(0) = 3 and f'(0) = 5, find a and b.",
+        "options": {
+          "A": "a = 2, b = 3",
+          "B": "a = 3, b = 2",
+          "C": "a = 5, b = 0",
+          "D": "a = 3, b = 5"
+        },
+        "answer": "B",
+        "steps": [
+          "From f(0) = 3, a + 0 = 3 so a = 3; from f'(0) = 5, ae[[sup:0]] + b = a + b = 5; substituting a = 3 gives b = 2. [1M]",
+          "Hence B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.3-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.3",
+      "tags": [
+        "M1D4.3"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知函數 f(x) = a[[r:x]] + b 滿足 f(4) = 5 及 f'(4) = 1，求 a 及 b。",
+        "options": {
+          "A": "a = 2，b = 1",
+          "B": "a = 4，b = 3",
+          "C": "a = 1，b = 3",
+          "D": "a = 4，b = -3"
+        },
+        "answer": "D",
+        "steps": [
+          "由 f(4) = 5 得 2a + b = 5；由 f'(4) = 1 得 [[f:a¦2[[r:4]]]] = [[f:a¦4]] = 1，故 a = 4，代入得 b = -3。[1M]",
+          "故答案為 D。[1A]"
+        ],
+        "common_trap": "A：誤將 f'(4) = [[f:a¦4]] 計為 [[f:a¦2]]，得 a = 2；B：漏計 b 之負號；C：僅用 2a + b = 5 任取一解",
+        "distractor_notes": {
+          "A": "誤將 f'(4) = [[f:a¦4]] 計為 [[f:a¦2]]，得 a = 2",
+          "B": "漏計 b 之負號",
+          "C": "僅用 2a + b = 5 任取一解"
+        }
+      },
+      "emi": {
+        "stem": "Given f(x) = a[[r:x]] + b satisfies f(4) = 5 and f'(4) = 1, find a and b.",
+        "options": {
+          "A": "a = 2, b = 1",
+          "B": "a = 4, b = 3",
+          "C": "a = 1, b = 3",
+          "D": "a = 4, b = -3"
+        },
+        "answer": "D",
+        "steps": [
+          "From f(4) = 5, 2a + b = 5; from f'(4) = 1, [[f:a¦2[[r:4]]]] = [[f:a¦4]] = 1, so a = 4 and substituting back gives b = -3. [1M]",
+          "Hence D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.3-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.3",
+      "tags": [
+        "M1D4.3"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知函數 f(x) = a ln x + bx 滿足 f(1) = 2 及 f'(2) = 3，求 a 及 b。",
+        "options": null,
+        "answer": "a = 2, b = 2",
+        "steps": [
+          "f(1) = a ln 1 + b = 0 + b = 2，故 b = 2。[1M]",
+          "f'(x) = [[f:a¦x]] + b，f'(2) = [[f:a¦2]] + b = 3。[1M]",
+          "代入 b = 2 得 [[f:a¦2]] = 1，故 a = 2，b = 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = a ln x + bx satisfies f(1) = 2 and f'(2) = 3, find a and b.",
+        "options": null,
+        "answer": "a = 2, b = 2",
+        "steps": [
+          "f(1) = a ln 1 + b = 0 + b = 2, so b = 2. [1M]",
+          "f'(x) = [[f:a¦x]] + b, so f'(2) = [[f:a¦2]] + b = 3. [1M]",
+          "Substituting b = 2 gives [[f:a¦2]] = 1, hence a = 2, b = 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.3-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.3",
+      "tags": [
+        "M1D4.3"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知函數 f(x) = ax[[sup:2]] + [[f:b¦x]] 滿足 f(1) = 5 及 f'(1) = 1，求 a 及 b。",
+        "options": null,
+        "answer": "a = 2, b = 3",
+        "steps": [
+          "f(1) = a + b = 5。[1M]",
+          "f'(x) = 2ax - [[f:b¦x[[sup:2]]]]，f'(1) = 2a - b = 1。[1M]",
+          "解聯立方程：(a + b) + (2a - b) = 5 + 1，得 3a = 6，a = 2，代入得 b = 3。[1M]",
+          "故 a = 2，b = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = ax[[sup:2]] + [[f:b¦x]] satisfies f(1) = 5 and f'(1) = 1, find a and b.",
+        "options": null,
+        "answer": "a = 2, b = 3",
+        "steps": [
+          "f(1) = a + b = 5. [1M]",
+          "f'(x) = 2ax - [[f:b¦x[[sup:2]]]], so f'(1) = 2a - b = 1. [1M]",
+          "Solving simultaneously: (a + b) + (2a - b) = 5 + 1 gives 3a = 6, a = 2, and substituting back gives b = 3. [1M]",
+          "Hence a = 2, b = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.3-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.3",
+      "tags": [
+        "M1D4.3"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知函數 f(x) = ax[[sup:2]] + b ln x 滿足 f(1) = 2 及 f'(1) = 3，求 a 及 b。",
+        "options": null,
+        "answer": "a = 2, b = -1",
+        "steps": [
+          "f(1) = a(1)[[sup:2]] + b ln 1 = a + 0 = 2，故 a = 2。[1M]",
+          "f'(x) = 2ax + [[f:b¦x]]。[1M]",
+          "f'(1) = 2a + b = 4 + b = 3，故 b = -1。[1M]",
+          "故 a = 2，b = -1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = ax[[sup:2]] + b ln x satisfies f(1) = 2 and f'(1) = 3, find a and b.",
+        "options": null,
+        "answer": "a = 2, b = -1",
+        "steps": [
+          "f(1) = a(1)[[sup:2]] + b ln 1 = a + 0 = 2, so a = 2. [1M]",
+          "f'(x) = 2ax + [[f:b¦x]]. [1M]",
+          "f'(1) = 2a + b = 4 + b = 3, so b = -1. [1M]",
+          "Hence a = 2, b = -1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1D4.3-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "l4_micro",
+      "subtopic": "M1D4.3",
+      "tags": [
+        "M1D4.3"
+      ],
+      "l3_tab_id": "M1DIF-T4",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知曲線 y = f(x) = ax[[sup:2]] + bx + 1 在 x = 2 處的切線為 y = 5x - 3。(a) 求 a 及 b。(b) 求曲線上切線為水平之點的 x 坐標。",
+        "options": null,
+        "answer": "a = 1, b = 1; x = -[[f:1¦2]]",
+        "steps": [
+          "(a) 切線在 x = 2 處之 y 值為 5(2) - 3 = 7，故 f(2) = 4a + 2b + 1 = 7，即 2a + b = 3。[1M]",
+          "切線斜率為 5，故 f'(2) = 4a + b = 5。[1M]",
+          "解聯立方程：2a = 2，a = 1，代入得 b = 1。[1M]",
+          "故 a = 1，b = 1。[1A]",
+          "(b) 水平切線即 f'(x) = 2x + 1 = 0。[1M]",
+          "解得 x = -[[f:1¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The tangent to the curve y = f(x) = ax[[sup:2]] + bx + 1 at x = 2 is y = 5x - 3. (a) Find a and b. (b) Find the x-coordinate of the point on the curve where the tangent is horizontal.",
+        "options": null,
+        "answer": "a = 1, b = 1; x = -[[f:1¦2]]",
+        "steps": [
+          "(a) At x = 2, the tangent gives y = 5(2) - 3 = 7, so f(2) = 4a + 2b + 1 = 7, i.e. 2a + b = 3. [1M]",
+          "The slope of the tangent is 5, so f'(2) = 4a + b = 5. [1M]",
+          "Solving simultaneously: 2a = 2, a = 1, and substituting back gives b = 1. [1M]",
+          "Hence a = 1, b = 1. [1A]",
+          "(b) A horizontal tangent means f'(x) = 2x + 1 = 0. [1M]",
+          "Solving gives x = -[[f:1¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-1",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T1",
+      "tags": [
+        "M1DIF-T1",
+        "M1DIF-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = 4x[[sup:5]] - 3x[[sup:3]] + 2x - 9。求 f'(x)。",
+        "options": {
+          "A": "20x[[sup:4]] - 9x[[sup:2]] + 2",
+          "B": "20x[[sup:4]] - 9x[[sup:2]] + 2x",
+          "C": "4x[[sup:4]] - 3x[[sup:2]] + 2",
+          "D": "20x[[sup:4]] - 9x[[sup:2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由冪法則逐項求導：f'(x) = 20x[[sup:4]] - 9x[[sup:2]] + 2。[1M]",
+          "故答案為 20x[[sup:4]] - 9x[[sup:2]] + 2，選 A。[1A]"
+        ],
+        "common_trap": "B：對線性項 2x 求導時未降冪，誤保留 x；C：求導時未乘以原冪次；D：漏求線性項 2x 的導數",
+        "distractor_notes": {
+          "B": "對線性項 2x 求導時未降冪，誤保留 x",
+          "C": "求導時未乘以原冪次",
+          "D": "漏求線性項 2x 的導數"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = 4x[[sup:5]] - 3x[[sup:3]] + 2x - 9. Find f'(x).",
+        "options": {
+          "A": "20x[[sup:4]] - 9x[[sup:2]] + 2",
+          "B": "20x[[sup:4]] - 9x[[sup:2]] + 2x",
+          "C": "4x[[sup:4]] - 3x[[sup:2]] + 2",
+          "D": "20x[[sup:4]] - 9x[[sup:2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Differentiate term by term using the power rule: f'(x) = 20x[[sup:4]] - 9x[[sup:2]] + 2. [1M]",
+          "Hence the answer is 20x[[sup:4]] - 9x[[sup:2]] + 2, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-2",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T1",
+      "tags": [
+        "M1DIF-T1",
+        "M1DIF-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = (2x - 1)(x[[sup:2]] + 3)。求 f'(x)。",
+        "options": {
+          "A": "2x[[sup:2]] + 6",
+          "B": "6x[[sup:2]] - 2x",
+          "C": "6x[[sup:2]] + 2x + 6",
+          "D": "6x[[sup:2]] - 2x + 6"
+        },
+        "answer": "D",
+        "steps": [
+          "由乘積法則：f'(x) = 2(x[[sup:2]]+3) + (2x-1)(2x) = 6x[[sup:2]] - 2x + 6。[1M]",
+          "故答案為 6x[[sup:2]] - 2x + 6，選 D。[1A]"
+        ],
+        "common_trap": "A：僅對第一因子求導，未應用乘積法則；B：乘積法則中漏掉 2 · 3 = 6 的常數貢獻；C：展開時 -x[[sup:2]] 誤為 +x[[sup:2]]，致中間項符號相反",
+        "distractor_notes": {
+          "A": "僅對第一因子求導，未應用乘積法則",
+          "B": "乘積法則中漏掉 2 · 3 = 6 的常數貢獻",
+          "C": "展開時 -x[[sup:2]] 誤為 +x[[sup:2]]，致中間項符號相反"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = (2x - 1)(x[[sup:2]] + 3). Find f'(x).",
+        "options": {
+          "A": "2x[[sup:2]] + 6",
+          "B": "6x[[sup:2]] - 2x",
+          "C": "6x[[sup:2]] + 2x + 6",
+          "D": "6x[[sup:2]] - 2x + 6"
+        },
+        "answer": "D",
+        "steps": [
+          "By the product rule: f'(x) = 2(x[[sup:2]]+3) + (2x-1)(2x) = 6x[[sup:2]] - 2x + 6. [1M]",
+          "Hence the answer is 6x[[sup:2]] - 2x + 6, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-3",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T2",
+      "tags": [
+        "M1DIF-T2",
+        "M1DIF-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = (x[[sup:2]] + 2x - 1)[[sup:5]]。求 [[f:dy¦dx]]。",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = 10(x+1)(x[[sup:2]]+2x-1)[[sup:4]]",
+        "steps": [
+          "設 u = x[[sup:2]] + 2x - 1，則 y = u[[sup:5]]，[[f:dy¦du]] = 5u[[sup:4]]，[[f:du¦dx]] = 2x + 2。[1M]",
+          "由連鎖法則 [[f:dy¦dx]] = 5u[[sup:4]](2x+2)。[1M]",
+          "化簡得 [[f:dy¦dx]] = 10(x+1)(x[[sup:2]]+2x-1)[[sup:4]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = (x[[sup:2]] + 2x - 1)[[sup:5]]. Find [[f:dy¦dx]].",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = 10(x+1)(x[[sup:2]]+2x-1)[[sup:4]]",
+        "steps": [
+          "Let u = x[[sup:2]] + 2x - 1, so y = u[[sup:5]], [[f:dy¦du]] = 5u[[sup:4]], [[f:du¦dx]] = 2x + 2. [1M]",
+          "By the chain rule, [[f:dy¦dx]] = 5u[[sup:4]](2x+2). [1M]",
+          "Simplifying gives [[f:dy¦dx]] = 10(x+1)(x[[sup:2]]+2x-1)[[sup:4]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-4",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T2",
+      "tags": [
+        "M1DIF-T2",
+        "M1DIF-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = [[f:3x - 1¦x[[sup:2]] + 2]]。求 [[f:dy¦dx]]。",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = [[f:-3x[[sup:2]]+2x+6¦(x[[sup:2]]+2)[[sup:2]]]]",
+        "steps": [
+          "由商法則：[[f:dy¦dx]] = [[f:3(x[[sup:2]]+2) - (3x-1)(2x)¦(x[[sup:2]]+2)[[sup:2]]]]。[1M]",
+          "展開分子：3x[[sup:2]]+6 - 6x[[sup:2]]+2x = -3x[[sup:2]]+2x+6。[1M]",
+          "故 [[f:dy¦dx]] = [[f:-3x[[sup:2]]+2x+6¦(x[[sup:2]]+2)[[sup:2]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = [[f:3x - 1¦x[[sup:2]] + 2]]. Find [[f:dy¦dx]].",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = [[f:-3x[[sup:2]]+2x+6¦(x[[sup:2]]+2)[[sup:2]]]]",
+        "steps": [
+          "By the quotient rule: [[f:dy¦dx]] = [[f:3(x[[sup:2]]+2) - (3x-1)(2x)¦(x[[sup:2]]+2)[[sup:2]]]]. [1M]",
+          "Expand the numerator: 3x[[sup:2]]+6 - 6x[[sup:2]]+2x = -3x[[sup:2]]+2x+6. [1M]",
+          "Hence [[f:dy¦dx]] = [[f:-3x[[sup:2]]+2x+6¦(x[[sup:2]]+2)[[sup:2]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-5",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T3",
+      "tags": [
+        "M1DIF-T3",
+        "M1DIF-T4"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:4]] - 2x[[sup:3]] + 3x[[sup:2]] - 5。\n(a) 求 f'(x)。\n(b) 求 f''(x)。\n(c) 求 f''(2) 的值。",
+        "options": null,
+        "answer": "(a) 4x[[sup:3]] - 6x[[sup:2]] + 6x; (b) 12x[[sup:2]] - 12x + 6; (c) 30",
+        "steps": [
+          "f'(x) = 4x[[sup:3]] - 6x[[sup:2]] + 6x。[1M]",
+          "f''(x) = 12x[[sup:2]] - 12x + 6。[1M]",
+          "f''(2) = 12(4) - 12(2) + 6 = 48 - 24 + 6。[1M]",
+          "故 f''(2) = 30。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:4]] - 2x[[sup:3]] + 3x[[sup:2]] - 5.\n(a) Find f'(x).\n(b) Find f''(x).\n(c) Evaluate f''(2).",
+        "options": null,
+        "answer": "(a) 4x[[sup:3]] - 6x[[sup:2]] + 6x; (b) 12x[[sup:2]] - 12x + 6; (c) 30",
+        "steps": [
+          "f'(x) = 4x[[sup:3]] - 6x[[sup:2]] + 6x. [1M]",
+          "f''(x) = 12x[[sup:2]] - 12x + 6. [1M]",
+          "f''(2) = 12(4) - 12(2) + 6 = 48 - 24 + 6. [1M]",
+          "Hence f''(2) = 30. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1DIF-INT-6",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T2",
+      "tags": [
+        "M1DIF-T2",
+        "M1DIF-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 5,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x(2x - 3)[[sup:4]]。求 f'(x)，答案以因式分解形式表示。",
+        "options": null,
+        "answer": "f'(x) = (2x-3)[[sup:3]](10x-3)",
+        "steps": [
+          "由乘積法則：f'(x) = (2x-3)[[sup:4]] + x · [[f:d¦dx]][(2x-3)[[sup:4]]]。[1M]",
+          "由連鎖法則，[[f:d¦dx]][(2x-3)[[sup:4]]] = 4(2x-3)[[sup:3]] · 2 = 8(2x-3)[[sup:3]]。[1M]",
+          "代入並提取公因式：f'(x) = (2x-3)[[sup:4]] + 8x(2x-3)[[sup:3]] = (2x-3)[[sup:3]][(2x-3)+8x]。[1M]",
+          "化簡得 f'(x) = (2x-3)[[sup:3]](10x-3)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x(2x - 3)[[sup:4]]. Find f'(x) in factorised form.",
+        "options": null,
+        "answer": "f'(x) = (2x-3)[[sup:3]](10x-3)",
+        "steps": [
+          "By the product rule: f'(x) = (2x-3)[[sup:4]] + x · [[f:d¦dx]][(2x-3)[[sup:4]]]. [1M]",
+          "By the chain rule, [[f:d¦dx]][(2x-3)[[sup:4]]] = 4(2x-3)[[sup:3]] · 2 = 8(2x-3)[[sup:3]]. [1M]",
+          "Substitute and factor: f'(x) = (2x-3)[[sup:4]] + 8x(2x-3)[[sup:3]] = (2x-3)[[sup:3]][(2x-3)+8x]. [1M]",
+          "Simplifying gives f'(x) = (2x-3)[[sup:3]](10x-3). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-7",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T3",
+      "tags": [
+        "M1DIF-T3",
+        "M1DIF-T4"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 y = [[f:(x+1)[[sup:3]]¦x[[sup:2]]]]。求 [[f:dy¦dx]] 並化簡。",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = [[f:(x+1)[[sup:2]](x-2)¦x[[sup:3]]]]",
+        "steps": [
+          "由商法則：[[f:dy¦dx]] = [[f:3(x+1)[[sup:2]] · x[[sup:2]] - (x+1)[[sup:3]] · 2x¦x[[sup:4]]]]。[1M]",
+          "提取分子公因式 x(x+1)[[sup:2]]：[[f:x(x+1)[[sup:2]][3x - 2(x+1)]¦x[[sup:4]]]]。[1M]",
+          "化簡括號：3x - 2(x+1) = 3x - 2x - 2 = x - 2。[1M]",
+          "約去 x：[[f:(x+1)[[sup:2]](x-2)¦x[[sup:3]]]]。[1M]",
+          "故 [[f:dy¦dx]] = [[f:(x+1)[[sup:2]](x-2)¦x[[sup:3]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let y = [[f:(x+1)[[sup:3]]¦x[[sup:2]]]]. Find [[f:dy¦dx]] and simplify.",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = [[f:(x+1)[[sup:2]](x-2)¦x[[sup:3]]]]",
+        "steps": [
+          "By the quotient rule: [[f:dy¦dx]] = [[f:3(x+1)[[sup:2]] · x[[sup:2]] - (x+1)[[sup:3]] · 2x¦x[[sup:4]]]]. [1M]",
+          "Factor the numerator: [[f:x(x+1)[[sup:2]][3x - 2(x+1)]¦x[[sup:4]]]]. [1M]",
+          "Simplify the bracket: 3x - 2(x+1) = 3x - 2x - 2 = x - 2. [1M]",
+          "Cancel x: [[f:(x+1)[[sup:2]](x-2)¦x[[sup:3]]]]. [1M]",
+          "Hence [[f:dy¦dx]] = [[f:(x+1)[[sup:2]](x-2)¦x[[sup:3]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-8",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T3",
+      "tags": [
+        "M1DIF-T3",
+        "M1DIF-T4"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = (x[[sup:2]] + 1)[[sup:2]](2x - 5)[[sup:3]]。\n(a) 求 f'(x) 並以因式分解形式表示。\n(b) 解 f'(x) = 0，求所有實根。",
+        "options": null,
+        "answer": "(a) 2(x[[sup:2]]+1)(2x-5)[[sup:2]](x-1)(7x-3); (b) x = 3/7, 1, 5/2",
+        "steps": [
+          "由乘積法則：f'(x) = 4x(x[[sup:2]]+1)(2x-5)[[sup:3]] + 6(x[[sup:2]]+1)[[sup:2]](2x-5)[[sup:2]]。[1M]",
+          "提取公因式 (x[[sup:2]]+1)(2x-5)[[sup:2]]：f'(x) = (x[[sup:2]]+1)(2x-5)[[sup:2]][4x(2x-5) + 6(x[[sup:2]]+1)]。[1M]",
+          "展開括號：8x[[sup:2]]-20x+6x[[sup:2]]+6 = 14x[[sup:2]]-20x+6 = 2(7x[[sup:2]]-10x+3)。[1M]",
+          "因式分解：7x[[sup:2]]-10x+3 = (x-1)(7x-3)，故 f'(x) = 2(x[[sup:2]]+1)(2x-5)[[sup:2]](x-1)(7x-3)。[1M]",
+          "令 f'(x) = 0：x[[sup:2]]+1 ≠ 0（無實根），2x-5 = 0 得 x = [[f:5¦2]]，x-1 = 0 得 x = 1，7x-3 = 0 得 x = [[f:3¦7]]。[1M]",
+          "故實根為 x = [[f:3¦7]], 1, [[f:5¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = (x[[sup:2]] + 1)[[sup:2]](2x - 5)[[sup:3]].\n(a) Find f'(x) in factorised form.\n(b) Solve f'(x) = 0 for all real roots.",
+        "options": null,
+        "answer": "(a) 2(x[[sup:2]]+1)(2x-5)[[sup:2]](x-1)(7x-3); (b) x = 3/7, 1, 5/2",
+        "steps": [
+          "By the product rule: f'(x) = 4x(x[[sup:2]]+1)(2x-5)[[sup:3]] + 6(x[[sup:2]]+1)[[sup:2]](2x-5)[[sup:2]]. [1M]",
+          "Factor out (x[[sup:2]]+1)(2x-5)[[sup:2]]: f'(x) = (x[[sup:2]]+1)(2x-5)[[sup:2]][4x(2x-5) + 6(x[[sup:2]]+1)]. [1M]",
+          "Expand the bracket: 8x[[sup:2]]-20x+6x[[sup:2]]+6 = 14x[[sup:2]]-20x+6 = 2(7x[[sup:2]]-10x+3). [1M]",
+          "Factorise: 7x[[sup:2]]-10x+3 = (x-1)(7x-3), so f'(x) = 2(x[[sup:2]]+1)(2x-5)[[sup:2]](x-1)(7x-3). [1M]",
+          "Set f'(x) = 0: x[[sup:2]]+1 ≠ 0 (no real roots), 2x-5 = 0 gives x = [[f:5¦2]], x-1 = 0 gives x = 1, 7x-3 = 0 gives x = [[f:3¦7]]. [1M]",
+          "Hence the real roots are x = [[f:3¦7]], 1, [[f:5¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M1DIF-INT-9",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T1",
+      "tags": [
+        "M1DIF-T1",
+        "M1DIF-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = x[[sup:3]](2x - 1)，求 [[f:dy¦dx]]。",
+        "options": {
+          "A": "8x[[sup:3]] - 3x[[sup:2]]",
+          "B": "6x[[sup:3]] - 3x[[sup:2]]",
+          "C": "8x[[sup:3]] + 3x[[sup:2]]",
+          "D": "6x[[sup:3]] + 3x[[sup:2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由乘積法則，[[f:dy¦dx]] = 3x[[sup:2]](2x-1) + x[[sup:3]] · 2 = 6x[[sup:3]] - 3x[[sup:2]] + 2x[[sup:3]] = 8x[[sup:3]] - 3x[[sup:2]]。[1M]",
+          "故答案為 8x[[sup:3]] - 3x[[sup:2]]，選 A。[1A]"
+        ],
+        "common_trap": "B：僅對 x[[sup:3]] 求導並乘以 (2x-1)，漏加 2x[[sup:3]]；C：-3x[[sup:2]] 項符號寫反；D：同時漏加 2x[[sup:3]] 且符號寫反",
+        "distractor_notes": {
+          "B": "僅對 x[[sup:3]] 求導並乘以 (2x-1)，漏加 2x[[sup:3]]",
+          "C": "-3x[[sup:2]] 項符號寫反",
+          "D": "同時漏加 2x[[sup:3]] 且符號寫反"
+        }
+      },
+      "emi": {
+        "stem": "Given y = x[[sup:3]](2x - 1), find [[f:dy¦dx]].",
+        "options": {
+          "A": "8x[[sup:3]] - 3x[[sup:2]]",
+          "B": "6x[[sup:3]] - 3x[[sup:2]]",
+          "C": "8x[[sup:3]] + 3x[[sup:2]]",
+          "D": "6x[[sup:3]] + 3x[[sup:2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "By the product rule, [[f:dy¦dx]] = 3x[[sup:2]](2x-1) + x[[sup:3]] · 2 = 6x[[sup:3]] - 3x[[sup:2]] + 2x[[sup:3]] = 8x[[sup:3]] - 3x[[sup:2]]. [1M]",
+          "Hence the answer is 8x[[sup:3]] - 3x[[sup:2]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-10",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T2",
+      "tags": [
+        "M1DIF-T2",
+        "M1DIF-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3.0,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = [[f:(x+1)(x-2)¦x]]，求 f'(x)。",
+        "options": null,
+        "answer": "f'(x) = [[f:x[[sup:2]] + 2¦x[[sup:2]]]]",
+        "steps": [
+          "設 u = (x+1)(x-2)。由乘積法則，u' = (x-2) + (x+1) = 2x - 1；設 v = x，v' = 1。[1M]",
+          "由商法則，f'(x) = [[f:(2x-1)x - (x+1)(x-2)¦x[[sup:2]]]]。[1M]",
+          "展開化簡：分子為 2x[[sup:2]] - x - x[[sup:2]] + x + 2 = x[[sup:2]] + 2，故 f'(x) = [[f:x[[sup:2]] + 2¦x[[sup:2]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = [[f:(x+1)(x-2)¦x]], find f'(x).",
+        "options": null,
+        "answer": "f'(x) = [[f:x[[sup:2]] + 2¦x[[sup:2]]]]",
+        "steps": [
+          "Let u = (x+1)(x-2). By the product rule, u' = (x-2) + (x+1) = 2x - 1; let v = x, v' = 1. [1M]",
+          "By the quotient rule, f'(x) = [[f:(2x-1)x - (x+1)(x-2)¦x[[sup:2]]]]. [1M]",
+          "Expand and simplify: the numerator is 2x[[sup:2]] - x - x[[sup:2]] + x + 2 = x[[sup:2]] + 2, so f'(x) = [[f:x[[sup:2]] + 2¦x[[sup:2]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-11",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T3",
+      "tags": [
+        "M1DIF-T3",
+        "M1DIF-T4"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3.5,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 y = [[f:(3x-1)[[sup:2]]¦x+2]] 的導數 [[f:dy¦dx]]。",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = [[f:(3x-1)(3x+13)¦(x+2)[[sup:2]]]]",
+        "steps": [
+          "設 u = (3x-1)[[sup:2]]，由鏈式法則 u' = 6(3x-1)；設 v = x+2，v' = 1。[1M]",
+          "由商法則，[[f:dy¦dx]] = [[f:6(3x-1)(x+2) - (3x-1)[[sup:2]]¦(x+2)[[sup:2]]]] = [[f:(3x-1)[6(x+2) - (3x-1)]¦(x+2)[[sup:2]]]]。[1M]",
+          "化簡得 [[f:(3x-1)(3x+13)¦(x+2)[[sup:2]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find [[f:dy¦dx]] for y = [[f:(3x-1)[[sup:2]]¦x+2]].",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = [[f:(3x-1)(3x+13)¦(x+2)[[sup:2]]]]",
+        "steps": [
+          "Let u = (3x-1)[[sup:2]]; by the chain rule, u' = 6(3x-1). Let v = x+2, v' = 1. [1M]",
+          "By the quotient rule, [[f:dy¦dx]] = [[f:6(3x-1)(x+2) - (3x-1)[[sup:2]]¦(x+2)[[sup:2]]]] = [[f:(3x-1)[6(x+2) - (3x-1)]¦(x+2)[[sup:2]]]]. [1M]",
+          "Simplifying gives [[f:(3x-1)(3x+13)¦(x+2)[[sup:2]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-12",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T2",
+      "tags": [
+        "M1DIF-T2",
+        "M1DIF-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 5.0,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 h(x) = [[f:(2x-1)(x+3)¦x[[sup:2]]+1]]，求 h'(x) 並化簡。",
+        "options": null,
+        "answer": "h'(x) = [[f:-5(x[[sup:2]] - 2x - 1)¦(x[[sup:2]]+1)[[sup:2]]]]",
+        "steps": [
+          "設 u = (2x-1)(x+3)。由乘積法則，u' = 2(x+3) + (2x-1) = 4x+5；設 v = x[[sup:2]]+1，v' = 2x。[1M]",
+          "由商法則，h'(x) = [[f:(4x+5)(x[[sup:2]]+1) - (2x-1)(x+3)(2x)¦(x[[sup:2]]+1)[[sup:2]]]]。[1M]",
+          "展開分子：(4x+5)(x[[sup:2]]+1) = 4x[[sup:3]]+5x[[sup:2]]+4x+5；(2x-1)(x+3) = 2x[[sup:2]]+5x-3，乘以 2x 得 4x[[sup:3]]+10x[[sup:2]]-6x。差為 -5x[[sup:2]]+10x+5 = -5(x[[sup:2]]-2x-1)。[1M]",
+          "故 h'(x) = [[f:-5(x[[sup:2]]-2x-1)¦(x[[sup:2]]+1)[[sup:2]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given h(x) = [[f:(2x-1)(x+3)¦x[[sup:2]]+1]], find h'(x) in simplified form.",
+        "options": null,
+        "answer": "h'(x) = [[f:-5(x[[sup:2]] - 2x - 1)¦(x[[sup:2]]+1)[[sup:2]]]]",
+        "steps": [
+          "Let u = (2x-1)(x+3). By the product rule, u' = 2(x+3) + (2x-1) = 4x+5. Let v = x[[sup:2]]+1, v' = 2x. [1M]",
+          "By the quotient rule, h'(x) = [[f:(4x+5)(x[[sup:2]]+1) - (2x-1)(x+3)(2x)¦(x[[sup:2]]+1)[[sup:2]]]]. [1M]",
+          "Expand the numerator: (4x+5)(x[[sup:2]]+1) = 4x[[sup:3]]+5x[[sup:2]]+4x+5; (2x-1)(x+3) = 2x[[sup:2]]+5x-3, multiplied by 2x gives 4x[[sup:3]]+10x[[sup:2]]-6x. The difference is -5x[[sup:2]]+10x+5 = -5(x[[sup:2]]-2x-1). [1M]",
+          "Hence h'(x) = [[f:-5(x[[sup:2]]-2x-1)¦(x[[sup:2]]+1)[[sup:2]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-13",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T3",
+      "tags": [
+        "M1DIF-T3",
+        "M1DIF-T4"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 5.0,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 y = [[f:(2x+1)[[sup:3]]¦x-1]] 的導數 [[f:dy¦dx]]，並以因式分解形式表示。",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = [[f:(2x+1)[[sup:2]](4x-7)¦(x-1)[[sup:2]]]]",
+        "steps": [
+          "設 u = (2x+1)[[sup:3]]，由鏈式法則 u' = 6(2x+1)[[sup:2]]；設 v = x-1，v' = 1。[1M]",
+          "由商法則，[[f:dy¦dx]] = [[f:6(2x+1)[[sup:2]](x-1) - (2x+1)[[sup:3]]¦(x-1)[[sup:2]]]]，提取公因式 (2x+1)[[sup:2]] 得 [[f:(2x+1)[[sup:2]][6(x-1)-(2x+1)]¦(x-1)[[sup:2]]]]。[1M]",
+          "化簡方括號：6x-6-2x-1 = 4x-7。[1M]",
+          "故 [[f:dy¦dx]] = [[f:(2x+1)[[sup:2]](4x-7)¦(x-1)[[sup:2]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find [[f:dy¦dx]] for y = [[f:(2x+1)[[sup:3]]¦x-1]] and express the answer in factored form.",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = [[f:(2x+1)[[sup:2]](4x-7)¦(x-1)[[sup:2]]]]",
+        "steps": [
+          "Let u = (2x+1)[[sup:3]]; by the chain rule, u' = 6(2x+1)[[sup:2]]. Let v = x-1, v' = 1. [1M]",
+          "By the quotient rule, [[f:dy¦dx]] = [[f:6(2x+1)[[sup:2]](x-1) - (2x+1)[[sup:3]]¦(x-1)[[sup:2]]]]. Factoring out (2x+1)[[sup:2]] gives [[f:(2x+1)[[sup:2]][6(x-1)-(2x+1)]¦(x-1)[[sup:2]]]]. [1M]",
+          "Simplify the bracket: 6x-6-2x-1 = 4x-7. [1M]",
+          "Hence [[f:dy¦dx]] = [[f:(2x+1)[[sup:2]](4x-7)¦(x-1)[[sup:2]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-14",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T3",
+      "tags": [
+        "M1DIF-T3",
+        "M1DIF-T4"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 5,
+      "est_minutes": 7.0,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = [[f:x¦(x[[sup:2]]+1)[[sup:2]]]]，求 f'(x) 並求使 f'(x) = 0 的 x 值。",
+        "options": null,
+        "answer": "f'(x) = [[f:1-3x[[sup:2]]¦(x[[sup:2]]+1)[[sup:3]]]]；x = ±[[f:[[r:3]]¦3]]",
+        "steps": [
+          "設 u = x，u' = 1；設 v = (x[[sup:2]]+1)[[sup:2]]，由鏈式法則 v' = 4x(x[[sup:2]]+1)。[1M]",
+          "由商法則，f'(x) = [[f:(x[[sup:2]]+1)[[sup:2]] - x · 4x(x[[sup:2]]+1)¦(x[[sup:2]]+1)[[sup:4]]]] = [[f:(x[[sup:2]]+1)[(x[[sup:2]]+1) - 4x[[sup:2]]]¦(x[[sup:2]]+1)[[sup:4]]]]。[1M]",
+          "約分得 f'(x) = [[f:1-3x[[sup:2]]¦(x[[sup:2]]+1)[[sup:3]]]]。[1M]",
+          "令 f'(x) = 0：1-3x[[sup:2]] = 0，即 x[[sup:2]] = [[f:1¦3]]。[1M]",
+          "故 x = ±[[f:1¦[[r:3]]]] = ±[[f:[[r:3]]¦3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = [[f:x¦(x[[sup:2]]+1)[[sup:2]]]], find f'(x) and determine the values of x for which f'(x) = 0.",
+        "options": null,
+        "answer": "f'(x) = [[f:1-3x[[sup:2]]¦(x[[sup:2]]+1)[[sup:3]]]]；x = ±[[f:[[r:3]]¦3]]",
+        "steps": [
+          "Let u = x, u' = 1. Let v = (x[[sup:2]]+1)[[sup:2]]; by the chain rule, v' = 4x(x[[sup:2]]+1). [1M]",
+          "By the quotient rule, f'(x) = [[f:(x[[sup:2]]+1)[[sup:2]] - x · 4x(x[[sup:2]]+1)¦(x[[sup:2]]+1)[[sup:4]]]] = [[f:(x[[sup:2]]+1)[(x[[sup:2]]+1) - 4x[[sup:2]]]¦(x[[sup:2]]+1)[[sup:4]]]]. [1M]",
+          "Cancelling gives f'(x) = [[f:1-3x[[sup:2]]¦(x[[sup:2]]+1)[[sup:3]]]]. [1M]",
+          "Set f'(x) = 0: 1-3x[[sup:2]] = 0, so x[[sup:2]] = [[f:1¦3]]. [1M]",
+          "Hence x = ±[[f:1¦[[r:3]]]] = ±[[f:[[r:3]]¦3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M1DIF-INT-15",
+      "unit_code": "M1_04_DIFF_RULES",
+      "track": "M1",
+      "pool_type": "integrated",
+      "subtopic": "M1DIF-T1",
+      "tags": [
+        "M1DIF-T1",
+        "M1DIF-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 5,
+      "est_minutes": 7.0,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = (x+1)(x-2)(x+3)，求 [[f:dy¦dx]] 並求駐點的 x 坐標。",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = 3x[[sup:2]]+4x-5；x = [[f:-2 ± [[r:19]]¦3]]",
+        "steps": [
+          "推廣乘積法則至三因式：[[f:dy¦dx]] = (x-2)(x+3) + (x+1)(x+3) + (x+1)(x-2)。[1M]",
+          "展開各項：(x-2)(x+3) = x[[sup:2]]+x-6，(x+1)(x+3) = x[[sup:2]]+4x+3，(x+1)(x-2) = x[[sup:2]]-x-2。[1M]",
+          "合併同類項：[[f:dy¦dx]] = 3x[[sup:2]]+4x-5。[1M]",
+          "令 [[f:dy¦dx]] = 0：3x[[sup:2]]+4x-5 = 0，由二次公式 x = [[f:-4 ± [[r:76]]¦6]]。[1M]",
+          "化簡得 x = [[f:-2 ± [[r:19]]¦3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given y = (x+1)(x-2)(x+3), find [[f:dy¦dx]] and the x-coordinates of the stationary points.",
+        "options": null,
+        "answer": "[[f:dy¦dx]] = 3x[[sup:2]]+4x-5；x = [[f:-2 ± [[r:19]]¦3]]",
+        "steps": [
+          "Extend the product rule to three factors: [[f:dy¦dx]] = (x-2)(x+3) + (x+1)(x+3) + (x+1)(x-2). [1M]",
+          "Expand each term: (x-2)(x+3) = x[[sup:2]]+x-6, (x+1)(x+3) = x[[sup:2]]+4x+3, (x+1)(x-2) = x[[sup:2]]-x-2. [1M]",
+          "Combine like terms: [[f:dy¦dx]] = 3x[[sup:2]]+4x-5. [1M]",
+          "Set [[f:dy¦dx]] = 0: 3x[[sup:2]]+4x-5 = 0. By the quadratic formula, x = [[f:-4 ± [[r:76]]¦6]]. [1M]",
+          "Simplifying gives x = [[f:-2 ± [[r:19]]¦3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    }
+  ]
+}

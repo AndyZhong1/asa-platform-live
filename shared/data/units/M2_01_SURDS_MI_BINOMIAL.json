@@ -1,0 +1,3961 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+  "track": "M2",
+  "domain_zh": "基礎知識",
+  "domain_en": "Foundation Knowledge",
+  "title_zh": "根式、數學歸納法與二項式定理",
+  "title_en": "Surds, Mathematical Induction and Binomial Theorem",
+  "grade_range": [
+    "S4",
+    "S5"
+  ],
+  "status": "ready",
+  "question_count": 78,
+  "stats": {
+    "question_count": 78,
+    "cmi_count": 78,
+    "emi_count": 78,
+    "bilingual_count": 78,
+    "mc_count": 31,
+    "short_count": 27,
+    "long_count": 20,
+    "structured_count": 0,
+    "steps_cmi_count": 78,
+    "steps_emi_count": 78,
+    "trap_cmi_count": 31,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 28,
+      "challenge": 3,
+      "integrated": 14,
+      "standard": 33
+    }
+  },
+  "questions": [
+    {
+      "id": "M2M1.1-1",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.1",
+      "tags": [
+        "M2M1.1"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 ([[r:2]]+1)([[r:2]]-1) + [[f:1¦[[r:2]]+1]] 的值。",
+        "options": {
+          "A": "[[r:2]]",
+          "B": "1+[[r:2]]",
+          "C": "2-[[r:2]]",
+          "D": "[[r:2]]-1"
+        },
+        "answer": "A",
+        "steps": [
+          "先計算乘積：([[r:2]]+1)([[r:2]]-1) = ([[r:2]])[[sup:2]]-1[[sup:2]] = 1；再將 [[f:1¦[[r:2]]+1]] 有理化，分子分母同乘共軛 [[r:2]]-1，得 [[f:[[r:2]]-1¦2-1]] = [[r:2]]-1。[1M]",
+          "兩式相加：1+([[r:2]]-1) = [[r:2]]，故選 A。[1A]"
+        ],
+        "common_trap": "B：乘積誤算為 [[r:2]]，或合併時漏處理常數項；C：有理化時分子分母負號處理錯誤；D：只取有理化結果 [[r:2]]-1，未加上乘積項 1",
+        "distractor_notes": {
+          "B": "乘積誤算為 [[r:2]]，或合併時漏處理常數項",
+          "C": "有理化時分子分母負號處理錯誤",
+          "D": "只取有理化結果 [[r:2]]-1，未加上乘積項 1"
+        }
+      },
+      "emi": {
+        "stem": "Evaluate the expression ([[r:2]]+1)([[r:2]]-1) + [[f:1¦[[r:2]]+1]].",
+        "options": {
+          "A": "[[r:2]]",
+          "B": "1+[[r:2]]",
+          "C": "2-[[r:2]]",
+          "D": "[[r:2]]-1"
+        },
+        "answer": "A",
+        "steps": [
+          "First compute the product ([[r:2]]+1)([[r:2]]-1) = ([[r:2]])[[sup:2]]-1[[sup:2]] = 1; then rationalise [[f:1¦[[r:2]]+1]] by multiplying numerator and denominator by the conjugate [[r:2]]-1, giving [[f:[[r:2]]-1¦2-1]] = [[r:2]]-1. [1M]",
+          "Adding the two: 1+([[r:2]]-1) = [[r:2]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.1-2",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.1",
+      "tags": [
+        "M2M1.1"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "將 [[f:3¦2 + [[r:3]]]] 有理化並化至最簡形式。",
+        "options": {
+          "A": "6 + 3[[r:3]]",
+          "B": "6 - 3[[r:3]]",
+          "C": "3(2 + [[r:3]])",
+          "D": "[[f:6 - 3[[r:3]]¦7]]"
+        },
+        "answer": "B",
+        "steps": [
+          "分子分母同乘共軛 2 - [[r:3]]，得 [[f:3(2 - [[r:3]])¦2[[sup:2]] - ([[r:3]])[[sup:2]]]] = [[f:3(2 - [[r:3]])¦4 - 3]]。[1M]",
+          "分母為 1，故化簡為 6 - 3[[r:3]]，選 B。[1A]"
+        ],
+        "common_trap": "A：共軛符號取錯，誤乘 2 + [[r:3]] 致交叉項符號相反；C：完全未有理化，只把原式重寫；D：分母誤算為 2[[sup:2]] + ([[r:3]])[[sup:2]] = 7，未用平方差",
+        "distractor_notes": {
+          "A": "共軛符號取錯，誤乘 2 + [[r:3]] 致交叉項符號相反",
+          "C": "完全未有理化，只把原式重寫",
+          "D": "分母誤算為 2[[sup:2]] + ([[r:3]])[[sup:2]] = 7，未用平方差"
+        }
+      },
+      "emi": {
+        "stem": "Rationalise the denominator of [[f:3¦2 + [[r:3]]]] and simplify.",
+        "options": {
+          "A": "6 + 3[[r:3]]",
+          "B": "6 - 3[[r:3]]",
+          "C": "3(2 + [[r:3]])",
+          "D": "[[f:6 - 3[[r:3]]¦7]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Multiply numerator and denominator by the conjugate 2 - [[r:3]], giving [[f:3(2 - [[r:3]])¦2[[sup:2]] - ([[r:3]])[[sup:2]]]] = [[f:3(2 - [[r:3]])¦4 - 3]]. [1M]",
+          "Since the denominator equals 1, the result is 6 - 3[[r:3]], so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.1-3",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.1",
+      "tags": [
+        "M2M1.1"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "將雙重根式 [[r:8+2[[r:15]]]] 寫成 [[r:a]]+[[r:b]] 的最簡形式，其中 a, b 為正整數。",
+        "options": null,
+        "answer": "[[r:5]]+[[r:3]]",
+        "steps": [
+          "設 [[r:8+2[[r:15]]]] = [[r:a]]+[[r:b]]，兩邊平方得 a+b+2[[r:ab]] = 8+2[[r:15]]。[1M]",
+          "比較有理部分與根號部分：a+b = 8 且 ab = 15，解得 (a,b) = (5,3)。[1M]",
+          "故 [[r:8+2[[r:15]]]] = [[r:5]]+[[r:3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Rewrite the nested surd [[r:8+2[[r:15]]]] in the form [[r:a]]+[[r:b]], where a, b are positive integers.",
+        "options": null,
+        "answer": "[[r:5]]+[[r:3]]",
+        "steps": [
+          "Let [[r:8+2[[r:15]]]] = [[r:a]]+[[r:b]]. Squaring both sides gives a+b+2[[r:ab]] = 8+2[[r:15]]. [1M]",
+          "Comparing rational and surd parts: a+b = 8 and ab = 15, so (a,b) = (5,3). [1M]",
+          "Hence [[r:8+2[[r:15]]]] = [[r:5]]+[[r:3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.1-4",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.1",
+      "tags": [
+        "M2M1.1"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:3+[[r:5]]¦1+[[r:5]]]] 並以 [[f:a+b[[r:c]]¦d]] 的形式表示。",
+        "options": {
+          "A": "[[f:1+[[r:5]]¦2]]",
+          "B": "[[f:1-[[r:5]]¦2]]",
+          "C": "[[f:[[r:5]]-1¦2]]",
+          "D": "1+[[r:5]]"
+        },
+        "answer": "A",
+        "steps": [
+          "分子分母同乘共軛 1-[[r:5]]，得 [[f:(3+[[r:5]])(1-[[r:5]])¦1[[sup:2]]-([[r:5]])[[sup:2]]]] = [[f:3-3[[r:5]]+[[r:5]]-5¦1-5]]。[1M]",
+          "分子化簡為 -2-2[[r:5]]，分母為 -4，故原式 = [[f:-2-2[[r:5]]¦-4]] = [[f:1+[[r:5]]¦2]]，選 A。[1A]"
+        ],
+        "common_trap": "B：化簡分子時 [[r:5]]·(-[[r:5]]) 符號取錯；C：約分時分子分母負號未同時處理，僅取一項變號；D：未做約分，直接以 1+[[r:5]] 作答",
+        "distractor_notes": {
+          "B": "化簡分子時 [[r:5]]·(-[[r:5]]) 符號取錯",
+          "C": "約分時分子分母負號未同時處理，僅取一項變號",
+          "D": "未做約分，直接以 1+[[r:5]] 作答"
+        }
+      },
+      "emi": {
+        "stem": "Simplify [[f:3+[[r:5]]¦1+[[r:5]]]] and express in the form [[f:a+b[[r:c]]¦d]].",
+        "options": {
+          "A": "[[f:1+[[r:5]]¦2]]",
+          "B": "[[f:1-[[r:5]]¦2]]",
+          "C": "[[f:[[r:5]]-1¦2]]",
+          "D": "1+[[r:5]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Multiply numerator and denominator by the conjugate 1-[[r:5]], giving [[f:(3+[[r:5]])(1-[[r:5]])¦1[[sup:2]]-([[r:5]])[[sup:2]]]] = [[f:3-3[[r:5]]+[[r:5]]-5¦1-5]]. [1M]",
+          "The numerator simplifies to -2-2[[r:5]] and the denominator to -4, so the expression equals [[f:-2-2[[r:5]]¦-4]] = [[f:1+[[r:5]]¦2]], hence A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.1-5",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.1",
+      "tags": [
+        "M2M1.1"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 [[f:(3+[[r:3]])[[sup:2]] - 6¦[[r:3]]]] + [[r:12]] 的值，答案以 a+b[[r:3]] 的形式表示。",
+        "options": null,
+        "answer": "6+4[[r:3]]",
+        "steps": [
+          "展開 (3+[[r:3]])[[sup:2]] = 9+6[[r:3]]+3 = 12+6[[r:3]]，故分子 (3+[[r:3]])[[sup:2]]-6 = 6+6[[r:3]]。[1M]",
+          "將 [[f:6+6[[r:3]]¦[[r:3]]]] 拆成 [[f:6¦[[r:3]]]]+6，其中 [[f:6¦[[r:3]]]] = 2[[r:3]]，故該項為 6+2[[r:3]]。[1M]",
+          "化簡 [[r:12]] = 2[[r:3]]。[1M]",
+          "合併：(6+2[[r:3]]) + 2[[r:3]] = 6+4[[r:3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Evaluate [[f:(3+[[r:3]])[[sup:2]] - 6¦[[r:3]]]] + [[r:12]], giving the answer in the form a+b[[r:3]].",
+        "options": null,
+        "answer": "6+4[[r:3]]",
+        "steps": [
+          "Expand (3+[[r:3]])[[sup:2]] = 9+6[[r:3]]+3 = 12+6[[r:3]], so the numerator (3+[[r:3]])[[sup:2]]-6 = 6+6[[r:3]]. [1M]",
+          "Split [[f:6+6[[r:3]]¦[[r:3]]]] as [[f:6¦[[r:3]]]]+6; since [[f:6¦[[r:3]]]] = 2[[r:3]], this term equals 6+2[[r:3]]. [1M]",
+          "Simplify [[r:12]] = 2[[r:3]]. [1M]",
+          "Combine: (6+2[[r:3]]) + 2[[r:3]] = 6+4[[r:3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.1-6",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.1",
+      "tags": [
+        "M2M1.1"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 [[f:[[r:7]]+[[r:3]]¦[[r:7]]-[[r:3]]]] + [[f:[[r:7]]-[[r:3]]¦[[r:7]]+[[r:3]]]]。",
+        "options": null,
+        "answer": "5",
+        "steps": [
+          "第一項分子分母同乘共軛 [[r:7]]+[[r:3]]，得 [[f:([[r:7]]+[[r:3]])[[sup:2]]¦([[r:7]])[[sup:2]]-([[r:3]])[[sup:2]]]] = [[f:([[r:7]]+[[r:3]])[[sup:2]]¦4]]。[1M]",
+          "展開 ([[r:7]]+[[r:3]])[[sup:2]] = 7+2[[r:21]]+3 = 10+2[[r:21]]，故第一項 = [[f:10+2[[r:21]]¦4]]。[1M]",
+          "第二項同理乘共軛 [[r:7]]-[[r:3]]，得 [[f:([[r:7]]-[[r:3]])[[sup:2]]¦4]]。[1M]",
+          "展開 ([[r:7]]-[[r:3]])[[sup:2]] = 10-2[[r:21]]，故第二項 = [[f:10-2[[r:21]]¦4]]。[1M]",
+          "兩式相加：[[f:10+2[[r:21]]+10-2[[r:21]]¦4]] = [[f:20¦4]] = 5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Simplify [[f:[[r:7]]+[[r:3]]¦[[r:7]]-[[r:3]]]] + [[f:[[r:7]]-[[r:3]]¦[[r:7]]+[[r:3]]]].",
+        "options": null,
+        "answer": "5",
+        "steps": [
+          "For the first term, multiply numerator and denominator by the conjugate [[r:7]]+[[r:3]], giving [[f:([[r:7]]+[[r:3]])[[sup:2]]¦([[r:7]])[[sup:2]]-([[r:3]])[[sup:2]]]] = [[f:([[r:7]]+[[r:3]])[[sup:2]]¦4]]. [1M]",
+          "Expand ([[r:7]]+[[r:3]])[[sup:2]] = 7+2[[r:21]]+3 = 10+2[[r:21]], so the first term equals [[f:10+2[[r:21]]¦4]]. [1M]",
+          "For the second term, similarly multiply by the conjugate [[r:7]]-[[r:3]], giving [[f:([[r:7]]-[[r:3]])[[sup:2]]¦4]]. [1M]",
+          "Expand ([[r:7]]-[[r:3]])[[sup:2]] = 10-2[[r:21]], so the second term equals [[f:10-2[[r:21]]¦4]]. [1M]",
+          "Adding the two results: [[f:10+2[[r:21]]+10-2[[r:21]]¦4]] = [[f:20¦4]] = 5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.1-7",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.1",
+      "tags": [
+        "M2M1.1"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 x = [[f:2 + [[r:3]]¦2 - [[r:3]]]]。先將 x 與 [[f:1¦x]] 分別有理化，再求 x + [[f:1¦x]] 的值。",
+        "options": null,
+        "answer": "14",
+        "steps": [
+          "由 x = [[f:2 + [[r:3]]¦2 - [[r:3]]]]，可知 [[f:1¦x]] = [[f:2 - [[r:3]]¦2 + [[r:3]]]]。[1M]",
+          "將 x 的分子分母同乘共軛 2 + [[r:3]]，得 x = [[f:(2 + [[r:3]])[[sup:2]]¦2[[sup:2]] - ([[r:3]])[[sup:2]]]] = [[f:(2 + [[r:3]])[[sup:2]]¦1]]。[1M]",
+          "展開 (2 + [[r:3]])[[sup:2]] = 4 + 4[[r:3]] + 3 = 7 + 4[[r:3]]，故 x = 7 + 4[[r:3]]。[1M]",
+          "將 [[f:1¦x]] 的分子分母同乘共軛 2 - [[r:3]]，得 [[f:1¦x]] = [[f:(2 - [[r:3]])[[sup:2]]¦2[[sup:2]] - ([[r:3]])[[sup:2]]]] = [[f:(2 - [[r:3]])[[sup:2]]¦1]]。[1M]",
+          "展開 (2 - [[r:3]])[[sup:2]] = 4 - 4[[r:3]] + 3 = 7 - 4[[r:3]]，故 [[f:1¦x]] = 7 - 4[[r:3]]。[1M]",
+          "相加得 x + [[f:1¦x]] = (7 + 4[[r:3]]) + (7 - 4[[r:3]]) = 14。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let x = [[f:2 + [[r:3]]¦2 - [[r:3]]]]. Rationalise x and [[f:1¦x]] separately, then find the value of x + [[f:1¦x]].",
+        "options": null,
+        "answer": "14",
+        "steps": [
+          "Since x = [[f:2 + [[r:3]]¦2 - [[r:3]]]], we have [[f:1¦x]] = [[f:2 - [[r:3]]¦2 + [[r:3]]]]. [1M]",
+          "Rationalise x by multiplying numerator and denominator by the conjugate 2 + [[r:3]], giving x = [[f:(2 + [[r:3]])[[sup:2]]¦2[[sup:2]] - ([[r:3]])[[sup:2]]]] = [[f:(2 + [[r:3]])[[sup:2]]¦1]]. [1M]",
+          "Expand (2 + [[r:3]])[[sup:2]] = 4 + 4[[r:3]] + 3 = 7 + 4[[r:3]], so x = 7 + 4[[r:3]]. [1M]",
+          "Rationalise [[f:1¦x]] by multiplying numerator and denominator by the conjugate 2 - [[r:3]], giving [[f:1¦x]] = [[f:(2 - [[r:3]])[[sup:2]]¦2[[sup:2]] - ([[r:3]])[[sup:2]]]] = [[f:(2 - [[r:3]])[[sup:2]]¦1]]. [1M]",
+          "Expand (2 - [[r:3]])[[sup:2]] = 4 - 4[[r:3]] + 3 = 7 - 4[[r:3]], so [[f:1¦x]] = 7 - 4[[r:3]]. [1M]",
+          "Adding gives x + [[f:1¦x]] = (7 + 4[[r:3]]) + (7 - 4[[r:3]]) = 14. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.2-1",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.2",
+      "tags": [
+        "M2M1.2"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:3]] - 4x。判斷 f 為奇函數、偶函數、兩者皆是，還是兩者皆非。",
+        "options": {
+          "A": "奇函數",
+          "B": "偶函數",
+          "C": "非奇非偶",
+          "D": "既是奇函數又是偶函數"
+        },
+        "answer": "A",
+        "steps": [
+          "計算 f(-x) = (-x)[[sup:3]] - 4(-x) = -x[[sup:3]] + 4x = -(x[[sup:3]] - 4x) = -f(x)。[1M]",
+          "故 f 為奇函數，選 A。[1A]"
+        ],
+        "common_trap": "B：誤認所有多項式皆為偶函數，未檢驗 f(-x)；C：僅比較 f(-x) 與 f(x)，未再檢驗 -f(x)；D：誤以為同時滿足兩條件，實際上只有零函數才兩者皆是",
+        "distractor_notes": {
+          "B": "誤認所有多項式皆為偶函數，未檢驗 f(-x)",
+          "C": "僅比較 f(-x) 與 f(x)，未再檢驗 -f(x)",
+          "D": "誤以為同時滿足兩條件，實際上只有零函數才兩者皆是"
+        }
+      },
+      "emi": {
+        "stem": "State, with reasoning, the parity of f(x) = x[[sup:3]] - 4x.",
+        "options": {
+          "A": "Odd function",
+          "B": "Even function",
+          "C": "Neither odd nor even",
+          "D": "Both odd and even"
+        },
+        "answer": "A",
+        "steps": [
+          "Compute f(-x) = (-x)[[sup:3]] - 4(-x) = -x[[sup:3]] + 4x = -(x[[sup:3]] - 4x) = -f(x). [1M]",
+          "Hence f is an odd function, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.2-2",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.2",
+      "tags": [
+        "M2M1.2"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "把函數 f(x) = x[[sup:4]] + 2x[[sup:2]] + 1 歸類為奇函數、偶函數、兩者皆是或兩者皆非。",
+        "options": {
+          "A": "非奇非偶",
+          "B": "偶函數",
+          "C": "奇函數",
+          "D": "既是奇函數又是偶函數"
+        },
+        "answer": "B",
+        "steps": [
+          "計算 f(-x) = (-x)[[sup:4]] + 2(-x)[[sup:2]] + 1 = x[[sup:4]] + 2x[[sup:2]] + 1 = f(x)。[1M]",
+          "故 f 為偶函數，選 B。[1A]"
+        ],
+        "common_trap": "A：未正確展開 (-x)[[sup:4]]，誤得負號；C：混淆偶次項與奇次項的符號規律；D：誤以為常數項使函數同時具備兩種對稱性",
+        "distractor_notes": {
+          "A": "未正確展開 (-x)[[sup:4]]，誤得負號",
+          "C": "混淆偶次項與奇次項的符號規律",
+          "D": "誤以為常數項使函數同時具備兩種對稱性"
+        }
+      },
+      "emi": {
+        "stem": "Classify the function f(x) = x[[sup:4]] + 2x[[sup:2]] + 1 as odd, even, both, or neither.",
+        "options": {
+          "A": "Neither odd nor even",
+          "B": "Even function",
+          "C": "Odd function",
+          "D": "Both odd and even"
+        },
+        "answer": "B",
+        "steps": [
+          "Compute f(-x) = (-x)[[sup:4]] + 2(-x)[[sup:2]] + 1 = x[[sup:4]] + 2x[[sup:2]] + 1 = f(x). [1M]",
+          "Hence f is an even function, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.2-3",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.2",
+      "tags": [
+        "M2M1.2"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = 2x[[sup:3]] - 5x + 7。以代數方法判斷 f 是奇函數、偶函數還是兩者皆非，並寫出完整過程。",
+        "options": null,
+        "answer": "f 為非奇非偶函數 / f is neither odd nor even",
+        "steps": [
+          "計算 f(-x) = 2(-x)[[sup:3]] - 5(-x) + 7 = -2x[[sup:3]] + 5x + 7。[1M]",
+          "比較：f(-x) = -2x[[sup:3]] + 5x + 7 ≠ f(x)，且 -f(x) = -2x[[sup:3]] + 5x - 7 ≠ f(-x)（常數項 ＄7 ≠ -7）。[1M]",
+          "故 f 為非奇非偶函數。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using algebra, determine whether f(x) = 2x[[sup:3]] - 5x + 7 is odd, even, or neither, showing full working.",
+        "options": null,
+        "answer": "f 為非奇非偶函數 / f is neither odd nor even",
+        "steps": [
+          "Compute f(-x) = 2(-x)[[sup:3]] - 5(-x) + 7 = -2x[[sup:3]] + 5x + 7. [1M]",
+          "Compare: f(-x) = -2x[[sup:3]] + 5x + 7 ≠ f(x), and -f(x) = -2x[[sup:3]] + 5x - 7 ≠ f(-x) (constant term ＄7 ≠ -7). [1M]",
+          "Hence f is neither odd nor even. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.2-4",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.2",
+      "tags": [
+        "M2M1.2"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f 為奇函數，且 f(3) = 10。求 f(-3) + f(3) 的值。",
+        "options": {
+          "A": "20",
+          "B": "-20",
+          "C": "10",
+          "D": "0"
+        },
+        "answer": "D",
+        "steps": [
+          "因 f 為奇函數，f(-3) = -f(3) = -10。[1M]",
+          "故 f(-3) + f(3) = -10 + 10 = 0，選 D。[1A]"
+        ],
+        "common_trap": "A：誤用 f(-3) = f(3) = 10，當作偶函數處理；B：誤寫 f(3) = -10 並連加兩個負值；C：只取 f(-3) 或 f(3) 單一值",
+        "distractor_notes": {
+          "A": "誤用 f(-3) = f(3) = 10，當作偶函數處理",
+          "B": "誤寫 f(3) = -10 並連加兩個負值",
+          "C": "只取 f(-3) 或 f(3) 單一值"
+        }
+      },
+      "emi": {
+        "stem": "Given that f is an odd function with f(3) = 10, find the value of f(-3) + f(3).",
+        "options": {
+          "A": "20",
+          "B": "-20",
+          "C": "10",
+          "D": "0"
+        },
+        "answer": "D",
+        "steps": [
+          "Since f is odd, f(-3) = -f(3) = -10. [1M]",
+          "Thus f(-3) + f(3) = -10 + 10 = 0, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.2-5",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.2",
+      "tags": [
+        "M2M1.2"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:2]] + 1（偶函數），g(x) = x[[sup:3]]（奇函數），並定義 h(x) = f(x) · g(x)。證明 h 為奇函數。",
+        "options": null,
+        "answer": "h 為奇函數 / h is an odd function",
+        "steps": [
+          "先化簡 h(x) = (x[[sup:2]] + 1)(x[[sup:3]]) = x[[sup:5]] + x[[sup:3]]。[1M]",
+          "計算 h(-x) = f(-x) · g(-x)，其中 f(-x) = f(x) = x[[sup:2]] + 1，g(-x) = -g(x) = -x[[sup:3]]。[1M]",
+          "故 h(-x) = (x[[sup:2]] + 1)(-x[[sup:3]]) = -(x[[sup:2]] + 1)(x[[sup:3]]) = -h(x)。[1M]",
+          "因此 h 為奇函數。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:2]] + 1 (even) and g(x) = x[[sup:3]] (odd). Define h(x) = f(x) · g(x). Prove that h is an odd function.",
+        "options": null,
+        "answer": "h 為奇函數 / h is an odd function",
+        "steps": [
+          "First simplify h(x) = (x[[sup:2]] + 1)(x[[sup:3]]) = x[[sup:5]] + x[[sup:3]]. [1M]",
+          "Compute h(-x) = f(-x) · g(-x), where f(-x) = f(x) = x[[sup:2]] + 1 and g(-x) = -g(x) = -x[[sup:3]]. [1M]",
+          "Thus h(-x) = (x[[sup:2]] + 1)(-x[[sup:3]]) = -(x[[sup:2]] + 1)(x[[sup:3]]) = -h(x). [1M]",
+          "Therefore h is an odd function. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.2-6",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.2",
+      "tags": [
+        "M2M1.2"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "判斷函數 f(x) = [[f:x[[sup:3]]¦x[[sup:2]] + 1]] 的奇偶性，並以代數步驟說明。",
+        "options": null,
+        "answer": "f 為奇函數 / f is an odd function",
+        "steps": [
+          "計算 f(-x) = [[f:(-x)[[sup:3]]¦(-x)[[sup:2]] + 1]] = [[f:-x[[sup:3]]¦x[[sup:2]] + 1]]。[1M]",
+          "故 f(-x) = -[[f:x[[sup:3]]¦x[[sup:2]] + 1]] = -f(x)。[1M]",
+          "因此 f 為奇函數。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Determine whether f(x) = [[f:x[[sup:3]]¦x[[sup:2]] + 1]] is odd, even, or neither, with algebraic justification.",
+        "options": null,
+        "answer": "f 為奇函數 / f is an odd function",
+        "steps": [
+          "Compute f(-x) = [[f:(-x)[[sup:3]]¦(-x)[[sup:2]] + 1]] = [[f:-x[[sup:3]]¦x[[sup:2]] + 1]]. [1M]",
+          "Hence f(-x) = -[[f:x[[sup:3]]¦x[[sup:2]] + 1]] = -f(x). [1M]",
+          "Therefore f is an odd function. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.2-7",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.2",
+      "tags": [
+        "M2M1.2"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:5]] + ax[[sup:3]] + bx + c，其中 a, b, c 為實數常數。已知 f 為奇函數，且 f(2) = 50、f(1) = 4。求 a, b, c 的值。",
+        "options": null,
+        "answer": "a = 2, b = 1, c = 0 / a = 2, b = 1, c = 0",
+        "steps": [
+          "計算 f(-x) = (-x)[[sup:5]] + a(-x)[[sup:3]] + b(-x) + c = -x[[sup:5]] - ax[[sup:3]] - bx + c。[1M]",
+          "若 f 為奇函數，則 f(-x) = -f(x) = -x[[sup:5]] - ax[[sup:3]] - bx - c。[1M]",
+          "比較兩式得 c = -c，故 c = 0（a, b 可為任意實數）。[1A]",
+          "代入 c = 0 及 f(2) = 50：32 + 8a + 2b = 50，即 4a + b = 9。[1M]",
+          "代入 f(1) = 4：1 + a + b = 4，即 a + b = 3。[1M]",
+          "聯立解得 a = 2、b = 1，故 f(x) = x[[sup:5]] + 2x[[sup:3]] + x。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:5]] + ax[[sup:3]] + bx + c, where a, b, c are real constants. Given that f is an odd function, f(2) = 50, and f(1) = 4, find the values of a, b, c.",
+        "options": null,
+        "answer": "a = 2, b = 1, c = 0 / a = 2, b = 1, c = 0",
+        "steps": [
+          "Compute f(-x) = (-x)[[sup:5]] + a(-x)[[sup:3]] + b(-x) + c = -x[[sup:5]] - ax[[sup:3]] - bx + c. [1M]",
+          "Since f is odd, f(-x) = -f(x) = -x[[sup:5]] - ax[[sup:3]] - bx - c. [1M]",
+          "Comparing gives c = -c, so c = 0 (a, b may be any real numbers). [1A]",
+          "Substitute c = 0 and f(2) = 50: 32 + 8a + 2b = 50, i.e. 4a + b = 9. [1M]",
+          "Substitute f(1) = 4: 1 + a + b = 4, i.e. a + b = 3. [1M]",
+          "Solving simultaneously gives a = 2, b = 1, so f(x) = x[[sup:5]] + 2x[[sup:3]] + x. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.3-1",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.3",
+      "tags": [
+        "M2M1.3"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "計算 [[sum:k=1¦5]] (2k + 1) 的值。",
+        "options": {
+          "A": "35",
+          "B": "25",
+          "C": "30",
+          "D": "45"
+        },
+        "answer": "A",
+        "steps": [
+          "展開求和：(2(1)+1) + (2(2)+1) + (2(3)+1) + (2(4)+1) + (2(5)+1) = 3 + 5 + 7 + 9 + 11。[1M]",
+          "相加得 35，故選 A。[1A]"
+        ],
+        "common_trap": "B：誤將首項算為 1，得 1+3+5+7+9=25；C：遺漏常數項 +1，只算 [[sum:k=1¦5]] 2k = 30；D：誤算末項為 2· 5+5=15，得 [[f:5(3+15)¦2]]=45",
+        "distractor_notes": {
+          "B": "誤將首項算為 1，得 1+3+5+7+9=25",
+          "C": "遺漏常數項 +1，只算 [[sum:k=1¦5]] 2k = 30",
+          "D": "誤算末項為 2· 5+5=15，得 [[f:5(3+15)¦2]]=45"
+        }
+      },
+      "emi": {
+        "stem": "Evaluate [[sum:k=1¦5]] (2k + 1).",
+        "options": {
+          "A": "35",
+          "B": "25",
+          "C": "30",
+          "D": "45"
+        },
+        "answer": "A",
+        "steps": [
+          "Expand the sum: (2(1)+1) + (2(2)+1) + (2(3)+1) + (2(4)+1) + (2(5)+1) = 3 + 5 + 7 + 9 + 11. [1M]",
+          "The total is 35, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.3-2",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.3",
+      "tags": [
+        "M2M1.3"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "計算 [[sum:k=1¦4]] ([[f:1¦k]] - [[f:1¦k+1]]) 的值。",
+        "options": {
+          "A": "[[f:3¦4]]",
+          "B": "[[f:4¦5]]",
+          "C": "1",
+          "D": "[[f:5¦6]]"
+        },
+        "answer": "B",
+        "steps": [
+          "展開各項：(1 - [[f:1¦2]]) + ([[f:1¦2]] - [[f:1¦3]]) + ([[f:1¦3]] - [[f:1¦4]]) + ([[f:1¦4]] - [[f:1¦5]])。[1M]",
+          "裂項相消後僅餘 1 - [[f:1¦5]] = [[f:4¦5]]，故選 B。[1A]"
+        ],
+        "common_trap": "A：只取前三項相消，得 1 - [[f:1¦4]] = [[f:3¦4]]；C：誤以為所有項完全相消後餘 1；D：末項誤寫為 [[f:1¦6]]，得 1 - [[f:1¦6]] = [[f:5¦6]]",
+        "distractor_notes": {
+          "A": "只取前三項相消，得 1 - [[f:1¦4]] = [[f:3¦4]]",
+          "C": "誤以為所有項完全相消後餘 1",
+          "D": "末項誤寫為 [[f:1¦6]]，得 1 - [[f:1¦6]] = [[f:5¦6]]"
+        }
+      },
+      "emi": {
+        "stem": "Evaluate [[sum:k=1¦4]] ([[f:1¦k]] - [[f:1¦k+1]]).",
+        "options": {
+          "A": "[[f:3¦4]]",
+          "B": "[[f:4¦5]]",
+          "C": "1",
+          "D": "[[f:5¦6]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Expand each term: (1 - [[f:1¦2]]) + ([[f:1¦2]] - [[f:1¦3]]) + ([[f:1¦3]] - [[f:1¦4]]) + ([[f:1¦4]] - [[f:1¦5]]). [1M]",
+          "After cancellation only 1 - [[f:1¦5]] = [[f:4¦5]] remains, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.3-3",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.3",
+      "tags": [
+        "M2M1.3"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "計算 [[sum:k=1¦6]] k(k + 1) 的值。",
+        "options": {
+          "A": "84",
+          "B": "168",
+          "C": "112",
+          "D": "56"
+        },
+        "answer": "C",
+        "steps": [
+          "展開：1·2 + 2·3 + 3·4 + 4·5 + 5·6 + 6·7 = 2 + 6 + 12 + 20 + 30 + 42。[1M]",
+          "相加得 112，故選 C。[1A]"
+        ],
+        "common_trap": "A：錯用公式 [[f:n(n+1)(n+2)¦4]]，得 [[f:336¦4]]=84；B：錯用公式 [[f:n(n+1)(n+2)¦2]]，得 [[f:336¦2]]=168；D：錯用公式 [[f:n(n+1)(n+2)¦6]]，得 [[f:336¦6]]=56",
+        "distractor_notes": {
+          "A": "錯用公式 [[f:n(n+1)(n+2)¦4]]，得 [[f:336¦4]]=84",
+          "B": "錯用公式 [[f:n(n+1)(n+2)¦2]]，得 [[f:336¦2]]=168",
+          "D": "錯用公式 [[f:n(n+1)(n+2)¦6]]，得 [[f:336¦6]]=56"
+        }
+      },
+      "emi": {
+        "stem": "Evaluate [[sum:k=1¦6]] k(k + 1).",
+        "options": {
+          "A": "84",
+          "B": "168",
+          "C": "112",
+          "D": "56"
+        },
+        "answer": "C",
+        "steps": [
+          "Expand: 1·2 + 2·3 + 3·4 + 4·5 + 5·6 + 6·7 = 2 + 6 + 12 + 20 + 30 + 42. [1M]",
+          "The total is 112, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.3-4",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.3",
+      "tags": [
+        "M2M1.3"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用裂項相消法，求 [[sum:k=1¦n]] [[f:1¦k(k+1)]] 的閉式解（以 n 表示）。",
+        "options": null,
+        "answer": "n/(n+1)",
+        "steps": [
+          "拆項：[[f:1¦k(k+1)]] = [[f:1¦k]] - [[f:1¦k+1]]。[1M]",
+          "求和時中間各項相消：[[sum:k=1¦n]] ([[f:1¦k]] - [[f:1¦k+1]]) = 1 - [[f:1¦n+1]]。[1M]",
+          "化簡得 [[f:n¦n+1]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using the method of differences, find a closed form for [[sum:k=1¦n]] [[f:1¦k(k+1)]] in terms of n.",
+        "options": null,
+        "answer": "n/(n+1)",
+        "steps": [
+          "Decompose: [[f:1¦k(k+1)]] = [[f:1¦k]] - [[f:1¦k+1]]. [1M]",
+          "Terms cancel telescopically: [[sum:k=1¦n]] ([[f:1¦k]] - [[f:1¦k+1]]) = 1 - [[f:1¦n+1]]. [1M]",
+          "Simplifying gives [[f:n¦n+1]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.3-5",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.3",
+      "tags": [
+        "M2M1.3"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 [[sum:k=1¦n]] [[f:1¦(2k-1)(2k+1)]] 的閉式解（以 n 表示）。",
+        "options": null,
+        "answer": "n/(2n+1)",
+        "steps": [
+          "設 [[f:1¦(2k-1)(2k+1)]] = [[f:A¦2k-1]] + [[f:B¦2k+1]]，代入 k=0 及比較係數得 A = [[f:1¦2]]，B = -[[f:1¦2]]。[1M]",
+          "故 [[f:1¦(2k-1)(2k+1)]] = [[f:1¦2]]([[f:1¦2k-1]] - [[f:1¦2k+1]])。[1M]",
+          "裂項相消：[[sum:k=1¦n]] = [[f:1¦2]](1 - [[f:1¦2n+1]])。[1M]",
+          "化簡得 [[f:n¦2n+1]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find a closed form for [[sum:k=1¦n]] [[f:1¦(2k-1)(2k+1)]] in terms of n.",
+        "options": null,
+        "answer": "n/(2n+1)",
+        "steps": [
+          "Let [[f:1¦(2k-1)(2k+1)]] = [[f:A¦2k-1]] + [[f:B¦2k+1]]; substituting k=0 and comparing coefficients gives A = [[f:1¦2]] and B = -[[f:1¦2]]. [1M]",
+          "Hence [[f:1¦(2k-1)(2k+1)]] = [[f:1¦2]]([[f:1¦2k-1]] - [[f:1¦2k+1]]). [1M]",
+          "Telescoping cancellation gives [[sum:k=1¦n]] = [[f:1¦2]](1 - [[f:1¦2n+1]]). [1M]",
+          "Simplifying gives [[f:n¦2n+1]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.3-6",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.3",
+      "tags": [
+        "M2M1.3"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "計算 [[sum:r=1¦10]] (r[[sup:2]] - r) 的值。",
+        "options": null,
+        "answer": "330",
+        "steps": [
+          "拆分求和：[[sum:r=1¦10]](r[[sup:2]] - r) = [[sum:r=1¦10]] r[[sup:2]] - [[sum:r=1¦10]] r。[1M]",
+          "代入公式：[[sum:r=1¦10]] r[[sup:2]] = [[f:10 · 11 · 21¦6]] = 385。[1M]",
+          "[[sum:r=1¦10]] r = [[f:10 · 11¦2]] = 55。[1M]",
+          "故所求為 385 - 55 = 330。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Evaluate [[sum:r=1¦10]] (r[[sup:2]] - r).",
+        "options": null,
+        "answer": "330",
+        "steps": [
+          "Split the sum: [[sum:r=1¦10]](r[[sup:2]] - r) = [[sum:r=1¦10]] r[[sup:2]] - [[sum:r=1¦10]] r. [1M]",
+          "Apply the formula: [[sum:r=1¦10]] r[[sup:2]] = [[f:10 · 11 · 21¦6]] = 385. [1M]",
+          "[[sum:r=1¦10]] r = [[f:10 · 11¦2]] = 55. [1M]",
+          "Hence the result is 385 - 55 = 330. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M1.3-7",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M1.3",
+      "tags": [
+        "M2M1.3"
+      ],
+      "l3_tab_id": "M2MIB-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 n 為正整數。\n(a) 將 [[f:1¦k(k+1)(k+2)]] 分解為部分分式。\n(b) 由此求 [[sum:k=1¦n]] [[f:1¦k(k+1)(k+2)]] 的閉式解。",
+        "options": null,
+        "answer": "1/4 - 1/(2(n+1)(n+2))",
+        "steps": [
+          "(a) 設 [[f:1¦k(k+1)(k+2)]] = [[f:A¦k]] + [[f:B¦k+1]] + [[f:C¦k+2]]。代入 k=0、k=-1、k=-2 得 A=[[f:1¦2]]、B=-1、C=[[f:1¦2]]。[1M]",
+          "故 [[f:1¦k(k+1)(k+2)]] = [[f:1¦2]]·[[f:1¦k]] - [[f:1¦k+1]] + [[f:1¦2]]·[[f:1¦k+2]] = [[f:1¦2]]([[f:1¦k(k+1)]] - [[f:1¦(k+1)(k+2)]])。[1M]",
+          "(b) [[sum:k=1¦n]] [[f:1¦k(k+1)(k+2)]] = [[f:1¦2]][[sum:k=1¦n]]([[f:1¦k(k+1)]] - [[f:1¦(k+1)(k+2)]])。[1M]",
+          "裂項相消後僅餘首尾兩項：= [[f:1¦2]]([[f:1¦1· 2]] - [[f:1¦(n+1)(n+2)]])。[1M]",
+          "化簡：= [[f:1¦2]]([[f:1¦2]] - [[f:1¦(n+1)(n+2)]]) = [[f:1¦4]] - [[f:1¦2(n+1)(n+2)]]。[1M]",
+          "故閉式解為 [[f:1¦4]] - [[f:1¦2(n+1)(n+2)]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let n be a positive integer.\n(a) Resolve [[f:1¦k(k+1)(k+2)]] into partial fractions.\n(b) Hence find a closed form for [[sum:k=1¦n]] [[f:1¦k(k+1)(k+2)]].",
+        "options": null,
+        "answer": "1/4 - 1/(2(n+1)(n+2))",
+        "steps": [
+          "(a) Let [[f:1¦k(k+1)(k+2)]] = [[f:A¦k]] + [[f:B¦k+1]] + [[f:C¦k+2]]. Substituting k=0, k=-1, k=-2 gives A=[[f:1¦2]], B=-1, C=[[f:1¦2]]. [1M]",
+          "Hence [[f:1¦k(k+1)(k+2)]] = [[f:1¦2]]·[[f:1¦k]] - [[f:1¦k+1]] + [[f:1¦2]]·[[f:1¦k+2]] = [[f:1¦2]]([[f:1¦k(k+1)]] - [[f:1¦(k+1)(k+2)]]). [1M]",
+          "(b) [[sum:k=1¦n]] [[f:1¦k(k+1)(k+2)]] = [[f:1¦2]][[sum:k=1¦n]]([[f:1¦k(k+1)]] - [[f:1¦(k+1)(k+2)]]). [1M]",
+          "After telescoping only the first and last terms remain: = [[f:1¦2]]([[f:1¦1· 2]] - [[f:1¦(n+1)(n+2)]]). [1M]",
+          "Simplify: = [[f:1¦2]]([[f:1¦2]] - [[f:1¦(n+1)(n+2)]]) = [[f:1¦4]] - [[f:1¦2(n+1)(n+2)]]. [1M]",
+          "The closed form is [[f:1¦4]] - [[f:1¦2(n+1)(n+2)]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.1-1",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.1",
+      "tags": [
+        "M2M2.1"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知對所有正整數 n，1 + 2 + ⋯ + n = [[f:n(n+1)¦2]]。求 1 + 2 + ⋯ + 20 的值。",
+        "options": {
+          "A": "210",
+          "B": "220",
+          "C": "190",
+          "D": "200"
+        },
+        "answer": "A",
+        "steps": [
+          "代入 n = 20：[[f:20 × 21¦2]] = 210。[1M]",
+          "故答案為 210，選 A。[1A]"
+        ],
+        "common_trap": "B：誤將 n+1 寫成 n+2，得 [[f:20 × 22¦2]] = 220；C：誤用 [[f:n(n-1)¦2]]，得 [[f:20 × 19¦2]] = 190；D：誤算 [[f:n[[sup:2]]¦2]] = [[f:400¦2]] = 200",
+        "distractor_notes": {
+          "B": "誤將 n+1 寫成 n+2，得 [[f:20 × 22¦2]] = 220",
+          "C": "誤用 [[f:n(n-1)¦2]]，得 [[f:20 × 19¦2]] = 190",
+          "D": "誤算 [[f:n[[sup:2]]¦2]] = [[f:400¦2]] = 200"
+        }
+      },
+      "emi": {
+        "stem": "It is known that 1 + 2 + ⋯ + n = [[f:n(n+1)¦2]] for every positive integer n. Determine the value of 1 + 2 + ⋯ + 20.",
+        "options": {
+          "A": "210",
+          "B": "220",
+          "C": "190",
+          "D": "200"
+        },
+        "answer": "A",
+        "steps": [
+          "Substituting n = 20: [[f:20 × 21¦2]] = 210. [1M]",
+          "Hence the answer is 210, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.1-2",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.1",
+      "tags": [
+        "M2M2.1"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 1[[sup:2]] + 2[[sup:2]] + ⋯ + n[[sup:2]] = [[f:n(n+1)(2n+1)¦6]] 對所有正整數 n 成立。求 1[[sup:2]] + 2[[sup:2]] + ⋯ + 10[[sup:2]] 的值。",
+        "options": {
+          "A": "220",
+          "B": "385",
+          "C": "330",
+          "D": "440"
+        },
+        "answer": "B",
+        "steps": [
+          "代入 n = 10：[[f:10 × 11 × 21¦6]] = [[f:2310¦6]] = 385。[1M]",
+          "故答案為 385，選 B。[1A]"
+        ],
+        "common_trap": "A：誤用 [[f:n(n+1)(n+2)¦6]]，得 [[f:10 × 11 × 12¦6]] = 220；C：誤將分母當作 7，得 [[f:2310¦7]] = 330；D：誤用 [[f:n(n+1)(n+2)¦3]]，得 [[f:10 × 11 × 12¦3]] = 440",
+        "distractor_notes": {
+          "A": "誤用 [[f:n(n+1)(n+2)¦6]]，得 [[f:10 × 11 × 12¦6]] = 220",
+          "C": "誤將分母當作 7，得 [[f:2310¦7]] = 330",
+          "D": "誤用 [[f:n(n+1)(n+2)¦3]]，得 [[f:10 × 11 × 12¦3]] = 440"
+        }
+      },
+      "emi": {
+        "stem": "The identity 1[[sup:2]] + 2[[sup:2]] + ⋯ + n[[sup:2]] = [[f:n(n+1)(2n+1)¦6]] holds for all positive integers n. Calculate 1[[sup:2]] + 2[[sup:2]] + ⋯ + 10[[sup:2]].",
+        "options": {
+          "A": "220",
+          "B": "385",
+          "C": "330",
+          "D": "440"
+        },
+        "answer": "B",
+        "steps": [
+          "Substituting n = 10: [[f:10 × 11 × 21¦6]] = [[f:2310¦6]] = 385. [1M]",
+          "Hence the answer is 385, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.1-3",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.1",
+      "tags": [
+        "M2M2.1"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以數學歸納法證明對所有正整數 n，1 + 3 + 5 + ⋯ + (2n-1) = n[[sup:2]]。",
+        "options": null,
+        "answer": "1 + 3 + 5 + ⋯ + (2n-1) = n[[sup:2]]",
+        "steps": [
+          "奠基：當 n = 1 時，左方 = 1，右方 = 1[[sup:2]] = 1，等式成立。[1M]",
+          "假設 n = k 時成立，即 1 + 3 + ⋯ + (2k-1) = k[[sup:2]]。當 n = k+1 時，左方 = k[[sup:2]] + [2(k+1)-1] = k[[sup:2]] + 2k + 1 = (k+1)[[sup:2]]，與右方相等，等式亦成立。[1M]",
+          "由數學歸納法原理，等式對所有正整數 n 皆成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using mathematical induction, prove that 1 + 3 + 5 + ⋯ + (2n-1) = n[[sup:2]] for all positive integers n.",
+        "options": null,
+        "answer": "1 + 3 + 5 + ⋯ + (2n-1) = n[[sup:2]]",
+        "steps": [
+          "Foundation step: When n = 1, LHS = 1 and RHS = 1[[sup:2]] = 1, so the identity holds. [1M]",
+          "Assume the identity holds for n = k, i.e. 1 + 3 + ⋯ + (2k-1) = k[[sup:2]]. For n = k+1, LHS = k[[sup:2]] + [2(k+1)-1] = k[[sup:2]] + 2k + 1 = (k+1)[[sup:2]], which equals RHS, so the identity also holds. [1M]",
+          "By the principle of mathematical induction, the identity holds for all positive integers n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2M2.1-4",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.1",
+      "tags": [
+        "M2M2.1"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "對所有正整數 n，1 · 2 + 2 · 3 + ⋯ + n(n+1) = [[f:n(n+1)(n+2)¦3]]。求當 n = 8 時該和的值。",
+        "options": {
+          "A": "360",
+          "B": "120",
+          "C": "240",
+          "D": "204"
+        },
+        "answer": "C",
+        "steps": [
+          "代入 n = 8：[[f:8 × 9 × 10¦3]] = [[f:720¦3]] = 240。[1M]",
+          "故答案為 240，選 C。[1A]"
+        ],
+        "common_trap": "A：漏除以 3，誤取 [[f:720¦2]] = 360；B：誤用分母 6，得 [[f:720¦6]] = 120；D：誤用求平方和公式 [[f:n(n+1)(2n+1)¦6]]，得 [[f:8 × 9 × 17¦6]] = 204",
+        "distractor_notes": {
+          "A": "漏除以 3，誤取 [[f:720¦2]] = 360",
+          "B": "誤用分母 6，得 [[f:720¦6]] = 120",
+          "D": "誤用求平方和公式 [[f:n(n+1)(2n+1)¦6]]，得 [[f:8 × 9 × 17¦6]] = 204"
+        }
+      },
+      "emi": {
+        "stem": "For all positive integers n, the sum 1 · 2 + 2 · 3 + ⋯ + n(n+1) equals [[f:n(n+1)(n+2)¦3]]. Find the numerical value of this sum when n = 8.",
+        "options": {
+          "A": "360",
+          "B": "120",
+          "C": "240",
+          "D": "204"
+        },
+        "answer": "C",
+        "steps": [
+          "Substituting n = 8: [[f:8 × 9 × 10¦3]] = [[f:720¦3]] = 240. [1M]",
+          "Hence the answer is 240, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.1-5",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.1",
+      "tags": [
+        "M2M2.1"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以數學歸納法證明對所有正整數 n，1 · 2 + 2 · 3 + ⋯ + n(n+1) = [[f:n(n+1)(n+2)¦3]]。",
+        "options": null,
+        "answer": "1 · 2 + 2 · 3 + ⋯ + n(n+1) = [[f:n(n+1)(n+2)¦3]]",
+        "steps": [
+          "奠基：當 n = 1 時，左方 = 1 × 2 = 2，右方 = [[f:1 × 2 × 3¦3]] = 2，等式成立。[1M]",
+          "假設 n = k 時成立，即 1 · 2 + 2 · 3 + ⋯ + k(k+1) = [[f:k(k+1)(k+2)¦3]]。[1M]",
+          "當 n = k+1 時，左方 = [[f:k(k+1)(k+2)¦3]] + (k+1)(k+2) = (k+1)(k+2)([[f:k¦3]]+1) = [[f:(k+1)(k+2)(k+3)¦3]]，與右方相等，等式亦成立。[1M]",
+          "由數學歸納法原理，等式對所有正整數 n 皆成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using mathematical induction, prove that 1 · 2 + 2 · 3 + ⋯ + n(n+1) = [[f:n(n+1)(n+2)¦3]] for all positive integers n.",
+        "options": null,
+        "answer": "1 · 2 + 2 · 3 + ⋯ + n(n+1) = [[f:n(n+1)(n+2)¦3]]",
+        "steps": [
+          "Foundation step: When n = 1, LHS = 1 × 2 = 2 and RHS = [[f:1 × 2 × 3¦3]] = 2, so the identity holds. [1M]",
+          "Assume the identity holds for n = k, i.e. 1 · 2 + 2 · 3 + ⋯ + k(k+1) = [[f:k(k+1)(k+2)¦3]]. [1M]",
+          "For n = k+1, LHS = [[f:k(k+1)(k+2)¦3]] + (k+1)(k+2) = (k+1)(k+2)([[f:k¦3]]+1) = [[f:(k+1)(k+2)(k+3)¦3]], which equals RHS, so the identity also holds. [1M]",
+          "By the principle of mathematical induction, the identity holds for all positive integers n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2M2.1-6",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.1",
+      "tags": [
+        "M2M2.1"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以數學歸納法證明對所有正整數 n，1[[sup:2]] + 2[[sup:2]] + ⋯ + n[[sup:2]] = [[f:n(n+1)(2n+1)¦6]]。",
+        "options": null,
+        "answer": "1[[sup:2]] + 2[[sup:2]] + ⋯ + n[[sup:2]] = [[f:n(n+1)(2n+1)¦6]]",
+        "steps": [
+          "奠基：當 n = 1 時，左方 = 1[[sup:2]] = 1，右方 = [[f:1 × 2 × 3¦6]] = 1，等式成立。[1M]",
+          "假設 n = k 時成立，即 1[[sup:2]] + 2[[sup:2]] + ⋯ + k[[sup:2]] = [[f:k(k+1)(2k+1)¦6]]。[1M]",
+          "當 n = k+1 時，左方 = [[f:k(k+1)(2k+1)¦6]] + (k+1)[[sup:2]] = (k+1)[[[f:k(2k+1)¦6]] + (k+1)]。[1M]",
+          "化簡得 (k+1) · [[f:2k[[sup:2]]+k+6k+6¦6]] = [[f:(k+1)(2k[[sup:2]]+7k+6)¦6]] = [[f:(k+1)(k+2)(2k+3)¦6]] = [[f:(k+1)((k+1)+1)(2(k+1)+1)¦6]]，等式亦成立。[1M]",
+          "由數學歸納法原理，等式對所有正整數 n 皆成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove by mathematical induction that 1[[sup:2]] + 2[[sup:2]] + ⋯ + n[[sup:2]] = [[f:n(n+1)(2n+1)¦6]] for all positive integers n.",
+        "options": null,
+        "answer": "1[[sup:2]] + 2[[sup:2]] + ⋯ + n[[sup:2]] = [[f:n(n+1)(2n+1)¦6]]",
+        "steps": [
+          "Foundation step: When n = 1, LHS = 1[[sup:2]] = 1 and RHS = [[f:1 × 2 × 3¦6]] = 1, so the identity holds. [1M]",
+          "Assume the identity holds for n = k, i.e. 1[[sup:2]] + 2[[sup:2]] + ⋯ + k[[sup:2]] = [[f:k(k+1)(2k+1)¦6]]. [1M]",
+          "For n = k+1, LHS = [[f:k(k+1)(2k+1)¦6]] + (k+1)[[sup:2]] = (k+1)[[[f:k(2k+1)¦6]] + (k+1)]. [1M]",
+          "Simplifying gives (k+1) · [[f:2k[[sup:2]]+k+6k+6¦6]] = [[f:(k+1)(2k[[sup:2]]+7k+6)¦6]] = [[f:(k+1)(k+2)(2k+3)¦6]] = [[f:(k+1)((k+1)+1)(2(k+1)+1)¦6]], so the identity also holds. [1M]",
+          "By the principle of mathematical induction, the identity holds for all positive integers n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2M2.1-7",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.1",
+      "tags": [
+        "M2M2.1"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 10,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "(a) 以數學歸納法證明對所有正整數 n，1[[sup:3]] + 2[[sup:3]] + ⋯ + n[[sup:3]] = [[[f:n(n+1)¦2]]][[sup:2]]。(b) 由此求 1[[sup:3]] + 2[[sup:3]] + ⋯ + 15[[sup:3]] 的值。",
+        "options": null,
+        "answer": "14400",
+        "steps": [
+          "(a) 奠基：當 n = 1 時，左方 = 1[[sup:3]] = 1，右方 = ([[f:1 × 2¦2]])[[sup:2]] = 1，等式成立。[1M]",
+          "假設 n = k 時成立，即 1[[sup:3]] + 2[[sup:3]] + ⋯ + k[[sup:3]] = [[[f:k(k+1)¦2]]][[sup:2]]。[1M]",
+          "當 n = k+1 時，左方 = [[[f:k(k+1)¦2]]][[sup:2]] + (k+1)[[sup:3]] = (k+1)[[sup:2]][[[f:k[[sup:2]]¦4]]+(k+1)] = (k+1)[[sup:2]] · [[f:k[[sup:2]]+4k+4¦4]] = [[[f:(k+1)(k+2)¦2]]][[sup:2]]，等式亦成立。[1M]",
+          "由數學歸納法原理，等式對所有正整數 n 皆成立。[1A]",
+          "(b) 1[[sup:3]] + 2[[sup:3]] + ⋯ + 15[[sup:3]] = [[[f:15 × 16¦2]]][[sup:2]] = 120[[sup:2]]。[1M]",
+          "故 1[[sup:3]] + 2[[sup:3]] + ⋯ + 15[[sup:3]] = 14400。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Prove by mathematical induction that 1[[sup:3]] + 2[[sup:3]] + ⋯ + n[[sup:3]] = [[[f:n(n+1)¦2]]][[sup:2]] for all positive integers n. (b) Hence find the value of 1[[sup:3]] + 2[[sup:3]] + ⋯ + 15[[sup:3]].",
+        "options": null,
+        "answer": "14400",
+        "steps": [
+          "(a) Foundation step: When n = 1, LHS = 1[[sup:3]] = 1 and RHS = ([[f:1 × 2¦2]])[[sup:2]] = 1, so the identity holds. [1M]",
+          "Assume the identity holds for n = k, i.e. 1[[sup:3]] + 2[[sup:3]] + ⋯ + k[[sup:3]] = [[[f:k(k+1)¦2]]][[sup:2]]. [1M]",
+          "For n = k+1, LHS = [[[f:k(k+1)¦2]]][[sup:2]] + (k+1)[[sup:3]] = (k+1)[[sup:2]][[[f:k[[sup:2]]¦4]]+(k+1)] = (k+1)[[sup:2]] · [[f:k[[sup:2]]+4k+4¦4]] = [[[f:(k+1)(k+2)¦2]]][[sup:2]], so the identity also holds. [1M]",
+          "By the principle of mathematical induction, the identity holds for all positive integers n. [1A]",
+          "(b) 1[[sup:3]] + 2[[sup:3]] + ⋯ + 15[[sup:3]] = [[[f:15 × 16¦2]]][[sup:2]] = 120[[sup:2]]. [1M]",
+          "Hence 1[[sup:3]] + 2[[sup:3]] + ⋯ + 15[[sup:3]] = 14400. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.2-1",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.2",
+      "tags": [
+        "M2M2.2"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某學生以歸納法證得 [[sum:k=1¦n]] k(k+1) = [[f:n(n+1)(n+2)¦3]]。試取 n=5，求該和之值。",
+        "options": {
+          "A": "70",
+          "B": "35",
+          "C": "210",
+          "D": "105"
+        },
+        "answer": "A",
+        "steps": [
+          "代入 n=5：[[f:5 × 6 × 7¦3]] = [[f:210¦3]] = 70。[1M]",
+          "故答案為 70，選 A。[1A]"
+        ],
+        "common_trap": "B：誤將分母取為 6（即套用 [[sum:¦]]k[[sup:2]] 公式之分母）；C：漏除以 3，直接取 n(n+1)(n+2)；D：誤將分母取為 2",
+        "distractor_notes": {
+          "B": "誤將分母取為 6（即套用 [[sum:¦]]k[[sup:2]] 公式之分母）",
+          "C": "漏除以 3，直接取 n(n+1)(n+2)",
+          "D": "誤將分母取為 2"
+        }
+      },
+      "emi": {
+        "stem": "A student has proved by induction that [[sum:k=1¦n]] k(k+1) = [[f:n(n+1)(n+2)¦3]]. Taking n=5, find the value of this sum.",
+        "options": {
+          "A": "70",
+          "B": "35",
+          "C": "210",
+          "D": "105"
+        },
+        "answer": "A",
+        "steps": [
+          "Substitute n=5: [[f:5 × 6 × 7¦3]] = [[f:210¦3]] = 70. [1M]",
+          "Hence the answer is 70, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.2-2",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.2",
+      "tags": [
+        "M2M2.2"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 [[sum:k=1¦n]] [[f:1¦k(k+1)]] = [[f:n¦n+1]] 已由歸納法證明。取 n=9 時，該級數之和為何？",
+        "options": {
+          "A": "[[f:1¦10]]",
+          "B": "[[f:10¦9]]",
+          "C": "[[f:9¦10]]",
+          "D": "[[f:1¦9]]"
+        },
+        "answer": "C",
+        "steps": [
+          "代入 n=9：[[f:9¦9+1]] = [[f:9¦10]]。[1M]",
+          "故答案為 [[f:9¦10]]，選 C。[1A]"
+        ],
+        "common_trap": "A：誤將分子分母倒置，即取 [[f:1¦n+1]]；B：誤取 [[f:n+1¦n]]；D：誤取 [[f:1¦n]]",
+        "distractor_notes": {
+          "A": "誤將分子分母倒置，即取 [[f:1¦n+1]]",
+          "B": "誤取 [[f:n+1¦n]]",
+          "D": "誤取 [[f:1¦n]]"
+        }
+      },
+      "emi": {
+        "stem": "Suppose [[sum:k=1¦n]] [[f:1¦k(k+1)]] = [[f:n¦n+1]] has been proved by induction. When n=9, what is the sum of the series?",
+        "options": {
+          "A": "[[f:1¦10]]",
+          "B": "[[f:10¦9]]",
+          "C": "[[f:9¦10]]",
+          "D": "[[f:1¦9]]"
+        },
+        "answer": "C",
+        "steps": [
+          "Substitute n=9: [[f:9¦9+1]] = [[f:9¦10]]. [1M]",
+          "Hence the answer is [[f:9¦10]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.2-3",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.2",
+      "tags": [
+        "M2M2.2"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 [[sum:k=1¦n]] k[[sup:2]] = [[f:n(n+1)(2n+1)¦6]]（已以歸納法驗證）。計算 1[[sup:2]]+2[[sup:2]]+3[[sup:2]]+4[[sup:2]]+5[[sup:2]] 之值。",
+        "options": {
+          "A": "30",
+          "B": "55",
+          "C": "15",
+          "D": "225"
+        },
+        "answer": "B",
+        "steps": [
+          "代入 n=5：[[f:5 × 6 × 11¦6]] = [[f:330¦6]] = 55。[1M]",
+          "故答案為 55，選 B。[1A]"
+        ],
+        "common_trap": "A：誤代 n=4，得 [[sum:k=1¦4]] k[[sup:2]] = 30；C：誤用 [[sum:¦]]k = [[f:n(n+1)¦2]] = 15 之公式；D：誤取 ([[f:n(n+1)¦2]])[[sup:2]] = 225",
+        "distractor_notes": {
+          "A": "誤代 n=4，得 [[sum:k=1¦4]] k[[sup:2]] = 30",
+          "C": "誤用 [[sum:¦]]k = [[f:n(n+1)¦2]] = 15 之公式",
+          "D": "誤取 ([[f:n(n+1)¦2]])[[sup:2]] = 225"
+        }
+      },
+      "emi": {
+        "stem": "It is given that [[sum:k=1¦n]] k[[sup:2]] = [[f:n(n+1)(2n+1)¦6]] (verified by induction). Calculate 1[[sup:2]]+2[[sup:2]]+3[[sup:2]]+4[[sup:2]]+5[[sup:2]].",
+        "options": {
+          "A": "30",
+          "B": "55",
+          "C": "15",
+          "D": "225"
+        },
+        "answer": "B",
+        "steps": [
+          "Substitute n=5: [[f:5 × 6 × 11¦6]] = [[f:330¦6]] = 55. [1M]",
+          "Hence the answer is 55, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.2-4",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.2",
+      "tags": [
+        "M2M2.2"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以數學歸納法證明 [[sum:k=1¦n]] k = [[f:n(n+1)¦2]] 對所有正整數 n 皆成立，並由此求前 20 個正整數之和。",
+        "options": null,
+        "answer": "210",
+        "steps": [
+          "當 n=1 時，左方 =1，右方 =[[f:1 × 2¦2]]=1，故成立。假設 n=r 時成立，即 [[sum:k=1¦r]] k = [[f:r(r+1)¦2]]。[1M]",
+          "當 n=r+1 時，[[sum:k=1¦r+1]] k = [[f:r(r+1)¦2]] + (r+1) = [[f:(r+1)(r+2)¦2]]，故由歸納法對所有正整數 n 皆成立。[1M]",
+          "因此 [[sum:k=1¦20]] k = [[f:20 × 21¦2]] = 210。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove by mathematical induction that [[sum:k=1¦n]] k = [[f:n(n+1)¦2]] for all positive integers n. Hence find the sum of the first 20 positive integers.",
+        "options": null,
+        "answer": "210",
+        "steps": [
+          "For n=1: LHS =1, RHS =[[f:1 × 2¦2]]=1, so it holds. Assume it holds for n=r, i.e. [[sum:k=1¦r]] k = [[f:r(r+1)¦2]]. [1M]",
+          "For n=r+1: [[sum:k=1¦r+1]] k = [[f:r(r+1)¦2]] + (r+1) = [[f:(r+1)(r+2)¦2]], so by induction it holds for all positive integers n. [1M]",
+          "Hence [[sum:k=1¦20]] k = [[f:20 × 21¦2]] = 210. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.2-5",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.2",
+      "tags": [
+        "M2M2.2"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用數學歸納法證明 [[sum:k=1¦n]] k(k+1) = [[f:n(n+1)(n+2)¦3]] 對所有正整數 n 成立，並藉此推算 [[sum:k=3¦7]] k(k+1) 之值。",
+        "options": null,
+        "answer": "160",
+        "steps": [
+          "當 n=1 時，左方 =1 × 2 = 2，右方 =[[f:1 × 2 × 3¦3]] = 2，故成立。假設 n=r 時成立，即 [[sum:k=1¦r]] k(k+1) = [[f:r(r+1)(r+2)¦3]]。[1M]",
+          "當 n=r+1 時，[[sum:k=1¦r+1]] k(k+1) = [[f:r(r+1)(r+2)¦3]] + (r+1)(r+2) = [[f:(r+1)(r+2)(r+3)¦3]]，故由歸納法對所有正整數 n 皆成立。[1M]",
+          "代入公式：[[sum:k=1¦7]] k(k+1) = [[f:7 × 8 × 9¦3]] = 168，[[sum:k=1¦2]] k(k+1) = [[f:2 × 3 × 4¦3]] = 8。[1M]",
+          "故 [[sum:k=3¦7]] k(k+1) = 168 - 8 = 160。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using mathematical induction, prove that [[sum:k=1¦n]] k(k+1) = [[f:n(n+1)(n+2)¦3]] for all positive integers n. Hence determine [[sum:k=3¦7]] k(k+1).",
+        "options": null,
+        "answer": "160",
+        "steps": [
+          "For n=1: LHS =1 × 2 = 2, RHS =[[f:1 × 2 × 3¦3]] = 2, so it holds. Assume it holds for n=r, i.e. [[sum:k=1¦r]] k(k+1) = [[f:r(r+1)(r+2)¦3]]. [1M]",
+          "For n=r+1: [[sum:k=1¦r+1]] k(k+1) = [[f:r(r+1)(r+2)¦3]] + (r+1)(r+2) = [[f:(r+1)(r+2)(r+3)¦3]], so by induction it holds for all positive integers n. [1M]",
+          "Using the formula: [[sum:k=1¦7]] k(k+1) = [[f:7 × 8 × 9¦3]] = 168 and [[sum:k=1¦2]] k(k+1) = [[f:2 × 3 × 4¦3]] = 8. [1M]",
+          "Hence [[sum:k=3¦7]] k(k+1) = 168 - 8 = 160. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.2-6",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.2",
+      "tags": [
+        "M2M2.2"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以數學歸納法證明 [[sum:k=1¦n]] [[f:1¦k(k+1)]] = [[f:n¦n+1]] 對所有正整數 n 皆成立，並由此求 [[sum:k=4¦9]] [[f:1¦k(k+1)]] 的值（化簡至最簡分數）。",
+        "options": null,
+        "answer": "[[f:3¦20]]",
+        "steps": [
+          "當 n=1 時，左方 =[[f:1¦1 × 2]] = [[f:1¦2]]，右方 =[[f:1¦2]]，故成立。假設 n=r 時成立，即 [[sum:k=1¦r]] [[f:1¦k(k+1)]] = [[f:r¦r+1]]。[1M]",
+          "當 n=r+1 時，[[sum:k=1¦r+1]] [[f:1¦k(k+1)]] = [[f:r¦r+1]] + [[f:1¦(r+1)(r+2)]] = [[f:r(r+2)+1¦(r+1)(r+2)]] = [[f:(r+1)[[sup:2]]¦(r+1)(r+2)]] = [[f:r+1¦r+2]]，故由歸納法對所有正整數 n 皆成立。[1M]",
+          "利用通式：[[sum:k=1¦9]] [[f:1¦k(k+1)]] = [[f:9¦10]]，[[sum:k=1¦3]] [[f:1¦k(k+1)]] = [[f:3¦4]]。[1M]",
+          "故 [[sum:k=4¦9]] [[f:1¦k(k+1)]] = [[f:9¦10]] - [[f:3¦4]] = [[f:18 - 15¦20]] = [[f:3¦20]]。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove by mathematical induction that [[sum:k=1¦n]] [[f:1¦k(k+1)]] = [[f:n¦n+1]] for all positive integers n. Hence evaluate [[sum:k=4¦9]] [[f:1¦k(k+1)]], giving your answer in simplest form.",
+        "options": null,
+        "answer": "[[f:3¦20]]",
+        "steps": [
+          "For n=1: LHS =[[f:1¦1 × 2]] = [[f:1¦2]], RHS =[[f:1¦2]], so it holds. Assume it holds for n=r, i.e. [[sum:k=1¦r]] [[f:1¦k(k+1)]] = [[f:r¦r+1]]. [1M]",
+          "For n=r+1: [[sum:k=1¦r+1]] [[f:1¦k(k+1)]] = [[f:r¦r+1]] + [[f:1¦(r+1)(r+2)]] = [[f:r(r+2)+1¦(r+1)(r+2)]] = [[f:(r+1)[[sup:2]]¦(r+1)(r+2)]] = [[f:r+1¦r+2]], so by induction it holds for all positive integers n. [1M]",
+          "Using the formula: [[sum:k=1¦9]] [[f:1¦k(k+1)]] = [[f:9¦10]] and [[sum:k=1¦3]] [[f:1¦k(k+1)]] = [[f:3¦4]]. [1M]",
+          "Hence [[sum:k=4¦9]] [[f:1¦k(k+1)]] = [[f:9¦10]] - [[f:3¦4]] = [[f:18 - 15¦20]] = [[f:3¦20]]. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.2-7",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.2",
+      "tags": [
+        "M2M2.2"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以數學歸納法驗證 [[sum:k=1¦n]] k · 2[[sup:k]] = (n-1) · 2[[sup:n+1]] + 2 對所有正整數 n 皆成立，再據此計算 [[sum:k=3¦6]] k · 2[[sup:k]]。",
+        "options": null,
+        "answer": "632",
+        "steps": [
+          "當 n=1 時，左方 =1 · 2 = 2，右方 =(1-1) · 2[[sup:2]] + 2 = 2，故成立。假設 n=r 時成立，即 [[sum:k=1¦r]] k · 2[[sup:k]] = (r-1) · 2[[sup:r+1]] + 2。[1M]",
+          "當 n=r+1 時，[[sum:k=1¦r+1]] k · 2[[sup:k]] = (r-1) · 2[[sup:r+1]] + 2 + (r+1) · 2[[sup:r+1]] = r · 2[[sup:r+2]] + 2。[1M]",
+          "而 ((r+1)-1) · 2[[sup:(r+1)+1]] + 2 = r · 2[[sup:r+2]] + 2，與左方相等，故由歸納法對所有正整數 n 皆成立。[1M]",
+          "代入公式：[[sum:k=1¦6]] k · 2[[sup:k]] = 5 · 2[[sup:7]] + 2 = 642，[[sum:k=1¦2]] k · 2[[sup:k]] = 1 · 2[[sup:3]] + 2 = 10。[1M]",
+          "故 [[sum:k=3¦6]] k · 2[[sup:k]] = 642 - 10 = 632。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Verify by mathematical induction that [[sum:k=1¦n]] k · 2[[sup:k]] = (n-1) · 2[[sup:n+1]] + 2 for all positive integers n. Hence compute [[sum:k=3¦6]] k · 2[[sup:k]].",
+        "options": null,
+        "answer": "632",
+        "steps": [
+          "For n=1: LHS =1 · 2 = 2, RHS =(1-1) · 2[[sup:2]] + 2 = 2, so it holds. Assume it holds for n=r, i.e. [[sum:k=1¦r]] k · 2[[sup:k]] = (r-1) · 2[[sup:r+1]] + 2. [1M]",
+          "For n=r+1: [[sum:k=1¦r+1]] k · 2[[sup:k]] = (r-1) · 2[[sup:r+1]] + 2 + (r+1) · 2[[sup:r+1]] = r · 2[[sup:r+2]] + 2. [1M]",
+          "Since ((r+1)-1) · 2[[sup:(r+1)+1]] + 2 = r · 2[[sup:r+2]] + 2, both sides match, so by induction it holds for all positive integers n. [1M]",
+          "Using the formula: [[sum:k=1¦6]] k · 2[[sup:k]] = 5 · 2[[sup:7]] + 2 = 642 and [[sum:k=1¦2]] k · 2[[sup:k]] = 1 · 2[[sup:3]] + 2 = 10. [1M]",
+          "Hence [[sum:k=3¦6]] k · 2[[sup:k]] = 642 - 10 = 632. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.3-1",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.3",
+      "tags": [
+        "M2M2.3"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在以數學歸納法證明「對所有正整數 n，9[[sup:n]] - 1 可被 8 整除」時，設歸納假設為 9[[sup:k]] - 1 = 8m。下列何者正確地把 9[[sup:k+1]] - 1 改寫為可利用歸納假設的形式？",
+        "options": {
+          "A": "9(9[[sup:k]] - 1) + 8",
+          "B": "9(9[[sup:k]] - 1) - 8",
+          "C": "(9[[sup:k]] - 1) + 8",
+          "D": "9(9[[sup:k]] + 1) - 8"
+        },
+        "answer": "A",
+        "steps": [
+          "為利用歸納假設 9[[sup:k]] - 1 = 8m，把 9[[sup:k+1]] - 1 = 9 · 9[[sup:k]] - 1 改寫為 9(9[[sup:k]] - 1) + 9 - 1 = 9(9[[sup:k]] - 1) + 8。[1M]",
+          "9(9[[sup:k]] - 1) 與 8 均可被 8 整除，故選 A。[1A]"
+        ],
+        "common_trap": "B：符號錯誤：應為 +8 而非 -8，否則展開後得 9[[sup:k+1]] - 9 ≠ 9[[sup:k+1]] - 1。；C：錯誤地只提公因數 1，未將 9[[sup:k]] 與 9[[sup:k+1]] 連繫，無法套用歸納假設。；D：錯把 9[[sup:k]] - 1 寫成 9[[sup:k]] + 1，誤用歸納假設。",
+        "distractor_notes": {
+          "B": "符號錯誤：應為 +8 而非 -8，否則展開後得 9[[sup:k+1]] - 9 ≠ 9[[sup:k+1]] - 1。",
+          "C": "錯誤地只提公因數 1，未將 9[[sup:k]] 與 9[[sup:k+1]] 連繫，無法套用歸納假設。",
+          "D": "錯把 9[[sup:k]] - 1 寫成 9[[sup:k]] + 1，誤用歸納假設。"
+        }
+      },
+      "emi": {
+        "stem": "In the inductive step of proving that 9[[sup:n]] - 1 is divisible by 8 for all positive integers n, assume 9[[sup:k]] - 1 = 8m. Which expression correctly rewrites 9[[sup:k+1]] - 1 so that the induction hypothesis can be applied?",
+        "options": {
+          "A": "9(9[[sup:k]] - 1) + 8",
+          "B": "9(9[[sup:k]] - 1) - 8",
+          "C": "(9[[sup:k]] - 1) + 8",
+          "D": "9(9[[sup:k]] + 1) - 8"
+        },
+        "answer": "A",
+        "steps": [
+          "To apply the induction hypothesis 9[[sup:k]] - 1 = 8m, rewrite 9[[sup:k+1]] - 1 = 9 · 9[[sup:k]] - 1 as 9(9[[sup:k]] - 1) + 9 - 1 = 9(9[[sup:k]] - 1) + 8. [1M]",
+          "Both 9(9[[sup:k]] - 1) and 8 are divisible by 8, so option A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.3-2",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.3",
+      "tags": [
+        "M2M2.3"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以數學歸納法證明：對所有正整數 n，3[[sup:2n+1]] + 2[[sup:n+2]] 可被 7 整除。",
+        "options": null,
+        "answer": "3[[sup:2n+1]] + 2[[sup:n+2]] is divisible by 7 for all positive integers n.",
+        "steps": [
+          "當 n = 1 時，3[[sup:3]] + 2[[sup:3]] = 27 + 8 = 35 = 7 × 5，可被 7 整除，故命題對 n = 1 成立。[1M]",
+          "假設對某正整數 k，3[[sup:2k+1]] + 2[[sup:k+2]] = 7m（m 為整數），即 3[[sup:2k+1]] = 7m - 2[[sup:k+2]]。[1M]",
+          "當 n = k + 1 時，3[[sup:2(k+1)+1]] + 2[[sup:(k+1)+2]] = 3[[sup:2k+3]] + 2[[sup:k+3]] = 9 · 3[[sup:2k+1]] + 2 · 2[[sup:k+2]] = 9(7m - 2[[sup:k+2]]) + 2 · 2[[sup:k+2]] = 63m - 7 · 2[[sup:k+2]] = 7(9m - 2[[sup:k+2]])，可被 7 整除。[1M]",
+          "由數學歸納法原理，命題對所有正整數 n 皆成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove by mathematical induction that 3[[sup:2n+1]] + 2[[sup:n+2]] is divisible by 7 for all positive integers n.",
+        "options": null,
+        "answer": "3[[sup:2n+1]] + 2[[sup:n+2]] is divisible by 7 for all positive integers n.",
+        "steps": [
+          "When n = 1, 3[[sup:3]] + 2[[sup:3]] = 27 + 8 = 35 = 7 × 5, which is divisible by 7, so the statement holds for n = 1. [1M]",
+          "Assume for some positive integer k that 3[[sup:2k+1]] + 2[[sup:k+2]] = 7m for an integer m, i.e. 3[[sup:2k+1]] = 7m - 2[[sup:k+2]]. [1M]",
+          "For n = k + 1, 3[[sup:2(k+1)+1]] + 2[[sup:(k+1)+2]] = 3[[sup:2k+3]] + 2[[sup:k+3]] = 9 · 3[[sup:2k+1]] + 2 · 2[[sup:k+2]] = 9(7m - 2[[sup:k+2]]) + 2 · 2[[sup:k+2]] = 63m - 7 · 2[[sup:k+2]] = 7(9m - 2[[sup:k+2]]), which is divisible by 7. [1M]",
+          "By the principle of mathematical induction, the statement holds for all positive integers n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2M2.3-3",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.3",
+      "tags": [
+        "M2M2.3"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用數學歸納法證明：對任意正整數 n，7[[sup:n]] - 1 可被 6 整除。",
+        "options": null,
+        "answer": "7[[sup:n]] - 1 is divisible by 6 for every positive integer n.",
+        "steps": [
+          "當 n = 1 時，7[[sup:1]] - 1 = 6，可被 6 整除，故命題對 n = 1 成立。[1M]",
+          "假設對某正整數 k，7[[sup:k]] - 1 = 6m（m 為整數），即 7[[sup:k]] = 6m + 1。[1M]",
+          "當 n = k + 1 時，7[[sup:k+1]] - 1 = 7 · 7[[sup:k]] - 1 = 7(6m + 1) - 1 = 42m + 6 = 6(7m + 1)，可被 6 整除。[1M]",
+          "由數學歸納法原理，命題對任意正整數 n 皆成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using mathematical induction, show that 7[[sup:n]] - 1 is divisible by 6 for every positive integer n.",
+        "options": null,
+        "answer": "7[[sup:n]] - 1 is divisible by 6 for every positive integer n.",
+        "steps": [
+          "When n = 1, 7[[sup:1]] - 1 = 6, which is divisible by 6, so the statement holds for n = 1. [1M]",
+          "Assume for some positive integer k that 7[[sup:k]] - 1 = 6m for an integer m, i.e. 7[[sup:k]] = 6m + 1. [1M]",
+          "For n = k + 1, 7[[sup:k+1]] - 1 = 7 · 7[[sup:k]] - 1 = 7(6m + 1) - 1 = 42m + 6 = 6(7m + 1), which is divisible by 6. [1M]",
+          "By the principle of mathematical induction, the statement holds for every positive integer n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2M2.3-4",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.3",
+      "tags": [
+        "M2M2.3"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以數學歸納法證明「對所有正整數 n，n[[sup:3]] - n 可被 6 整除」時，展開後得 (k+1)[[sup:3]] - (k+1) = (k[[sup:3]] - k) + 3k(k+1)。下列何者是 3k(k+1) 可被 6 整除的關鍵理由？",
+        "options": {
+          "A": "k(k+1) 恆為奇數",
+          "B": "k(k+1) 為兩個連續整數之積，故必為偶數",
+          "C": "k(k+1) 恆為 3 的倍數",
+          "D": "k(k+1) 恆為質數"
+        },
+        "answer": "B",
+        "steps": [
+          "k 與 k+1 為連續整數，必一奇一偶，故其積 k(k+1) 必為偶數；記 k(k+1) = 2t，則 3k(k+1) = 6t 可被 6 整除。[1M]",
+          "選項 B 正確描述此理由，故選 B。[1A]"
+        ],
+        "common_trap": "A：錯誤：k(k+1) 為偶數而非奇數，例如 k = 1 時積為 2。；C：錯誤：k(k+1) 不一定為 3 的倍數，例如 k = 1 時積為 2。；D：錯誤：k(k+1) 不一定為質數，例如 k = 2 時積為 6。",
+        "distractor_notes": {
+          "A": "錯誤：k(k+1) 為偶數而非奇數，例如 k = 1 時積為 2。",
+          "C": "錯誤：k(k+1) 不一定為 3 的倍數，例如 k = 1 時積為 2。",
+          "D": "錯誤：k(k+1) 不一定為質數，例如 k = 2 時積為 6。"
+        }
+      },
+      "emi": {
+        "stem": "When proving by induction that n[[sup:3]] - n is divisible by 6 for all positive integers n, expansion gives (k+1)[[sup:3]] - (k+1) = (k[[sup:3]] - k) + 3k(k+1). Which of the following is the key reason that 3k(k+1) is divisible by 6?",
+        "options": {
+          "A": "k(k+1) is always odd",
+          "B": "k(k+1) is the product of two consecutive integers, hence even",
+          "C": "k(k+1) is always a multiple of 3",
+          "D": "k(k+1) is always prime"
+        },
+        "answer": "B",
+        "steps": [
+          "Since k and k+1 are consecutive integers, one is even, so their product k(k+1) is even; writing k(k+1) = 2t gives 3k(k+1) = 6t, divisible by 6. [1M]",
+          "Option B states this reason correctly, so B is chosen. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2M2.3-5",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.3",
+      "tags": [
+        "M2M2.3"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以數學歸納法證明：對所有正整數 n，11[[sup:n]] - 6[[sup:n]] 可被 5 整除。",
+        "options": null,
+        "answer": "11[[sup:n]] - 6[[sup:n]] is divisible by 5 for all positive integers n.",
+        "steps": [
+          "當 n = 1 時，11[[sup:1]] - 6[[sup:1]] = 5，可被 5 整除，故命題對 n = 1 成立。[1M]",
+          "假設對某正整數 k，11[[sup:k]] - 6[[sup:k]] = 5m（m 為整數）。[1M]",
+          "當 n = k + 1 時，11[[sup:k+1]] - 6[[sup:k+1]] = 11 · 11[[sup:k]] - 6 · 6[[sup:k]] = 11(11[[sup:k]] - 6[[sup:k]]) + 11 · 6[[sup:k]] - 6 · 6[[sup:k]] = 11(5m) + 5 · 6[[sup:k]]。[2M]",
+          "55m + 5 · 6[[sup:k]] = 5(11m + 6[[sup:k]])，且 11m 與 6[[sup:k]] 均為整數，故 11[[sup:k+1]] - 6[[sup:k+1]] 可被 5 整除；由數學歸納法原理，命題對所有正整數 n 皆成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using the principle of mathematical induction, show that 11[[sup:n]] - 6[[sup:n]] is a multiple of 5 for every positive integer n.",
+        "options": null,
+        "answer": "11[[sup:n]] - 6[[sup:n]] is divisible by 5 for all positive integers n.",
+        "steps": [
+          "When n = 1, 11[[sup:1]] - 6[[sup:1]] = 5, which is divisible by 5, so the statement holds for n = 1. [1M]",
+          "Assume for some positive integer k that 11[[sup:k]] - 6[[sup:k]] = 5m for an integer m. [1M]",
+          "For n = k + 1, 11[[sup:k+1]] - 6[[sup:k+1]] = 11 · 11[[sup:k]] - 6 · 6[[sup:k]] = 11(11[[sup:k]] - 6[[sup:k]]) + 11 · 6[[sup:k]] - 6 · 6[[sup:k]] = 11(5m) + 5 · 6[[sup:k]] = 55m + 5 · 6[[sup:k]]. [2M]",
+          "Since 55m + 5 · 6[[sup:k]] = 5(11m + 6[[sup:k]]) and both 11m and 6[[sup:k]] are integers, 11[[sup:k+1]] - 6[[sup:k+1]] is divisible by 5; by the principle of mathematical induction, the statement holds for all positive integers n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2M2.3-6",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.3",
+      "tags": [
+        "M2M2.3"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以數學歸納法證明「7 · 5[[sup:n]] - 2[[sup:n]] 可被 3 整除」時，設歸納假設為 7 · 5[[sup:k]] - 2[[sup:k]] = 3m。下列何者正確地把 7 · 5[[sup:k+1]] - 2[[sup:k+1]] 表為可用歸納假設的形式？",
+        "options": {
+          "A": "5(7 · 5[[sup:k]] - 2[[sup:k]]) - 3 · 2[[sup:k]]",
+          "B": "7(5[[sup:k]] - 2[[sup:k]]) + 3 · 2[[sup:k]]",
+          "C": "5(7 · 5[[sup:k]] - 2[[sup:k]]) + 3 · 2[[sup:k]]",
+          "D": "2(7 · 5[[sup:k]] - 2[[sup:k]]) + 3 · 2[[sup:k]]"
+        },
+        "answer": "C",
+        "steps": [
+          "7 · 5[[sup:k+1]] - 2[[sup:k+1]] = 5(7 · 5[[sup:k]]) - 2 · 2[[sup:k]] = 5(7 · 5[[sup:k]] - 2[[sup:k]]) + 5 · 2[[sup:k]] - 2 · 2[[sup:k]] = 5(7 · 5[[sup:k]] - 2[[sup:k]]) + 3 · 2[[sup:k]]。[1M]",
+          "選項 C 與此展開相符，故選 C。[1A]"
+        ],
+        "common_trap": "A：符號錯誤：應為 +3 · 2[[sup:k]] 而非 -3 · 2[[sup:k]]，否則展開後得 5 · 7 · 5[[sup:k]] - 7 · 2[[sup:k]] ≠ 7 · 5[[sup:k+1]] - 2[[sup:k+1]]。；B：錯誤地從第一項提公因數 7 而非 5，與 7 · 5[[sup:k]] 的結構不符。；D：錯誤地提公因數 2 而非 5，無法重組出 7 · 5[[sup:k+1]]。",
+        "distractor_notes": {
+          "A": "符號錯誤：應為 +3 · 2[[sup:k]] 而非 -3 · 2[[sup:k]]，否則展開後得 5 · 7 · 5[[sup:k]] - 7 · 2[[sup:k]] ≠ 7 · 5[[sup:k+1]] - 2[[sup:k+1]]。",
+          "B": "錯誤地從第一項提公因數 7 而非 5，與 7 · 5[[sup:k]] 的結構不符。",
+          "D": "錯誤地提公因數 2 而非 5，無法重組出 7 · 5[[sup:k+1]]。"
+        }
+      },
+      "emi": {
+        "stem": "For the induction proof that 7 · 5[[sup:n]] - 2[[sup:n]] is divisible by 3, assuming 7 · 5[[sup:k]] - 2[[sup:k]] = 3m, which identity correctly expresses 7 · 5[[sup:k+1]] - 2[[sup:k+1]] so that the induction hypothesis can be applied?",
+        "options": {
+          "A": "5(7 · 5[[sup:k]] - 2[[sup:k]]) - 3 · 2[[sup:k]]",
+          "B": "7(5[[sup:k]] - 2[[sup:k]]) + 3 · 2[[sup:k]]",
+          "C": "5(7 · 5[[sup:k]] - 2[[sup:k]]) + 3 · 2[[sup:k]]",
+          "D": "2(7 · 5[[sup:k]] - 2[[sup:k]]) + 3 · 2[[sup:k]]"
+        },
+        "answer": "C",
+        "steps": [
+          "7 · 5[[sup:k+1]] - 2[[sup:k+1]] = 5(7 · 5[[sup:k]]) - 2 · 2[[sup:k]] = 5(7 · 5[[sup:k]] - 2[[sup:k]]) + 5 · 2[[sup:k]] - 2 · 2[[sup:k]] = 5(7 · 5[[sup:k]] - 2[[sup:k]]) + 3 · 2[[sup:k]]. [1M]",
+          "Option C matches this expansion, so C is chosen. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M2.3-7",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M2.3",
+      "tags": [
+        "M2M2.3"
+      ],
+      "l3_tab_id": "M2MIB-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以數學歸納法證明：對任意正整數 n，n[[sup:3]] + 5n 可被 6 整除。",
+        "options": null,
+        "answer": "n[[sup:3]] + 5n is divisible by 6 for every positive integer n.",
+        "steps": [
+          "當 n = 1 時，1[[sup:3]] + 5 · 1 = 6，可被 6 整除，故命題對 n = 1 成立。[1M]",
+          "假設對某正整數 k，k[[sup:3]] + 5k = 6m（m 為整數）。[1M]",
+          "當 n = k + 1 時，(k+1)[[sup:3]] + 5(k+1) = k[[sup:3]] + 3k[[sup:2]] + 3k + 1 + 5k + 5 = (k[[sup:3]] + 5k) + 3k(k+1) + 6。[2M]",
+          "由歸納假設 k[[sup:3]] + 5k = 6m；又 k 與 k+1 為連續整數，故 k(k+1) 必為偶數，記 k(k+1) = 2t，則 3k(k+1) = 6t；因此 (k+1)[[sup:3]] + 5(k+1) = 6m + 6t + 6 = 6(m + t + 1)，可被 6 整除。[1M]",
+          "由數學歸納法原理，命題對任意正整數 n 皆成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove, using mathematical induction, that n[[sup:3]] + 5n is divisible by 6 for every positive integer n.",
+        "options": null,
+        "answer": "n[[sup:3]] + 5n is divisible by 6 for every positive integer n.",
+        "steps": [
+          "When n = 1, 1[[sup:3]] + 5 · 1 = 6, which is divisible by 6, so the statement holds for n = 1. [1M]",
+          "Assume for some positive integer k that k[[sup:3]] + 5k = 6m for an integer m. [1M]",
+          "For n = k + 1, (k+1)[[sup:3]] + 5(k+1) = k[[sup:3]] + 3k[[sup:2]] + 3k + 1 + 5k + 5 = (k[[sup:3]] + 5k) + 3k(k+1) + 6. [2M]",
+          "By the induction hypothesis k[[sup:3]] + 5k = 6m; since k and k+1 are consecutive integers, k(k+1) is even, so write k(k+1) = 2t, giving 3k(k+1) = 6t; hence (k+1)[[sup:3]] + 5(k+1) = 6m + 6t + 6 = 6(m + t + 1), which is divisible by 6. [1M]",
+          "By the principle of mathematical induction, the statement holds for every positive integer n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2M3.1-1",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.1",
+      "tags": [
+        "M2M3.1"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 (x[[sup:[[f:1¦2]]]] + x[[sup:-[[f:1¦2]]]])[[sup:10]] 展式中的常數項。",
+        "options": {
+          "A": "252",
+          "B": "210",
+          "C": "120",
+          "D": "45"
+        },
+        "answer": "A",
+        "steps": [
+          "通項為 [[ncr:10¦r]] x[[sup:[[f:10-r¦2]]]] x[[sup:-[[f:r¦2]]]] = [[ncr:10¦r]] x[[sup:5-r]]。[1M]",
+          "令 5-r=0 得 r=5，為整數，故常數項為 [[ncr:10¦5]] = 252，選 A。[1A]"
+        ],
+        "common_trap": "B：以 r=4 代入得 [[ncr:10¦4]]=210，未正確求解指數方程；C：以 r=3 代入得 [[ncr:10¦3]]=120，指數化簡有誤；D：以 r=2 代入得 [[ncr:10¦2]]=45，錯算常數項位置",
+        "distractor_notes": {
+          "B": "以 r=4 代入得 [[ncr:10¦4]]=210，未正確求解指數方程",
+          "C": "以 r=3 代入得 [[ncr:10¦3]]=120，指數化簡有誤",
+          "D": "以 r=2 代入得 [[ncr:10¦2]]=45，錯算常數項位置"
+        }
+      },
+      "emi": {
+        "stem": "Find the constant term in the expansion of (x[[sup:[[f:1¦2]]]] + x[[sup:-[[f:1¦2]]]])[[sup:10]].",
+        "options": {
+          "A": "252",
+          "B": "210",
+          "C": "120",
+          "D": "45"
+        },
+        "answer": "A",
+        "steps": [
+          "The general term is [[ncr:10¦r]] x[[sup:[[f:10-r¦2]]]] x[[sup:-[[f:r¦2]]]] = [[ncr:10¦r]] x[[sup:5-r]]. [1M]",
+          "Set 5-r=0 to obtain r=5, an integer, so the constant term is [[ncr:10¦5]] = 252, hence A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.1-2",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.1",
+      "tags": [
+        "M2M3.1"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在 (x[[sup:2]] + [[f:1¦x]])[[sup:9]] 的展式中，常數項對應的 r 值為何？",
+        "options": {
+          "A": "r = 3",
+          "B": "r = 6",
+          "C": "r = 5",
+          "D": "r = 9"
+        },
+        "answer": "B",
+        "steps": [
+          "通項為 [[ncr:9¦r]] x[[sup:2(9-r)]] x[[sup:-r]] = [[ncr:9¦r]] x[[sup:18-3r]]。[1M]",
+          "令 18-3r=0 得 r=6，為整數，選 B。[1A]"
+        ],
+        "common_trap": "A：誤將 18 ÷ 6 = 3，漏除以係數 3；C：錯用 9-r=4 推得 r=5，未正確合併指數；D：誤取 r=n=9，未解指數方程",
+        "distractor_notes": {
+          "A": "誤將 18 ÷ 6 = 3，漏除以係數 3",
+          "C": "錯用 9-r=4 推得 r=5，未正確合併指數",
+          "D": "誤取 r=n=9，未解指數方程"
+        }
+      },
+      "emi": {
+        "stem": "In the expansion of (x[[sup:2]] + [[f:1¦x]])[[sup:9]], what is the value of r corresponding to the constant term?",
+        "options": {
+          "A": "r = 3",
+          "B": "r = 6",
+          "C": "r = 5",
+          "D": "r = 9"
+        },
+        "answer": "B",
+        "steps": [
+          "The general term is [[ncr:9¦r]] x[[sup:2(9-r)]] x[[sup:-r]] = [[ncr:9¦r]] x[[sup:18-3r]]. [1M]",
+          "Set 18-3r=0 to obtain r=6, an integer, hence B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.1-3",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.1",
+      "tags": [
+        "M2M3.1"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 (x + [[f:1¦x[[sup:2]]]])[[sup:7]] 展式中 x 的係數。",
+        "options": null,
+        "answer": "21",
+        "steps": [
+          "通項為 [[ncr:7¦r]] x[[sup:7-r]] x[[sup:-2r]] = [[ncr:7¦r]] x[[sup:7-3r]]。[1M]",
+          "令 7-3r=1 得 r=2，核驗為整數。[1M]",
+          "故 x 的係數為 [[ncr:7¦2]] = 21。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the coefficient of x in the expansion of (x + [[f:1¦x[[sup:2]]]])[[sup:7]].",
+        "options": null,
+        "answer": "21",
+        "steps": [
+          "The general term is [[ncr:7¦r]] x[[sup:7-r]] x[[sup:-2r]] = [[ncr:7¦r]] x[[sup:7-3r]]. [1M]",
+          "Set 7-3r=1 to obtain r=2, which is an integer. [1M]",
+          "Hence the coefficient of x is [[ncr:7¦2]] = 21. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.1-4",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.1",
+      "tags": [
+        "M2M3.1"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求 (x[[sup:[[f:1¦2]]]] + x[[sup:-2]])[[sup:8]] 展式中 x[[sup:-1]] 的係數。",
+        "options": {
+          "A": "28",
+          "B": "56",
+          "C": "8",
+          "D": "0"
+        },
+        "answer": "A",
+        "steps": [
+          "通項為 [[ncr:8¦r]] x[[sup:[[f:8-5r¦2]]]]，令 [[f:8-5r¦2]]=-1 得 r=2（整數）。[1M]",
+          "係數為 [[ncr:8¦2]] = 28，選 A。[1A]"
+        ],
+        "common_trap": "B：誤取 r=3 得 [[ncr:8¦3]]=56，未正確求解指數方程；C：誤取 r=1 得 [[ncr:8¦1]]=8，指數化簡有誤；D：誤判 x[[sup:-1]] 項不存在，實際上 r=2 為整數解",
+        "distractor_notes": {
+          "B": "誤取 r=3 得 [[ncr:8¦3]]=56，未正確求解指數方程",
+          "C": "誤取 r=1 得 [[ncr:8¦1]]=8，指數化簡有誤",
+          "D": "誤判 x[[sup:-1]] 項不存在，實際上 r=2 為整數解"
+        }
+      },
+      "emi": {
+        "stem": "Find the coefficient of x[[sup:-1]] in the expansion of (x[[sup:[[f:1¦2]]]] + x[[sup:-2]])[[sup:8]].",
+        "options": {
+          "A": "28",
+          "B": "56",
+          "C": "8",
+          "D": "0"
+        },
+        "answer": "A",
+        "steps": [
+          "The general term is [[ncr:8¦r]] x[[sup:[[f:8-5r¦2]]]]; set [[f:8-5r¦2]]=-1 to obtain r=2 (integer). [1M]",
+          "The coefficient is [[ncr:8¦2]] = 28, hence A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.1-5",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.1",
+      "tags": [
+        "M2M3.1"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在 (2x[[sup:2]] + [[f:1¦x]])[[sup:9]] 的展式中，試求出含 x[[sup:3]] 的項。",
+        "options": null,
+        "answer": "2016 x[[sup:3]]",
+        "steps": [
+          "通項為 [[ncr:9¦r]] (2x[[sup:2]])[[sup:9-r]] x[[sup:-r]] = [[ncr:9¦r]] 2[[sup:9-r]] x[[sup:18-3r]]。[1M]",
+          "令 18-3r=3 得 r=5，核驗為整數。[1M]",
+          "故含 x[[sup:3]] 的項為 [[ncr:9¦5]] · 2[[sup:4]] · x[[sup:3]] = 126 × 16 · x[[sup:3]] = 2016 x[[sup:3]]。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "In the expansion of (2x[[sup:2]] + [[f:1¦x]])[[sup:9]], find the term containing x[[sup:3]].",
+        "options": null,
+        "answer": "2016 x[[sup:3]]",
+        "steps": [
+          "The general term is [[ncr:9¦r]] (2x[[sup:2]])[[sup:9-r]] x[[sup:-r]] = [[ncr:9¦r]] 2[[sup:9-r]] x[[sup:18-3r]]. [1M]",
+          "Set 18-3r=3 to obtain r=5, which is an integer. [1M]",
+          "Hence the term containing x[[sup:3]] is [[ncr:9¦5]] · 2[[sup:4]] · x[[sup:3]] = 126 × 16 · x[[sup:3]] = 2016 x[[sup:3]]. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.1-6",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.1",
+      "tags": [
+        "M2M3.1"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 (x[[sup:2]] + [[f:a¦x]])[[sup:8]] 展式中 x 的係數為 1792，求 a 的值。",
+        "options": null,
+        "answer": "a = 2",
+        "steps": [
+          "通項為 [[ncr:8¦r]] x[[sup:2(8-r)]] · a[[sup:r]] x[[sup:-r]] = [[ncr:8¦r]] a[[sup:r]] x[[sup:16-3r]]。[1M]",
+          "令 16-3r=1 得 r=5，核驗為整數。[1M]",
+          "x 的係數為 [[ncr:8¦5]] a[[sup:5]] = 56 a[[sup:5]]。[1M]",
+          "由 56 a[[sup:5]] = 1792 得 a[[sup:5]] = 32，故 a = 2。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given that the coefficient of x in the expansion of (x[[sup:2]] + [[f:a¦x]])[[sup:8]] is 1792, find the value of a.",
+        "options": null,
+        "answer": "a = 2",
+        "steps": [
+          "The general term is [[ncr:8¦r]] x[[sup:2(8-r)]] · a[[sup:r]] x[[sup:-r]] = [[ncr:8¦r]] a[[sup:r]] x[[sup:16-3r]]. [1M]",
+          "Set 16-3r=1 to obtain r=5, which is an integer. [1M]",
+          "The coefficient of x is [[ncr:8¦5]] a[[sup:5]] = 56 a[[sup:5]]. [1M]",
+          "From 56 a[[sup:5]] = 1792 we get a[[sup:5]] = 32, so a = 2. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.1-7",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.1",
+      "tags": [
+        "M2M3.1"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 (x + [[f:1¦x[[sup:2]]]])[[sup:n]] 展式中 x[[sup:4]] 的係數為 7。(a) 求 n 的值。(b) 由此求展式中 x[[sup:-2]] 的係數。",
+        "options": null,
+        "answer": "(a) n = 7; (b) 35",
+        "steps": [
+          "通項為 [[ncr:n¦r]] x[[sup:n-r]] x[[sup:-2r]] = [[ncr:n¦r]] x[[sup:n-3r]]。[1M]",
+          "(a) 令 n-3r=4。因 x[[sup:4]] 的係數為 7，而 7 為質數且 [[ncr:7¦1]]=7，故 n=7、r=1，且 7-3(1)=4 成立。[2A]",
+          "(b) 令 7-3r=-2 得 r=3，核驗為整數。[1M]",
+          "故 x[[sup:-2]] 的係數為 [[ncr:7¦3]] = 35。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "In the expansion of (x + [[f:1¦x[[sup:2]]]])[[sup:n]], the coefficient of x[[sup:4]] is 7. (a) Find the value of n. (b) Hence find the coefficient of x[[sup:-2]] in the expansion.",
+        "options": null,
+        "answer": "(a) n = 7; (b) 35",
+        "steps": [
+          "The general term is [[ncr:n¦r]] x[[sup:n-r]] x[[sup:-2r]] = [[ncr:n¦r]] x[[sup:n-3r]]. [1M]",
+          "(a) Set n-3r=4. Since the coefficient of x[[sup:4]] is 7, and 7 is prime with [[ncr:7¦1]]=7, we have n=7 and r=1, with 7-3(1)=4 satisfied. [2A]",
+          "(b) Set 7-3r=-2 to obtain r=3, which is an integer. [1M]",
+          "Hence the coefficient of x[[sup:-2]] is [[ncr:7¦3]] = 35. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.2-1",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.2",
+      "tags": [
+        "M2M3.2"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在 (1+x)[[sup:n]] 的展開式中，x[[sup:3]] 的係數等於 x 的係數的 5 倍。求正整數 n。",
+        "options": {
+          "A": "n=7",
+          "B": "n=4",
+          "C": "n=6",
+          "D": "n=9"
+        },
+        "answer": "A",
+        "steps": [
+          "係數比 [[f:[[ncr:n¦3]]¦[[ncr:n¦1]]]]=[[f:(n-1)(n-2)¦6]]，故 [[f:(n-1)(n-2)¦6]]=5。[1M]",
+          "化簡 (n-1)(n-2)=30，即 n[[sup:2]]-3n-28=0，(n-7)(n+4)=0，正整數 n=7，選 A。[1A]"
+        ],
+        "common_trap": "B：誤以為 (n-1)(n-2)=6，漏乘 5；C：解二次方程時符號錯誤；D：將 (n-1)(n-2) 誤算為 72",
+        "distractor_notes": {
+          "B": "誤以為 (n-1)(n-2)=6，漏乘 5",
+          "C": "解二次方程時符號錯誤",
+          "D": "將 (n-1)(n-2) 誤算為 72"
+        }
+      },
+      "emi": {
+        "stem": "In the expansion of (1+x)[[sup:n]], the coefficient of x[[sup:3]] is 5 times the coefficient of x. Find the positive integer n.",
+        "options": {
+          "A": "n = 7",
+          "B": "n = 4",
+          "C": "n = 6",
+          "D": "n = 9"
+        },
+        "answer": "A",
+        "steps": [
+          "The ratio of the coefficients is [[f:[[ncr:n¦3]]¦[[ncr:n¦1]]]]=[[f:(n-1)(n-2)¦6]], so [[f:(n-1)(n-2)¦6]]=5. [1M]",
+          "Thus (n-1)(n-2)=30, i.e. n[[sup:2]]-3n-28=0 and (n-7)(n+4)=0; hence n=7, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.2-2",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.2",
+      "tags": [
+        "M2M3.2"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在 (1+x)[[sup:n]] 的展開式中，第二項與第三項的係數之和為 10。求正整數 n。",
+        "options": {
+          "A": "n=4",
+          "B": "n=5",
+          "C": "n=3",
+          "D": "n=6"
+        },
+        "answer": "A",
+        "steps": [
+          "第二項係數 =[[ncr:n¦1]]=n，第三項係數 =[[ncr:n¦2]]=[[f:n(n-1)¦2]]。[1M]",
+          "故 n+[[f:n(n-1)¦2]]=[[f:n(n+1)¦2]]=10，即 n[[sup:2]]+n-20=0，(n+5)(n-4)=0，正整數 n=4，選 A。[1A]"
+        ],
+        "common_trap": "B：漏加第二項係數 n，僅由 [[ncr:n¦2]]=10 解得 n=5；C：誤記第三項係數為 [[ncr:n¦3]]，由 n+[[ncr:n¦3]]=10 估算取 n=3；D：誤將係數和視為 15，由 [[ncr:n¦2]]=15 解得 n=6",
+        "distractor_notes": {
+          "B": "漏加第二項係數 n，僅由 [[ncr:n¦2]]=10 解得 n=5",
+          "C": "誤記第三項係數為 [[ncr:n¦3]]，由 n+[[ncr:n¦3]]=10 估算取 n=3",
+          "D": "誤將係數和視為 15，由 [[ncr:n¦2]]=15 解得 n=6"
+        }
+      },
+      "emi": {
+        "stem": "In the expansion of (1+x)[[sup:n]], the sum of the coefficients of the second and third terms is 10. Find the positive integer n.",
+        "options": {
+          "A": "n = 4",
+          "B": "n = 5",
+          "C": "n = 3",
+          "D": "n = 6"
+        },
+        "answer": "A",
+        "steps": [
+          "The coefficient of the second term is [[ncr:n¦1]]=n and that of the third term is [[ncr:n¦2]]=[[f:n(n-1)¦2]]. [1M]",
+          "Thus n+[[f:n(n-1)¦2]]=[[f:n(n+1)¦2]]=10, so n[[sup:2]]+n-20=0 and (n+5)(n-4)=0; hence n=4, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.2-3",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.2",
+      "tags": [
+        "M2M3.2"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在 (1+ax)[[sup:8]] 的展開式中，x[[sup:2]] 的係數等於 x 的係數的 7 倍。求正數 a。",
+        "options": {
+          "A": "a=1",
+          "B": "a=4",
+          "C": "a=7",
+          "D": "a=2"
+        },
+        "answer": "D",
+        "steps": [
+          "x[[sup:2]] 的係數 =[[ncr:8¦2]]a[[sup:2]]=28a[[sup:2]]，x 的係數 =[[ncr:8¦1]]a=8a。[1M]",
+          "故 28a[[sup:2]]=56a，即 a[[sup:2]]-2a=0，a(a-2)=0；a>0 故 a=2，選 D。[1A]"
+        ],
+        "common_trap": "A：未解方程，誤認 a=1；B：將比值 7 乘到 a 上得 a=4；C：直接取題中比值 7 作為答案",
+        "distractor_notes": {
+          "A": "未解方程，誤認 a=1",
+          "B": "將比值 7 乘到 a 上得 a=4",
+          "C": "直接取題中比值 7 作為答案"
+        }
+      },
+      "emi": {
+        "stem": "In the expansion of (1+ax)[[sup:8]], the coefficient of x[[sup:2]] is 7 times the coefficient of x. Find the positive value of a.",
+        "options": {
+          "A": "a = 1",
+          "B": "a = 4",
+          "C": "a = 7",
+          "D": "a = 2"
+        },
+        "answer": "D",
+        "steps": [
+          "The coefficient of x[[sup:2]] is [[ncr:8¦2]]a[[sup:2]]=28a[[sup:2]] and that of x is [[ncr:8¦1]]a=8a. [1M]",
+          "Hence 28a[[sup:2]]=56a, so a[[sup:2]]-2a=0 and a(a-2)=0; since a>0, a=2, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.2-4",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.2",
+      "tags": [
+        "M2M3.2"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在 (1+ax)[[sup:n]] 的展開式中，x[[sup:2]] 的係數為 24，x[[sup:3]] 的係數為 32。已知 a>0 且 n 為正整數，求 a 與 n。",
+        "options": null,
+        "answer": "n = 4, a = 2",
+        "steps": [
+          "列係數：[[ncr:n¦2]]a[[sup:2]]=[[f:n(n-1)¦2]]a[[sup:2]]=24，[[ncr:n¦3]]a[[sup:3]]=[[f:n(n-1)(n-2)¦6]]a[[sup:3]]=32。[1M]",
+          "取比值 [[f:(n-2)a¦3]]=[[f:32¦24]]=[[f:4¦3]]，故 (n-2)a=4。[1M]",
+          "代 a=[[f:4¦n-2]] 入 [[f:n(n-1)¦2]]a[[sup:2]]=24，化簡得 n(n-1)=3(n-2)[[sup:2]]，即 2n[[sup:2]]-11n+12=0，(2n-3)(n-4)=0。[1M]",
+          "n 為正整數故 n=4，代回 a=[[f:4¦4-2]]=2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "In the expansion of (1+ax)[[sup:n]], the coefficient of x[[sup:2]] is 24 and the coefficient of x[[sup:3]] is 32. Given that a>0 and n is a positive integer, find a and n.",
+        "options": null,
+        "answer": "n = 4, a = 2",
+        "steps": [
+          "The coefficients are [[ncr:n¦2]]a[[sup:2]]=[[f:n(n-1)¦2]]a[[sup:2]]=24 and [[ncr:n¦3]]a[[sup:3]]=[[f:n(n-1)(n-2)¦6]]a[[sup:3]]=32. [1M]",
+          "Taking the ratio gives [[f:(n-2)a¦3]]=[[f:32¦24]]=[[f:4¦3]], so (n-2)a=4. [1M]",
+          "Substituting a=[[f:4¦n-2]] into [[f:n(n-1)¦2]]a[[sup:2]]=24 yields n(n-1)=3(n-2)[[sup:2]], i.e. 2n[[sup:2]]-11n+12=0, so (2n-3)(n-4)=0. [1M]",
+          "Since n is a positive integer, n=4 and a=[[f:4¦4-2]]=2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.2-5",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.2",
+      "tags": [
+        "M2M3.2"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在 (2+x)[[sup:n]] 的展開式中，x[[sup:3]] 的係數等於 x 的係數的 3 倍。\n(a) 求 n。\n(b) 由此求 x[[sup:2]] 的係數。",
+        "options": null,
+        "answer": "n = 10; coefficient of x[[sup:2]] = 11520",
+        "steps": [
+          "設 x[[sup:r]] 的係數 =[[ncr:n¦r]]2[[sup:n-r]]；由題意 [[f:[[ncr:n¦3]]2[[sup:n-3]]¦[[ncr:n¦1]]2[[sup:n-1]]]]=3。[1M]",
+          "比值化簡為 [[f:(n-1)(n-2)¦24]]，故 (n-1)(n-2)=72。[1M]",
+          "得 n[[sup:2]]-3n-70=0，(n-10)(n+7)=0，正整數 n=10。[1A]",
+          "x[[sup:2]] 的係數 =[[ncr:10¦2]]2[[sup:8]]=45× 256=11520。[1M]",
+          "故 x[[sup:2]] 的係數為 11520。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "In the expansion of (2+x)[[sup:n]], the coefficient of x[[sup:3]] is 3 times the coefficient of x. (a) Find n. (b) Hence find the coefficient of x[[sup:2]].",
+        "options": null,
+        "answer": "n = 10; coefficient of x[[sup:2]] = 11520",
+        "steps": [
+          "Let the coefficient of x[[sup:r]] be [[ncr:n¦r]]2[[sup:n-r]]; the condition gives [[f:[[ncr:n¦3]]2[[sup:n-3]]¦[[ncr:n¦1]]2[[sup:n-1]]]]=3. [1M]",
+          "The ratio simplifies to [[f:(n-1)(n-2)¦24]], so (n-1)(n-2)=72. [1M]",
+          "Thus n[[sup:2]]-3n-70=0 and (n-10)(n+7)=0, giving n=10. [1A]",
+          "The coefficient of x[[sup:2]] is [[ncr:10¦2]]2[[sup:8]]=45× 256=11520. [1M]",
+          "Hence the coefficient of x[[sup:2]] is 11520. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.2-6",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.2",
+      "tags": [
+        "M2M3.2"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在 (1+bx)[[sup:n]] 的展開式中，x[[sup:3]] 的係數與 x[[sup:2]] 的係數之比為 10:3，且 x[[sup:2]] 的係數為 84。已知 b>0 且 n 為正整數，求 n 與 b。",
+        "options": null,
+        "answer": "n = 7, b = 2",
+        "steps": [
+          "列係數：[[ncr:n¦2]]b[[sup:2]]=[[f:n(n-1)¦2]]b[[sup:2]]=84，x[[sup:3]] 的係數 =[[ncr:n¦3]]b[[sup:3]]。[1M]",
+          "由係數比 [[f:(n-2)b¦3]]=[[f:10¦3]]，故 (n-2)b=10。[1M]",
+          "代 b=[[f:10¦n-2]] 入 [[f:n(n-1)¦2]]b[[sup:2]]=84，得 [[f:n(n-1)¦2]]·[[f:100¦(n-2)[[sup:2]]]]=84。[1M]",
+          "化簡 25n(n-1)=42(n-2)[[sup:2]]，即 17n[[sup:2]]-143n+168=0，(n-7)(17n-24)=0。[1M]",
+          "n 為正整數故 n=7。[1A]",
+          "代回 b=[[f:10¦7-2]]=2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "In the expansion of (1+bx)[[sup:n]], the ratio of the coefficient of x[[sup:3]] to that of x[[sup:2]] is 10:3, and the coefficient of x[[sup:2]] is 84. Given b>0 and n is a positive integer, find n and b.",
+        "options": null,
+        "answer": "n = 7, b = 2",
+        "steps": [
+          "The coefficients are [[ncr:n¦2]]b[[sup:2]]=[[f:n(n-1)¦2]]b[[sup:2]]=84 and the coefficient of x[[sup:3]] is [[ncr:n¦3]]b[[sup:3]]. [1M]",
+          "From the ratio, [[f:(n-2)b¦3]]=[[f:10¦3]], so (n-2)b=10. [1M]",
+          "Substituting b=[[f:10¦n-2]] into [[f:n(n-1)¦2]]b[[sup:2]]=84 gives [[f:n(n-1)¦2]]·[[f:100¦(n-2)[[sup:2]]]]=84. [1M]",
+          "This simplifies to 25n(n-1)=42(n-2)[[sup:2]], i.e. 17n[[sup:2]]-143n+168=0, so (n-7)(17n-24)=0. [1M]",
+          "Since n is a positive integer, n=7. [1A]",
+          "Hence b=[[f:10¦7-2]]=2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.2-7",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.2",
+      "tags": [
+        "M2M3.2"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "在 (1+x)[[sup:n]] 的展開式中，x[[sup:2]] 的係數為 28，x[[sup:3]] 的係數為 56。\n(a) 求正整數 n。\n(b) 由此求 x[[sup:4]] 的係數。\n(c) 求 (1+x)[[sup:n]](3-2x[[sup:2]]) 的展開式中 x[[sup:2]] 的係數。",
+        "options": null,
+        "answer": "n = 8; coefficient of x[[sup:4]] = 70; coefficient of x[[sup:2]] = 82",
+        "steps": [
+          "由 [[ncr:n¦2]]=28 得 [[f:n(n-1)¦2]]=28，即 n[[sup:2]]-n-56=0，(n-8)(n+7)=0。[1M]",
+          "n 為正整數，n=8。[1A]",
+          "檢驗 [[ncr:8¦3]]=56，與題意相符。[1M]",
+          "x[[sup:4]] 的係數 =[[ncr:8¦4]]=70。[1A]",
+          "(1+x)[[sup:8]](3-2x[[sup:2]]) 中 x[[sup:2]] 的係數 =3[[ncr:8¦2]]+(-2)[[ncr:8¦0]]=3(28)-2=82。[1M]",
+          "故所求係數為 82。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "In the expansion of (1+x)[[sup:n]], the coefficient of x[[sup:2]] is 28 and the coefficient of x[[sup:3]] is 56. (a) Find the positive integer n. (b) Hence find the coefficient of x[[sup:4]]. (c) Find the coefficient of x[[sup:2]] in the expansion of (1+x)[[sup:n]](3-2x[[sup:2]]).",
+        "options": null,
+        "answer": "n = 8; coefficient of x[[sup:4]] = 70; coefficient of x[[sup:2]] = 82",
+        "steps": [
+          "From [[ncr:n¦2]]=28, we have [[f:n(n-1)¦2]]=28, so n[[sup:2]]-n-56=0 and (n-8)(n+7)=0. [1M]",
+          "Thus n=8. [1A]",
+          "Check: [[ncr:8¦3]]=56, consistent with the given information. [1M]",
+          "The coefficient of x[[sup:4]] is [[ncr:8¦4]]=70. [1A]",
+          "In (1+x)[[sup:8]](3-2x[[sup:2]]), the coefficient of x[[sup:2]] is 3[[ncr:8¦2]]+(-2)[[ncr:8¦0]]=3(28)-2=82. [1M]",
+          "Hence the required coefficient is 82. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.3-1",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.3",
+      "tags": [
+        "M2M3.3"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用帕斯卡恆等式，化簡 [[sup:9]]C[[sub:4]] + [[sup:9]]C[[sub:3]]。",
+        "options": {
+          "A": "[[sup:10]]C[[sub:4]] = 210",
+          "B": "[[sup:10]]C[[sub:3]] = 120",
+          "C": "[[sup:18]]C[[sub:7]]",
+          "D": "[[sup:18]]C[[sub:4]]"
+        },
+        "answer": "A",
+        "steps": [
+          "帕斯卡恆等式 [[sup:n]]C[[sub:r]] + [[sup:n]]C[[sub:r-1]] = [[sup:n+1]]C[[sub:r]]。[1M]",
+          "代入 n=9, r=4：[[sup:9]]C[[sub:4]] + [[sup:9]]C[[sub:3]] = [[sup:10]]C[[sub:4]] = 210，選 A。[1A]"
+        ],
+        "common_trap": "B：下標誤取為 r-1；C：上下標分別相加；D：上標相加而下標保留",
+        "distractor_notes": {
+          "B": "下標誤取為 r-1",
+          "C": "上下標分別相加",
+          "D": "上標相加而下標保留"
+        }
+      },
+      "emi": {
+        "stem": "Using Pascal's identity, simplify [[sup:9]]C[[sub:4]] + [[sup:9]]C[[sub:3]].",
+        "options": {
+          "A": "[[sup:10]]C[[sub:4]] = 210",
+          "B": "[[sup:10]]C[[sub:3]] = 120",
+          "C": "[[sup:18]]C[[sub:7]]",
+          "D": "[[sup:18]]C[[sub:4]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Pascal's identity states [[sup:n]]C[[sub:r]] + [[sup:n]]C[[sub:r-1]] = [[sup:n+1]]C[[sub:r]]. [1M]",
+          "With n=9 and r=4: [[sup:9]]C[[sub:4]] + [[sup:9]]C[[sub:3]] = [[sup:10]]C[[sub:4]] = 210, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.3-2",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.3",
+      "tags": [
+        "M2M3.3"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 [[sup:8]]C[[sub:5]] + [[sup:8]]C[[sub:4]] = [[sup:m]]C[[sub:k]]，其中 m = k + 4。求 k。",
+        "options": {
+          "A": "4",
+          "B": "5",
+          "C": "9",
+          "D": "13"
+        },
+        "answer": "B",
+        "steps": [
+          "由帕斯卡恆等式 [[sup:n]]C[[sub:r]] + [[sup:n]]C[[sub:r-1]] = [[sup:n+1]]C[[sub:r]]，得 [[sup:8]]C[[sub:5]] + [[sup:8]]C[[sub:4]] = [[sup:9]]C[[sub:5]]。[1M]",
+          "對照 [[sup:m]]C[[sub:k]] 得 m=9, k=5，且 9 = 5 + 4 成立，故 k = 5，選 B。[1A]"
+        ],
+        "common_trap": "A：取下標中較小者；C：誤以 m 為答案；D：將上標與下標相加",
+        "distractor_notes": {
+          "A": "取下標中較小者",
+          "C": "誤以 m 為答案",
+          "D": "將上標與下標相加"
+        }
+      },
+      "emi": {
+        "stem": "Given [[sup:8]]C[[sub:5]] + [[sup:8]]C[[sub:4]] = [[sup:m]]C[[sub:k]] where m = k + 4, find k.",
+        "options": {
+          "A": "4",
+          "B": "5",
+          "C": "9",
+          "D": "13"
+        },
+        "answer": "B",
+        "steps": [
+          "By Pascal's identity [[sup:n]]C[[sub:r]] + [[sup:n]]C[[sub:r-1]] = [[sup:n+1]]C[[sub:r]], we have [[sup:8]]C[[sub:5]] + [[sup:8]]C[[sub:4]] = [[sup:9]]C[[sub:5]]. [1M]",
+          "Matching [[sup:m]]C[[sub:k]] gives m=9 and k=5, with 9 = 5 + 4 satisfied, so k = 5 and B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.3-3",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.3",
+      "tags": [
+        "M2M3.3"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "應用帕斯卡恆等式，求 [[sup:7]]C[[sub:3]] + [[sup:7]]C[[sub:2]] + [[sup:7]]C[[sub:4]] 的值。",
+        "options": null,
+        "answer": "91",
+        "steps": [
+          "由帕斯卡恆等式，[[sup:7]]C[[sub:2]] + [[sup:7]]C[[sub:3]] = [[sup:8]]C[[sub:3]] = 56。[1M]",
+          "又 [[sup:7]]C[[sub:4]] = 35。[1M]",
+          "故總和 = 56 + 35 = 91。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Apply Pascal's identity to evaluate [[sup:7]]C[[sub:3]] + [[sup:7]]C[[sub:2]] + [[sup:7]]C[[sub:4]].",
+        "options": null,
+        "answer": "91",
+        "steps": [
+          "By Pascal's identity, [[sup:7]]C[[sub:2]] + [[sup:7]]C[[sub:3]] = [[sup:8]]C[[sub:3]] = 56. [1M]",
+          "Also [[sup:7]]C[[sub:4]] = 35. [1M]",
+          "Hence the total is 56 + 35 = 91. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.3-4",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.3",
+      "tags": [
+        "M2M3.3"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "反覆套用帕斯卡恆等式，將 [[sup:2]]C[[sub:2]] + [[sup:3]]C[[sub:2]] + [[sup:4]]C[[sub:2]] + [[sup:5]]C[[sub:2]] + [[sup:6]]C[[sub:2]] 化為單個組合數。",
+        "options": {
+          "A": "[[sup:6]]C[[sub:3]] = 20",
+          "B": "[[sup:23]]C[[sub:10]]",
+          "C": "[[sup:7]]C[[sub:3]] = 35",
+          "D": "[[sup:7]]C[[sub:2]] = 21"
+        },
+        "answer": "C",
+        "steps": [
+          "連續套用帕斯卡恆等式（曲棍球棒恆等式）：[[sum:k=2¦6]][[sup:k]]C[[sub:2]] = [[sup:7]]C[[sub:3]]。[1M]",
+          "[[sup:7]]C[[sub:3]] = 35，選 C。[1A]"
+        ],
+        "common_trap": "A：誤用上界 k=5；B：上下標分別相加；D：下標誤取為 2",
+        "distractor_notes": {
+          "A": "誤用上界 k=5",
+          "B": "上下標分別相加",
+          "D": "下標誤取為 2"
+        }
+      },
+      "emi": {
+        "stem": "By repeatedly applying Pascal's identity, reduce [[sup:2]]C[[sub:2]] + [[sup:3]]C[[sub:2]] + [[sup:4]]C[[sub:2]] + [[sup:5]]C[[sub:2]] + [[sup:6]]C[[sub:2]] to a single binomial coefficient.",
+        "options": {
+          "A": "[[sup:6]]C[[sub:3]] = 20",
+          "B": "[[sup:23]]C[[sub:10]]",
+          "C": "[[sup:7]]C[[sub:3]] = 35",
+          "D": "[[sup:7]]C[[sub:2]] = 21"
+        },
+        "answer": "C",
+        "steps": [
+          "Repeated use of Pascal's identity (the hockey-stick identity) gives [[sum:k=2¦6]][[sup:k]]C[[sub:2]] = [[sup:7]]C[[sub:3]]. [1M]",
+          "[[sup:7]]C[[sub:3]] = 35, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.3-5",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.3",
+      "tags": [
+        "M2M3.3"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "利用帕斯卡恆等式，求 [[sup:3]]C[[sub:3]] + [[sup:4]]C[[sub:3]] + [[sup:5]]C[[sub:3]] + [[sup:6]]C[[sub:3]] + [[sup:7]]C[[sub:3]] + [[sup:8]]C[[sub:3]] 的值，答案以單個組合數表示。",
+        "options": null,
+        "answer": "{}^{9}C[[sub:4]] = 126",
+        "steps": [
+          "各項下標固定為 3，上標由 3 遞增至 8。[1M]",
+          "連續套用帕斯卡恆等式（曲棍球棒恆等式）：[[sum:k=3¦8]][[sup:k]]C[[sub:3]] = [[sup:9]]C[[sub:4]]。[1M]",
+          "[[sup:9]]C[[sub:4]] = [[f:9 · 8 · 7 · 6¦4 · 3 · 2 · 1]] = 126。[1M]",
+          "故答案為 [[sup:9]]C[[sub:4]] = 126。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Using Pascal's identity, evaluate [[sup:3]]C[[sub:3]] + [[sup:4]]C[[sub:3]] + [[sup:5]]C[[sub:3]] + [[sup:6]]C[[sub:3]] + [[sup:7]]C[[sub:3]] + [[sup:8]]C[[sub:3]] and express the answer as a single binomial coefficient.",
+        "options": null,
+        "answer": "{}^{9}C[[sub:4]] = 126",
+        "steps": [
+          "Each term has fixed lower index 3, with upper index running from 3 to 8. [1M]",
+          "Repeated use of Pascal's identity (hockey-stick identity) gives [[sum:k=3¦8]][[sup:k]]C[[sub:3]] = [[sup:9]]C[[sub:4]]. [1M]",
+          "[[sup:9]]C[[sub:4]] = [[f:9 · 8 · 7 · 6¦4 · 3 · 2 · 1]] = 126. [1M]",
+          "Hence the answer is [[sup:9]]C[[sub:4]] = 126. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.3-6",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.3",
+      "tags": [
+        "M2M3.3"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "藉比較 (1+x)[[sup:10]] 與 (1-x)[[sup:10]] 的對應項係數，求 [[sup:10]]C[[sub:1]] + [[sup:10]]C[[sub:3]] + [[sup:10]]C[[sub:5]] + [[sup:10]]C[[sub:7]] + [[sup:10]]C[[sub:9]] 的值。",
+        "options": null,
+        "answer": "512",
+        "steps": [
+          "代 x=1 於 (1+x)[[sup:10]]：[[sup:10]]C[[sub:0]]+[[sup:10]]C[[sub:1]]+⋯+[[sup:10]]C[[sub:10]] = 2[[sup:10]] = 1024。[1M]",
+          "代 x=-1 於 (1-x)[[sup:10]]：[[sup:10]]C[[sub:0]]-[[sup:10]]C[[sub:1]]+[[sup:10]]C[[sub:2]]-[[sup:10]]C[[sub:3]]+⋯+[[sup:10]]C[[sub:10]] = 0。[1M]",
+          "兩式相減：2([[sup:10]]C[[sub:1]]+[[sup:10]]C[[sub:3]]+[[sup:10]]C[[sub:5]]+[[sup:10]]C[[sub:7]]+[[sup:10]]C[[sub:9]]) = 1024。[2M]",
+          "故所求 = 512。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "By comparing corresponding coefficients of (1+x)[[sup:10]] and (1-x)[[sup:10]], evaluate [[sup:10]]C[[sub:1]] + [[sup:10]]C[[sub:3]] + [[sup:10]]C[[sub:5]] + [[sup:10]]C[[sub:7]] + [[sup:10]]C[[sub:9]].",
+        "options": null,
+        "answer": "512",
+        "steps": [
+          "Substituting x=1 into (1+x)[[sup:10]]: [[sup:10]]C[[sub:0]]+[[sup:10]]C[[sub:1]]+⋯+[[sup:10]]C[[sub:10]] = 2[[sup:10]] = 1024. [1M]",
+          "Substituting x=-1 into (1-x)[[sup:10]]: [[sup:10]]C[[sub:0]]-[[sup:10]]C[[sub:1]]+[[sup:10]]C[[sub:2]]-[[sup:10]]C[[sub:3]]+⋯+[[sup:10]]C[[sub:10]] = 0. [1M]",
+          "Subtracting the two equations: 2([[sup:10]]C[[sub:1]]+[[sup:10]]C[[sub:3]]+[[sup:10]]C[[sub:5]]+[[sup:10]]C[[sub:7]]+[[sup:10]]C[[sub:9]]) = 1024. [2M]",
+          "Hence the required value is 512. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2M3.3-7",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2M3.3",
+      "tags": [
+        "M2M3.3"
+      ],
+      "l3_tab_id": "M2MIB-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求下列各式的值：\n(a) 利用帕斯卡恆等式，求 [[sup:2]]C[[sub:2]] + [[sup:3]]C[[sub:2]] + [[sup:4]]C[[sub:2]] + [[sup:5]]C[[sub:2]] + [[sup:6]]C[[sub:2]] + [[sup:7]]C[[sub:2]] + [[sup:8]]C[[sub:2]]；\n(b) 藉比較 (1+x)[[sup:8]] 與 (1-x)[[sup:8]] 的係數，求 [[sup:8]]C[[sub:0]] + [[sup:8]]C[[sub:2]] + [[sup:8]]C[[sub:4]] + [[sup:8]]C[[sub:6]] + [[sup:8]]C[[sub:8]]；\n(c) 由此驗證 (a) 與 (b) 之和等於 [[sup:9]]C[[sub:3]] + 2[[sup:7]]。",
+        "options": null,
+        "answer": "(a) 84; (b) 128; (c) 212",
+        "steps": [
+          "(a) 連續套用帕斯卡恆等式：[[sum:k=2¦8]][[sup:k]]C[[sub:2]] = [[sup:9]]C[[sub:3]] = 84。[1M]",
+          "(a) 故 (a) 之值為 84。[1A]",
+          "(b) 代 x=1 得 [[sum:r=0¦8]][[sup:8]]C[[sub:r]] = 256，代 x=-1 得 [[sum:r=0¦8]](-1)[[sup:r]][[sup:8]]C[[sub:r]] = 0；兩式相加得 2([[sup:8]]C[[sub:0]]+[[sup:8]]C[[sub:2]]+[[sup:8]]C[[sub:4]]+[[sup:8]]C[[sub:6]]+[[sup:8]]C[[sub:8]]) = 256。[1M]",
+          "(b) 故 (b) 之值為 128。[1A]",
+          "(c) (a) + (b) = 84 + 128 = 212。[1M]",
+          "(c) 而 [[sup:9]]C[[sub:3]] + 2[[sup:7]] = 84 + 128 = 212，兩者相等，驗證成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Evaluate the following:\n(a) Using Pascal's identity, find [[sup:2]]C[[sub:2]] + [[sup:3]]C[[sub:2]] + [[sup:4]]C[[sub:2]] + [[sup:5]]C[[sub:2]] + [[sup:6]]C[[sub:2]] + [[sup:7]]C[[sub:2]] + [[sup:8]]C[[sub:2]];\n(b) By comparing coefficients of (1+x)[[sup:8]] and (1-x)[[sup:8]], find [[sup:8]]C[[sub:0]] + [[sup:8]]C[[sub:2]] + [[sup:8]]C[[sub:4]] + [[sup:8]]C[[sub:6]] + [[sup:8]]C[[sub:8]];\n(c) Hence verify that the sum of (a) and (b) equals [[sup:9]]C[[sub:3]] + 2[[sup:7]].",
+        "options": null,
+        "answer": "(a) 84; (b) 128; (c) 212",
+        "steps": [
+          "(a) Repeated use of Pascal's identity gives [[sum:k=2¦8]][[sup:k]]C[[sub:2]] = [[sup:9]]C[[sub:3]] = 84. [1M]",
+          "(a) Hence the value in (a) is 84. [1A]",
+          "(b) Substituting x=1 gives [[sum:r=0¦8]][[sup:8]]C[[sub:r]] = 256; substituting x=-1 gives [[sum:r=0¦8]](-1)[[sup:r]][[sup:8]]C[[sub:r]] = 0. Adding yields 2([[sup:8]]C[[sub:0]]+[[sup:8]]C[[sub:2]]+[[sup:8]]C[[sub:4]]+[[sup:8]]C[[sub:6]]+[[sup:8]]C[[sub:8]]) = 256. [1M]",
+          "(b) Hence the value in (b) is 128. [1A]",
+          "(c) (a) + (b) = 84 + 128 = 212. [1M]",
+          "(c) Since [[sup:9]]C[[sub:3]] + 2[[sup:7]] = 84 + 128 = 212, the two sides agree, so the verification holds. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-1",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T1",
+      "tags": [
+        "M2MIB-T1",
+        "M2MIB-T3"
+      ],
+      "l3_tab_id": "M2MIB-INT",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 (1+[[r:3]])[[sup:2]] = a + b[[r:3]]，其中 a、b 為有理數。求 a + b。",
+        "options": {
+          "A": "6",
+          "B": "7",
+          "C": "5",
+          "D": "8"
+        },
+        "answer": "A",
+        "steps": [
+          "展開 (1+[[r:3]])[[sup:2]] = 1 + 2[[r:3]] + 3 = 4 + 2[[r:3]]。[1M]",
+          "故 a = 4，b = 2，a + b = 6，選 A。[1A]"
+        ],
+        "common_trap": "B：誤把 a 算為 5，得 5 + 2 = 7；C：誤以為 a = 4、b = 1；D：將 2[[r:3]] 與常數 3 合併為 3[[r:3]]，得 4 + 4 = 8",
+        "distractor_notes": {
+          "B": "誤把 a 算為 5，得 5 + 2 = 7",
+          "C": "誤以為 a = 4、b = 1",
+          "D": "將 2[[r:3]] 與常數 3 合併為 3[[r:3]]，得 4 + 4 = 8"
+        }
+      },
+      "emi": {
+        "stem": "Given (1+[[r:3]])[[sup:2]] = a + b[[r:3]] where a, b are rational, find a + b.",
+        "options": {
+          "A": "6",
+          "B": "7",
+          "C": "5",
+          "D": "8"
+        },
+        "answer": "A",
+        "steps": [
+          "Expand (1+[[r:3]])[[sup:2]] = 1 + 2[[r:3]] + 3 = 4 + 2[[r:3]]. [1M]",
+          "Hence a = 4, b = 2, a + b = 6, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-2",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T2",
+      "tags": [
+        "M2MIB-T2",
+        "M2MIB-T3"
+      ],
+      "l3_tab_id": "M2MIB-INT",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設命題 P(n) 為「對所有正整數 n，[[sum:k=0¦n]][[ncr:n¦k]] = 2[[sup:n]]」。當 n = 4 時，左式之和為何？",
+        "options": {
+          "A": "8",
+          "B": "16",
+          "C": "32",
+          "D": "4"
+        },
+        "answer": "B",
+        "steps": [
+          "計算 [[sum:k=0¦4]][[ncr:4¦k]] = 1 + 4 + 6 + 4 + 1 = 16。[1M]",
+          "亦即 2[[sup:4]] = 16，故選 B。[1A]"
+        ],
+        "common_trap": "A：誤取 2[[sup:3]] = 8，漏算一階；C：誤取 2[[sup:5]] = 32，多算一階；D：只取中央項 [[ncr:4¦2]] = 6 並誤記為 4",
+        "distractor_notes": {
+          "A": "誤取 2[[sup:3]] = 8，漏算一階",
+          "C": "誤取 2[[sup:5]] = 32，多算一階",
+          "D": "只取中央項 [[ncr:4¦2]] = 6 並誤記為 4"
+        }
+      },
+      "emi": {
+        "stem": "Let P(n) be the statement 'for all positive integers n, [[sum:k=0¦n]][[ncr:n¦k]] = 2[[sup:n]]'. When n = 4, what is the value of the left-hand side?",
+        "options": {
+          "A": "8",
+          "B": "16",
+          "C": "32",
+          "D": "4"
+        },
+        "answer": "B",
+        "steps": [
+          "Compute [[sum:k=0¦4]][[ncr:4¦k]] = 1 + 4 + 6 + 4 + 1 = 16. [1M]",
+          "Equivalently 2[[sup:4]] = 16, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-3",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T1",
+      "tags": [
+        "M2MIB-T1",
+        "M2MIB-T2"
+      ],
+      "l3_tab_id": "M2MIB-INT",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 P(n) 為命題「對所有正整數 n，3[[sup:2n]] - 1 可被 8 整除」。在歸納法的基本步驟 n = 1 時，3[[sup:2(1)]] - 1 之值為何？",
+        "options": {
+          "A": "10",
+          "B": "6",
+          "C": "8",
+          "D": "4"
+        },
+        "answer": "C",
+        "steps": [
+          "代入 n = 1：3[[sup:2]] - 1 = 9 - 1 = 8。[1M]",
+          "故基本步驟之值為 8，選 C。[1A]"
+        ],
+        "common_trap": "A：誤算為 3[[sup:2]] + 1 = 10；B：誤算為 3 × 2 = 6；D：誤算為 3 + 1 = 4",
+        "distractor_notes": {
+          "A": "誤算為 3[[sup:2]] + 1 = 10",
+          "B": "誤算為 3 × 2 = 6",
+          "D": "誤算為 3 + 1 = 4"
+        }
+      },
+      "emi": {
+        "stem": "Let P(n) be the statement 'for all positive integers n, 3[[sup:2n]] - 1 is divisible by 8'. In the base case n = 1 of an induction proof, what is the value of 3[[sup:2(1)]] - 1?",
+        "options": {
+          "A": "10",
+          "B": "6",
+          "C": "8",
+          "D": "4"
+        },
+        "answer": "C",
+        "steps": [
+          "Substitute n = 1: 3[[sup:2]] - 1 = 9 - 1 = 8. [1M]",
+          "Hence the base-case value is 8, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-4",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T1",
+      "tags": [
+        "M2MIB-T1",
+        "M2MIB-T3"
+      ],
+      "l3_tab_id": "M2MIB-INT",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "展開 (2 + [[r:5]])[[sup:3]]，並表成 a + b[[r:5]] 的形式，其中 a、b 為有理數。寫出 a 與 b 之值。",
+        "options": null,
+        "answer": "a = 38, b = 17",
+        "steps": [
+          "由二項式定理，(2+[[r:5]])[[sup:3]] = 2[[sup:3]] + 3· 2[[sup:2]]·[[r:5]] + 3· 2·([[r:5]])[[sup:2]] + ([[r:5]])[[sup:3]]。[1M]",
+          "化簡各項：8 + 12[[r:5]] + 30 + 5[[r:5]]。[1M]",
+          "合併有理項與根式項：(8 + 30) + (12 + 5)[[r:5]] = 38 + 17[[r:5]]。[1M]",
+          "故 a = 38，b = 17。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Expand (2 + [[r:5]])[[sup:3]] and express it in the form a + b[[r:5]] where a, b are rational. State the values of a and b.",
+        "options": null,
+        "answer": "a = 38, b = 17",
+        "steps": [
+          "By the binomial theorem, (2+[[r:5]])[[sup:3]] = 2[[sup:3]] + 3· 2[[sup:2]]·[[r:5]] + 3· 2·([[r:5]])[[sup:2]] + ([[r:5]])[[sup:3]]. [1M]",
+          "Simplify each term: 8 + 12[[r:5]] + 30 + 5[[r:5]]. [1M]",
+          "Combine rational and surd parts: (8 + 30) + (12 + 5)[[r:5]] = 38 + 17[[r:5]]. [1M]",
+          "Hence a = 38 and b = 17. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-5",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T1",
+      "tags": [
+        "M2MIB-T1",
+        "M2MIB-T2"
+      ],
+      "l3_tab_id": "M2MIB-INT",
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "用數學歸納法證明對所有正整數 n，命題 P(n)：「3[[sup:2n]] - 1 可被 8 整除」成立。並由此求當 n = 2 時 [[f:3[[sup:2n]] - 1¦8]] 之值。",
+        "options": null,
+        "answer": "10",
+        "steps": [
+          "基本步驟：當 n = 1 時，3[[sup:2]] - 1 = 8 = 8× 1，命題成立。[1M]",
+          "假設 n = k 時成立，即 3[[sup:2k]] - 1 = 8m，其中 m 為整數。[1M]",
+          "當 n = k+1 時：3[[sup:2(k+1)]] - 1 = 9· 3[[sup:2k]] - 1 = 9(3[[sup:2k]] - 1) + 8 = 9· 8m + 8 = 8(9m + 1)。[1M]",
+          "故命題於 n = k+1 時亦成立；由數學歸納法原理，P(n) 對所有正整數 n 皆成立。[1M]",
+          "當 n = 2 時，[[f:3[[sup:4]] - 1¦8]] = [[f:80¦8]] = 10。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove by mathematical induction that for all positive integers n, the statement P(n): '3[[sup:2n]] - 1 is divisible by 8' holds. Hence find the value of [[f:3[[sup:2n]] - 1¦8]] when n = 2.",
+        "options": null,
+        "answer": "10",
+        "steps": [
+          "Base case: when n = 1, 3[[sup:2]] - 1 = 8 = 8× 1, so P(1) holds. [1M]",
+          "Assume P(k) holds, i.e. 3[[sup:2k]] - 1 = 8m for some integer m. [1M]",
+          "For n = k+1: 3[[sup:2(k+1)]] - 1 = 9· 3[[sup:2k]] - 1 = 9(3[[sup:2k]] - 1) + 8 = 9· 8m + 8 = 8(9m + 1). [1M]",
+          "Thus P(k+1) holds; by the principle of mathematical induction, P(n) holds for all positive integers n. [1M]",
+          "When n = 2, [[f:3[[sup:4]] - 1¦8]] = [[f:80¦8]] = 10. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-6",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T2-MI-DIVISIBILITY",
+      "tags": [
+        "M2MIB-T2-MI-DIVISIBILITY"
+      ],
+      "l3_tab_id": "M2MIB-INT",
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 P(n) 為命題「對所有正整數 n，5 整除 2[[sup:4n]]-1」。\n(a) 驗證 P(1) 成立。\n(b) 用數學歸納法證明 P(n) 對所有正整數 n 成立。",
+        "options": null,
+        "answer": "(a) 15; (b) proof by induction",
+        "steps": [
+          "(a) 當 n=1 時，2[[sup:4]]-1 = 16-1 = 15 = 5× 3，故 5 整除 2[[sup:4]]-1，P(1) 成立。[1M]",
+          "(b) 基本步驟：由 (a)，P(1) 已成立。[1M]",
+          "(b) 歸納假設：設 P(k) 成立，即 2[[sup:4k]]-1 = 5m，其中 m 為某整數。[1M]",
+          "(b) 當 n=k+1 時，2[[sup:4(k+1)]]-1 = 2[[sup:4k+4]]-1 = 16· 2[[sup:4k]]-1 = 16(2[[sup:4k]]-1)+15 = 16· 5m + 15 = 5(16m+3)。[1M]",
+          "(b) 因 16m+3 為整數，故 5 整除 2[[sup:4(k+1)]]-1，即 P(k+1) 成立。[1M]",
+          "(b) 由數學歸納法原理，P(n) 對所有正整數 n 成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let P(n) be the statement 'for all positive integers n, 5 divides 2[[sup:4n]]-1'.\n(a) Verify that P(1) holds.\n(b) Prove by mathematical induction that P(n) holds for all positive integers n.",
+        "options": null,
+        "answer": "(a) 15; (b) proof by induction",
+        "steps": [
+          "(a) For n=1, 2[[sup:4]]-1 = 16-1 = 15 = 5× 3, so 5 divides 2[[sup:4]]-1 and P(1) holds. [1M]",
+          "(b) Base case: by (a), P(1) holds. [1M]",
+          "(b) Inductive hypothesis: assume P(k) holds, i.e. 2[[sup:4k]]-1 = 5m for some integer m. [1M]",
+          "(b) For n=k+1, 2[[sup:4(k+1)]]-1 = 2[[sup:4k+4]]-1 = 16· 2[[sup:4k]]-1 = 16(2[[sup:4k]]-1)+15 = 16· 5m + 15 = 5(16m+3). [1M]",
+          "(b) Since 16m+3 is an integer, 5 divides 2[[sup:4(k+1)]]-1, so P(k+1) holds. [1M]",
+          "(b) By the principle of mathematical induction, P(n) holds for all positive integers n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-7",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T2",
+      "tags": [
+        "M2MIB-T2",
+        "M2MIB-T3"
+      ],
+      "l3_tab_id": "M2MIB-INT",
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 7,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "(a) 寫出 (1 + x)[[sup:4]] 按 x 升冪排列的展開式。\n(b) 用數學歸納法證明對所有正整數 n ≥ 1，[[sum:k=0¦n]][[ncr:n¦k]] = 2[[sup:n]]。",
+        "options": null,
+        "answer": "(a) 1 + 4x + 6x[[sup:2]] + 4x[[sup:3]] + x[[sup:4]]; (b) identity proved",
+        "steps": [
+          "(a) (1 + x)[[sup:4]] = 1 + 4x + 6x[[sup:2]] + 4x[[sup:3]] + x[[sup:4]]。[1M]",
+          "(b) 基本步：當 n = 1 時，[[ncr:1¦0]] + [[ncr:1¦1]] = 1 + 1 = 2 = 2[[sup:1]]，命題成立。[1M]",
+          "(b) 假設 n = m 時成立：[[sum:k=0¦m]][[ncr:m¦k]] = 2[[sup:m]]。[1M]",
+          "(b) 套用 Pascal 恆等式 [[ncr:m+1¦k]] = [[ncr:m¦k-1]] + [[ncr:m¦k]]。[1M]",
+          "(b) 求和：[[sum:k=0¦m+1]][[ncr:m+1¦k]] = [[sum:k=0¦m+1]][[[ncr:m¦k-1]] + [[ncr:m¦k]]] = 2[[sum:k=0¦m]][[ncr:m¦k]]。[1M]",
+          "(b) 代入假設：2· 2[[sup:m]] = 2[[sup:m+1]]，故命題於 n = m+1 時亦成立。[1M]",
+          "(b) 由數學歸納法原理，命題對所有正整數 n ≥ 1 皆成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Write down the expansion of (1 + x)[[sup:4]] in ascending powers of x.\n(b) Prove by mathematical induction that for all positive integers n ≥ 1, [[sum:k=0¦n]][[ncr:n¦k]] = 2[[sup:n]].",
+        "options": null,
+        "answer": "(a) 1 + 4x + 6x[[sup:2]] + 4x[[sup:3]] + x[[sup:4]]; (b) identity proved",
+        "steps": [
+          "(a) (1 + x)[[sup:4]] = 1 + 4x + 6x[[sup:2]] + 4x[[sup:3]] + x[[sup:4]]. [1M]",
+          "(b) Base case: when n = 1, [[ncr:1¦0]] + [[ncr:1¦1]] = 1 + 1 = 2 = 2[[sup:1]], so P(1) holds. [1M]",
+          "(b) Assume P(m) holds: [[sum:k=0¦m]][[ncr:m¦k]] = 2[[sup:m]]. [1M]",
+          "(b) Apply Pascal's identity [[ncr:m+1¦k]] = [[ncr:m¦k-1]] + [[ncr:m¦k]]. [1M]",
+          "(b) Summing: [[sum:k=0¦m+1]][[ncr:m+1¦k]] = [[sum:k=0¦m+1]][[[ncr:m¦k-1]] + [[ncr:m¦k]]] = 2[[sum:k=0¦m]][[ncr:m¦k]]. [1M]",
+          "(b) Substituting the assumption: 2· 2[[sup:m]] = 2[[sup:m+1]], so P(m+1) holds. [1M]",
+          "(b) By the principle of mathematical induction, the statement holds for all positive integers n ≥ 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-8",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T1",
+      "tags": [
+        "M2MIB-T1",
+        "M2MIB-T2",
+        "M2MIB-T3"
+      ],
+      "l3_tab_id": "M2MIB-INT",
+      "type": "long",
+      "difficulty": "challenge",
+      "marks": 8,
+      "est_minutes": 12,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 a[[sub:n]] = (2 + [[r:3]])[[sup:n]] + (2 - [[r:3]])[[sup:n]]，其中 n 為非負整數。\n(a) 求 a[[sub:0]]、a[[sub:1]] 與 a[[sub:2]]。\n(b) 證明對所有 n ≥ 0，a[[sub:n+2]] = 4a[[sub:n+1]] - a[[sub:n]]。\n(c) 用數學歸納法證明 a[[sub:n]] 為偶整數。\n(d) 求 a[[sub:5]] 的值。",
+        "options": null,
+        "answer": "(a) a[[sub:0]]=2, a[[sub:1]]=4, a[[sub:2]]=14; (b) recurrence proved; (c) even integer proved; (d) a[[sub:5]] = 724",
+        "steps": [
+          "(a) a[[sub:0]] = 1 + 1 = 2；a[[sub:1]] = (2+[[r:3]]) + (2-[[r:3]]) = 4。[1M]",
+          "(a) a[[sub:2]] = (7+4[[r:3]]) + (7-4[[r:3]]) = 14。[1M]",
+          "(b) 因 2±[[r:3]] 為 x[[sup:2]] - 4x + 1 = 0 之兩根，故 (2±[[r:3]])[[sup:2]] = 4(2±[[r:3]]) - 1。[1M]",
+          "(b) 兩端乘以 (2±[[r:3]])[[sup:n]] 後相加，得 a[[sub:n+2]] = 4a[[sub:n+1]] - a[[sub:n]]。[1M]",
+          "(c) 基本步：a[[sub:0]] = 2、a[[sub:1]] = 4 皆為偶整數。[1M]",
+          "(c) 歸納步：設 a[[sub:k]]、a[[sub:k+1]] 為偶整數；則 a[[sub:k+2]] = 4a[[sub:k+1]] - a[[sub:k]] 為偶整數（偶 - 偶 = 偶）。[1M]",
+          "(c) 由數學歸納法原理，a[[sub:n]] 對所有非負整數 n 皆為偶整數。[1M]",
+          "(d) a[[sub:3]] = 4· 14 - 4 = 52，a[[sub:4]] = 4· 52 - 14 = 194，a[[sub:5]] = 4· 194 - 52 = 724。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let a[[sub:n]] = (2 + [[r:3]])[[sup:n]] + (2 - [[r:3]])[[sup:n]] where n is a non-negative integer.\n(a) Find a[[sub:0]], a[[sub:1]] and a[[sub:2]].\n(b) Prove that for all n ≥ 0, a[[sub:n+2]] = 4a[[sub:n+1]] - a[[sub:n]].\n(c) Prove by mathematical induction that a[[sub:n]] is an even integer.\n(d) Find the value of a[[sub:5]].",
+        "options": null,
+        "answer": "(a) a[[sub:0]]=2, a[[sub:1]]=4, a[[sub:2]]=14; (b) recurrence proved; (c) even integer proved; (d) a[[sub:5]] = 724",
+        "steps": [
+          "(a) a[[sub:0]] = 1 + 1 = 2; a[[sub:1]] = (2+[[r:3]]) + (2-[[r:3]]) = 4. [1M]",
+          "(a) a[[sub:2]] = (7+4[[r:3]]) + (7-4[[r:3]]) = 14. [1M]",
+          "(b) Since 2±[[r:3]] are roots of x[[sup:2]] - 4x + 1 = 0, (2±[[r:3]])[[sup:2]] = 4(2±[[r:3]]) - 1. [1M]",
+          "(b) Multiplying both sides by (2±[[r:3]])[[sup:n]] and adding gives a[[sub:n+2]] = 4a[[sub:n+1]] - a[[sub:n]]. [1M]",
+          "(c) Base case: a[[sub:0]] = 2 and a[[sub:1]] = 4 are even integers. [1M]",
+          "(c) Inductive step: assume a[[sub:k]] and a[[sub:k+1]] are even integers; then a[[sub:k+2]] = 4a[[sub:k+1]] - a[[sub:k]] is even (even - even = even). [1M]",
+          "(c) By the principle of mathematical induction, a[[sub:n]] is an even integer for all non-negative integers n. [1M]",
+          "(d) a[[sub:3]] = 4· 14 - 4 = 52, a[[sub:4]] = 4· 52 - 14 = 194, a[[sub:5]] = 4· 194 - 52 = 724. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-9",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T1-SURDS-OPS",
+      "tags": [
+        "M2MIB-T1-SURDS-OPS",
+        "M2MIB-T3-BINOM-EXPAND"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "化簡 (2+[[r:3]])[[sup:2]] 並表為 a+b[[r:3]] 之形式（其中 a、b 為整數），求 a+b 之值。",
+        "options": {
+          "A": "11",
+          "B": "7",
+          "C": "14",
+          "D": "10"
+        },
+        "answer": "A",
+        "steps": [
+          "以二項式展開：(2+[[r:3]])[[sup:2]] = 2[[sup:2]] + 2· 2·[[r:3]] + ([[r:3]])[[sup:2]] = 4 + 4[[r:3]] + 3 = 7 + 4[[r:3]]。[1M]",
+          "故 a=7、b=4，a+b=11，選 A。[1A]"
+        ],
+        "common_trap": "B：遺漏交叉項 4[[r:3]]，僅取 a=4+3=7。；C：將交叉項係數加倍，誤算為 7+7=14。；D：常數項 3 加錯為 6，得 4+6=10。",
+        "distractor_notes": {
+          "B": "遺漏交叉項 4[[r:3]]，僅取 a=4+3=7。",
+          "C": "將交叉項係數加倍，誤算為 7+7=14。",
+          "D": "常數項 3 加錯為 6，得 4+6=10。"
+        }
+      },
+      "emi": {
+        "stem": "Simplify (2+[[r:3]])[[sup:2]] and express it in the form a+b[[r:3]], where a and b are integers. Find the value of a+b.",
+        "options": {
+          "A": "11",
+          "B": "7",
+          "C": "14",
+          "D": "10"
+        },
+        "answer": "A",
+        "steps": [
+          "By binomial expansion: (2+[[r:3]])[[sup:2]] = 2[[sup:2]] + 2· 2·[[r:3]] + ([[r:3]])[[sup:2]] = 4 + 4[[r:3]] + 3 = 7 + 4[[r:3]]. [1M]",
+          "Hence a=7, b=4, so a+b=11, and A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-10",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T1-SURDS-OPS",
+      "tags": [
+        "M2MIB-T1-SURDS-OPS",
+        "M2MIB-T3-BINOM-EXPAND"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 x = 1+[[r:2]]，求 x[[sup:2]] - 2x - 1 之值（化簡為最簡形式）。",
+        "options": null,
+        "answer": "0",
+        "steps": [
+          "計算 x[[sup:2]] = (1+[[r:2]])[[sup:2]] = 1 + 2[[r:2]] + 2 = 3 + 2[[r:2]]。[1M]",
+          "代入：x[[sup:2]] - 2x - 1 = (3+2[[r:2]]) - 2(1+[[r:2]]) - 1 = 3+2[[r:2]] - 2 - 2[[r:2]] - 1。[1M]",
+          "化簡得 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let x = 1+[[r:2]]. Find the simplified value of x[[sup:2]] - 2x - 1.",
+        "options": null,
+        "answer": "0",
+        "steps": [
+          "Compute x[[sup:2]] = (1+[[r:2]])[[sup:2]] = 1 + 2[[r:2]] + 2 = 3 + 2[[r:2]]. [1M]",
+          "Substitute: x[[sup:2]] - 2x - 1 = (3+2[[r:2]]) - 2(1+[[r:2]]) - 1 = 3+2[[r:2]] - 2 - 2[[r:2]] - 1. [1M]",
+          "Simplify to obtain 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-11",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T2-MI-SUM",
+      "tags": [
+        "M2MIB-T2-MI-SUM",
+        "M2MIB-T3-BINOM-EXPAND"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 6,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "（a）寫出 (1+x)[[sup:n]] 之二項式展開式（n 為正整數），並以 x=1 代入，求 [[sum:r=0¦n]][[ncr:n¦r]] 之值。\n（b）用數學歸納法證明對所有正整數 n，[[sum:r=0¦n]][[ncr:n¦r]] = 2[[sup:n]]。",
+        "options": null,
+        "answer": "(a) sum = 2[[sup:n]]; (b) proof by induction",
+        "steps": [
+          "（a）由二項式定理：(1+x)[[sup:n]] = [[sum:r=0¦n]][[ncr:n¦r]]x[[sup:r]]，代入 x=1 得 [[sum:r=0¦n]][[ncr:n¦r]] = 2[[sup:n]]。[1M]",
+          "（b）基礎步驟：當 n=1 時，[[ncr:1¦0]]+[[ncr:1¦1]]=1+1=2=2[[sup:1]]，等式成立。[1M]",
+          "歸納假設：設當 n=k 時等式成立，即 [[sum:r=0¦k]][[ncr:k¦r]]=2[[sup:k]]。當 n=k+1 時，利用 [[ncr:k+1¦r]]=[[ncr:k¦r]]+[[ncr:k¦r-1]]，得 [[sum:r=0¦k+1]][[ncr:k+1¦r]]=2[[sum:r=0¦k]][[ncr:k¦r]]=2· 2[[sup:k]]=2[[sup:k+1]]。[1M]",
+          "由數學歸納法原理，等式對所有正整數 n 成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) State the binomial expansion of (1+x)[[sup:n]] for positive integer n, and by substituting x=1, evaluate [[sum:r=0¦n]][[ncr:n¦r]].\n(b) Prove by mathematical induction that for every positive integer n, [[sum:r=0¦n]][[ncr:n¦r]] = 2[[sup:n]].",
+        "options": null,
+        "answer": "(a) sum = 2[[sup:n]]; (b) proof by induction",
+        "steps": [
+          "(a) By the binomial theorem, (1+x)[[sup:n]] = [[sum:r=0¦n]][[ncr:n¦r]]x[[sup:r]]. Setting x=1 gives [[sum:r=0¦n]][[ncr:n¦r]] = 2[[sup:n]]. [1M]",
+          "(b) Base case: for n=1, [[ncr:1¦0]]+[[ncr:1¦1]]=1+1=2=2[[sup:1]], so the identity holds. [1M]",
+          "Inductive step: assume the identity holds for n=k, i.e. [[sum:r=0¦k]][[ncr:k¦r]]=2[[sup:k]]. For n=k+1, using [[ncr:k+1¦r]]=[[ncr:k¦r]]+[[ncr:k¦r-1]], we have [[sum:r=0¦k+1]][[ncr:k+1¦r]]=2[[sum:r=0¦k]][[ncr:k¦r]]=2· 2[[sup:k]]=2[[sup:k+1]]. [1M]",
+          "By the principle of mathematical induction, the identity holds for all positive integers n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2MIB-INT-12",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T1-SURDS-OPS",
+      "tags": [
+        "M2MIB-T1-SURDS-OPS",
+        "M2MIB-T2-MI-DIVISIBILITY"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 8,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "（a）用數學歸納法證明對任意正整數 n，3[[sup:2n]]-1 可被 8 整除。\n（b）當 n=1 時，化簡 [[r:3[[sup:2n]]-1]] 為 p[[r:q]] 之形式（p、q 為正整數且 q 無平方因子）。",
+        "options": null,
+        "answer": "(a) proof; (b) 2*sqrt(2)",
+        "steps": [
+          "（a）基礎步驟：當 n=1 時，3[[sup:2]]-1=9-1=8 可被 8 整除。[1M]",
+          "歸納假設：設當 n=k 時成立，即 3[[sup:2k]]-1=8m（m 為某整數）。當 n=k+1 時，3[[sup:2(k+1)]]-1=9· 3[[sup:2k]]-1=9(3[[sup:2k]]-1)+8=9· 8m+8=8(9m+1)。[1M]",
+          "故 3[[sup:2(k+1)]]-1 亦可被 8 整除；由數學歸納法，對所有正整數 n 命題成立。[1A]",
+          "（b）當 n=1 時，3[[sup:2n]]-1=8，故 [[r:3[[sup:2n]]-1]]=[[r:8]]=[[r:4· 2]]=2[[r:2]]。[1M]",
+          "得 p=2、q=2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Prove by mathematical induction that for every positive integer n, 3[[sup:2n]]-1 is divisible by 8.\n(b) When n=1, simplify [[r:3[[sup:2n]]-1]] into the form p[[r:q]], where p and q are positive integers and q is square-free.",
+        "options": null,
+        "answer": "(a) proof; (b) 2*sqrt(2)",
+        "steps": [
+          "(a) Base case: for n=1, 3[[sup:2]]-1=9-1=8 is divisible by 8. [1M]",
+          "Inductive step: assume the statement holds for n=k, i.e. 3[[sup:2k]]-1=8m for some integer m. For n=k+1, 3[[sup:2(k+1)]]-1=9· 3[[sup:2k]]-1=9(3[[sup:2k]]-1)+8=9· 8m+8=8(9m+1). [1M]",
+          "Hence 3[[sup:2(k+1)]]-1 is also divisible by 8. By mathematical induction, the statement holds for all positive integers n. [1A]",
+          "(b) For n=1, 3[[sup:2n]]-1=8, so [[r:3[[sup:2n]]-1]]=[[r:8]]=[[r:4· 2]]=2[[r:2]]. [1M]",
+          "Thus p=2 and q=2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-13",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T2-MI-SUM",
+      "tags": [
+        "M2MIB-T2-MI-SUM",
+        "M2MIB-T3-BINOM-EXPAND"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 10,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "（a）以二項式定理展開 (1+x)[[sup:5]]。\n（b）利用（a）之結果或其他方法，求 [[sum:r=0¦5]][[ncr:5¦r]] 之值。\n（c）用數學歸納法證明對任意正整數 n≥ 1，[[sum:r=0¦n]][[ncr:n¦r]] = 2[[sup:n]]。",
+        "options": null,
+        "answer": "(a) 1+5x+10x[[sup:2]]+10x[[sup:3]]+5x[[sup:4]]+x[[sup:5]]; (b) 32; (c) proof by induction",
+        "steps": [
+          "（a）(1+x)[[sup:5]] = [[sum:r=0¦5]][[ncr:5¦r]]x[[sup:r]] = 1 + 5x + 10x[[sup:2]] + 10x[[sup:3]] + 5x[[sup:4]] + x[[sup:5]]。[1M]",
+          "（b）令 x=1，得 [[sum:r=0¦5]][[ncr:5¦r]] = 1+5+10+10+5+1 = 32 = 2[[sup:5]]。[1M]",
+          "（c）基礎步驟：當 n=1 時，[[ncr:1¦0]]+[[ncr:1¦1]]=2=2[[sup:1]]，命題成立。[1M]",
+          "歸納假設：設 n=k 時成立，即 [[sum:r=0¦k]][[ncr:k¦r]]=2[[sup:k]]。對 n=k+1，利用帕斯卡恆等式 [[ncr:k+1¦r]]=[[ncr:k¦r]]+[[ncr:k¦r-1]]。[1M]",
+          "得 [[sum:r=0¦k+1]][[ncr:k+1¦r]]=2[[sum:r=0¦k]][[ncr:k¦r]]=2· 2[[sup:k]]=2[[sup:k+1]]，命題對 n=k+1 亦成立。[1M]",
+          "由數學歸納法原理，命題對所有正整數 n 成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "(a) Expand (1+x)[[sup:5]] using the binomial theorem.\n(b) Using the result of (a) or otherwise, evaluate [[sum:r=0¦5]][[ncr:5¦r]].\n(c) Prove by mathematical induction that for every integer n≥ 1, [[sum:r=0¦n]][[ncr:n¦r]] = 2[[sup:n]].",
+        "options": null,
+        "answer": "(a) 1+5x+10x[[sup:2]]+10x[[sup:3]]+5x[[sup:4]]+x[[sup:5]]; (b) 32; (c) proof by induction",
+        "steps": [
+          "(a) (1+x)[[sup:5]] = [[sum:r=0¦5]][[ncr:5¦r]]x[[sup:r]] = 1 + 5x + 10x[[sup:2]] + 10x[[sup:3]] + 5x[[sup:4]] + x[[sup:5]]. [1M]",
+          "(b) Setting x=1 gives [[sum:r=0¦5]][[ncr:5¦r]] = 1+5+10+10+5+1 = 32 = 2[[sup:5]]. [1M]",
+          "(c) Base case: for n=1, [[ncr:1¦0]]+[[ncr:1¦1]]=2=2[[sup:1]], so the statement holds. [1M]",
+          "Inductive hypothesis: assume the statement holds for n=k, i.e. [[sum:r=0¦k]][[ncr:k¦r]]=2[[sup:k]]. For n=k+1, apply Pascal's identity [[ncr:k+1¦r]]=[[ncr:k¦r]]+[[ncr:k¦r-1]]. [1M]",
+          "Then [[sum:r=0¦k+1]][[ncr:k+1¦r]]=2[[sum:r=0¦k]][[ncr:k¦r]]=2· 2[[sup:k]]=2[[sup:k+1]], so the statement also holds for n=k+1. [1M]",
+          "By the principle of mathematical induction, the statement holds for all positive integers n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2MIB-INT-14",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T1-SURDS-OPS",
+      "tags": [
+        "M2MIB-T1-SURDS-OPS",
+        "M2MIB-T3-BINOM-EXPAND"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "challenge",
+      "marks": 7,
+      "est_minutes": 12,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以二項式定理展開 (2+[[r:3]])[[sup:5]] 並化簡為 a+b[[r:3]] 之形式（a、b 為整數）。\n（a）求 a 與 b 之值。\n（b）驗證 a[[sup:2]] - 3b[[sup:2]] = 1。",
+        "options": null,
+        "answer": "(a) a=362, b=209; (b) 362[[sup:2]] - 3*209[[sup:2]] = 1",
+        "steps": [
+          "通項為 [[ncr:5¦r]]· 2[[sup:5-r]]·([[r:3]])[[sup:r]]，其中 r=0,1,…,5。[1M]",
+          "（a）偶數 r 之項貢獻有理部分 a：r=0 得 32、r=2 得 [[ncr:5¦2]]· 8· 3 = 240、r=4 得 [[ncr:5¦4]]· 2· 9 = 90。[1M]",
+          "故 a = 32 + 240 + 90 = 362。[1A]",
+          "奇數 r 之項貢獻 b[[r:3]]：r=1 得 [[ncr:5¦1]]· 16·[[r:3]] = 80[[r:3]]、r=3 得 [[ncr:5¦3]]· 4· 3[[r:3]] = 120[[r:3]]、r=5 得 [[ncr:5¦5]]· 1· 9[[r:3]] = 9[[r:3]]。[1M]",
+          "故 b = 80 + 120 + 9 = 209，即 (2+[[r:3]])[[sup:5]] = 362 + 209[[r:3]]。[1A]",
+          "（b）計算 a[[sup:2]] = 362[[sup:2]] = 131044，3b[[sup:2]] = 3× 209[[sup:2]] = 3× 43681 = 131043。[1M]",
+          "故 a[[sup:2]] - 3b[[sup:2]] = 131044 - 131043 = 1，驗證成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Expand (2+[[r:3]])[[sup:5]] using the binomial theorem and simplify into the form a+b[[r:3]], where a and b are integers.\n(a) Find the values of a and b.\n(b) Verify that a[[sup:2]] - 3b[[sup:2]] = 1.",
+        "options": null,
+        "answer": "(a) a=362, b=209; (b) 362[[sup:2]] - 3*209[[sup:2]] = 1",
+        "steps": [
+          "The general term is [[ncr:5¦r]]· 2[[sup:5-r]]·([[r:3]])[[sup:r]] for r=0,1,…,5. [1M]",
+          "(a) Even values of r contribute to the rational part a: r=0 gives 32, r=2 gives [[ncr:5¦2]]· 8· 3 = 240, r=4 gives [[ncr:5¦4]]· 2· 9 = 90. [1M]",
+          "Hence a = 32 + 240 + 90 = 362. [1A]",
+          "Odd values of r contribute to b[[r:3]]: r=1 gives [[ncr:5¦1]]· 16·[[r:3]] = 80[[r:3]], r=3 gives [[ncr:5¦3]]· 4· 3[[r:3]] = 120[[r:3]], r=5 gives [[ncr:5¦5]]· 1· 9[[r:3]] = 9[[r:3]]. [1M]",
+          "Hence b = 80 + 120 + 9 = 209, so (2+[[r:3]])[[sup:5]] = 362 + 209[[r:3]]. [1A]",
+          "(b) Compute a[[sup:2]] = 362[[sup:2]] = 131044 and 3b[[sup:2]] = 3× 209[[sup:2]] = 3× 43681 = 131043. [1M]",
+          "Thus a[[sup:2]] - 3b[[sup:2]] = 131044 - 131043 = 1, which verifies the identity. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MIB-INT-15",
+      "unit_code": "M2_01_SURDS_MI_BINOMIAL",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MIB-T2-MI-SUM",
+      "tags": [
+        "M2MIB-T2-MI-SUM"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "challenge",
+      "marks": 8,
+      "est_minutes": 14,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "用數學歸納法證明對所有正整數 n，[[sum:k=1¦n]] k[[sup:2]] = [[f:n(n+1)(2n+1)¦6]]。並由此計算 [[sum:k=1¦10]] k[[sup:2]] 之值。",
+        "options": null,
+        "answer": "proof by induction; sum[[sub:k=1]]^{10} k[[sup:2]] = 385",
+        "steps": [
+          "基本步驟：當 n=1 時，左式 = 1[[sup:2]] = 1，右式 = [[f:1· 2· 3¦6]] = 1，等式成立。[1M]",
+          "歸納假設：設 n=m 時等式成立，即 [[sum:k=1¦m]] k[[sup:2]] = [[f:m(m+1)(2m+1)¦6]]。[1M]",
+          "當 n=m+1 時，[[sum:k=1¦m+1]] k[[sup:2]] = [[f:m(m+1)(2m+1)¦6]] + (m+1)[[sup:2]]。[1M]",
+          "提出公因式 [[f:m+1¦6]]：= [[f:m+1¦6]][m(2m+1) + 6(m+1)] = [[f:m+1¦6]](2m[[sup:2]]+7m+6)。[1M]",
+          "因式分解 2m[[sup:2]]+7m+6 = (2m+3)(m+2)，故 = [[f:(m+1)(m+2)(2m+3)¦6]]。[1M]",
+          "此即 [[f:(m+1)((m+1)+1)(2(m+1)+1)¦6]]，命題於 n=m+1 時亦成立。[1M]",
+          "由數學歸納法原理，等式對所有正整數 n 成立。[1A]",
+          "由此，[[sum:k=1¦10]] k[[sup:2]] = [[f:10· 11· 21¦6]] = [[f:2310¦6]] = 385。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Prove by mathematical induction that for every positive integer n, [[sum:k=1¦n]] k[[sup:2]] = [[f:n(n+1)(2n+1)¦6]]. Hence evaluate [[sum:k=1¦10]] k[[sup:2]].",
+        "options": null,
+        "answer": "proof by induction; sum[[sub:k=1]]^{10} k[[sup:2]] = 385",
+        "steps": [
+          "Base case: for n=1, LHS = 1[[sup:2]] = 1 and RHS = [[f:1· 2· 3¦6]] = 1, so the identity holds. [1M]",
+          "Inductive hypothesis: assume the identity holds for n=m, i.e. [[sum:k=1¦m]] k[[sup:2]] = [[f:m(m+1)(2m+1)¦6]]. [1M]",
+          "For n=m+1, [[sum:k=1¦m+1]] k[[sup:2]] = [[f:m(m+1)(2m+1)¦6]] + (m+1)[[sup:2]]. [1M]",
+          "Factor out [[f:m+1¦6]]: = [[f:m+1¦6]][m(2m+1) + 6(m+1)] = [[f:m+1¦6]](2m[[sup:2]]+7m+6). [1M]",
+          "Factorising 2m[[sup:2]]+7m+6 = (2m+3)(m+2) gives = [[f:(m+1)(m+2)(2m+3)¦6]]. [1M]",
+          "This equals [[f:(m+1)((m+1)+1)(2(m+1)+1)¦6]], so the identity also holds for n=m+1. [1M]",
+          "By the principle of mathematical induction, the identity holds for all positive integers n. [1A]",
+          "Hence [[sum:k=1¦10]] k[[sup:2]] = [[f:10· 11· 21¦6]] = [[f:2310¦6]] = 385. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    }
+  ]
+}

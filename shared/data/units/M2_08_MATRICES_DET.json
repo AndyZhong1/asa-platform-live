@@ -1,0 +1,3929 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "M2_08_MATRICES_DET",
+  "track": "M2",
+  "domain_zh": "代數",
+  "domain_en": "Algebra",
+  "title_zh": "矩陣、行列式與逆矩陣",
+  "title_en": "Matrices, Determinants and Inverses",
+  "grade_range": [
+    "S4",
+    "S5"
+  ],
+  "status": "ready",
+  "question_count": 78,
+  "stats": {
+    "question_count": 78,
+    "cmi_count": 78,
+    "emi_count": 78,
+    "bilingual_count": 78,
+    "mc_count": 31,
+    "short_count": 31,
+    "long_count": 16,
+    "structured_count": 0,
+    "steps_cmi_count": 78,
+    "steps_emi_count": 78,
+    "trap_cmi_count": 31,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 28,
+      "challenge": 3,
+      "integrated": 14,
+      "standard": 33
+    }
+  },
+  "questions": [
+    {
+      "id": "M2X1.1-1",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.1",
+      "tags": [
+        "M2X1.1"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知矩陣 A = [[mat:1 & 2 ;; 3 & 4]] 及 B = [[mat:0 & 1 ;; 2 & 3]]。求 AB 中第 (1,2) 元的值。",
+        "options": {
+          "A": "7",
+          "B": "4",
+          "C": "8",
+          "D": "15"
+        },
+        "answer": "A",
+        "steps": [
+          "計算 AB 的第 (1,2) 元：(AB)[[sub:12]] = (1)(1) + (2)(3) = 1 + 6 = 7。[1M]",
+          "故答案為 7，選 A。[1A]"
+        ],
+        "common_trap": "B：誤取 AB 的第 (1,1) 元 4；C：誤取 AB 的第 (2,1) 元 8；D：誤取 AB 的第 (2,2) 元 15",
+        "distractor_notes": {
+          "B": "誤取 AB 的第 (1,1) 元 4",
+          "C": "誤取 AB 的第 (2,1) 元 8",
+          "D": "誤取 AB 的第 (2,2) 元 15"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 2 ;; 3 & 4]] and B = [[mat:0 & 1 ;; 2 & 3]]. Find the (1,2)-entry of AB.",
+        "options": {
+          "A": "7",
+          "B": "4",
+          "C": "8",
+          "D": "15"
+        },
+        "answer": "A",
+        "steps": [
+          "Compute the (1,2)-entry of AB: (AB)[[sub:12]] = (1)(1) + (2)(3) = 1 + 6 = 7. [1M]",
+          "Hence the answer is 7, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.1-2",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.1",
+      "tags": [
+        "M2X1.1"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A、B 為矩陣且乘積 AB 可乘。下列何者恆成立？",
+        "options": {
+          "A": "(AB)[[sup:T]] = A[[sup:T]] B[[sup:T]]",
+          "B": "(AB)[[sup:T]] = B[[sup:T]] A[[sup:T]]",
+          "C": "AB = BA",
+          "D": "(AB)[[sup:T]] = AB"
+        },
+        "answer": "B",
+        "steps": [
+          "矩陣乘積的轉置滿足反序定律，即 (AB)[[sup:T]] = B[[sup:T]] A[[sup:T]]，順序顛倒。[1M]",
+          "故選 B。[1A]"
+        ],
+        "common_trap": "A：乘積轉置後順序應顛倒，並非 A[[sup:T]] B[[sup:T]]；C：矩陣乘法一般不滿足交換律 AB = BA；D：轉置一般不等於原矩陣，除非 A 為對稱矩陣",
+        "distractor_notes": {
+          "A": "乘積轉置後順序應顛倒，並非 A[[sup:T]] B[[sup:T]]",
+          "C": "矩陣乘法一般不滿足交換律 AB = BA",
+          "D": "轉置一般不等於原矩陣，除非 A 為對稱矩陣"
+        }
+      },
+      "emi": {
+        "stem": "Let A and B be matrices such that the product AB is defined. Which of the following is always true?",
+        "options": {
+          "A": "(AB)[[sup:T]] = A[[sup:T]] B[[sup:T]]",
+          "B": "(AB)[[sup:T]] = B[[sup:T]] A[[sup:T]]",
+          "C": "AB = BA",
+          "D": "(AB)[[sup:T]] = AB"
+        },
+        "answer": "B",
+        "steps": [
+          "The transpose of a matrix product reverses the order: (AB)[[sup:T]] = B[[sup:T]] A[[sup:T]]. [1M]",
+          "Hence B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.1-3",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.1",
+      "tags": [
+        "M2X1.1"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A = [[mat:1 & 0 ;; 0 & 2]] 及 B = [[mat:0 & 1 ;; 1 & 0]]。求 BA。",
+        "options": {
+          "A": "[[mat:0 & 1 ;; 2 & 0]]",
+          "B": "[[mat:1 & 0 ;; 0 & 2]]",
+          "C": "[[mat:0 & 2 ;; 1 & 0]]",
+          "D": "[[mat:0 & 0 ;; 1 & 2]]"
+        },
+        "answer": "C",
+        "steps": [
+          "BA = [[mat:0 & 1 ;; 1 & 0]][[mat:1 & 0 ;; 0 & 2]] = [[mat:(0)(1)+(1)(0) & (0)(0)+(1)(2) ;; (1)(1)+(0)(0) & (1)(0)+(0)(2)]] = [[mat:0 & 2 ;; 1 & 0]]。[1M]",
+          "故選 C。[1A]"
+        ],
+        "common_trap": "A：誤求 AB 而非 BA；B：誤以原矩陣 A 作答；D：逐項相乘時計算錯誤",
+        "distractor_notes": {
+          "A": "誤求 AB 而非 BA",
+          "B": "誤以原矩陣 A 作答",
+          "D": "逐項相乘時計算錯誤"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 0 ;; 0 & 2]] and B = [[mat:0 & 1 ;; 1 & 0]]. Find BA.",
+        "options": {
+          "A": "[[mat:0 & 1 ;; 2 & 0]]",
+          "B": "[[mat:1 & 0 ;; 0 & 2]]",
+          "C": "[[mat:0 & 2 ;; 1 & 0]]",
+          "D": "[[mat:0 & 0 ;; 1 & 2]]"
+        },
+        "answer": "C",
+        "steps": [
+          "BA = [[mat:0 & 1 ;; 1 & 0]][[mat:1 & 0 ;; 0 & 2]] = [[mat:(0)(1)+(1)(0) & (0)(0)+(1)(2) ;; (1)(1)+(0)(0) & (1)(0)+(0)(2)]] = [[mat:0 & 2 ;; 1 & 0]]. [1M]",
+          "Hence C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.1-4",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.1",
+      "tags": [
+        "M2X1.1"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A = [[mat:1 & 2 ;; 3 & 1]] 及 B = [[mat:2 & 0 ;; 1 & 2]]。求 AB 及 BA，並由此判斷 AB 與 BA 是否相等。",
+        "options": null,
+        "answer": "AB = [[mat:4 & 4 ;; 7 & 2]]，BA = [[mat:2 & 4 ;; 7 & 4]]，AB ≠ BA",
+        "steps": [
+          "AB = [[mat:(1)(2)+(2)(1) & (1)(0)+(2)(2) ;; (3)(2)+(1)(1) & (3)(0)+(1)(2)]] = [[mat:4 & 4 ;; 7 & 2]]。[1M]",
+          "BA = [[mat:(2)(1)+(0)(3) & (2)(2)+(0)(1) ;; (1)(1)+(2)(3) & (1)(2)+(2)(1)]] = [[mat:2 & 4 ;; 7 & 4]]。[1M]",
+          "比較可得 [[mat:4 & 4 ;; 7 & 2]] ≠ [[mat:2 & 4 ;; 7 & 4]]，故 AB ≠ BA。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 2 ;; 3 & 1]] and B = [[mat:2 & 0 ;; 1 & 2]]. Find AB and BA, and hence determine whether AB = BA.",
+        "options": null,
+        "answer": "AB = [[mat:4 & 4 ;; 7 & 2]]，BA = [[mat:2 & 4 ;; 7 & 4]]，AB ≠ BA",
+        "steps": [
+          "AB = [[mat:(1)(2)+(2)(1) & (1)(0)+(2)(2) ;; (3)(2)+(1)(1) & (3)(0)+(1)(2)]] = [[mat:4 & 4 ;; 7 & 2]]. [1M]",
+          "BA = [[mat:(2)(1)+(0)(3) & (2)(2)+(0)(1) ;; (1)(1)+(2)(3) & (1)(2)+(2)(1)]] = [[mat:2 & 4 ;; 7 & 4]]. [1M]",
+          "Comparing, [[mat:4 & 4 ;; 7 & 2]] ≠ [[mat:2 & 4 ;; 7 & 4]], so AB ≠ BA. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.1-5",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.1",
+      "tags": [
+        "M2X1.1"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A = [[mat:1 & 2 ;; 0 & 1]] 及 B = [[mat:2 & 1 ;; 3 & 0]]。求 (AB)[[sup:T]] 及 B[[sup:T]] A[[sup:T]]，驗證兩者相等。",
+        "options": null,
+        "answer": "(AB)[[sup:T]] = B[[sup:T]] A[[sup:T]] = [[mat:8 & 3 ;; 1 & 0]]",
+        "steps": [
+          "AB = [[mat:(1)(2)+(2)(3) & (1)(1)+(2)(0) ;; (0)(2)+(1)(3) & (0)(1)+(1)(0)]] = [[mat:8 & 1 ;; 3 & 0]]。[1M]",
+          "(AB)[[sup:T]] = [[mat:8 & 3 ;; 1 & 0]]。[1M]",
+          "B[[sup:T]] = [[mat:2 & 3 ;; 1 & 0]]，A[[sup:T]] = [[mat:1 & 0 ;; 2 & 1]]，故 B[[sup:T]] A[[sup:T]] = [[mat:(2)(1)+(3)(2) & (2)(0)+(3)(1) ;; (1)(1)+(0)(2) & (1)(0)+(0)(1)]] = [[mat:8 & 3 ;; 1 & 0]]。[1M]",
+          "兩者相等，驗證 (AB)[[sup:T]] = B[[sup:T]] A[[sup:T]] 成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 2 ;; 0 & 1]] and B = [[mat:2 & 1 ;; 3 & 0]]. Find (AB)[[sup:T]] and B[[sup:T]] A[[sup:T]], and verify that they are equal.",
+        "options": null,
+        "answer": "(AB)[[sup:T]] = B[[sup:T]] A[[sup:T]] = [[mat:8 & 3 ;; 1 & 0]]",
+        "steps": [
+          "AB = [[mat:(1)(2)+(2)(3) & (1)(1)+(2)(0) ;; (0)(2)+(1)(3) & (0)(1)+(1)(0)]] = [[mat:8 & 1 ;; 3 & 0]]. [1M]",
+          "(AB)[[sup:T]] = [[mat:8 & 3 ;; 1 & 0]]. [1M]",
+          "B[[sup:T]] = [[mat:2 & 3 ;; 1 & 0]], A[[sup:T]] = [[mat:1 & 0 ;; 2 & 1]], so B[[sup:T]] A[[sup:T]] = [[mat:(2)(1)+(3)(2) & (2)(0)+(3)(1) ;; (1)(1)+(0)(2) & (1)(0)+(0)(1)]] = [[mat:8 & 3 ;; 1 & 0]]. [1M]",
+          "Both results are equal, verifying (AB)[[sup:T]] = B[[sup:T]] A[[sup:T]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.1-6",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.1",
+      "tags": [
+        "M2X1.1"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A = [[mat:1 & -1 ;; 2 & 3]] 及 B = [[mat:0 & 2 ;; 1 & 1]]。(a) 求 A + B。(b) 求 AB 及 BA。(c) 判斷 AB 與 BA 是否相等，並加以說明。",
+        "options": null,
+        "answer": "(a) A+B = [[mat:1 & 1 ;; 3 & 4]]；(b) AB = [[mat:-1 & 1 ;; 3 & 7]]，BA = [[mat:4 & 6 ;; 3 & 2]]；(c) AB ≠ BA",
+        "steps": [
+          "(a) A + B = [[mat:1+0 & -1+2 ;; 2+1 & 3+1]] = [[mat:1 & 1 ;; 3 & 4]]。[1M]",
+          "(b) AB = [[mat:(1)(0)+(-1)(1) & (1)(2)+(-1)(1) ;; (2)(0)+(3)(1) & (2)(2)+(3)(1)]] = [[mat:-1 & 1 ;; 3 & 7]]。[1M]",
+          "BA = [[mat:(0)(1)+(2)(2) & (0)(-1)+(2)(3) ;; (1)(1)+(1)(2) & (1)(-1)+(1)(3)]] = [[mat:4 & 6 ;; 3 & 2]]。[1M]",
+          "(c) 比較 AB 與 BA：[[mat:-1 & 1 ;; 3 & 7]] ≠ [[mat:4 & 6 ;; 3 & 2]]，對應元不盡相同。[1M]",
+          "故 AB ≠ BA，矩陣乘法不滿足交換律。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & -1 ;; 2 & 3]] and B = [[mat:0 & 2 ;; 1 & 1]]. (a) Find A + B. (b) Find AB and BA. (c) Determine whether AB = BA, with justification.",
+        "options": null,
+        "answer": "(a) A+B = [[mat:1 & 1 ;; 3 & 4]]；(b) AB = [[mat:-1 & 1 ;; 3 & 7]]，BA = [[mat:4 & 6 ;; 3 & 2]]；(c) AB ≠ BA",
+        "steps": [
+          "(a) A + B = [[mat:1+0 & -1+2 ;; 2+1 & 3+1]] = [[mat:1 & 1 ;; 3 & 4]]. [1M]",
+          "(b) AB = [[mat:(1)(0)+(-1)(1) & (1)(2)+(-1)(1) ;; (2)(0)+(3)(1) & (2)(2)+(3)(1)]] = [[mat:-1 & 1 ;; 3 & 7]]. [1M]",
+          "BA = [[mat:(0)(1)+(2)(2) & (0)(-1)+(2)(3) ;; (1)(1)+(1)(2) & (1)(-1)+(1)(3)]] = [[mat:4 & 6 ;; 3 & 2]]. [1M]",
+          "(c) Comparing AB and BA: [[mat:-1 & 1 ;; 3 & 7]] ≠ [[mat:4 & 6 ;; 3 & 2]], the corresponding entries are not all equal. [1M]",
+          "Hence AB ≠ BA; matrix multiplication is not commutative. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.1-7",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.1",
+      "tags": [
+        "M2X1.1"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A = [[mat:1 & 2 ;; 3 & 4]] 及 B = [[mat:2 & 0 ;; 1 & 1]]。(a) 求 AB 及其轉置 (AB)[[sup:T]]。(b) 求 A[[sup:T]]、B[[sup:T]]，並計算 B[[sup:T]] A[[sup:T]]。(c) 驗證 (AB)[[sup:T]] = B[[sup:T]] A[[sup:T]]，並指出此性質的名稱。",
+        "options": null,
+        "answer": "(AB)[[sup:T]] = B[[sup:T]] A[[sup:T]] = [[mat:4 & 10 ;; 2 & 4]]，此為乘積轉置反序定律",
+        "steps": [
+          "(a) AB = [[mat:(1)(2)+(2)(1) & (1)(0)+(2)(1) ;; (3)(2)+(4)(1) & (3)(0)+(4)(1)]] = [[mat:4 & 2 ;; 10 & 4]]。[1M]",
+          "(AB)[[sup:T]] = [[mat:4 & 10 ;; 2 & 4]]。[1A]",
+          "(b) A[[sup:T]] = [[mat:1 & 3 ;; 2 & 4]]，B[[sup:T]] = [[mat:2 & 1 ;; 0 & 1]]。[1M]",
+          "B[[sup:T]] A[[sup:T]] = [[mat:(2)(1)+(1)(2) & (2)(3)+(1)(4) ;; (0)(1)+(1)(2) & (0)(3)+(1)(4)]] = [[mat:4 & 10 ;; 2 & 4]]。[1M]",
+          "(c) (AB)[[sup:T]] = [[mat:4 & 10 ;; 2 & 4]] = B[[sup:T]] A[[sup:T]]，等式成立。[1M]",
+          "此性質稱為矩陣乘積轉置的反序定律。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 2 ;; 3 & 4]] and B = [[mat:2 & 0 ;; 1 & 1]]. (a) Find AB and its transpose (AB)[[sup:T]]. (b) Find A[[sup:T]], B[[sup:T]], and compute B[[sup:T]] A[[sup:T]]. (c) Verify that (AB)[[sup:T]] = B[[sup:T]] A[[sup:T]], and state the name of this property.",
+        "options": null,
+        "answer": "(AB)[[sup:T]] = B[[sup:T]] A[[sup:T]] = [[mat:4 & 10 ;; 2 & 4]]，此為乘積轉置反序定律",
+        "steps": [
+          "(a) AB = [[mat:(1)(2)+(2)(1) & (1)(0)+(2)(1) ;; (3)(2)+(4)(1) & (3)(0)+(4)(1)]] = [[mat:4 & 2 ;; 10 & 4]]. [1M]",
+          "(AB)[[sup:T]] = [[mat:4 & 10 ;; 2 & 4]]. [1A]",
+          "(b) A[[sup:T]] = [[mat:1 & 3 ;; 2 & 4]], B[[sup:T]] = [[mat:2 & 1 ;; 0 & 1]]. [1M]",
+          "B[[sup:T]] A[[sup:T]] = [[mat:(2)(1)+(1)(2) & (2)(3)+(1)(4) ;; (0)(1)+(1)(2) & (0)(3)+(1)(4)]] = [[mat:4 & 10 ;; 2 & 4]]. [1M]",
+          "(c) (AB)[[sup:T]] = [[mat:4 & 10 ;; 2 & 4]] = B[[sup:T]] A[[sup:T]], so the equality holds. [1M]",
+          "This property is the reversal law for the transpose of a matrix product. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.2-1",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.2",
+      "tags": [
+        "M2X1.2"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 2 ;; 0 & 1]]，求 A[[sup:2]]。",
+        "options": {
+          "A": "[[mat:1 & 4 ;; 0 & 1]]",
+          "B": "[[mat:1 & 2 ;; 0 & 1]]",
+          "C": "[[mat:1 & 0 ;; 0 & 1]]",
+          "D": "[[mat:2 & 4 ;; 0 & 2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "A[[sup:2]] = [[mat:1 & 2 ;; 0 & 1]][[mat:1 & 2 ;; 0 & 1]] = [[mat:1 · 1 + 2 · 0 & 1 · 2 + 2 · 1 ;; 0 · 1 + 1 · 0 & 0 · 2 + 1 · 1]] = [[mat:1 & 4 ;; 0 & 1]]。[1M]",
+          "故答案為 A。[1A]"
+        ],
+        "common_trap": "B：未進行乘法運算，誤認 A[[sup:2]] = A；C：錯誤地得出單位矩陣；D：將 A 的每個元素直接乘以 2",
+        "distractor_notes": {
+          "B": "未進行乘法運算，誤認 A[[sup:2]] = A",
+          "C": "錯誤地得出單位矩陣",
+          "D": "將 A 的每個元素直接乘以 2"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 2 ;; 0 & 1]]. Find A[[sup:2]].",
+        "options": {
+          "A": "[[mat:1 & 4 ;; 0 & 1]]",
+          "B": "[[mat:1 & 2 ;; 0 & 1]]",
+          "C": "[[mat:1 & 0 ;; 0 & 1]]",
+          "D": "[[mat:2 & 4 ;; 0 & 2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "A[[sup:2]] = [[mat:1 & 2 ;; 0 & 1]][[mat:1 & 2 ;; 0 & 1]] = [[mat:1 · 1 + 2 · 0 & 1 · 2 + 2 · 1 ;; 0 · 1 + 1 · 0 & 0 · 2 + 1 · 1]] = [[mat:1 & 4 ;; 0 & 1]]. [1M]",
+          "Therefore A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.2-2",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.2",
+      "tags": [
+        "M2X1.2"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 0 ;; 0 & 3]]，求 A[[sup:3]]。",
+        "options": {
+          "A": "[[mat:6 & 0 ;; 0 & 9]]",
+          "B": "[[mat:8 & 0 ;; 0 & 27]]",
+          "C": "[[mat:4 & 0 ;; 0 & 9]]",
+          "D": "[[mat:8 & 0 ;; 0 & 9]]"
+        },
+        "answer": "B",
+        "steps": [
+          "對角矩陣的冪次為各對角元素分別取冪：A[[sup:3]] = [[mat:2[[sup:3]] & 0 ;; 0 & 3[[sup:3]]]] = [[mat:8 & 0 ;; 0 & 27]]。[1M]",
+          "故答案為 B。[1A]"
+        ],
+        "common_trap": "A：誤將 A[[sup:2]] 當作 A[[sup:3]]，只取了平方；C：冪次計算錯誤，混淆了 2[[sup:2]] 與 2[[sup:3]]；D：混淆了不同對角元素的冪次",
+        "distractor_notes": {
+          "A": "誤將 A[[sup:2]] 當作 A[[sup:3]]，只取了平方",
+          "C": "冪次計算錯誤，混淆了 2[[sup:2]] 與 2[[sup:3]]",
+          "D": "混淆了不同對角元素的冪次"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 0 ;; 0 & 3]]. Determine A[[sup:3]].",
+        "options": {
+          "A": "[[mat:6 & 0 ;; 0 & 9]]",
+          "B": "[[mat:8 & 0 ;; 0 & 27]]",
+          "C": "[[mat:4 & 0 ;; 0 & 9]]",
+          "D": "[[mat:8 & 0 ;; 0 & 9]]"
+        },
+        "answer": "B",
+        "steps": [
+          "For a diagonal matrix, the power is taken entrywise on the diagonal: A[[sup:3]] = [[mat:2[[sup:3]] & 0 ;; 0 & 3[[sup:3]]]] = [[mat:8 & 0 ;; 0 & 27]]. [1M]",
+          "Therefore B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.2-3",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.2",
+      "tags": [
+        "M2X1.2"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 1 ;; 0 & 1]]。求 A[[sup:2]] 及 A[[sup:3]]，並猜想 A[[sup:n]] 的通式。",
+        "options": null,
+        "answer": "A[[sup:n]] = [[mat:1 & n ;; 0 & 1]]",
+        "steps": [
+          "A[[sup:2]] = [[mat:1 & 1 ;; 0 & 1]][[mat:1 & 1 ;; 0 & 1]] = [[mat:1 & 2 ;; 0 & 1]]。[1M]",
+          "A[[sup:3]] = A[[sup:2]] · A = [[mat:1 & 2 ;; 0 & 1]][[mat:1 & 1 ;; 0 & 1]] = [[mat:1 & 3 ;; 0 & 1]]。[1M]",
+          "猜想 A[[sup:n]] = [[mat:1 & n ;; 0 & 1]]，其中 n 為正整數。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 1 ;; 0 & 1]]. Compute A[[sup:2]] and A[[sup:3]], then conjecture a general formula for A[[sup:n]].",
+        "options": null,
+        "answer": "A[[sup:n]] = [[mat:1 & n ;; 0 & 1]]",
+        "steps": [
+          "A[[sup:2]] = [[mat:1 & 1 ;; 0 & 1]][[mat:1 & 1 ;; 0 & 1]] = [[mat:1 & 2 ;; 0 & 1]]. [1M]",
+          "A[[sup:3]] = A[[sup:2]] · A = [[mat:1 & 2 ;; 0 & 1]][[mat:1 & 1 ;; 0 & 1]] = [[mat:1 & 3 ;; 0 & 1]]. [1M]",
+          "Conjecture: A[[sup:n]] = [[mat:1 & n ;; 0 & 1]] for all positive integers n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.2-4",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.2",
+      "tags": [
+        "M2X1.2"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 0 ;; 0 & 3]]。下列何者等於 A[[sup:n]]（其中 n 為正整數）？",
+        "options": {
+          "A": "[[mat:2n & 0 ;; 0 & 3n]]",
+          "B": "[[mat:n[[sup:2]] & 0 ;; 0 & n[[sup:3]]]]",
+          "C": "[[mat:2[[sup:n]] & 0 ;; 0 & 3[[sup:n]]]]",
+          "D": "[[mat:2[[sup:n]] & 0 ;; 0 & 2[[sup:n]]]]"
+        },
+        "answer": "C",
+        "steps": [
+          "對角矩陣 A = [[mat:2 & 0 ;; 0 & 3]] 的 n 次冪為各對角元素分別取 n 次冪：A[[sup:n]] = [[mat:2[[sup:n]] & 0 ;; 0 & 3[[sup:n]]]]。[1M]",
+          "故答案為 C。[1A]"
+        ],
+        "common_trap": "A：誤以為矩陣的冪次等同於元素乘以 n；B：使用了錯誤的函數關係 n[[sup:2]] 及 n[[sup:3]]；D：誤認兩個對角元素具有相同底數 2",
+        "distractor_notes": {
+          "A": "誤以為矩陣的冪次等同於元素乘以 n",
+          "B": "使用了錯誤的函數關係 n[[sup:2]] 及 n[[sup:3]]",
+          "D": "誤認兩個對角元素具有相同底數 2"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 0 ;; 0 & 3]]. Which of the following equals A[[sup:n]] for positive integer n?",
+        "options": {
+          "A": "[[mat:2n & 0 ;; 0 & 3n]]",
+          "B": "[[mat:n[[sup:2]] & 0 ;; 0 & n[[sup:3]]]]",
+          "C": "[[mat:2[[sup:n]] & 0 ;; 0 & 3[[sup:n]]]]",
+          "D": "[[mat:2[[sup:n]] & 0 ;; 0 & 2[[sup:n]]]]"
+        },
+        "answer": "C",
+        "steps": [
+          "For the diagonal matrix A = [[mat:2 & 0 ;; 0 & 3]], the n-th power is obtained by raising each diagonal entry to the n-th power: A[[sup:n]] = [[mat:2[[sup:n]] & 0 ;; 0 & 3[[sup:n]]]]. [1M]",
+          "Therefore C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.2-5",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.2",
+      "tags": [
+        "M2X1.2"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 2 ;; 0 & 1]]。以數學歸納法證明對所有正整數 n，A[[sup:n]] = [[mat:1 & 2n ;; 0 & 1]]。",
+        "options": null,
+        "answer": "A[[sup:n]] = [[mat:1 & 2n ;; 0 & 1]]",
+        "steps": [
+          "當 n = 1 時，A[[sup:1]] = [[mat:1 & 2 ;; 0 & 1]] = [[mat:1 & 2 · 1 ;; 0 & 1]]，命題成立。[1M]",
+          "假設當 n = k 時命題成立，即 A[[sup:k]] = [[mat:1 & 2k ;; 0 & 1]]。[1M]",
+          "當 n = k + 1 時，A[[sup:k+1]] = A[[sup:k]] · A = [[mat:1 & 2k ;; 0 & 1]][[mat:1 & 2 ;; 0 & 1]] = [[mat:1 & 2 + 2k ;; 0 & 1]] = [[mat:1 & 2(k+1) ;; 0 & 1]]，命題成立。[1M]",
+          "由數學歸納法原理，對所有正整數 n，A[[sup:n]] = [[mat:1 & 2n ;; 0 & 1]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 2 ;; 0 & 1]]. Prove by mathematical induction that A[[sup:n]] = [[mat:1 & 2n ;; 0 & 1]] for all positive integers n.",
+        "options": null,
+        "answer": "A[[sup:n]] = [[mat:1 & 2n ;; 0 & 1]]",
+        "steps": [
+          "When n = 1, A[[sup:1]] = [[mat:1 & 2 ;; 0 & 1]] = [[mat:1 & 2 · 1 ;; 0 & 1]], so the statement holds. [1M]",
+          "Assume the statement holds for n = k, i.e. A[[sup:k]] = [[mat:1 & 2k ;; 0 & 1]]. [1M]",
+          "For n = k + 1, A[[sup:k+1]] = A[[sup:k]] · A = [[mat:1 & 2k ;; 0 & 1]][[mat:1 & 2 ;; 0 & 1]] = [[mat:1 & 2 + 2k ;; 0 & 1]] = [[mat:1 & 2(k+1) ;; 0 & 1]], so the statement holds. [1M]",
+          "By the principle of mathematical induction, A[[sup:n]] = [[mat:1 & 2n ;; 0 & 1]] for all positive integers n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.2-6",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.2",
+      "tags": [
+        "M2X1.2"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 0 & 0 ;; 0 & 1 & 1 ;; 0 & 0 & 1]]。以數學歸納法證明對所有正整數 n，A[[sup:n]] = [[mat:2[[sup:n]] & 0 & 0 ;; 0 & 1 & n ;; 0 & 0 & 1]]。",
+        "options": null,
+        "answer": "A[[sup:n]] = [[mat:2[[sup:n]] & 0 & 0 ;; 0 & 1 & n ;; 0 & 0 & 1]]",
+        "steps": [
+          "當 n = 1 時，A[[sup:1]] = [[mat:2 & 0 & 0 ;; 0 & 1 & 1 ;; 0 & 0 & 1]] = [[mat:2[[sup:1]] & 0 & 0 ;; 0 & 1 & 1 ;; 0 & 0 & 1]]，命題成立。[1M]",
+          "假設當 n = k 時命題成立，即 A[[sup:k]] = [[mat:2[[sup:k]] & 0 & 0 ;; 0 & 1 & k ;; 0 & 0 & 1]]。[1M]",
+          "當 n = k + 1 時，A[[sup:k+1]] = A[[sup:k]] · A = [[mat:2[[sup:k]] & 0 & 0 ;; 0 & 1 & k ;; 0 & 0 & 1]][[mat:2 & 0 & 0 ;; 0 & 1 & 1 ;; 0 & 0 & 1]] = [[mat:2[[sup:k+1]] & 0 & 0 ;; 0 & 1 & k + 1 ;; 0 & 0 & 1]]，命題成立。[1M]",
+          "由數學歸納法原理，對所有正整數 n，A[[sup:n]] = [[mat:2[[sup:n]] & 0 & 0 ;; 0 & 1 & n ;; 0 & 0 & 1]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 0 & 0 ;; 0 & 1 & 1 ;; 0 & 0 & 1]]. Using mathematical induction, show that A[[sup:n]] = [[mat:2[[sup:n]] & 0 & 0 ;; 0 & 1 & n ;; 0 & 0 & 1]] for all positive integers n.",
+        "options": null,
+        "answer": "A[[sup:n]] = [[mat:2[[sup:n]] & 0 & 0 ;; 0 & 1 & n ;; 0 & 0 & 1]]",
+        "steps": [
+          "When n = 1, A[[sup:1]] = [[mat:2 & 0 & 0 ;; 0 & 1 & 1 ;; 0 & 0 & 1]] = [[mat:2[[sup:1]] & 0 & 0 ;; 0 & 1 & 1 ;; 0 & 0 & 1]], so the statement holds. [1M]",
+          "Assume the statement holds for n = k, i.e. A[[sup:k]] = [[mat:2[[sup:k]] & 0 & 0 ;; 0 & 1 & k ;; 0 & 0 & 1]]. [1M]",
+          "For n = k + 1, A[[sup:k+1]] = A[[sup:k]] · A = [[mat:2[[sup:k]] & 0 & 0 ;; 0 & 1 & k ;; 0 & 0 & 1]][[mat:2 & 0 & 0 ;; 0 & 1 & 1 ;; 0 & 0 & 1]] = [[mat:2[[sup:k+1]] & 0 & 0 ;; 0 & 1 & k + 1 ;; 0 & 0 & 1]], so the statement holds. [1M]",
+          "By the principle of mathematical induction, A[[sup:n]] = [[mat:2[[sup:n]] & 0 & 0 ;; 0 & 1 & n ;; 0 & 0 & 1]] for all positive integers n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.2-7",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.2",
+      "tags": [
+        "M2X1.2"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 1 ;; 0 & 2]]。\n(a) 求 A[[sup:2]] 及 A[[sup:3]]。\n(b) 猜想 A[[sup:n]] 的通式（其中 n 為正整數），並以數學歸納法加以證明。",
+        "options": null,
+        "answer": "A[[sup:n]] = [[mat:2[[sup:n]] & n · 2[[sup:n-1]] ;; 0 & 2[[sup:n]]]]",
+        "steps": [
+          "(a) A[[sup:2]] = [[mat:2 & 1 ;; 0 & 2]][[mat:2 & 1 ;; 0 & 2]] = [[mat:4 & 4 ;; 0 & 4]]。[1M]",
+          "A[[sup:3]] = A[[sup:2]] · A = [[mat:4 & 4 ;; 0 & 4]][[mat:2 & 1 ;; 0 & 2]] = [[mat:8 & 12 ;; 0 & 8]]。[1M]",
+          "(b) 猜想 A[[sup:n]] = [[mat:2[[sup:n]] & n · 2[[sup:n-1]] ;; 0 & 2[[sup:n]]]]。[1A]",
+          "當 n = 1 時，A[[sup:1]] = [[mat:2 & 1 ;; 0 & 2]] = [[mat:2[[sup:1]] & 1 · 2[[sup:0]] ;; 0 & 2[[sup:1]]]]，命題成立。[1M]",
+          "假設當 n = k 時命題成立，則 A[[sup:k+1]] = A[[sup:k]] · A = [[mat:2[[sup:k]] & k · 2[[sup:k-1]] ;; 0 & 2[[sup:k]]]][[mat:2 & 1 ;; 0 & 2]] = [[mat:2[[sup:k+1]] & 2[[sup:k]] + k · 2[[sup:k]] ;; 0 & 2[[sup:k+1]]]] = [[mat:2[[sup:k+1]] & (k+1) · 2[[sup:k]] ;; 0 & 2[[sup:k+1]]]]，命題成立。[1M]",
+          "由數學歸納法原理，對所有正整數 n，A[[sup:n]] = [[mat:2[[sup:n]] & n · 2[[sup:n-1]] ;; 0 & 2[[sup:n]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 1 ;; 0 & 2]].\n(a) Find A[[sup:2]] and A[[sup:3]].\n(b) Conjecture a general formula for A[[sup:n]] (where n is a positive integer) and prove it by mathematical induction.",
+        "options": null,
+        "answer": "A[[sup:n]] = [[mat:2[[sup:n]] & n · 2[[sup:n-1]] ;; 0 & 2[[sup:n]]]]",
+        "steps": [
+          "(a) A[[sup:2]] = [[mat:2 & 1 ;; 0 & 2]][[mat:2 & 1 ;; 0 & 2]] = [[mat:4 & 4 ;; 0 & 4]]. [1M]",
+          "A[[sup:3]] = A[[sup:2]] · A = [[mat:4 & 4 ;; 0 & 4]][[mat:2 & 1 ;; 0 & 2]] = [[mat:8 & 12 ;; 0 & 8]]. [1M]",
+          "(b) Conjecture: A[[sup:n]] = [[mat:2[[sup:n]] & n · 2[[sup:n-1]] ;; 0 & 2[[sup:n]]]]. [1A]",
+          "When n = 1, A[[sup:1]] = [[mat:2 & 1 ;; 0 & 2]] = [[mat:2[[sup:1]] & 1 · 2[[sup:0]] ;; 0 & 2[[sup:1]]]], so the statement holds. [1M]",
+          "Assume the statement holds for n = k. Then A[[sup:k+1]] = A[[sup:k]] · A = [[mat:2[[sup:k]] & k · 2[[sup:k-1]] ;; 0 & 2[[sup:k]]]][[mat:2 & 1 ;; 0 & 2]] = [[mat:2[[sup:k+1]] & 2[[sup:k]] + k · 2[[sup:k]] ;; 0 & 2[[sup:k+1]]]] = [[mat:2[[sup:k+1]] & (k+1) · 2[[sup:k]] ;; 0 & 2[[sup:k+1]]]], so the statement holds. [1M]",
+          "By the principle of mathematical induction, A[[sup:n]] = [[mat:2[[sup:n]] & n · 2[[sup:n-1]] ;; 0 & 2[[sup:n]]]] for all positive integers n. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.3-1",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.3",
+      "tags": [
+        "M2X1.3"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 1 ;; 0 & 3]]。若 A[[sup:2]] = pA + qI，其中 p, q 為實數，求 p + q。",
+        "options": {
+          "A": "-1",
+          "B": "5",
+          "C": "9",
+          "D": "-6"
+        },
+        "answer": "A",
+        "steps": [
+          "計算 A[[sup:2]] = [[mat:4 & 5 ;; 0 & 9]]；比較 pA + qI = [[mat:2p+q & p ;; 0 & 3p+q]] 得 p = 5, q = -6。[1M]",
+          "故 p + q = 5 + (-6) = -1，選 A。[1A]"
+        ],
+        "common_trap": "B：誤以為 p+q 等於 p，只取 p = 5；C：誤取 A[[sup:2]] 的跡數 4 + 9 = 13 後再錯算為 9；D：誤以為 p+q 等於 q，只取 q = -6",
+        "distractor_notes": {
+          "B": "誤以為 p+q 等於 p，只取 p = 5",
+          "C": "誤取 A[[sup:2]] 的跡數 4 + 9 = 13 後再錯算為 9",
+          "D": "誤以為 p+q 等於 q，只取 q = -6"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 1 ;; 0 & 3]]. Suppose A[[sup:2]] = pA + qI, where p, q are real numbers. Find p + q.",
+        "options": {
+          "A": "-1",
+          "B": "5",
+          "C": "9",
+          "D": "-6"
+        },
+        "answer": "A",
+        "steps": [
+          "Compute A[[sup:2]] = [[mat:4 & 5 ;; 0 & 9]]; comparing with pA + qI = [[mat:2p+q & p ;; 0 & 3p+q]] gives p = 5, q = -6. [1M]",
+          "Hence p + q = 5 + (-6) = -1, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X1.3-2",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.3",
+      "tags": [
+        "M2X1.3"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知二階方陣 A 滿足 A[[sup:2]] = 3A - 2I。試將 A[[sup:3]] 表成 rA + sI 之形式。",
+        "options": {
+          "A": "5A - 6I",
+          "B": "7A - 8I",
+          "C": "9A - 6I",
+          "D": "7A - 2I"
+        },
+        "answer": "B",
+        "steps": [
+          "A[[sup:3]] = A · A[[sup:2]] = A(3A - 2I) = 3A[[sup:2]] - 2A。[1M]",
+          "代入 A[[sup:2]] = 3A - 2I 得 A[[sup:3]] = 3(3A - 2I) - 2A = 7A - 8I，選 B。[1A]"
+        ],
+        "common_trap": "A：展開後漏去 -2A 一項，只取 3A[[sup:2]] - 2I 之係數；C：只計 3A[[sup:2]] = 9A - 6I 而漏減 2A；D：常數項誤算為 -2 而非 -8",
+        "distractor_notes": {
+          "A": "展開後漏去 -2A 一項，只取 3A[[sup:2]] - 2I 之係數",
+          "C": "只計 3A[[sup:2]] = 9A - 6I 而漏減 2A",
+          "D": "常數項誤算為 -2 而非 -8"
+        }
+      },
+      "emi": {
+        "stem": "Given that a 2 × 2 matrix A satisfies A[[sup:2]] = 3A - 2I, express A[[sup:3]] in the form rA + sI.",
+        "options": {
+          "A": "5A - 6I",
+          "B": "7A - 8I",
+          "C": "9A - 6I",
+          "D": "7A - 2I"
+        },
+        "answer": "B",
+        "steps": [
+          "A[[sup:3]] = A · A[[sup:2]] = A(3A - 2I) = 3A[[sup:2]] - 2A. [1M]",
+          "Substituting A[[sup:2]] = 3A - 2I gives A[[sup:3]] = 3(3A - 2I) - 2A = 7A - 8I, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.3-3",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.3",
+      "tags": [
+        "M2X1.3"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 2 ;; 0 & 3]]。求 A[[sup:2]]，並求實數 p, q 使 A[[sup:2]] = pA + qI。",
+        "options": null,
+        "answer": "p = 4, q = -3",
+        "steps": [
+          "計算 A[[sup:2]] = [[mat:1 & 8 ;; 0 & 9]]。[1M]",
+          "比較 pA + qI = [[mat:p+q & 2p ;; 0 & 3p+q]]：由 2p = 8 得 p = 4；由 p + q = 1 得 q = -3。[1M]",
+          "故 A[[sup:2]] = 4A - 3I，即 p = 4, q = -3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 2 ;; 0 & 3]]. Find A[[sup:2]] and determine real numbers p, q such that A[[sup:2]] = pA + qI.",
+        "options": null,
+        "answer": "p = 4, q = -3",
+        "steps": [
+          "Compute A[[sup:2]] = [[mat:1 & 8 ;; 0 & 9]]. [1M]",
+          "Compare with pA + qI = [[mat:p+q & 2p ;; 0 & 3p+q]]: 2p = 8 gives p = 4; p + q = 1 gives q = -3. [1M]",
+          "Hence A[[sup:2]] = 4A - 3I, i.e. p = 4, q = -3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X1.3-4",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.3",
+      "tags": [
+        "M2X1.3"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知二階方陣 A 滿足 A[[sup:2]] = 5A - 6I。利用此恆等式求 A[[sup:-1]]（表成 aA + bI 之形式）。",
+        "options": {
+          "A": "[[f:A - 5I¦6]]",
+          "B": "[[f:A + 5I¦6]]",
+          "C": "[[f:5A - I¦6]]",
+          "D": "[[f:5I - A¦6]]"
+        },
+        "answer": "D",
+        "steps": [
+          "改寫為 A[[sup:2]] - 5A + 6I = 0，即 A(A - 5I) = -6I。[1M]",
+          "故 A[[sup:-1]] = -[[f:1¦6]](A - 5I) = [[f:5I - A¦6]]，選 D。[1A]"
+        ],
+        "common_trap": "A：移項時符號寫反，漏去負號；B：誤把 -6I 寫成 +6I，致常數項符號錯誤；C：誤把 A 與 I 之係數對調",
+        "distractor_notes": {
+          "A": "移項時符號寫反，漏去負號",
+          "B": "誤把 -6I 寫成 +6I，致常數項符號錯誤",
+          "C": "誤把 A 與 I 之係數對調"
+        }
+      },
+      "emi": {
+        "stem": "Given that a 2 × 2 matrix A satisfies A[[sup:2]] = 5A - 6I, use this identity to express A[[sup:-1]] in the form aA + bI.",
+        "options": {
+          "A": "[[f:A - 5I¦6]]",
+          "B": "[[f:A + 5I¦6]]",
+          "C": "[[f:5A - I¦6]]",
+          "D": "[[f:5I - A¦6]]"
+        },
+        "answer": "D",
+        "steps": [
+          "Rewrite as A[[sup:2]] - 5A + 6I = 0, i.e. A(A - 5I) = -6I. [1M]",
+          "Hence A[[sup:-1]] = -[[f:1¦6]](A - 5I) = [[f:5I - A¦6]], so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.3-5",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.3",
+      "tags": [
+        "M2X1.3"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 A[[sup:2]] = 3A - 2I。試將 A[[sup:4]] 表成 rA + sI 之形式，並寫出 r, s 之值。",
+        "options": null,
+        "answer": "A[[sup:4]] = 15A - 14I",
+        "steps": [
+          "A[[sup:4]] = (A[[sup:2]])[[sup:2]] = (3A - 2I)[[sup:2]] = 9A[[sup:2]] - 12A + 4I。[1M]",
+          "代入 A[[sup:2]] = 3A - 2I 得 A[[sup:4]] = 9(3A - 2I) - 12A + 4I = 27A - 18I - 12A + 4I。[1M]",
+          "化簡得 A[[sup:4]] = 15A - 14I，即 r = 15, s = -14。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A[[sup:2]] = 3A - 2I, express A[[sup:4]] in the form rA + sI and state the values of r, s.",
+        "options": null,
+        "answer": "A[[sup:4]] = 15A - 14I",
+        "steps": [
+          "A[[sup:4]] = (A[[sup:2]])[[sup:2]] = (3A - 2I)[[sup:2]] = 9A[[sup:2]] - 12A + 4I. [1M]",
+          "Substituting A[[sup:2]] = 3A - 2I gives A[[sup:4]] = 9(3A - 2I) - 12A + 4I = 27A - 18I - 12A + 4I. [1M]",
+          "Simplifying, A[[sup:4]] = 15A - 14I, i.e. r = 15, s = -14. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.3-6",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.3",
+      "tags": [
+        "M2X1.3"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知二階方陣 A 滿足 A[[sup:2]] = 6A - 8I。利用此恆等式求 A[[sup:-1]]（表成 aA + bI 之形式），並驗證 AA[[sup:-1]] = I。",
+        "options": null,
+        "answer": "A[[sup:-1]] = (6I - A)/8",
+        "steps": [
+          "改寫為 A[[sup:2]] - 6A + 8I = 0，即 A(A - 6I) = -8I。[1M]",
+          "故 A[[sup:-1]] = -[[f:1¦8]](A - 6I) = [[f:6I - A¦8]]。[1A]",
+          "驗證：A · [[f:6I - A¦8]] = [[f:6A - A[[sup:2]]¦8]] = [[f:6A - (6A - 8I)¦8]] = [[f:8I¦8]] = I。[2M]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given that a 2 × 2 matrix A satisfies A[[sup:2]] = 6A - 8I, use this identity to express A[[sup:-1]] in the form aA + bI and verify that AA[[sup:-1]] = I.",
+        "options": null,
+        "answer": "A[[sup:-1]] = (6I - A)/8",
+        "steps": [
+          "Rewrite as A[[sup:2]] - 6A + 8I = 0, i.e. A(A - 6I) = -8I. [1M]",
+          "Hence A[[sup:-1]] = -[[f:1¦8]](A - 6I) = [[f:6I - A¦8]]. [1A]",
+          "Verification: A · [[f:6I - A¦8]] = [[f:6A - A[[sup:2]]¦8]] = [[f:6A - (6A - 8I)¦8]] = [[f:8I¦8]] = I. [2M]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X1.3-7",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X1.3",
+      "tags": [
+        "M2X1.3"
+      ],
+      "l3_tab_id": "M2MAT-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:3 & 1 ;; 0 & 2]]。\n(a) 求實數 p, q 使 A[[sup:2]] = pA + qI。\n(b) 由此求 A[[sup:5]]（表成 rA + sI 之形式）。\n(c) 利用 (a) 之恆等式求 A[[sup:-1]]。",
+        "options": null,
+        "answer": "(a) p = 5, q = -6; (b) A[[sup:5]] = 211A - 390I; (c) A[[sup:-1]] = (5I - A)/6",
+        "steps": [
+          "(a) 計算 A[[sup:2]] = [[mat:9 & 5 ;; 0 & 4]]。[1M]",
+          "(a) 比較 pA + qI = [[mat:3p+q & p ;; 0 & 2p+q]] 得 p = 5, q = -6，即 A[[sup:2]] = 5A - 6I。[1M]",
+          "(b) A[[sup:3]] = A · A[[sup:2]] = A(5A - 6I) = 5A[[sup:2]] - 6A = 5(5A - 6I) - 6A = 19A - 30I。[1M]",
+          "(b) A[[sup:5]] = A[[sup:2]] · A[[sup:3]] = (5A - 6I)(19A - 30I) = 95A[[sup:2]] - 264A + 180I = 95(5A - 6I) - 264A + 180I = 211A - 390I。[2M]",
+          "(c) 由 A[[sup:2]] - 5A + 6I = 0 得 A(A - 5I) = -6I，故 A[[sup:-1]] = [[f:5I - A¦6]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:3 & 1 ;; 0 & 2]].\n(a) Find real numbers p, q such that A[[sup:2]] = pA + qI.\n(b) Hence find A[[sup:5]] in the form rA + sI.\n(c) Using the identity in (a), find A[[sup:-1]].",
+        "options": null,
+        "answer": "(a) p = 5, q = -6; (b) A[[sup:5]] = 211A - 390I; (c) A[[sup:-1]] = (5I - A)/6",
+        "steps": [
+          "(a) Compute A[[sup:2]] = [[mat:9 & 5 ;; 0 & 4]]. [1M]",
+          "(a) Comparing entries of pA + qI = [[mat:3p+q & p ;; 0 & 2p+q]] gives p = 5, q = -6, so A[[sup:2]] = 5A - 6I. [1M]",
+          "(b) A[[sup:3]] = A · A[[sup:2]] = A(5A - 6I) = 5A[[sup:2]] - 6A = 5(5A - 6I) - 6A = 19A - 30I. [1M]",
+          "(b) A[[sup:5]] = A[[sup:2]] · A[[sup:3]] = (5A - 6I)(19A - 30I) = 95A[[sup:2]] - 264A + 180I = 95(5A - 6I) - 264A + 180I = 211A - 390I. [2M]",
+          "(c) From A[[sup:2]] - 5A + 6I = 0, we have A(A - 5I) = -6I, hence A[[sup:-1]] = [[f:5I - A¦6]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X2.1-1",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.1",
+      "tags": [
+        "M2X2.1"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求行列式 [[det:3 & -2 ;; 4 & 5]] 的值。",
+        "options": {
+          "A": "23",
+          "B": "7",
+          "C": "-23",
+          "D": "15"
+        },
+        "answer": "A",
+        "steps": [
+          "按二階行列式定義，det(A) = (3)(5) - (-2)(4) = 15 + 8 = 23。[1M]",
+          "故答案為 23，選 A。[1A]"
+        ],
+        "common_trap": "B：誤將 -2 視為 2 計算得 15 - 8 = 7；C：對角線乘積相減方向倒置得 (-2)(4) - (3)(5) = -23；D：只計算主對角線乘積 3 × 5 = 15，遺漏另一項",
+        "distractor_notes": {
+          "B": "誤將 -2 視為 2 計算得 15 - 8 = 7",
+          "C": "對角線乘積相減方向倒置得 (-2)(4) - (3)(5) = -23",
+          "D": "只計算主對角線乘積 3 × 5 = 15，遺漏另一項"
+        }
+      },
+      "emi": {
+        "stem": "Evaluate the determinant [[det:3 & -2 ;; 4 & 5]].",
+        "options": {
+          "A": "23",
+          "B": "7",
+          "C": "-23",
+          "D": "15"
+        },
+        "answer": "A",
+        "steps": [
+          "By the definition of a 2x2 determinant, det(A) = (3)(5) - (-2)(4) = 15 + 8 = 23. [1M]",
+          "Hence the value is 23, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.1-2",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.1",
+      "tags": [
+        "M2X2.1"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求三階行列式 [[det:2 & 0 & 0 ;; 1 & 3 & 0 ;; 4 & 5 & 1]] 的值。",
+        "options": {
+          "A": "0",
+          "B": "6",
+          "C": "12",
+          "D": "30"
+        },
+        "answer": "B",
+        "steps": [
+          "沿第一行展開：det(A) = 2[[det:3 & 0 ;; 5 & 1]] - 0 + 0 = 2(3)(1) = 6。[1M]",
+          "故答案為 6，選 B。[1A]"
+        ],
+        "common_trap": "A：誤認行列式中含有零元素即為奇異矩陣，得 0；C：將主對角線乘積重複計算 2 × 3 × 1 × 2 = 12；D：誤將所有非零元素相乘 2 × 3 × 1 × 5 = 30",
+        "distractor_notes": {
+          "A": "誤認行列式中含有零元素即為奇異矩陣，得 0",
+          "C": "將主對角線乘積重複計算 2 × 3 × 1 × 2 = 12",
+          "D": "誤將所有非零元素相乘 2 × 3 × 1 × 5 = 30"
+        }
+      },
+      "emi": {
+        "stem": "Find the value of the 3x3 determinant [[det:2 & 0 & 0 ;; 1 & 3 & 0 ;; 4 & 5 & 1]].",
+        "options": {
+          "A": "0",
+          "B": "6",
+          "C": "12",
+          "D": "30"
+        },
+        "answer": "B",
+        "steps": [
+          "Expanding along the first column: det(A) = 2[[det:3 & 0 ;; 5 & 1]] - 0 + 0 = 2(3)(1) = 6. [1M]",
+          "Hence the value is 6, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.1-3",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.1",
+      "tags": [
+        "M2X2.1"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以第一行的餘子式展開求 [[det:1 & 2 & 3 ;; 0 & -1 & 4 ;; 2 & 1 & 0]] 的值。",
+        "options": null,
+        "answer": "18",
+        "steps": [
+          "按第一行餘子式展開：det(A) = 1[[det:-1 & 4 ;; 1 & 0]] - 2[[det:0 & 4 ;; 2 & 0]] + 3[[det:0 & -1 ;; 2 & 1]]。[1M]",
+          "計算各二階子行列式：= 1(-4) - 2(-8) + 3(2) = -4 + 16 + 6 = 18。[1M]",
+          "故 det(A) = 18。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "By expanding along the first row using cofactors, evaluate [[det:1 & 2 & 3 ;; 0 & -1 & 4 ;; 2 & 1 & 0]].",
+        "options": null,
+        "answer": "18",
+        "steps": [
+          "Expanding along the first row: det(A) = 1[[det:-1 & 4 ;; 1 & 0]] - 2[[det:0 & 4 ;; 2 & 0]] + 3[[det:0 & -1 ;; 2 & 1]]. [1M]",
+          "Evaluating each 2x2 minor: = 1(-4) - 2(-8) + 3(2) = -4 + 16 + 6 = 18. [1M]",
+          "Hence det(A) = 18. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.1-4",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.1",
+      "tags": [
+        "M2X2.1"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若矩陣 A = [[mat:x & 3 ;; 2 & 6]] 為奇異矩陣，求 x 的值。",
+        "options": {
+          "A": "x = -1",
+          "B": "x = 3",
+          "C": "x = 1",
+          "D": "x = 6"
+        },
+        "answer": "C",
+        "steps": [
+          "奇異條件為 det(A) = 0，即 6x - 6 = 0。[1M]",
+          "解得 x = 1，選 C。[1A]"
+        ],
+        "common_trap": "A：解方程時符號倒置得 6x + 6 = 0，故 x = -1；B：誤取矩陣中的元素 3 作為答案；D：誤取矩陣中的元素 6 作為答案",
+        "distractor_notes": {
+          "A": "解方程時符號倒置得 6x + 6 = 0，故 x = -1",
+          "B": "誤取矩陣中的元素 3 作為答案",
+          "D": "誤取矩陣中的元素 6 作為答案"
+        }
+      },
+      "emi": {
+        "stem": "If the matrix A = [[mat:x & 3 ;; 2 & 6]] is singular, find the value of x.",
+        "options": {
+          "A": "x = -1",
+          "B": "x = 3",
+          "C": "x = 1",
+          "D": "x = 6"
+        },
+        "answer": "C",
+        "steps": [
+          "The singular condition is det(A) = 0, giving 6x - 6 = 0. [1M]",
+          "Solving yields x = 1, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.1-5",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.1",
+      "tags": [
+        "M2X2.1"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 2 & 3 ;; 0 & 1 & k ;; 2 & 0 & 1]]。求使 A 為奇異矩陣的 k 值。",
+        "options": null,
+        "answer": "k = 5/4",
+        "steps": [
+          "按第一行展開：det(A) = 1(1 - 0) - 2(0 - 2k) + 3(0 - 2) = 1 + 4k - 6 = 4k - 5。[1M]",
+          "化簡得 det(A) = 4k - 5。[1M]",
+          "奇異條件：4k - 5 = 0。[1M]",
+          "解得 k = [[f:5¦4]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 2 & 3 ;; 0 & 1 & k ;; 2 & 0 & 1]]. Find the value of k for which A is singular.",
+        "options": null,
+        "answer": "k = 5/4",
+        "steps": [
+          "Expanding along the first row: det(A) = 1(1 - 0) - 2(0 - 2k) + 3(0 - 2) = 1 + 4k - 6 = 4k - 5. [1M]",
+          "Simplifying gives det(A) = 4k - 5. [1M]",
+          "The singular condition: 4k - 5 = 0. [1M]",
+          "Solving yields k = [[f:5¦4]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.1-6",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.1",
+      "tags": [
+        "M2X2.1"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:a & 1 & 0 ;; 1 & 2 & 1 ;; 0 & 1 & a]]，其中 a 為實常數。求使 A 成為奇異矩陣的所有 a 值。",
+        "options": null,
+        "answer": "a = 0 or a = 1",
+        "steps": [
+          "按第一行展開：det(A) = a[[det:2 & 1 ;; 1 & a]] - 1[[det:1 & 1 ;; 0 & a]] + 0。[1M]",
+          "計算：＄= a(2a - 1) - 1(a) = 2a[[sup:2]] - a - a = 2a[[sup:2]] - 2a。[1M]",
+          "設 det(A) = 0：2a[[sup:2]] - 2a = 0。[1M]",
+          "因式分解：2a(a - 1) = 0。[1M]",
+          "故 a = 0 或 a = 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:a & 1 & 0 ;; 1 & 2 & 1 ;; 0 & 1 & a]], where a is a real constant. Find all values of a for which A is singular.",
+        "options": null,
+        "answer": "a = 0 or a = 1",
+        "steps": [
+          "Expanding along the first row: det(A) = a[[det:2 & 1 ;; 1 & a]] - 1[[det:1 & 1 ;; 0 & a]] + 0. [1M]",
+          "Evaluating: ＄= a(2a - 1) - 1(a) = 2a[[sup:2]] - a - a = 2a[[sup:2]] - 2a. [1M]",
+          "Setting det(A) = 0: 2a[[sup:2]] - 2a = 0. [1M]",
+          "Factorising: 2a(a - 1) = 0. [1M]",
+          "Hence a = 0 or a = 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.1-7",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.1",
+      "tags": [
+        "M2X2.1"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:3 & -1 & 2 ;; 1 & k & 0 ;; 2 & 1 & 1]]。\n(a) 沿第二行以餘子式展開，以 k 表 det(A)。\n(b) 由此求使 A 為奇異矩陣的 k 值。",
+        "options": null,
+        "answer": "(a) det(A) = 3 - k; (b) k = 3",
+        "steps": [
+          "(a) 沿第二行展開：det(A) = (1)C[[sub:21]] + (k)C[[sub:22]] + (0)C[[sub:23]]。[1M]",
+          "計算餘子式：C[[sub:21]] = -([[det:-1 & 2 ;; 1 & 1]]) = -(-1 - 2) = 3，C[[sub:22]] = [[det:3 & 2 ;; 2 & 1]] = -1，故 det(A) = (1)(3) + k(-1) = 3 - k。[1M]",
+          "(a) det(A) = 3 - k。[1A]",
+          "(b) 奇異條件：3 - k = 0。[1M]",
+          "解得 k = 3。[1M]",
+          "(b) k = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:3 & -1 & 2 ;; 1 & k & 0 ;; 2 & 1 & 1]].\n(a) By expanding along the second row using cofactors, express det(A) in terms of k.\n(b) Hence find the value of k for which A is singular.",
+        "options": null,
+        "answer": "(a) det(A) = 3 - k; (b) k = 3",
+        "steps": [
+          "(a) Expanding along the second row: det(A) = (1)C[[sub:21]] + (k)C[[sub:22]] + (0)C[[sub:23]]. [1M]",
+          "Computing cofactors: C[[sub:21]] = -([[det:-1 & 2 ;; 1 & 1]]) = -(-1 - 2) = 3, C[[sub:22]] = [[det:3 & 2 ;; 2 & 1]] = -1, so det(A) = (1)(3) + k(-1) = 3 - k. [1M]",
+          "(a) det(A) = 3 - k. [1A]",
+          "(b) The singular condition: 3 - k = 0. [1M]",
+          "Solving yields k = 3. [1M]",
+          "(b) k = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.2-1",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.2",
+      "tags": [
+        "M2X2.2"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A 為 2 × 2 矩陣且 det(A) = 7。求 det(3A)。",
+        "options": {
+          "A": "63",
+          "B": "21",
+          "C": "9",
+          "D": "189"
+        },
+        "answer": "A",
+        "steps": [
+          "因 A 為 2 × 2 矩陣，det(3A) = 3[[sup:2]] det(A) = 9 × 7。 [1M]",
+          "故 det(3A) = 63，選 A。 [1A]"
+        ],
+        "common_trap": "B：誤以為 det(3A) = 3 det(A)，遺漏標量冪次；C：只算 3[[sup:2]] = 9，遺漏 det(A)；D：誤用三次冪 3[[sup:3]] det(A)，當作 3 × 3 矩陣處理",
+        "distractor_notes": {
+          "B": "誤以為 det(3A) = 3 det(A)，遺漏標量冪次",
+          "C": "只算 3[[sup:2]] = 9，遺漏 det(A)",
+          "D": "誤用三次冪 3[[sup:3]] det(A)，當作 3 × 3 矩陣處理"
+        }
+      },
+      "emi": {
+        "stem": "Let A be a 2 × 2 matrix with det(A) = 7. Find det(3A).",
+        "options": {
+          "A": "63",
+          "B": "21",
+          "C": "9",
+          "D": "189"
+        },
+        "answer": "A",
+        "steps": [
+          "Since A is 2 × 2, det(3A) = 3[[sup:2]] det(A) = 9 × 7. [1M]",
+          "Hence det(3A) = 63, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.2-2",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.2",
+      "tags": [
+        "M2X2.2"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A 為 2 × 2 可逆矩陣且 det(A) = 6。求 det(A[[sup:-1]])。",
+        "options": {
+          "A": "[[f:1¦6]]",
+          "B": "-[[f:1¦6]]",
+          "C": "6",
+          "D": "[[f:1¦36]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由逆矩陣行列式性質 det(A[[sup:-1]]) = [[f:1¦det(A)]] = [[f:1¦6]]。 [1M]",
+          "故選 A。 [1A]"
+        ],
+        "common_trap": "B：誤以為 det(A[[sup:-1]]) = -[[f:1¦det(A)]]，混淆伴隨矩陣中的符號變號；C：誤以為 det(A[[sup:-1]]) = det(A)，未取倒數；D：誤以為 det(A[[sup:-1]]) = [[f:1¦det(A)[[sup:2]]]]，將標量倒數誤作平方",
+        "distractor_notes": {
+          "B": "誤以為 det(A[[sup:-1]]) = -[[f:1¦det(A)]]，混淆伴隨矩陣中的符號變號",
+          "C": "誤以為 det(A[[sup:-1]]) = det(A)，未取倒數",
+          "D": "誤以為 det(A[[sup:-1]]) = [[f:1¦det(A)[[sup:2]]]]，將標量倒數誤作平方"
+        }
+      },
+      "emi": {
+        "stem": "Let A be an invertible 2 × 2 matrix with det(A) = 6. Find det(A[[sup:-1]]).",
+        "options": {
+          "A": "[[f:1¦6]]",
+          "B": "-[[f:1¦6]]",
+          "C": "6",
+          "D": "[[f:1¦36]]"
+        },
+        "answer": "A",
+        "steps": [
+          "By the inverse determinant property, det(A[[sup:-1]]) = [[f:1¦det(A)]] = [[f:1¦6]]. [1M]",
+          "Hence A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.2-3",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.2",
+      "tags": [
+        "M2X2.2"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:3 & 1 ;; 2 & 4]]。不求 5A 本身，求 det(5A)。",
+        "options": null,
+        "answer": "det(5A) = 250",
+        "steps": [
+          "先求 det(A) = (3)(4) - (1)(2) = 12 - 2 = 10。 [1M]",
+          "因 A 為 2 × 2，det(5A) = 5[[sup:2]] det(A) = 25 × 10。 [1M]",
+          "故 det(5A) = 250。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:3 & 1 ;; 2 & 4]]. Without computing 5A directly, find det(5A).",
+        "options": null,
+        "answer": "det(5A) = 250",
+        "steps": [
+          "First compute det(A) = (3)(4) - (1)(2) = 12 - 2 = 10. [1M]",
+          "Since A is 2 × 2, det(5A) = 5[[sup:2]] det(A) = 25 × 10. [1M]",
+          "Hence det(5A) = 250. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.2-4",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.2",
+      "tags": [
+        "M2X2.2"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A 為 3 × 3 矩陣且 det(A) = -3。利用 det(A[[sup:T]]) = det(A)，求 det(-2A[[sup:T]])。",
+        "options": {
+          "A": "-6",
+          "B": "6",
+          "C": "-24",
+          "D": "24"
+        },
+        "answer": "D",
+        "steps": [
+          "由轉置性質 det(A[[sup:T]]) = det(A) = -3，且 A 為 3 × 3 矩陣，det(-2A[[sup:T]]) = (-2)[[sup:3]] det(A[[sup:T]]) = (-8)(-3)。 [1M]",
+          "故 det(-2A[[sup:T]]) = 24，選 D。 [1A]"
+        ],
+        "common_trap": "A：誤作線性 (-2)(3) = -6，遺漏冪次且符號處理錯誤；B：誤作線性 (-2)(-3) = 6，遺漏標量冪次；C：正確算出 (-2)[[sup:3]] = -8，但遺漏 det(A) 的負號，得 (-8)(3) = -24",
+        "distractor_notes": {
+          "A": "誤作線性 (-2)(3) = -6，遺漏冪次且符號處理錯誤",
+          "B": "誤作線性 (-2)(-3) = 6，遺漏標量冪次",
+          "C": "正確算出 (-2)[[sup:3]] = -8，但遺漏 det(A) 的負號，得 (-8)(3) = -24"
+        }
+      },
+      "emi": {
+        "stem": "Let A be a 3 × 3 matrix with det(A) = -3. Using det(A[[sup:T]]) = det(A), find det(-2A[[sup:T]]).",
+        "options": {
+          "A": "-6",
+          "B": "6",
+          "C": "-24",
+          "D": "24"
+        },
+        "answer": "D",
+        "steps": [
+          "By the transpose property det(A[[sup:T]]) = det(A) = -3, and since A is 3 × 3, det(-2A[[sup:T]]) = (-2)[[sup:3]] det(A[[sup:T]]) = (-8)(-3). [1M]",
+          "Hence det(-2A[[sup:T]]) = 24, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.2-5",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.2",
+      "tags": [
+        "M2X2.2"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A、B 均為 2 × 2 矩陣，且 det(A) = 5、det(B) = -2。求 det(3AB)。",
+        "options": null,
+        "answer": "det(3AB) = -90",
+        "steps": [
+          "由乘積性質 det(AB) = det(A)det(B) = (5)(-2) = -10。 [1M][1A]",
+          "因 A、B 均為 2 × 2，det(3AB) = 3[[sup:2]] det(AB) = 9 × (-10) = -90。 [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A and B be 2 × 2 matrices with det(A) = 5 and det(B) = -2. Find det(3AB).",
+        "options": null,
+        "answer": "det(3AB) = -90",
+        "steps": [
+          "By the product property, det(AB) = det(A)det(B) = (5)(-2) = -10. [1M][1A]",
+          "Since both A and B are 2 × 2, det(3AB) = 3[[sup:2]] det(AB) = 9 × (-10) = -90. [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.2-6",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.2",
+      "tags": [
+        "M2X2.2"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A 為 3 × 3 矩陣且 det(A) = 2。\n(a) 求 det(A[[sup:-1]])。\n(b) 求 det(4A)。\n(c) 由此求 det(4A[[sup:-1]])。",
+        "options": null,
+        "answer": "(a) 1/2; (b) 128; (c) 32",
+        "steps": [
+          "(a) det(A[[sup:-1]]) = [[f:1¦det(A)]] = [[f:1¦2]]。 [1M][1A]",
+          "(b) 因 A 為 3 × 3，det(4A) = 4[[sup:3]] det(A) = 64 × 2 = 128。 [1M]",
+          "(c) 同理 det(4A[[sup:-1]]) = 4[[sup:3]] det(A[[sup:-1]]) = 64 × [[f:1¦2]] = 32。 [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A be a 3 × 3 matrix with det(A) = 2.\n(a) Find det(A[[sup:-1]]).\n(b) Find det(4A).\n(c) Hence find det(4A[[sup:-1]]).",
+        "options": null,
+        "answer": "(a) 1/2; (b) 128; (c) 32",
+        "steps": [
+          "(a) det(A[[sup:-1]]) = [[f:1¦det(A)]] = [[f:1¦2]]. [1M][1A]",
+          "(b) Since A is 3 × 3, det(4A) = 4[[sup:3]] det(A) = 64 × 2 = 128. [1M]",
+          "(c) Likewise det(4A[[sup:-1]]) = 4[[sup:3]] det(A[[sup:-1]]) = 64 × [[f:1¦2]] = 32. [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.2-7",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.2",
+      "tags": [
+        "M2X2.2"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A、B 均為 3 × 3 可逆矩陣，且 det(A) = 3、det(B) = -2。定義 M = 2A 及 N = AB[[sup:-1]]。\n(a) 求 det(M)。\n(b) 求 det(N)。\n(c) 由此求 det(MN)。",
+        "options": null,
+        "answer": "(a) 24; (b) -3/2; (c) -36",
+        "steps": [
+          "(a) 因 M = 2A 且 A 為 3 × 3，det(M) = 2[[sup:3]] det(A) = 8 × 3 = 24。 [1M][1A]",
+          "(b) det(N) = det(AB[[sup:-1]]) = det(A) · det(B[[sup:-1]]) = 3 · [[f:1¦-2]] = -[[f:3¦2]]。 [1M][1A]",
+          "(c) 由乘積性質 det(MN) = det(M)det(N) = 24 × (-[[f:3¦2]]) = -36。 [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A and B be invertible 3 × 3 matrices with det(A) = 3 and det(B) = -2. Define M = 2A and N = AB[[sup:-1]].\n(a) Find det(M).\n(b) Find det(N).\n(c) Hence find det(MN).",
+        "options": null,
+        "answer": "(a) 24; (b) -3/2; (c) -36",
+        "steps": [
+          "(a) Since M = 2A and A is 3 × 3, det(M) = 2[[sup:3]] det(A) = 8 × 3 = 24. [1M][1A]",
+          "(b) det(N) = det(AB[[sup:-1]]) = det(A) · det(B[[sup:-1]]) = 3 · [[f:1¦-2]] = -[[f:3¦2]]. [1M][1A]",
+          "(c) By the product property det(MN) = det(M)det(N) = 24 × (-[[f:3¦2]]) = -36. [1M][1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.3-1",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.3",
+      "tags": [
+        "M2X2.3"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "因式分解範德蒙德行列式 D=[[det:1 & 1 & 1 ;; a & b & c ;; a[[sup:2]] & b[[sup:2]] & c[[sup:2]]]] 為線性因式之積。",
+        "options": {
+          "A": "(a-b)(c-a)(c-b)",
+          "B": "(b-a)(a-c)(c-b)",
+          "C": "(b-a)(c-a)(b-c)",
+          "D": "(b-a)(c-a)(c-b)"
+        },
+        "answer": "D",
+        "steps": [
+          "作 C[[sub:2]] - C[[sub:1]]、C[[sub:3]] - C[[sub:1]]，得 [[det:1 & 0 & 0 ;; a & b-a & c-a ;; a[[sup:2]] & b[[sup:2]]-a[[sup:2]] & c[[sup:2]]-a[[sup:2]]]]。[1M]",
+          "按首列展開並提取公因式：(b-a)(c-a)[(c+a)-(b+a)]=(b-a)(c-a)(c-b)，故選 D。[1A]"
+        ],
+        "common_trap": "A：首因子誤取 a-b 而非 b-a，正負號相反；B：中間因子誤取 a-c 而非 c-a，正負號相反；C：末因子誤取 b-c 而非 c-b，正負號相反",
+        "distractor_notes": {
+          "A": "首因子誤取 a-b 而非 b-a，正負號相反",
+          "B": "中間因子誤取 a-c 而非 c-a，正負號相反",
+          "C": "末因子誤取 b-c 而非 c-b，正負號相反"
+        }
+      },
+      "emi": {
+        "stem": "Factorise the Vandermonde determinant D=[[det:1 & 1 & 1 ;; a & b & c ;; a[[sup:2]] & b[[sup:2]] & c[[sup:2]]]] into a product of linear factors.",
+        "options": {
+          "A": "(a-b)(c-a)(c-b)",
+          "B": "(b-a)(a-c)(c-b)",
+          "C": "(b-a)(c-a)(b-c)",
+          "D": "(b-a)(c-a)(c-b)"
+        },
+        "answer": "D",
+        "steps": [
+          "Apply C[[sub:2]] - C[[sub:1]] and C[[sub:3]] - C[[sub:1]] to obtain [[det:1 & 0 & 0 ;; a & b-a & c-a ;; a[[sup:2]] & b[[sup:2]]-a[[sup:2]] & c[[sup:2]]-a[[sup:2]]]]. [1M]",
+          "Expanding along the first row and extracting common factors: (b-a)(c-a)[(c+a)-(b+a)]=(b-a)(c-a)(c-b), so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.3-2",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.3",
+      "tags": [
+        "M2X2.3"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求行列式 [[det:1 & 1 & 1 ;; 1 & 2 & 5 ;; 1 & 4 & 25]] 的值。",
+        "options": {
+          "A": "12",
+          "B": "6",
+          "C": "24",
+          "D": "-12"
+        },
+        "answer": "A",
+        "steps": [
+          "此為範德蒙德行列式，D=(b-a)(c-a)(c-b)=(2-1)(5-1)(5-2)。[1M]",
+          "故 D=1× 4× 3=12，選 A。[1A]"
+        ],
+        "common_trap": "B：漏乘一個因子，僅計 (5-1)(5-2)=6；C：將 (5-1)=4 誤算為 8，總值多乘一倍；D：正負號寫反，誤加負號",
+        "distractor_notes": {
+          "B": "漏乘一個因子，僅計 (5-1)(5-2)=6",
+          "C": "將 (5-1)=4 誤算為 8，總值多乘一倍",
+          "D": "正負號寫反，誤加負號"
+        }
+      },
+      "emi": {
+        "stem": "Evaluate the determinant [[det:1 & 1 & 1 ;; 1 & 2 & 5 ;; 1 & 4 & 25]].",
+        "options": {
+          "A": "12",
+          "B": "6",
+          "C": "24",
+          "D": "-12"
+        },
+        "answer": "A",
+        "steps": [
+          "This is a Vandermonde determinant, so D=(b-a)(c-a)(c-b)=(2-1)(5-1)(5-2). [1M]",
+          "Hence D=1× 4× 3=12, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.3-3",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.3",
+      "tags": [
+        "M2X2.3"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "因式分解 D=[[det:1 & 1 & 1 ;; a & b & c ;; a[[sup:2]]+bc & b[[sup:2]]+ca & c[[sup:2]]+ab]]。",
+        "options": null,
+        "answer": "2(b-a)(c-a)(c-b)",
+        "steps": [
+          "作 C[[sub:2]] - C[[sub:1]]、C[[sub:3]] - C[[sub:1]]，第三列新元素分別化為 (b-a)(a+b-c) 與 (c-a)(a+c-b)，得 [[det:1 & 0 & 0 ;; a & b-a & c-a ;; a[[sup:2]]+bc & (b-a)(a+b-c) & (c-a)(a+c-b)]]。[1M]",
+          "按首列展開：D=(b-a)(c-a)(a+c-b)-(c-a)(b-a)(a+b-c)=(b-a)(c-a)[(a+c-b)-(a+b-c)]。[1M]",
+          "化簡得 D=(b-a)(c-a)(2c-2b)=2(b-a)(c-a)(c-b)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Decompose D=[[det:1 & 1 & 1 ;; a & b & c ;; a[[sup:2]]+bc & b[[sup:2]]+ca & c[[sup:2]]+ab]] into factors involving a, b and c.",
+        "options": null,
+        "answer": "2(b-a)(c-a)(c-b)",
+        "steps": [
+          "Apply C[[sub:2]] - C[[sub:1]] and C[[sub:3]] - C[[sub:1]]; the new third-row entries become (b-a)(a+b-c) and (c-a)(a+c-b), giving [[det:1 & 0 & 0 ;; a & b-a & c-a ;; a[[sup:2]]+bc & (b-a)(a+b-c) & (c-a)(a+c-b)]]. [1M]",
+          "Expanding along the first row: D=(b-a)(c-a)(a+c-b)-(c-a)(b-a)(a+b-c)=(b-a)(c-a)[(a+c-b)-(a+b-c)]. [1M]",
+          "Simplifying gives D=(b-a)(c-a)(2c-2b)=2(b-a)(c-a)(c-b). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.3-4",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.3",
+      "tags": [
+        "M2X2.3"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "將輪換對稱行列式 D=[[det:a & b & c ;; b & c & a ;; c & a & b]] 因式分解。",
+        "options": {
+          "A": "(a+b+c)(a[[sup:2]]+b[[sup:2]]+c[[sup:2]]-ab-bc-ca)",
+          "B": "-(a+b+c)(a[[sup:2]]+b[[sup:2]]+c[[sup:2]]-ab-bc-ca)",
+          "C": "-(a+b+c)(a[[sup:2]]+b[[sup:2]]+c[[sup:2]]+ab+bc+ca)",
+          "D": "-(a+b+c)(a[[sup:2]]+b[[sup:2]]+c[[sup:2]])"
+        },
+        "answer": "B",
+        "steps": [
+          "作 R[[sub:1]] → R[[sub:1]]+R[[sub:2]]+R[[sub:3]]，新首行各元素均為 a+b+c，提取公因式 (a+b+c)。[1M]",
+          "餘下 [[det:1 & 1 & 1 ;; b & c & a ;; c & a & b]]=-(a[[sup:2]]+b[[sup:2]]+c[[sup:2]]-ab-bc-ca)，故 D=-(a+b+c)(a[[sup:2]]+b[[sup:2]]+c[[sup:2]]-ab-bc-ca)，選 B。[1A]"
+        ],
+        "common_trap": "A：遺漏整體負號，誤認行列式為正值；C：括號內交叉項符號寫反，誤用 +ab+bc+ca；D：遺漏交叉項 -ab-bc-ca，僅保留平方和",
+        "distractor_notes": {
+          "A": "遺漏整體負號，誤認行列式為正值",
+          "C": "括號內交叉項符號寫反，誤用 +ab+bc+ca",
+          "D": "遺漏交叉項 -ab-bc-ca，僅保留平方和"
+        }
+      },
+      "emi": {
+        "stem": "Express the cyclic determinant D=[[det:a & b & c ;; b & c & a ;; c & a & b]] as a product of algebraic factors.",
+        "options": {
+          "A": "(a+b+c)(a[[sup:2]]+b[[sup:2]]+c[[sup:2]]-ab-bc-ca)",
+          "B": "-(a+b+c)(a[[sup:2]]+b[[sup:2]]+c[[sup:2]]-ab-bc-ca)",
+          "C": "-(a+b+c)(a[[sup:2]]+b[[sup:2]]+c[[sup:2]]+ab+bc+ca)",
+          "D": "-(a+b+c)(a[[sup:2]]+b[[sup:2]]+c[[sup:2]])"
+        },
+        "answer": "B",
+        "steps": [
+          "Replace R[[sub:1]] by R[[sub:1]]+R[[sub:2]]+R[[sub:3]]; every entry in the new first row equals a+b+c, so factor out (a+b+c). [1M]",
+          "The remaining determinant [[det:1 & 1 & 1 ;; b & c & a ;; c & a & b]]=-(a[[sup:2]]+b[[sup:2]]+c[[sup:2]]-ab-bc-ca), hence D=-(a+b+c)(a[[sup:2]]+b[[sup:2]]+c[[sup:2]]-ab-bc-ca), so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.3-5",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.3",
+      "tags": [
+        "M2X2.3"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 a-b=3、b-c=2 且 a+b+c=7，求 D=[[det:1 & 1 & 1 ;; a & b & c ;; a[[sup:3]] & b[[sup:3]] & c[[sup:3]]]] 的值。",
+        "options": null,
+        "answer": "-210",
+        "steps": [
+          "由行列變換知 D=(b-a)(c-a)(c-b)(a+b+c)。[1M]",
+          "由 a-b=3、b-c=2 得 b-a=-3、c-a=-(a-b)-(b-c)=-5、c-b=-2，而 a+b+c=7。[1M]",
+          "故 D=(-3)(-5)(-2)(7)=-210。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given a-b=3, b-c=2 and a+b+c=7, evaluate D=[[det:1 & 1 & 1 ;; a & b & c ;; a[[sup:3]] & b[[sup:3]] & c[[sup:3]]]].",
+        "options": null,
+        "answer": "-210",
+        "steps": [
+          "By column operations, D=(b-a)(c-a)(c-b)(a+b+c). [1M]",
+          "From a-b=3 and b-c=2, we obtain b-a=-3, c-a=-(a-b)-(b-c)=-5, c-b=-2, with a+b+c=7. [1M]",
+          "Hence D=(-3)(-5)(-2)(7)=-210. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.3-6",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.3",
+      "tags": [
+        "M2X2.3"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "因式分解 D=[[det:x+y & x & x ;; x & x+y & x ;; x & x & x+y]]。",
+        "options": null,
+        "answer": "y[[sup:2]](3x+y)",
+        "steps": [
+          "作 R[[sub:1]] - R[[sub:2]]、R[[sub:2]] - R[[sub:3]]，得 [[det:y & -y & 0 ;; 0 & y & -y ;; x & x & x+y]]。[1M]",
+          "從 R[[sub:1]]、R[[sub:2]] 分別提取公因式 y，得 y[[sup:2]][[det:1 & -1 & 0 ;; 0 & 1 & -1 ;; x & x & x+y]]。[1M]",
+          "按首列展開：(2x+y)+x=3x+y。[1M]",
+          "故 D=y[[sup:2]](3x+y)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Factorise D=[[det:x+y & x & x ;; x & x+y & x ;; x & x & x+y]] in terms of x and y.",
+        "options": null,
+        "answer": "y[[sup:2]](3x+y)",
+        "steps": [
+          "Apply R[[sub:1]] - R[[sub:2]] and R[[sub:2]] - R[[sub:3]] to obtain [[det:y & -y & 0 ;; 0 & y & -y ;; x & x & x+y]]. [1M]",
+          "Factor out y from both R[[sub:1]] and R[[sub:2]], giving y[[sup:2]][[det:1 & -1 & 0 ;; 0 & 1 & -1 ;; x & x & x+y]]. [1M]",
+          "Expanding along the first row: (2x+y)+x=3x+y. [1M]",
+          "Hence D=y[[sup:2]](3x+y). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X2.3-7",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X2.3",
+      "tags": [
+        "M2X2.3"
+      ],
+      "l3_tab_id": "M2MAT-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 a、b、c 為相異實數。\n(a) 證明 D=[[det:1 & 1 & 1 ;; a & b & c ;; a[[sup:2]] & b[[sup:2]] & c[[sup:2]]]]=(b-a)(c-a)(c-b)。\n(b) 由此，或另行解法，因式分解 E=[[det:1 & 1 & 1 ;; a & b & c ;; a[[sup:3]] & b[[sup:3]] & c[[sup:3]]]]。",
+        "options": null,
+        "answer": "(a) (b-a)(c-a)(c-b); (b) (b-a)(c-a)(c-b)(a+b+c)",
+        "steps": [
+          "(a) 作 C[[sub:2]] - C[[sub:1]]、C[[sub:3]] - C[[sub:1]]，得 [[det:1 & 0 & 0 ;; a & b-a & c-a ;; a[[sup:2]] & b[[sup:2]]-a[[sup:2]] & c[[sup:2]]-a[[sup:2]]]]。[1M]",
+          "(a) 按首列展開：(b-a)(c[[sup:2]]-a[[sup:2]])-(c-a)(b[[sup:2]]-a[[sup:2]])=(b-a)(c-a)[(c+a)-(b+a)]。[1M]",
+          "(a) 化簡得 D=(b-a)(c-a)(c-b)。[1A]",
+          "(b) 對 E 作 C[[sub:2]] - C[[sub:1]]、C[[sub:3]] - C[[sub:1]]，得 [[det:1 & 0 & 0 ;; a & b-a & c-a ;; a[[sup:3]] & b[[sup:3]]-a[[sup:3]] & c[[sup:3]]-a[[sup:3]]]]。[1M]",
+          "(b) 利用 b[[sup:3]]-a[[sup:3]]=(b-a)(a[[sup:2]]+ab+b[[sup:2]]) 等，展開得 (b-a)(c-a)[(a[[sup:2]]+ac+c[[sup:2]])-(a[[sup:2]]+ab+b[[sup:2]])]=(b-a)(c-a)(c-b)(a+b+c)。[1M]",
+          "(b) 故 E=(b-a)(c-a)(c-b)(a+b+c)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let a, b, c be distinct real numbers.\n(a) Show that D=[[det:1 & 1 & 1 ;; a & b & c ;; a[[sup:2]] & b[[sup:2]] & c[[sup:2]]]]=(b-a)(c-a)(c-b).\n(b) Hence, or otherwise, factorise E=[[det:1 & 1 & 1 ;; a & b & c ;; a[[sup:3]] & b[[sup:3]] & c[[sup:3]]]].",
+        "options": null,
+        "answer": "(a) (b-a)(c-a)(c-b); (b) (b-a)(c-a)(c-b)(a+b+c)",
+        "steps": [
+          "(a) Apply C[[sub:2]] - C[[sub:1]] and C[[sub:3]] - C[[sub:1]] to obtain [[det:1 & 0 & 0 ;; a & b-a & c-a ;; a[[sup:2]] & b[[sup:2]]-a[[sup:2]] & c[[sup:2]]-a[[sup:2]]]]. [1M]",
+          "(a) Expanding along the first row: (b-a)(c[[sup:2]]-a[[sup:2]])-(c-a)(b[[sup:2]]-a[[sup:2]])=(b-a)(c-a)[(c+a)-(b+a)]. [1M]",
+          "(a) Simplifying gives D=(b-a)(c-a)(c-b). [1A]",
+          "(b) Apply C[[sub:2]] - C[[sub:1]] and C[[sub:3]] - C[[sub:1]] to E to obtain [[det:1 & 0 & 0 ;; a & b-a & c-a ;; a[[sup:3]] & b[[sup:3]]-a[[sup:3]] & c[[sup:3]]-a[[sup:3]]]]. [1M]",
+          "(b) Using b[[sup:3]]-a[[sup:3]]=(b-a)(a[[sup:2]]+ab+b[[sup:2]]) etc. and expanding: (b-a)(c-a)[(a[[sup:2]]+ac+c[[sup:2]])-(a[[sup:2]]+ab+b[[sup:2]])]=(b-a)(c-a)(c-b)(a+b+c). [1M]",
+          "(b) Hence E=(b-a)(c-a)(c-b)(a+b+c). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X3.1-1",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.1",
+      "tags": [
+        "M2X3.1"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:4 & 1 ;; 3 & 2]]。求 A[[sup:-1]] 第 1 列第 2 行的元。",
+        "options": {
+          "A": "-[[f:1¦5]]",
+          "B": "[[f:1¦5]]",
+          "C": "-[[f:1¦2]]",
+          "D": "[[f:1¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "det(A) = 4 · 2 - 1 · 3 = 8 - 3 = 5。[1M]",
+          "伴隨矩陣 adj(A) = [[mat:2 & -1 ;; -3 & 4]]，故 A[[sup:-1]] = [[f:1¦5]][[mat:2 & -1 ;; -3 & 4]]，第 (1,2) 元為 -[[f:1¦5]]，選 A。[1A]"
+        ],
+        "common_trap": "B：誤取 adj(A) 的 (2,1) 元 -3 變號後再除 det(A)，得 +[[f:1¦5]]；C：誤將分母當作對角線上元素 2，且符號取反；D：誤將分母當作 2 並保留原符號",
+        "distractor_notes": {
+          "B": "誤取 adj(A) 的 (2,1) 元 -3 變號後再除 det(A)，得 +[[f:1¦5]]",
+          "C": "誤將分母當作對角線上元素 2，且符號取反",
+          "D": "誤將分母當作 2 並保留原符號"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:4 & 1 ;; 3 & 2]]. Find the (1,2)-entry of A[[sup:-1]].",
+        "options": {
+          "A": "-[[f:1¦5]]",
+          "B": "[[f:1¦5]]",
+          "C": "-[[f:1¦2]]",
+          "D": "[[f:1¦2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "det(A) = 4 · 2 - 1 · 3 = 8 - 3 = 5. [1M]",
+          "The adjugate is adj(A) = [[mat:2 & -1 ;; -3 & 4]], so A[[sup:-1]] = [[f:1¦5]][[mat:2 & -1 ;; -3 & 4]] and the (1,2)-entry is -[[f:1¦5]], hence A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X3.1-2",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.1",
+      "tags": [
+        "M2X3.1"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "下列何者為不可逆的 2 × 2 矩陣？",
+        "options": {
+          "A": "[[mat:2 & 1 ;; 4 & 3]]",
+          "B": "[[mat:3 & 6 ;; 1 & 2]]",
+          "C": "[[mat:1 & 2 ;; 3 & 4]]",
+          "D": "[[mat:2 & 5 ;; 1 & 3]]"
+        },
+        "answer": "B",
+        "steps": [
+          "逐一計算行列式：選項 B 的 det = 3 · 2 - 6 · 1 = 6 - 6 = 0，故不可逆。[1M]",
+          "其餘各項 det ≠ 0，故答案為 B。[1A]"
+        ],
+        "common_trap": "A：det = 6 - 4 = 2 ≠ 0，可逆；C：det = 4 - 6 = -2 ≠ 0，可逆；D：det = 6 - 5 = 1 ≠ 0，可逆",
+        "distractor_notes": {
+          "A": "det = 6 - 4 = 2 ≠ 0，可逆",
+          "C": "det = 4 - 6 = -2 ≠ 0，可逆",
+          "D": "det = 6 - 5 = 1 ≠ 0，可逆"
+        }
+      },
+      "emi": {
+        "stem": "Which of the following 2 × 2 matrices is NOT invertible?",
+        "options": {
+          "A": "[[mat:2 & 1 ;; 4 & 3]]",
+          "B": "[[mat:3 & 6 ;; 1 & 2]]",
+          "C": "[[mat:1 & 2 ;; 3 & 4]]",
+          "D": "[[mat:2 & 5 ;; 1 & 3]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Check each determinant: for option B, det = 3 · 2 - 6 · 1 = 6 - 6 = 0, so it is not invertible. [1M]",
+          "All other options have non-zero determinant, so the answer is B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X3.1-3",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.1",
+      "tags": [
+        "M2X3.1"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 2 ;; 3 & 5]]。adj(A) 第 2 列第 1 行的元為何？",
+        "options": {
+          "A": "3",
+          "B": "-2",
+          "C": "-3",
+          "D": "2"
+        },
+        "answer": "C",
+        "steps": [
+          "餘因子矩陣 C = [[mat:5 & -3 ;; -2 & 1]]，轉置得 adj(A) = C[[sup:T]] = [[mat:5 & -2 ;; -3 & 1]]。[1M]",
+          "第 (2,1) 元為 -3，選 C。[1A]"
+        ],
+        "common_trap": "A：誤取 adj(A) 第 (2,1) 元的相反符號 +3；B：誤取第 (1,2) 元 -2；D：誤取原矩陣 A 的第 (1,2) 元 2",
+        "distractor_notes": {
+          "A": "誤取 adj(A) 第 (2,1) 元的相反符號 +3",
+          "B": "誤取第 (1,2) 元 -2",
+          "D": "誤取原矩陣 A 的第 (1,2) 元 2"
+        }
+      },
+      "emi": {
+        "stem": "For A = [[mat:1 & 2 ;; 3 & 5]], what is the (2,1)-entry of adj(A)?",
+        "options": {
+          "A": "3",
+          "B": "-2",
+          "C": "-3",
+          "D": "2"
+        },
+        "answer": "C",
+        "steps": [
+          "The cofactor matrix is C = [[mat:5 & -3 ;; -2 & 1]], and transposing gives adj(A) = C[[sup:T]] = [[mat:5 & -2 ;; -3 & 1]]. [1M]",
+          "The (2,1)-entry is -3, so the answer is C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X3.1-4",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.1",
+      "tags": [
+        "M2X3.1"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 5 ;; 1 & 3]]。利用伴隨矩陣求 A[[sup:-1]]。",
+        "options": null,
+        "answer": "[[mat:3 & -5 ;; -1 & 2]]",
+        "steps": [
+          "det(A) = 2 · 3 - 5 · 1 = 6 - 5 = 1。[1M]",
+          "餘因子矩陣 C = [[mat:3 & -1 ;; -5 & 2]]，轉置得 adj(A) = [[mat:3 & -5 ;; -1 & 2]]。[1M]",
+          "故 A[[sup:-1]] = [[f:1¦det(A)]]adj(A) = [[mat:3 & -5 ;; -1 & 2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 5 ;; 1 & 3]]. Find A[[sup:-1]] using the adjugate.",
+        "options": null,
+        "answer": "[[mat:3 & -5 ;; -1 & 2]]",
+        "steps": [
+          "det(A) = 2 · 3 - 5 · 1 = 6 - 5 = 1. [1M]",
+          "The cofactor matrix is C = [[mat:3 & -1 ;; -5 & 2]], so adj(A) = C[[sup:T]] = [[mat:3 & -5 ;; -1 & 2]]. [1M]",
+          "Hence A[[sup:-1]] = [[f:1¦det(A)]]adj(A) = [[mat:3 & -5 ;; -1 & 2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X3.1-5",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.1",
+      "tags": [
+        "M2X3.1"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:3 & 2 ;; 4 & 5]]。以餘因子矩陣轉置的方法求 A[[sup:-1]]。",
+        "options": null,
+        "answer": "[[mat:[[f:5¦7]] & -[[f:2¦7]] ;; -[[f:4¦7]] & [[f:3¦7]]]]",
+        "steps": [
+          "det(A) = 3 · 5 - 2 · 4 = 15 - 8 = 7。[1M]",
+          "餘因子矩陣 C = [[mat:5 & -4 ;; -2 & 3]]。[1M]",
+          "轉置得 adj(A) = C[[sup:T]] = [[mat:5 & -2 ;; -4 & 3]]。[1M]",
+          "故 A[[sup:-1]] = [[f:1¦7]]adj(A) = [[mat:[[f:5¦7]] & -[[f:2¦7]] ;; -[[f:4¦7]] & [[f:3¦7]]]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:3 & 2 ;; 4 & 5]]. Determine A[[sup:-1]] by transposing the cofactor matrix.",
+        "options": null,
+        "answer": "[[mat:[[f:5¦7]] & -[[f:2¦7]] ;; -[[f:4¦7]] & [[f:3¦7]]]]",
+        "steps": [
+          "det(A) = 3 · 5 - 2 · 4 = 15 - 8 = 7. [1M]",
+          "The cofactor matrix is C = [[mat:5 & -4 ;; -2 & 3]]. [1M]",
+          "Transposing gives adj(A) = C[[sup:T]] = [[mat:5 & -2 ;; -4 & 3]]. [1M]",
+          "Therefore A[[sup:-1]] = [[f:1¦7]]adj(A) = [[mat:[[f:5¦7]] & -[[f:2¦7]] ;; -[[f:4¦7]] & [[f:3¦7]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X3.1-6",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.1",
+      "tags": [
+        "M2X3.1"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 2 & 0 ;; 0 & 1 & 0 ;; 2 & 0 & 1]]。求 A[[sup:-1]]。",
+        "options": null,
+        "answer": "[[mat:1 & -2 & 0 ;; 0 & 1 & 0 ;; -2 & 4 & 1]]",
+        "steps": [
+          "沿第一列展開：det(A) = 1 · [[det:1 & 0 ;; 0 & 1]] - 2 · [[det:0 & 0 ;; 2 & 1]] + 0 = 1 - 0 = 1。[1M]",
+          "餘因子矩陣 C = [[mat:1 & 0 & -2 ;; -2 & 1 & 4 ;; 0 & 0 & 1]]。[1M]",
+          "轉置得 adj(A) = C[[sup:T]] = [[mat:1 & -2 & 0 ;; 0 & 1 & 0 ;; -2 & 4 & 1]]。[1M]",
+          "故 A[[sup:-1]] = [[f:1¦1]]adj(A) = [[mat:1 & -2 & 0 ;; 0 & 1 & 0 ;; -2 & 4 & 1]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 2 & 0 ;; 0 & 1 & 0 ;; 2 & 0 & 1]]. Find A[[sup:-1]].",
+        "options": null,
+        "answer": "[[mat:1 & -2 & 0 ;; 0 & 1 & 0 ;; -2 & 4 & 1]]",
+        "steps": [
+          "Expanding along the first row: det(A) = 1 · [[det:1 & 0 ;; 0 & 1]] - 2 · [[det:0 & 0 ;; 2 & 1]] + 0 = 1 - 0 = 1. [1M]",
+          "The cofactor matrix is C = [[mat:1 & 0 & -2 ;; -2 & 1 & 4 ;; 0 & 0 & 1]]. [1M]",
+          "Transposing gives adj(A) = C[[sup:T]] = [[mat:1 & -2 & 0 ;; 0 & 1 & 0 ;; -2 & 4 & 1]]. [1M]",
+          "Hence A[[sup:-1]] = [[f:1¦1]]adj(A) = [[mat:1 & -2 & 0 ;; 0 & 1 & 0 ;; -2 & 4 & 1]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X3.1-7",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.1",
+      "tags": [
+        "M2X3.1"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 1 & 0 ;; 1 & 3 & 1 ;; 0 & 1 & 2]]。先求 det(A) 與伴隨矩陣 adj(A)，繼而寫出 A[[sup:-1]]，並驗證 A A[[sup:-1]] = I[[sub:3]]。",
+        "options": null,
+        "answer": "[[f:1¦8]][[mat:5 & -2 & 1 ;; -2 & 4 & -2 ;; 1 & -2 & 5]]",
+        "steps": [
+          "det(A) = 2(3 · 2 - 1 · 1) - 1(1 · 2 - 1 · 0) + 0 = 2 · 5 - 2 = 8。[1M]",
+          "餘因子矩陣 C = [[mat:5 & -2 & 1 ;; -2 & 4 & -2 ;; 1 & -2 & 5]]（逐一計算九個 2 × 2 子行列式）。[2M]",
+          "因 C 對稱，故 adj(A) = C[[sup:T]] = [[mat:5 & -2 & 1 ;; -2 & 4 & -2 ;; 1 & -2 & 5]]。[1M]",
+          "A[[sup:-1]] = [[f:1¦8]]adj(A) = [[f:1¦8]][[mat:5 & -2 & 1 ;; -2 & 4 & -2 ;; 1 & -2 & 5]]。[1M]",
+          "驗算 A A[[sup:-1]]：例如第 1 列第 1 行為 [[f:1¦8]](2 · 5 + 1 · (-2) + 0 · 1) = [[f:8¦8]] = 1，其餘非主對角元均為 0，故 A A[[sup:-1]] = I[[sub:3]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 1 & 0 ;; 1 & 3 & 1 ;; 0 & 1 & 2]]. Compute det(A) and adj(A), hence write down A[[sup:-1]], and verify that A A[[sup:-1]] = I[[sub:3]].",
+        "options": null,
+        "answer": "[[f:1¦8]][[mat:5 & -2 & 1 ;; -2 & 4 & -2 ;; 1 & -2 & 5]]",
+        "steps": [
+          "det(A) = 2(3 · 2 - 1 · 1) - 1(1 · 2 - 1 · 0) + 0 = 2 · 5 - 2 = 8. [1M]",
+          "The cofactor matrix is C = [[mat:5 & -2 & 1 ;; -2 & 4 & -2 ;; 1 & -2 & 5]] (computing each of the nine 2 × 2 minors). [2M]",
+          "Since C is symmetric, adj(A) = C[[sup:T]] = [[mat:5 & -2 & 1 ;; -2 & 4 & -2 ;; 1 & -2 & 5]]. [1M]",
+          "A[[sup:-1]] = [[f:1¦8]]adj(A) = [[f:1¦8]][[mat:5 & -2 & 1 ;; -2 & 4 & -2 ;; 1 & -2 & 5]]. [1M]",
+          "Verification: for example the (1,1)-entry of A A[[sup:-1]] is [[f:1¦8]](2 · 5 + 1 · (-2) + 0 · 1) = [[f:8¦8]] = 1, and all off-diagonal entries are 0, so A A[[sup:-1]] = I[[sub:3]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X3.2-1",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.2",
+      "tags": [
+        "M2X3.2"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 1 ;; 0 & 1]]，B = [[mat:3 & 5 ;; 1 & 2]]。若 AX = B，求 X。",
+        "options": {
+          "A": "X = [[mat:2 & 3 ;; 1 & 2]]",
+          "B": "X = [[mat:3 & 2 ;; 1 & 1]]",
+          "C": "X = [[mat:1 & 2 ;; 2 & 3]]",
+          "D": "X = [[mat:2 & 1 ;; 3 & 2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由 AX = B，左乘 A[[sup:-1]] 得 X = A[[sup:-1]]B（不可右乘）。[1M]",
+          "A[[sup:-1]] = [[mat:1 & -1 ;; 0 & 1]]，故 X = A[[sup:-1]]B = [[mat:2 & 3 ;; 1 & 2]]，選 A。[1A]"
+        ],
+        "common_trap": "B：右乘 A[[sup:-1]] 得 BA[[sup:-1]]，左乘右乘方向混淆。；C：取正確答案的轉置矩陣。；D：行向量順序顛倒。",
+        "distractor_notes": {
+          "B": "右乘 A[[sup:-1]] 得 BA[[sup:-1]]，左乘右乘方向混淆。",
+          "C": "取正確答案的轉置矩陣。",
+          "D": "行向量順序顛倒。"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 1 ;; 0 & 1]] and B = [[mat:3 & 5 ;; 1 & 2]]. If AX = B, find X.",
+        "options": {
+          "A": "X = [[mat:2 & 3 ;; 1 & 2]]",
+          "B": "X = [[mat:3 & 2 ;; 1 & 1]]",
+          "C": "X = [[mat:1 & 2 ;; 2 & 3]]",
+          "D": "X = [[mat:2 & 1 ;; 3 & 2]]"
+        },
+        "answer": "A",
+        "steps": [
+          "From AX = B, left-multiplying by A[[sup:-1]] gives X = A[[sup:-1]]B (not right-multiplying). [1M]",
+          "A[[sup:-1]] = [[mat:1 & -1 ;; 0 & 1]], so X = A[[sup:-1]]B = [[mat:2 & 3 ;; 1 & 2]]; choose A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X3.2-2",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.2",
+      "tags": [
+        "M2X3.2"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "承上題之 A 與 B。若 YA = B，求 Y。",
+        "options": {
+          "A": "Y = [[mat:2 & 3 ;; 1 & 2]]",
+          "B": "Y = [[mat:3 & 2 ;; 1 & 1]]",
+          "C": "Y = [[mat:1 & 1 ;; 3 & 2]]",
+          "D": "Y = [[mat:3 & 1 ;; 2 & 1]]"
+        },
+        "answer": "B",
+        "steps": [
+          "由 YA = B，右乘 A[[sup:-1]] 得 Y = BA[[sup:-1]]（不可左乘）。[1M]",
+          "Y = BA[[sup:-1]] = [[mat:3 & 2 ;; 1 & 1]]，選 B。[1A]"
+        ],
+        "common_trap": "A：左乘 A[[sup:-1]] 得 A[[sup:-1]]B，方向相反。；C：取正確答案的轉置矩陣。；D：列元素順序顛倒。",
+        "distractor_notes": {
+          "A": "左乘 A[[sup:-1]] 得 A[[sup:-1]]B，方向相反。",
+          "C": "取正確答案的轉置矩陣。",
+          "D": "列元素順序顛倒。"
+        }
+      },
+      "emi": {
+        "stem": "Using the same A and B as above. If YA = B, find Y.",
+        "options": {
+          "A": "Y = [[mat:2 & 3 ;; 1 & 2]]",
+          "B": "Y = [[mat:3 & 2 ;; 1 & 1]]",
+          "C": "Y = [[mat:1 & 1 ;; 3 & 2]]",
+          "D": "Y = [[mat:3 & 1 ;; 2 & 1]]"
+        },
+        "answer": "B",
+        "steps": [
+          "From YA = B, right-multiplying by A[[sup:-1]] gives Y = BA[[sup:-1]] (not left-multiplying). [1M]",
+          "Y = BA[[sup:-1]] = [[mat:3 & 2 ;; 1 & 1]]; choose B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X3.2-3",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.2",
+      "tags": [
+        "M2X3.2"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 1 ;; 0 & 1]]，B = [[mat:1 & 0 ;; 1 & 1]]，C = [[mat:5 & 3 ;; 2 & 1]]。若 AXB = C，求 X。",
+        "options": {
+          "A": "X = [[mat:3 & 2 ;; 2 & 1]]",
+          "B": "X = [[mat:1 & 1 ;; 1 & 2]]",
+          "C": "X = [[mat:1 & 2 ;; 1 & 1]]",
+          "D": "X = [[mat:2 & 3 ;; 1 & 1]]"
+        },
+        "answer": "C",
+        "steps": [
+          "由 AXB = C，左乘 A[[sup:-1]] 並右乘 B[[sup:-1]] 得 X = A[[sup:-1]]CB[[sup:-1]]。[1M]",
+          "計算得 A[[sup:-1]]C = [[mat:3 & 2 ;; 2 & 1]]，再乘 B[[sup:-1]] 得 X = [[mat:1 & 2 ;; 1 & 1]]，選 C。[1A]"
+        ],
+        "common_trap": "A：只左乘 A[[sup:-1]] 得 A[[sup:-1]]C，漏乘 B[[sup:-1]]。；B：正確答案的行向量順序顛倒。；D：只右乘 B[[sup:-1]] 得 CB[[sup:-1]]，漏乘 A[[sup:-1]]。",
+        "distractor_notes": {
+          "A": "只左乘 A[[sup:-1]] 得 A[[sup:-1]]C，漏乘 B[[sup:-1]]。",
+          "B": "正確答案的行向量順序顛倒。",
+          "D": "只右乘 B[[sup:-1]] 得 CB[[sup:-1]]，漏乘 A[[sup:-1]]。"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 1 ;; 0 & 1]], B = [[mat:1 & 0 ;; 1 & 1]] and C = [[mat:5 & 3 ;; 2 & 1]]. If AXB = C, find X.",
+        "options": {
+          "A": "X = [[mat:3 & 2 ;; 2 & 1]]",
+          "B": "X = [[mat:1 & 1 ;; 1 & 2]]",
+          "C": "X = [[mat:1 & 2 ;; 1 & 1]]",
+          "D": "X = [[mat:2 & 3 ;; 1 & 1]]"
+        },
+        "answer": "C",
+        "steps": [
+          "From AXB = C, left-multiplying by A[[sup:-1]] and right-multiplying by B[[sup:-1]] gives X = A[[sup:-1]]CB[[sup:-1]]. [1M]",
+          "Computing A[[sup:-1]]C = [[mat:3 & 2 ;; 2 & 1]], then multiplying by B[[sup:-1]] gives X = [[mat:1 & 2 ;; 1 & 1]]; choose C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X3.2-4",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.2",
+      "tags": [
+        "M2X3.2"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 1 ;; 1 & 1]]，B = [[mat:3 & 2 ;; 2 & 1]]。解矩陣方程 AX = B，並寫出 X。",
+        "options": null,
+        "answer": "X = [[mat:1 & 1 ;; 1 & 0]]",
+        "steps": [
+          "由 AX = B，左乘 A[[sup:-1]] 得 X = A[[sup:-1]]B。[1M]",
+          "det A = 2·1 - 1·1 = 1，故 A[[sup:-1]] = [[mat:1 & -1 ;; -1 & 2]]。[1M]",
+          "故 X = A[[sup:-1]]B = [[mat:1 & 1 ;; 1 & 0]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 1 ;; 1 & 1]] and B = [[mat:3 & 2 ;; 2 & 1]]. Solve the matrix equation AX = B and write down X.",
+        "options": null,
+        "answer": "X = [[mat:1 & 1 ;; 1 & 0]]",
+        "steps": [
+          "From AX = B, left-multiplying by A[[sup:-1]] gives X = A[[sup:-1]]B. [1M]",
+          "det A = 2·1 - 1·1 = 1, so A[[sup:-1]] = [[mat:1 & -1 ;; -1 & 2]]. [1M]",
+          "Hence X = A[[sup:-1]]B = [[mat:1 & 1 ;; 1 & 0]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X3.2-5",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.2",
+      "tags": [
+        "M2X3.2"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 3 ;; 1 & 2]]，B = [[mat:1 & 2 ;; 3 & 4]]。解矩陣方程 XA = B，並解釋為何須右乘而非左乘 A[[sup:-1]]。",
+        "options": null,
+        "answer": "X = [[mat:0 & 1 ;; 2 & -1]]",
+        "steps": [
+          "由 XA = B，因 A 在 X 右側，須右乘 A[[sup:-1]]（左乘無法消去 A），得 X = BA[[sup:-1]]。[1M]",
+          "det A = 4 - 3 = 1，故 A[[sup:-1]] = [[mat:2 & -3 ;; -1 & 2]]。[1M]",
+          "X = BA[[sup:-1]] = [[mat:1 & 2 ;; 3 & 4]][[mat:2 & -3 ;; -1 & 2]] = [[mat:0 & 1 ;; 2 & -1]]。[1M]",
+          "驗算 XA = [[mat:1 & 2 ;; 3 & 4]] = B，正確。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 3 ;; 1 & 2]] and B = [[mat:1 & 2 ;; 3 & 4]]. Solve the matrix equation XA = B, and explain why one must right-multiply rather than left-multiply by A[[sup:-1]].",
+        "options": null,
+        "answer": "X = [[mat:0 & 1 ;; 2 & -1]]",
+        "steps": [
+          "From XA = B, since A sits to the right of X, one must right-multiply by A[[sup:-1]] (left-multiplying would not cancel A), giving X = BA[[sup:-1]]. [1M]",
+          "det A = 4 - 3 = 1, so A[[sup:-1]] = [[mat:2 & -3 ;; -1 & 2]]. [1M]",
+          "X = BA[[sup:-1]] = [[mat:1 & 2 ;; 3 & 4]][[mat:2 & -3 ;; -1 & 2]] = [[mat:0 & 1 ;; 2 & -1]]. [1M]",
+          "Check: XA = [[mat:1 & 2 ;; 3 & 4]] = B, correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X3.2-6",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.2",
+      "tags": [
+        "M2X3.2"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 1 ;; 1 & 1]]，B = [[mat:1 & 1 ;; 0 & 1]]，C = [[mat:4 & 5 ;; 2 & 3]]。解矩陣方程 AXB = C。",
+        "options": null,
+        "answer": "X = [[mat:2 & 0 ;; 0 & 1]]",
+        "steps": [
+          "由 AXB = C，左乘 A[[sup:-1]] 並右乘 B[[sup:-1]] 得 X = A[[sup:-1]]CB[[sup:-1]]。[1M]",
+          "det A = 1，A[[sup:-1]] = [[mat:1 & -1 ;; -1 & 2]]；det B = 1，B[[sup:-1]] = [[mat:1 & -1 ;; 0 & 1]]。[1M]",
+          "A[[sup:-1]]C = [[mat:1 & -1 ;; -1 & 2]][[mat:4 & 5 ;; 2 & 3]] = [[mat:2 & 2 ;; 0 & 1]]。[1M]",
+          "X = (A[[sup:-1]]C)B[[sup:-1]] = [[mat:2 & 2 ;; 0 & 1]][[mat:1 & -1 ;; 0 & 1]] = [[mat:2 & 0 ;; 0 & 1]]。[1M]",
+          "驗算 AXB = C 成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 1 ;; 1 & 1]], B = [[mat:1 & 1 ;; 0 & 1]] and C = [[mat:4 & 5 ;; 2 & 3]]. Solve the matrix equation AXB = C.",
+        "options": null,
+        "answer": "X = [[mat:2 & 0 ;; 0 & 1]]",
+        "steps": [
+          "From AXB = C, left-multiplying by A[[sup:-1]] and right-multiplying by B[[sup:-1]] gives X = A[[sup:-1]]CB[[sup:-1]]. [1M]",
+          "det A = 1, A[[sup:-1]] = [[mat:1 & -1 ;; -1 & 2]]; det B = 1, B[[sup:-1]] = [[mat:1 & -1 ;; 0 & 1]]. [1M]",
+          "A[[sup:-1]]C = [[mat:1 & -1 ;; -1 & 2]][[mat:4 & 5 ;; 2 & 3]] = [[mat:2 & 2 ;; 0 & 1]]. [1M]",
+          "X = (A[[sup:-1]]C)B[[sup:-1]] = [[mat:2 & 2 ;; 0 & 1]][[mat:1 & -1 ;; 0 & 1]] = [[mat:2 & 0 ;; 0 & 1]]. [1M]",
+          "Check: AXB = C holds. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X3.2-7",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.2",
+      "tags": [
+        "M2X3.2"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 1 ;; 1 & 1]]，B = [[mat:1 & 1 ;; 0 & 1]]，C = [[mat:5 & 3 ;; 3 & 2]]。\n(a) 求 A[[sup:-1]] 及 B[[sup:-1]]。\n(b) 解矩陣方程 AXB = C。\n(c) 解釋為何必須左乘 A[[sup:-1]] 且右乘 B[[sup:-1]]，而不可反序。",
+        "options": null,
+        "answer": "X = [[mat:2 & -1 ;; 1 & 0]]",
+        "steps": [
+          "(a) det A = 2·1 - 1·1 = 1，故 A[[sup:-1]] = [[mat:1 & -1 ;; -1 & 2]]。[1M]",
+          "det B = 1，故 B[[sup:-1]] = [[mat:1 & -1 ;; 0 & 1]]。[1M]",
+          "(b) 由 AXB = C，左乘 A[[sup:-1]] 並右乘 B[[sup:-1]] 得 X = A[[sup:-1]]CB[[sup:-1]]。[1M]",
+          "A[[sup:-1]]C = [[mat:1 & -1 ;; -1 & 2]][[mat:5 & 3 ;; 3 & 2]] = [[mat:2 & 1 ;; 1 & 1]]。[1M]",
+          "X = (A[[sup:-1]]C)B[[sup:-1]] = [[mat:2 & 1 ;; 1 & 1]][[mat:1 & -1 ;; 0 & 1]] = [[mat:2 & -1 ;; 1 & 0]]。[1A]",
+          "(c) 因 A 在 X 左側、B 在 X 右側，分別左乘 A[[sup:-1]]、右乘 B[[sup:-1]] 才可消去；若反序則 A、B 不能與各自的逆矩陣相鄰相消。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 1 ;; 1 & 1]], B = [[mat:1 & 1 ;; 0 & 1]] and C = [[mat:5 & 3 ;; 3 & 2]].\n(a) Find A[[sup:-1]] and B[[sup:-1]].\n(b) Solve the matrix equation AXB = C.\n(c) Explain why one must left-multiply by A[[sup:-1]] and right-multiply by B[[sup:-1]], and not in reverse order.",
+        "options": null,
+        "answer": "X = [[mat:2 & -1 ;; 1 & 0]]",
+        "steps": [
+          "(a) det A = 2·1 - 1·1 = 1, so A[[sup:-1]] = [[mat:1 & -1 ;; -1 & 2]]. [1M]",
+          "det B = 1, so B[[sup:-1]] = [[mat:1 & -1 ;; 0 & 1]]. [1M]",
+          "(b) From AXB = C, left-multiplying by A[[sup:-1]] and right-multiplying by B[[sup:-1]] gives X = A[[sup:-1]]CB[[sup:-1]]. [1M]",
+          "A[[sup:-1]]C = [[mat:1 & -1 ;; -1 & 2]][[mat:5 & 3 ;; 3 & 2]] = [[mat:2 & 1 ;; 1 & 1]]. [1M]",
+          "X = (A[[sup:-1]]C)B[[sup:-1]] = [[mat:2 & 1 ;; 1 & 1]][[mat:1 & -1 ;; 0 & 1]] = [[mat:2 & -1 ;; 1 & 0]]. [1A]",
+          "(c) Since A is to the left of X and B to its right, one must left-multiply by A[[sup:-1]] and right-multiply by B[[sup:-1]] respectively to cancel them; reversing the order would prevent A and B from sitting adjacent to their inverses. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X3.3-1",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.3",
+      "tags": [
+        "M2X3.3"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A=[[mat:4 & 1 ;; 2 & 3]] 及 P=[[mat:1 & 1 ;; 1 & -2]]，已知 P[[sup:-1]]AP=diag(5,2)。求 A[[sup:2]]。",
+        "options": {
+          "A": "[[mat:18 & 7 ;; 14 & 11]]",
+          "B": "[[mat:18 & 7 ;; 7 & 11]]",
+          "C": "[[mat:25 & 0 ;; 0 & 4]]",
+          "D": "[[mat:16 & 7 ;; 14 & 9]]"
+        },
+        "answer": "A",
+        "steps": [
+          "由 A=PDP[[sup:-1]] 得 A[[sup:2]]=PD[[sup:2]]P[[sup:-1]]，其中 D=diag(5,2)。 [1M]",
+          "故 D[[sup:2]]=diag(25,4)，計算得 A[[sup:2]]=[[mat:18 & 7 ;; 14 & 11]]，選 A。 [1A]"
+        ],
+        "common_trap": "B：誤將 (2,1) 元素寫成與 (1,2) 相同（對稱錯誤）；C：只取 D[[sup:2]] 而漏乘 P 與 P[[sup:-1]]；D：對角元素誤用 A 的對角元素平方",
+        "distractor_notes": {
+          "B": "誤將 (2,1) 元素寫成與 (1,2) 相同（對稱錯誤）",
+          "C": "只取 D[[sup:2]] 而漏乘 P 與 P[[sup:-1]]",
+          "D": "對角元素誤用 A 的對角元素平方"
+        }
+      },
+      "emi": {
+        "stem": "Let A=[[mat:4 & 1 ;; 2 & 3]] and P=[[mat:1 & 1 ;; 1 & -2]], where P[[sup:-1]]AP=diag(5,2). Find A[[sup:2]].",
+        "options": {
+          "A": "[[mat:18 & 7 ;; 14 & 11]]",
+          "B": "[[mat:18 & 7 ;; 7 & 11]]",
+          "C": "[[mat:25 & 0 ;; 0 & 4]]",
+          "D": "[[mat:16 & 7 ;; 14 & 9]]"
+        },
+        "answer": "A",
+        "steps": [
+          "Since A=PDP[[sup:-1]], we have A[[sup:2]]=PD[[sup:2]]P[[sup:-1]] with D=diag(5,2). [1M]",
+          "Thus D[[sup:2]]=diag(25,4) and A[[sup:2]]=[[mat:18 & 7 ;; 14 & 11]], so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X3.3-2",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.3",
+      "tags": [
+        "M2X3.3"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A=[[mat:2 & 1 ;; 1 & 2]] 及 P=[[mat:1 & 1 ;; 1 & -1]]，求 P[[sup:-1]]AP。",
+        "options": {
+          "A": "[[mat:1 & 0 ;; 0 & 3]]",
+          "B": "[[mat:3 & 0 ;; 0 & 1]]",
+          "C": "[[mat:3 & 1 ;; 0 & 1]]",
+          "D": "[[mat:2 & 0 ;; 0 & 2]]"
+        },
+        "answer": "B",
+        "steps": [
+          "因 det P=-2，P[[sup:-1]]=[[mat:[[f:1¦2]] & [[f:1¦2]] ;; [[f:1¦2]] & -[[f:1¦2]]]]，計算得 P[[sup:-1]]AP=diag(3,1)。 [1M]",
+          "故選 B。 [1A]"
+        ],
+        "common_trap": "A：特徵值順序調換（與 P 的行向量順序對應相反）；C：誤以為 P[[sup:-1]]AP 僅為上三角而非對角；D：誤用跡數除以 2 作為特徵值",
+        "distractor_notes": {
+          "A": "特徵值順序調換（與 P 的行向量順序對應相反）",
+          "C": "誤以為 P[[sup:-1]]AP 僅為上三角而非對角",
+          "D": "誤用跡數除以 2 作為特徵值"
+        }
+      },
+      "emi": {
+        "stem": "For A=[[mat:2 & 1 ;; 1 & 2]] and P=[[mat:1 & 1 ;; 1 & -1]], determine P[[sup:-1]]AP.",
+        "options": {
+          "A": "[[mat:1 & 0 ;; 0 & 3]]",
+          "B": "[[mat:3 & 0 ;; 0 & 1]]",
+          "C": "[[mat:3 & 1 ;; 0 & 1]]",
+          "D": "[[mat:2 & 0 ;; 0 & 2]]"
+        },
+        "answer": "B",
+        "steps": [
+          "Since det P=-2, P[[sup:-1]]=[[mat:[[f:1¦2]] & [[f:1¦2]] ;; [[f:1¦2]] & -[[f:1¦2]]]], giving P[[sup:-1]]AP=diag(3,1). [1M]",
+          "Hence B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X3.3-3",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.3",
+      "tags": [
+        "M2X3.3"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A=[[mat:5 & -2 ;; 6 & -2]]、P=[[mat:2 & 1 ;; 3 & 2]]，且 P[[sup:-1]]AP=diag(2,1)。求 A[[sup:3]]。",
+        "options": {
+          "A": "[[mat:29 & -14 ;; -42 & 20]]",
+          "B": "[[mat:35 & 18 ;; 54 & 28]]",
+          "C": "[[mat:29 & -14 ;; 42 & -20]]",
+          "D": "[[mat:29 & -12 ;; 42 & -20]]"
+        },
+        "answer": "C",
+        "steps": [
+          "由 P[[sup:-1]]AP=diag(2,1) 得 A[[sup:3]]=PD[[sup:3]]P[[sup:-1]]，D[[sup:3]]=diag(8,1)。 [1M]",
+          "計算得 A[[sup:3]]=[[mat:29 & -14 ;; 42 & -20]]，選 C。 [1A]"
+        ],
+        "common_trap": "A：第二列元素符號全部取反；B：誤以 P 代替 P[[sup:-1]] 進行相似變換；D：(1,2) 元素於乘法中漏加一項",
+        "distractor_notes": {
+          "A": "第二列元素符號全部取反",
+          "B": "誤以 P 代替 P[[sup:-1]] 進行相似變換",
+          "D": "(1,2) 元素於乘法中漏加一項"
+        }
+      },
+      "emi": {
+        "stem": "Given A=[[mat:5 & -2 ;; 6 & -2]], P=[[mat:2 & 1 ;; 3 & 2]] with P[[sup:-1]]AP=diag(2,1). Compute A[[sup:3]].",
+        "options": {
+          "A": "[[mat:29 & -14 ;; -42 & 20]]",
+          "B": "[[mat:35 & 18 ;; 54 & 28]]",
+          "C": "[[mat:29 & -14 ;; 42 & -20]]",
+          "D": "[[mat:29 & -12 ;; 42 & -20]]"
+        },
+        "answer": "C",
+        "steps": [
+          "From P[[sup:-1]]AP=diag(2,1), A[[sup:3]]=PD[[sup:3]]P[[sup:-1]] with D[[sup:3]]=diag(8,1). [1M]",
+          "This yields A[[sup:3]]=[[mat:29 & -14 ;; 42 & -20]], so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2X3.3-4",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.3",
+      "tags": [
+        "M2X3.3"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A=[[mat:0 & 1 ;; 2 & 1]] 及 P=[[mat:1 & 1 ;; 2 & -1]]。證明 P[[sup:-1]]AP=diag(2,-1)，並由此求 A[[sup:n]]。",
+        "options": null,
+        "answer": "A[[sup:n]]=[[f:1¦3]][[mat:2[[sup:n]]+2(-1)[[sup:n]] & 2[[sup:n]]-(-1)[[sup:n]] ;; 2[[sup:n+1]]-2(-1)[[sup:n]] & 2[[sup:n+1]]+(-1)[[sup:n]]]]",
+        "steps": [
+          "det P=-3，故 P[[sup:-1]]=[[mat:[[f:1¦3]] & [[f:1¦3]] ;; [[f:2¦3]] & -[[f:1¦3]]]]。 [1M]",
+          "計算 P[[sup:-1]]AP=diag(2,-1)，得證。 [1M]",
+          "故 A[[sup:n]]=PD[[sup:n]]P[[sup:-1]]=[[mat:1 & 1 ;; 2 & -1]][[mat:2[[sup:n]] & 0 ;; 0 & (-1)[[sup:n]]]][[mat:[[f:1¦3]] & [[f:1¦3]] ;; [[f:2¦3]] & -[[f:1¦3]]]]。 [1M]",
+          "化簡得 A[[sup:n]]=[[f:1¦3]][[mat:2[[sup:n]]+2(-1)[[sup:n]] & 2[[sup:n]]-(-1)[[sup:n]] ;; 2[[sup:n+1]]-2(-1)[[sup:n]] & 2[[sup:n+1]]+(-1)[[sup:n]]]]。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A=[[mat:0 & 1 ;; 2 & 1]] and P=[[mat:1 & 1 ;; 2 & -1]]. Show that P[[sup:-1]]AP=diag(2,-1), and hence express A[[sup:n]] in terms of n.",
+        "options": null,
+        "answer": "A[[sup:n]]=[[f:1¦3]][[mat:2[[sup:n]]+2(-1)[[sup:n]] & 2[[sup:n]]-(-1)[[sup:n]] ;; 2[[sup:n+1]]-2(-1)[[sup:n]] & 2[[sup:n+1]]+(-1)[[sup:n]]]]",
+        "steps": [
+          "det P=-3, so P[[sup:-1]]=[[mat:[[f:1¦3]] & [[f:1¦3]] ;; [[f:2¦3]] & -[[f:1¦3]]]]. [1M]",
+          "Computing P[[sup:-1]]AP=diag(2,-1), as required. [1M]",
+          "Hence A[[sup:n]]=PD[[sup:n]]P[[sup:-1]]=[[mat:1 & 1 ;; 2 & -1]][[mat:2[[sup:n]] & 0 ;; 0 & (-1)[[sup:n]]]][[mat:[[f:1¦3]] & [[f:1¦3]] ;; [[f:2¦3]] & -[[f:1¦3]]]]. [1M]",
+          "Simplifying, A[[sup:n]]=[[f:1¦3]][[mat:2[[sup:n]]+2(-1)[[sup:n]] & 2[[sup:n]]-(-1)[[sup:n]] ;; 2[[sup:n+1]]-2(-1)[[sup:n]] & 2[[sup:n+1]]+(-1)[[sup:n]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X3.3-5",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.3",
+      "tags": [
+        "M2X3.3"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A=[[mat:2 & 1 ;; -1 & 4]] 及 P=[[mat:1 & 0 ;; 1 & 1]]。證明 P[[sup:-1]]AP=[[mat:3 & 1 ;; 0 & 3]] 為上三角矩陣，並由此求 A[[sup:n]]。",
+        "options": null,
+        "answer": "A[[sup:n]]=[[mat:3[[sup:n-1]](3-n) & n 3[[sup:n-1]] ;; -n 3[[sup:n-1]] & 3[[sup:n-1]](n+3)]]",
+        "steps": [
+          "det P=1，故 P[[sup:-1]]=[[mat:1 & 0 ;; -1 & 1]]。 [1M]",
+          "計算 P[[sup:-1]]AP=[[mat:3 & 1 ;; 0 & 3]]，為上三角矩陣。 [1M]",
+          "記 J=[[mat:3 & 1 ;; 0 & 3]]=3I+N，其中 N=[[mat:0 & 1 ;; 0 & 0]] 且 N[[sup:2]]=0。 [1M]",
+          "故 J[[sup:n]]=[[mat:3[[sup:n]] & n·3[[sup:n-1]] ;; 0 & 3[[sup:n]]]]。 [1M]",
+          "A[[sup:n]]=PJ[[sup:n]]P[[sup:-1]]=[[mat:3[[sup:n-1]](3-n) & n 3[[sup:n-1]] ;; -n 3[[sup:n-1]] & 3[[sup:n-1]](n+3)]]。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given A=[[mat:2 & 1 ;; -1 & 4]] and P=[[mat:1 & 0 ;; 1 & 1]], verify that P[[sup:-1]]AP=[[mat:3 & 1 ;; 0 & 3]], an upper triangular matrix. Hence find A[[sup:n]].",
+        "options": null,
+        "answer": "A[[sup:n]]=[[mat:3[[sup:n-1]](3-n) & n 3[[sup:n-1]] ;; -n 3[[sup:n-1]] & 3[[sup:n-1]](n+3)]]",
+        "steps": [
+          "det P=1, so P[[sup:-1]]=[[mat:1 & 0 ;; -1 & 1]]. [1M]",
+          "Computing P[[sup:-1]]AP=[[mat:3 & 1 ;; 0 & 3]], which is upper triangular. [1M]",
+          "Write J=[[mat:3 & 1 ;; 0 & 3]]=3I+N, where N=[[mat:0 & 1 ;; 0 & 0]] and N[[sup:2]]=0. [1M]",
+          "Hence J[[sup:n]]=[[mat:3[[sup:n]] & n·3[[sup:n-1]] ;; 0 & 3[[sup:n]]]]. [1M]",
+          "A[[sup:n]]=PJ[[sup:n]]P[[sup:-1]]=[[mat:3[[sup:n-1]](3-n) & n 3[[sup:n-1]] ;; -n 3[[sup:n-1]] & 3[[sup:n-1]](n+3)]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X3.3-6",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.3",
+      "tags": [
+        "M2X3.3"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A=[[mat:1 & 0 & 0 ;; 0 & 2 & 1 ;; 0 & 1 & 2]] 及 P=[[mat:1 & 0 & 0 ;; 0 & 1 & 1 ;; 0 & -1 & 1]]。證明 P[[sup:-1]]AP 為對角矩陣，並由此求 A[[sup:n]]。",
+        "options": null,
+        "answer": "A[[sup:n]]=[[mat:1 & 0 & 0 ;; 0 & [[f:1+3[[sup:n]]¦2]] & [[f:3[[sup:n]]-1¦2]] ;; 0 & [[f:3[[sup:n]]-1¦2]] & [[f:1+3[[sup:n]]¦2]]]]",
+        "steps": [
+          "det P=2，故 P[[sup:-1]]=[[mat:1 & 0 & 0 ;; 0 & [[f:1¦2]] & -[[f:1¦2]] ;; 0 & [[f:1¦2]] & [[f:1¦2]]]]。 [1M]",
+          "計算得 P[[sup:-1]]AP=diag(1,1,3)。 [1M]",
+          "故 A[[sup:n]]=PD[[sup:n]]P[[sup:-1]]，其中 D[[sup:n]]=diag(1,1,3[[sup:n]])。 [1M]",
+          "計算 D[[sup:n]]P[[sup:-1]]=[[mat:1 & 0 & 0 ;; 0 & [[f:1¦2]] & -[[f:1¦2]] ;; 0 & [[f:3[[sup:n]]¦2]] & [[f:3[[sup:n]]¦2]]]]。 [1M]",
+          "左乘 P 得 A[[sup:n]]=P(D[[sup:n]]P[[sup:-1]])。 [1M]",
+          "A[[sup:n]]=[[mat:1 & 0 & 0 ;; 0 & [[f:1+3[[sup:n]]¦2]] & [[f:3[[sup:n]]-1¦2]] ;; 0 & [[f:3[[sup:n]]-1¦2]] & [[f:1+3[[sup:n]]¦2]]]]。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A=[[mat:1 & 0 & 0 ;; 0 & 2 & 1 ;; 0 & 1 & 2]] and P=[[mat:1 & 0 & 0 ;; 0 & 1 & 1 ;; 0 & -1 & 1]]. Verify that P[[sup:-1]]AP is diagonal and deduce A[[sup:n]].",
+        "options": null,
+        "answer": "A[[sup:n]]=[[mat:1 & 0 & 0 ;; 0 & [[f:1+3[[sup:n]]¦2]] & [[f:3[[sup:n]]-1¦2]] ;; 0 & [[f:3[[sup:n]]-1¦2]] & [[f:1+3[[sup:n]]¦2]]]]",
+        "steps": [
+          "det P=2, so P[[sup:-1]]=[[mat:1 & 0 & 0 ;; 0 & [[f:1¦2]] & -[[f:1¦2]] ;; 0 & [[f:1¦2]] & [[f:1¦2]]]]. [1M]",
+          "Computing gives P[[sup:-1]]AP=diag(1,1,3). [1M]",
+          "Hence A[[sup:n]]=PD[[sup:n]]P[[sup:-1]], where D[[sup:n]]=diag(1,1,3[[sup:n]]). [1M]",
+          "Compute D[[sup:n]]P[[sup:-1]]=[[mat:1 & 0 & 0 ;; 0 & [[f:1¦2]] & -[[f:1¦2]] ;; 0 & [[f:3[[sup:n]]¦2]] & [[f:3[[sup:n]]¦2]]]]. [1M]",
+          "Left-multiplying by P gives A[[sup:n]]=P(D[[sup:n]]P[[sup:-1]]). [1M]",
+          "A[[sup:n]]=[[mat:1 & 0 & 0 ;; 0 & [[f:1+3[[sup:n]]¦2]] & [[f:3[[sup:n]]-1¦2]] ;; 0 & [[f:3[[sup:n]]-1¦2]] & [[f:1+3[[sup:n]]¦2]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2X3.3-7",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "l4_micro",
+      "subtopic": "M2X3.3",
+      "tags": [
+        "M2X3.3"
+      ],
+      "l3_tab_id": "M2MAT-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A=[[mat:1 & 2 ;; 2 & 1]]。已知 3 為 A 的特徵值。(a) 求 A 的另一特徵值及每個特徵值對應的特徵向量。(b) 構造矩陣 P 使 P[[sup:-1]]AP 為對角矩陣並加以驗證。(c) 由此求 A[[sup:n]]。",
+        "options": null,
+        "answer": "A[[sup:n]]=[[f:1¦2]][[mat:3[[sup:n]]+(-1)[[sup:n]] & 3[[sup:n]]-(-1)[[sup:n]] ;; 3[[sup:n]]-(-1)[[sup:n]] & 3[[sup:n]]+(-1)[[sup:n]]]]",
+        "steps": [
+          "tr(A)=2，故另一特徵值 λ[[sub:2]]=2-3=-1。 [1M]",
+          "解 (A+I)[[b:v]]=0 得 λ[[sub:2]]=-1 的特徵向量 (1,-1)；解 (A-3I)[[b:v]]=0 得 λ[[sub:1]]=3 的特徵向量 (1,1)。 [1M]",
+          "取 P=[[mat:1 & 1 ;; 1 & -1]]，則 P[[sup:-1]]=[[mat:[[f:1¦2]] & [[f:1¦2]] ;; [[f:1¦2]] & -[[f:1¦2]]]]。 [1M]",
+          "驗證得 P[[sup:-1]]AP=diag(3,-1)。 [1M]",
+          "故 A[[sup:n]]=PD[[sup:n]]P[[sup:-1]]，其中 D[[sup:n]]=diag(3[[sup:n]],(-1)[[sup:n]])。 [1M]",
+          "A[[sup:n]]=[[f:1¦2]][[mat:3[[sup:n]]+(-1)[[sup:n]] & 3[[sup:n]]-(-1)[[sup:n]] ;; 3[[sup:n]]-(-1)[[sup:n]] & 3[[sup:n]]+(-1)[[sup:n]]]]。 [1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider A=[[mat:1 & 2 ;; 2 & 1]]. It is given that 3 is an eigenvalue of A. (a) Find the other eigenvalue and an eigenvector for each eigenvalue. (b) Form a matrix P such that P[[sup:-1]]AP is diagonal and verify it. (c) Hence find A[[sup:n]].",
+        "options": null,
+        "answer": "A[[sup:n]]=[[f:1¦2]][[mat:3[[sup:n]]+(-1)[[sup:n]] & 3[[sup:n]]-(-1)[[sup:n]] ;; 3[[sup:n]]-(-1)[[sup:n]] & 3[[sup:n]]+(-1)[[sup:n]]]]",
+        "steps": [
+          "tr(A)=2, so the other eigenvalue is λ[[sub:2]]=2-3=-1. [1M]",
+          "Solving (A+I)[[b:v]]=0 gives the eigenvector (1,-1) for λ[[sub:2]]=-1; solving (A-3I)[[b:v]]=0 gives (1,1) for λ[[sub:1]]=3. [1M]",
+          "Take P=[[mat:1 & 1 ;; 1 & -1]], so P[[sup:-1]]=[[mat:[[f:1¦2]] & [[f:1¦2]] ;; [[f:1¦2]] & -[[f:1¦2]]]]. [1M]",
+          "Verification gives P[[sup:-1]]AP=diag(3,-1). [1M]",
+          "Hence A[[sup:n]]=PD[[sup:n]]P[[sup:-1]], where D[[sup:n]]=diag(3[[sup:n]],(-1)[[sup:n]]). [1M]",
+          "A[[sup:n]]=[[f:1¦2]][[mat:3[[sup:n]]+(-1)[[sup:n]] & 3[[sup:n]]-(-1)[[sup:n]] ;; 3[[sup:n]]-(-1)[[sup:n]] & 3[[sup:n]]+(-1)[[sup:n]]]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MAT-INT-1",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T1",
+      "tags": [
+        "M2MAT-T1",
+        "M2MAT-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:3 & -1 ;; 4 & 2]] 及 B = [[mat:1 & 0 & 2 ;; 0 & 2 & 1 ;; 3 & 0 & 0]]。求 det(A) + det(B)。",
+        "options": {
+          "A": "-2",
+          "B": "2",
+          "C": "22",
+          "D": "-22"
+        },
+        "answer": "A",
+        "steps": [
+          "det(A) = 3 · 2 - (-1) · 4 = 6 + 4 = 10。[1M]",
+          "沿 B 的第二行展開：det(B) = 2 · (-1)[[sup:2+2]] · det[[mat:1 & 2 ;; 3 & 0]] = 2(0 - 6) = -12，故 det(A) + det(B) = 10 + (-12) = -2，選 A。[1A]"
+        ],
+        "common_trap": "B：det(B) 的符號取反；C：誤將 det(B) 視為 +12；D：誤將 det(A) 視為 -10",
+        "distractor_notes": {
+          "B": "det(B) 的符號取反",
+          "C": "誤將 det(B) 視為 +12",
+          "D": "誤將 det(A) 視為 -10"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:3 & -1 ;; 4 & 2]] and B = [[mat:1 & 0 & 2 ;; 0 & 2 & 1 ;; 3 & 0 & 0]]. Find det(A) + det(B).",
+        "options": {
+          "A": "-2",
+          "B": "2",
+          "C": "22",
+          "D": "-22"
+        },
+        "answer": "A",
+        "steps": [
+          "det(A) = 3 · 2 - (-1) · 4 = 6 + 4 = 10. [1M]",
+          "Expanding B along the second row: det(B) = 2 · (-1)[[sup:2+2]] · det[[mat:1 & 2 ;; 3 & 0]] = 2(0 - 6) = -12, so det(A) + det(B) = 10 + (-12) = -2, hence A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2MAT-INT-2",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T1",
+      "tags": [
+        "M2MAT-T1",
+        "M2MAT-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求所有實數 k 使矩陣 [[mat:k & 2 ;; 8 & k]] 不可逆。",
+        "options": {
+          "A": "k = 2 或 k = -2",
+          "B": "k = 4 或 k = -4",
+          "C": "k = 4",
+          "D": "k = 0"
+        },
+        "answer": "B",
+        "steps": [
+          "不可逆等價於行列式為零：k · k - 2 · 8 = k[[sup:2]] - 16 = 0。[1M]",
+          "解得 k = ± 4，選 B。[1A]"
+        ],
+        "common_trap": "A：誤將 k[[sup:2]] = 16 寫成 k[[sup:2]] = 4；C：只取正根而忽略負根；D：誤認常數項為零",
+        "distractor_notes": {
+          "A": "誤將 k[[sup:2]] = 16 寫成 k[[sup:2]] = 4",
+          "C": "只取正根而忽略負根",
+          "D": "誤認常數項為零"
+        }
+      },
+      "emi": {
+        "stem": "Find all real values of k for which the matrix [[mat:k & 2 ;; 8 & k]] is not invertible.",
+        "options": {
+          "A": "k = 2 or k = -2",
+          "B": "k = 4 or k = -4",
+          "C": "k = 4",
+          "D": "k = 0"
+        },
+        "answer": "B",
+        "steps": [
+          "Not invertible iff the determinant is zero: k · k - 2 · 8 = k[[sup:2]] - 16 = 0. [1M]",
+          "Hence k = ± 4, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MAT-INT-3",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T1",
+      "tags": [
+        "M2MAT-T1",
+        "M2MAT-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 1 ;; 5 & 3]]。\n(a) 求 det(A)。\n(b) 由此寫出 A[[sup:-1]]。",
+        "options": null,
+        "answer": "(a) det(A) = 1; (b) A[[sup:-1]] = (3, -1; -5, 2)",
+        "steps": [
+          "det(A) = 2 · 3 - 1 · 5 = 6 - 5 = 1。[1M]",
+          "交換主對角元並對副對角元變號：A[[sup:-1]] = [[mat:3 & -1 ;; -5 & 2]]。[1M]",
+          "因 det(A) = 1，無需除以行列式，故 A[[sup:-1]] = [[mat:3 & -1 ;; -5 & 2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 1 ;; 5 & 3]].\n(a) Find det(A).\n(b) Hence write down A[[sup:-1]].",
+        "options": null,
+        "answer": "(a) det(A) = 1; (b) A[[sup:-1]] = (3, -1; -5, 2)",
+        "steps": [
+          "det(A) = 2 · 3 - 1 · 5 = 6 - 5 = 1. [1M]",
+          "Swap the main diagonal entries and negate the off-diagonal entries: A[[sup:-1]] = [[mat:3 & -1 ;; -5 & 2]]. [1M]",
+          "Since det(A) = 1, no division is needed, so A[[sup:-1]] = [[mat:3 & -1 ;; -5 & 2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2MAT-INT-4",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T1",
+      "tags": [
+        "M2MAT-T1",
+        "M2MAT-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 M = [[mat:1 & 2 & 0 ;; 0 & 3 & -1 ;; 2 & 0 & 4]]。\n(a) 沿第一行展開求 det(M)。\n(b) 由此判斷 M 是否奇異。",
+        "options": null,
+        "answer": "det(M) = 8; M is not singular",
+        "steps": [
+          "沿第一行展開：det(M) = 1 · det[[mat:3 & -1 ;; 0 & 4]] - 2 · det[[mat:0 & -1 ;; 2 & 4]] + 0 · det[[mat:0 & 3 ;; 2 & 0]]。[1M]",
+          "計算各二階行列式：det[[mat:3 & -1 ;; 0 & 4]] = 12，det[[mat:0 & -1 ;; 2 & 4]] = 0 - (-2) = 2。[1M]",
+          "故 det(M) = 1 · 12 - 2 · 2 + 0 = 8。[1M]",
+          "因 det(M) = 8 ≠ 0，故 M 非奇異（可逆）。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let M = [[mat:1 & 2 & 0 ;; 0 & 3 & -1 ;; 2 & 0 & 4]].\n(a) Expand along the first row to find det(M).\n(b) Hence determine whether M is singular.",
+        "options": null,
+        "answer": "det(M) = 8; M is not singular",
+        "steps": [
+          "Expanding along the first row: det(M) = 1 · det[[mat:3 & -1 ;; 0 & 4]] - 2 · det[[mat:0 & -1 ;; 2 & 4]] + 0 · det[[mat:0 & 3 ;; 2 & 0]]. [1M]",
+          "Compute each minor: det[[mat:3 & -1 ;; 0 & 4]] = 12 and det[[mat:0 & -1 ;; 2 & 4]] = 0 - (-2) = 2. [1M]",
+          "Hence det(M) = 1 · 12 - 2 · 2 + 0 = 8. [1M]",
+          "Since det(M) = 8 ≠ 0, M is non-singular (invertible). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2MAT-INT-5",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T2",
+      "tags": [
+        "M2MAT-T2",
+        "M2MAT-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "以克拉瑪法則解下列線性方程組：\n[[cases:x + y + z = 6 ;; 2x - y + z = 3 ;; x + 2y - z = 2]]",
+        "options": null,
+        "answer": "x = 1, y = 2, z = 3",
+        "steps": [
+          "係數矩陣 A = [[mat:1 & 1 & 1 ;; 2 & -1 & 1 ;; 1 & 2 & -1]]，沿第一行展開得 det(A) = 1(1-2) - 1(-2-1) + 1(4+1) = -1 + 3 + 5 = 7。[1M]",
+          "以常數行 [[mat:6 ;; 3 ;; 2]] 替換第一行得 A[[sub:1]]，det(A[[sub:1]]) = 7，故 x = det(A[[sub:1]])/det(A) = 7/7 = 1。[1M]",
+          "替換第二行得 A[[sub:2]]，det(A[[sub:2]]) = 14，故 y = 14/7 = 2。[1M]",
+          "替換第三行得 A[[sub:3]]，det(A[[sub:3]]) = 21，故 z = 21/7 = 3。[1M]",
+          "驗算：1+2+3=6，2-2+3=3，1+4-3=2，三式皆成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Use Cramer's rule to solve the following system of linear equations:\n[[cases:x + y + z = 6 ;; 2x - y + z = 3 ;; x + 2y - z = 2]]",
+        "options": null,
+        "answer": "x = 1, y = 2, z = 3",
+        "steps": [
+          "The coefficient matrix is A = [[mat:1 & 1 & 1 ;; 2 & -1 & 1 ;; 1 & 2 & -1]]; expanding along the first row gives det(A) = 1(1-2) - 1(-2-1) + 1(4+1) = -1 + 3 + 5 = 7. [1M]",
+          "Replacing the first column by [[mat:6 ;; 3 ;; 2]] gives A[[sub:1]] with det(A[[sub:1]]) = 7, so x = det(A[[sub:1]])/det(A) = 7/7 = 1. [1M]",
+          "Replacing the second column gives A[[sub:2]] with det(A[[sub:2]]) = 14, so y = 14/7 = 2. [1M]",
+          "Replacing the third column gives A[[sub:3]] with det(A[[sub:3]]) = 21, so z = 21/7 = 3. [1M]",
+          "Check: 1+2+3=6, 2-2+3=3, 1+4-3=2; all three hold. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2MAT-INT-6",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T1",
+      "tags": [
+        "M2MAT-T1",
+        "M2MAT-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 2 ;; 3 & 4]] 及 B = [[mat:2 & 0 ;; 1 & 5]]。\n(a) 求 det(A) 與 det(B)。\n(b) 求 AB 並計算 det(AB)。\n(c) 驗證 det(AB) = det(A) · det(B)。",
+        "options": null,
+        "answer": "det(A) = -2; det(B) = 10; AB = (4, 10; 10, 20); det(AB) = -20 = det(A)det(B)",
+        "steps": [
+          "det(A) = 1 · 4 - 2 · 3 = 4 - 6 = -2。[1M]",
+          "det(B) = 2 · 5 - 0 · 1 = 10。[1M]",
+          "AB = [[mat:1 · 2 + 2 · 1 & 1 · 0 + 2 · 5 ;; 3 · 2 + 4 · 1 & 3 · 0 + 4 · 5]] = [[mat:4 & 10 ;; 10 & 20]]。[1M]",
+          "det(AB) = 4 · 20 - 10 · 10 = 80 - 100 = -20。[1M]",
+          "det(A) · det(B) = (-2)(10) = -20。[1M]",
+          "因 det(AB) = det(A) · det(B) = -20，行列式的乘積性質成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 2 ;; 3 & 4]] and B = [[mat:2 & 0 ;; 1 & 5]].\n(a) Find det(A) and det(B).\n(b) Find AB and compute det(AB).\n(c) Verify that det(AB) = det(A) · det(B).",
+        "options": null,
+        "answer": "det(A) = -2; det(B) = 10; AB = (4, 10; 10, 20); det(AB) = -20 = det(A)det(B)",
+        "steps": [
+          "det(A) = 1 · 4 - 2 · 3 = 4 - 6 = -2. [1M]",
+          "det(B) = 2 · 5 - 0 · 1 = 10. [1M]",
+          "AB = [[mat:1 · 2 + 2 · 1 & 1 · 0 + 2 · 5 ;; 3 · 2 + 4 · 1 & 3 · 0 + 4 · 5]] = [[mat:4 & 10 ;; 10 & 20]]. [1M]",
+          "det(AB) = 4 · 20 - 10 · 10 = 80 - 100 = -20. [1M]",
+          "det(A) · det(B) = (-2)(10) = -20. [1M]",
+          "Since det(AB) = det(A) · det(B) = -20, the multiplicative property of determinants holds. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2MAT-INT-7",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T1",
+      "tags": [
+        "M2MAT-T1",
+        "M2MAT-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:3 & -2 ;; 1 & 4]] 及 B = [[mat:1 & 2 & 3 ;; 2 & 1 & 0 ;; 3 & 0 & 1]]。\n(a) 求 det(A)。\n(b) 沿 B 的第二行展開求 det(B)。\n(c) 由此判斷 A 與 B 是否奇異。",
+        "options": null,
+        "answer": "det(A) = 14; det(B) = -12; both A and B are non-singular",
+        "steps": [
+          "det(A) = 3 · 4 - (-2) · 1 = 12 + 2 = 14。[1M]",
+          "沿 B 第二行展開：det(B) = -2 · det[[mat:2 & 3 ;; 0 & 1]] + 1 · det[[mat:1 & 3 ;; 3 & 1]] - 0 · det[[mat:1 & 2 ;; 3 & 0]]。[1M]",
+          "各二階子行列式：det[[mat:2 & 3 ;; 0 & 1]] = 2，det[[mat:1 & 3 ;; 3 & 1]] = 1 - 9 = -8。[1M]",
+          "故 det(B) = -2 · 2 + 1 · (-8) = -4 - 8 = -12。[1M]",
+          "det(A) = 14 ≠ 0 且 det(B) = -12 ≠ 0。[1M]",
+          "因此 A 與 B 皆非奇異（均可逆）。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:3 & -2 ;; 1 & 4]] and B = [[mat:1 & 2 & 3 ;; 2 & 1 & 0 ;; 3 & 0 & 1]].\n(a) Find det(A).\n(b) Expand along the second row of B to find det(B).\n(c) Hence determine whether A and B are singular.",
+        "options": null,
+        "answer": "det(A) = 14; det(B) = -12; both A and B are non-singular",
+        "steps": [
+          "det(A) = 3 · 4 - (-2) · 1 = 12 + 2 = 14. [1M]",
+          "Expanding along the second row of B: det(B) = -2 · det[[mat:2 & 3 ;; 0 & 1]] + 1 · det[[mat:1 & 3 ;; 3 & 1]] - 0 · det[[mat:1 & 2 ;; 3 & 0]]. [1M]",
+          "The minors are det[[mat:2 & 3 ;; 0 & 1]] = 2 and det[[mat:1 & 3 ;; 3 & 1]] = 1 - 9 = -8. [1M]",
+          "Hence det(B) = -2 · 2 + 1 · (-8) = -4 - 8 = -12. [1M]",
+          "det(A) = 14 ≠ 0 and det(B) = -12 ≠ 0. [1M]",
+          "Therefore both A and B are non-singular (invertible). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2MAT-INT-8",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T2",
+      "tags": [
+        "M2MAT-T2",
+        "M2MAT-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "long",
+      "difficulty": "challenge",
+      "marks": 7,
+      "est_minutes": 9,
+      "grade_hint": "S5-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮含參數 λ 的線性方程組：\n[[cases:x + y + z = 1 ;; 2x + 3y + z = 2 ;; x + y + λ z = 3]]\n(a) 寫出係數矩陣 A 並以 λ 表示 det(A)。\n(b) 求 λ 的值使方程組無唯一解。\n(c) 當 λ = 5 時，以克拉瑪法則求解。",
+        "options": null,
+        "answer": "(a) det(A) = lambda - 1; (b) lambda = 1; (c) x = 0, y = 1/2, z = 1/2",
+        "steps": [
+          "係數矩陣 A = [[mat:1 & 1 & 1 ;; 2 & 3 & 1 ;; 1 & 1 & λ]]，沿第一行展開：det(A) = 1(3λ - 1) - 1(2λ - 1) + 1(2 - 3)。[1M]",
+          "化簡：det(A) = (3λ - 1) - (2λ - 1) + (-1) = λ - 1。[1M]",
+          "無唯一解的條件為 det(A) = 0，即 λ - 1 = 0，故 λ = 1。[1M]",
+          "當 λ = 5 時 det(A) = 4 ≠ 0，可應用克拉瑪法則。[1M]",
+          "計算各分子行列式得 det(A[[sub:1]]) = 0、det(A[[sub:2]]) = 2、det(A[[sub:3]]) = 2。[1M]",
+          "故 x = 0/4 = 0，y = 2/4 = [[f:1¦2]]，z = 2/4 = [[f:1¦2]]。[1M]",
+          "驗算：0 + [[f:1¦2]] + [[f:1¦2]] = 1，0 + [[f:3¦2]] + [[f:1¦2]] = 2，0 + [[f:1¦2]] + [[f:5¦2]] = 3，三式皆成立。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the system with parameter λ:\n[[cases:x + y + z = 1 ;; 2x + 3y + z = 2 ;; x + y + λ z = 3]]\n(a) Write down the coefficient matrix A and express det(A) in terms of λ.\n(b) Find the value of λ for which the system has no unique solution.\n(c) When λ = 5, solve the system using Cramer's rule.",
+        "options": null,
+        "answer": "(a) det(A) = lambda - 1; (b) lambda = 1; (c) x = 0, y = 1/2, z = 1/2",
+        "steps": [
+          "The coefficient matrix is A = [[mat:1 & 1 & 1 ;; 2 & 3 & 1 ;; 1 & 1 & λ]]; expanding along the first row: det(A) = 1(3λ - 1) - 1(2λ - 1) + 1(2 - 3). [1M]",
+          "Simplifying: det(A) = (3λ - 1) - (2λ - 1) + (-1) = λ - 1. [1M]",
+          "No unique solution requires det(A) = 0, i.e. λ - 1 = 0, so λ = 1. [1M]",
+          "For λ = 5, det(A) = 4 ≠ 0, so Cramer's rule applies. [1M]",
+          "The numerator determinants are det(A[[sub:1]]) = 0, det(A[[sub:2]]) = 2, det(A[[sub:3]]) = 2. [1M]",
+          "Hence x = 0/4 = 0, y = 2/4 = [[f:1¦2]], z = 2/4 = [[f:1¦2]]. [1M]",
+          "Check: 0 + [[f:1¦2]] + [[f:1¦2]] = 1, 0 + [[f:3¦2]] + [[f:1¦2]] = 2, 0 + [[f:1¦2]] + [[f:5¦2]] = 3; all three hold. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2MAT-INT-9",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T1-01",
+      "tags": [
+        "M2MAT-T1-01",
+        "M2MAT-T2-01"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 2 ;; 3 & 4]]，B = [[mat:2 & 0 ;; 1 & 1]]。求 |AB| 的值。",
+        "options": {
+          "A": "-4",
+          "B": "4",
+          "C": "0",
+          "D": "2"
+        },
+        "answer": "A",
+        "steps": [
+          "先算 AB = [[mat:1· 2 + 2· 1 & 1· 0 + 2· 1 ;; 3· 2 + 4· 1 & 3· 0 + 4· 1]] = [[mat:4 & 2 ;; 10 & 4]]。[1M]",
+          "|AB| = (4)(4) - (2)(10) = 16 - 20 = -4，選 A。[1A]"
+        ],
+        "common_trap": "B：主對角線乘積之和誤為 16 + 20 而非相減；C：誤判 AB 之列向量線性相關而得 0；D：僅取 |A| = -2 之絕對值",
+        "distractor_notes": {
+          "B": "主對角線乘積之和誤為 16 + 20 而非相減",
+          "C": "誤判 AB 之列向量線性相關而得 0",
+          "D": "僅取 |A| = -2 之絕對值"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 2 ;; 3 & 4]] and B = [[mat:2 & 0 ;; 1 & 1]]. Find the value of |AB|.",
+        "options": {
+          "A": "-4",
+          "B": "4",
+          "C": "0",
+          "D": "2"
+        },
+        "answer": "A",
+        "steps": [
+          "First compute AB = [[mat:4 & 2 ;; 10 & 4]]. [1M]",
+          "|AB| = (4)(4) - (2)(10) = 16 - 20 = -4, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MAT-INT-10",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T2-02",
+      "tags": [
+        "M2MAT-T2-02",
+        "M2MAT-T3-01"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 1 ;; 5 & 3]]。(a) 求 |A|。(b) 寫出 A[[sup:-1]]，並驗證 |A|·|A[[sup:-1]]| = 1。",
+        "options": null,
+        "answer": "|A| = 1; A[[sup:-1]] = (3, -1; -5, 2); |A||A[[sup:-1]]| = 1",
+        "steps": [
+          "|A| = (2)(3) - (1)(5) = 6 - 5 = 1。[1M]",
+          "因 |A| ≠ 0，A[[sup:-1]] = [[f:1¦|A|]][[mat:3 & -1 ;; -5 & 2]] = [[mat:3 & -1 ;; -5 & 2]]。[1M]",
+          "|A[[sup:-1]]| = (3)(2) - (-1)(-5) = 6 - 5 = 1，故 |A|·|A[[sup:-1]]| = 1· 1 = 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 1 ;; 5 & 3]]. (a) Find |A|. (b) Write down A[[sup:-1]] and verify that |A|·|A[[sup:-1]]| = 1.",
+        "options": null,
+        "answer": "|A| = 1; A[[sup:-1]] = (3, -1; -5, 2); |A||A[[sup:-1]]| = 1",
+        "steps": [
+          "|A| = (2)(3) - (1)(5) = 6 - 5 = 1. [1M]",
+          "Since |A| ≠ 0, A[[sup:-1]] = [[f:1¦|A|]][[mat:3 & -1 ;; -5 & 2]] = [[mat:3 & -1 ;; -5 & 2]]. [1M]",
+          "|A[[sup:-1]]| = (3)(2) - (-1)(-5) = 6 - 5 = 1, so |A|·|A[[sup:-1]]| = 1· 1 = 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MAT-INT-11",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T1-01",
+      "tags": [
+        "M2MAT-T1-01",
+        "M2MAT-T3-01"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & 0 ;; 2 & 1]]，B = [[mat:2 & 1 ;; 1 & 1]]。求 (AB)[[sup:-1]]。",
+        "options": null,
+        "answer": "(AB)[[sup:-1]] = (3, -1; -5, 2)",
+        "steps": [
+          "AB = [[mat:1· 2 + 0· 1 & 1· 1 + 0· 1 ;; 2· 2 + 1· 1 & 2· 1 + 1· 1]] = [[mat:2 & 1 ;; 5 & 3]]。[1M]",
+          "|AB| = (2)(3) - (1)(5) = 6 - 5 = 1。[1M]",
+          "(AB)[[sup:-1]] = [[f:1¦1]][[mat:3 & -1 ;; -5 & 2]] = [[mat:3 & -1 ;; -5 & 2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & 0 ;; 2 & 1]] and B = [[mat:2 & 1 ;; 1 & 1]]. Find (AB)[[sup:-1]].",
+        "options": null,
+        "answer": "(AB)[[sup:-1]] = (3, -1; -5, 2)",
+        "steps": [
+          "AB = [[mat:2 & 1 ;; 5 & 3]]. [1M]",
+          "|AB| = (2)(3) - (1)(5) = 6 - 5 = 1. [1M]",
+          "(AB)[[sup:-1]] = [[f:1¦1]][[mat:3 & -1 ;; -5 & 2]] = [[mat:3 & -1 ;; -5 & 2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MAT-INT-12",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T1-02",
+      "tags": [
+        "M2MAT-T1-02",
+        "M2MAT-T2-01"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:1 & k ;; k & 4]]，其中 k 為實數。(a) 求 k 的所有值使 |A| = 0。(b) 取 k 為正值，驗證 A[[sup:2]] 為奇異矩陣。",
+        "options": null,
+        "answer": "k = 2 or k = -2; for k = 2, |A[[sup:2]]| = 0",
+        "steps": [
+          "|A| = (1)(4) - (k)(k) = 4 - k[[sup:2]]。[1M]",
+          "令 |A| = 0 得 k[[sup:2]] = 4，故 k = 2 或 k = -2。[1M]",
+          "取 k = 2，A = [[mat:1 & 2 ;; 2 & 4]]，A[[sup:2]] = [[mat:1+4 & 2+8 ;; 2+8 & 4+16]] = [[mat:5 & 10 ;; 10 & 20]]。[1M]",
+          "|A[[sup:2]]| = (5)(20) - (10)(10) = 100 - 100 = 0，故 A[[sup:2]] 為奇異矩陣。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:1 & k ;; k & 4]], where k is real. (a) Find all values of k such that |A| = 0. (b) Taking the positive value of k, verify that A[[sup:2]] is singular.",
+        "options": null,
+        "answer": "k = 2 or k = -2; for k = 2, |A[[sup:2]]| = 0",
+        "steps": [
+          "|A| = (1)(4) - (k)(k) = 4 - k[[sup:2]]. [1M]",
+          "Setting |A| = 0 gives k[[sup:2]] = 4, so k = 2 or k = -2. [1M]",
+          "Taking k = 2, A = [[mat:1 & 2 ;; 2 & 4]] and A[[sup:2]] = [[mat:5 & 10 ;; 10 & 20]]. [1M]",
+          "|A[[sup:2]]| = (5)(20) - (10)(10) = 100 - 100 = 0, so A[[sup:2]] is singular. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "M2MAT-INT-13",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T2-01",
+      "tags": [
+        "M2MAT-T2-01",
+        "M2MAT-T3-02"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "integrated",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:x & 2 ;; 3 & x]]。若 |A| = 10，求 x 的所有實根。",
+        "options": {
+          "A": "x = 4 或 x = -4",
+          "B": "x = [[r:6]] 或 x = -[[r:6]]",
+          "C": "x = [[r:10]] 或 x = -[[r:10]]",
+          "D": "x = 4"
+        },
+        "answer": "A",
+        "steps": [
+          "|A| = x[[sup:2]] - (2)(3) = x[[sup:2]] - 6。[1M]",
+          "令 x[[sup:2]] - 6 = 10 得 x[[sup:2]] = 16，故 x = 4 或 x = -4，選 A。[1A]"
+        ],
+        "common_trap": "B：誤令 |A| = 0 解 x[[sup:2]] = 6；C：誤將常數項 -6 寫成 0 後解 x[[sup:2]] = 10；D：漏掉負根 x = -4",
+        "distractor_notes": {
+          "B": "誤令 |A| = 0 解 x[[sup:2]] = 6",
+          "C": "誤將常數項 -6 寫成 0 後解 x[[sup:2]] = 10",
+          "D": "漏掉負根 x = -4"
+        }
+      },
+      "emi": {
+        "stem": "Let A = [[mat:x & 2 ;; 3 & x]]. If |A| = 10, find all real roots of x.",
+        "options": {
+          "A": "x = 4 or x = -4",
+          "B": "x = [[r:6]] or x = -[[r:6]]",
+          "C": "x = [[r:10]] or x = -[[r:10]]",
+          "D": "x = 4"
+        },
+        "answer": "A",
+        "steps": [
+          "|A| = x[[sup:2]] - (2)(3) = x[[sup:2]] - 6. [1M]",
+          "Setting x[[sup:2]] - 6 = 10 gives x[[sup:2]] = 16, so x = 4 or x = -4; A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MAT-INT-14",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T1-01",
+      "tags": [
+        "M2MAT-T1-01",
+        "M2MAT-T2-01",
+        "M2MAT-T3-01"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:2 & 1 ;; 1 & 2]]，[[b:b]] = [[mat:3 ;; 3]]。(a) 求 A[[sup:-1]]。(b) 解方程 A[[b:x]] = [[b:b]]。(c) 求 |A[[sup:2]] - I|。",
+        "options": null,
+        "answer": "A[[sup:-1]] = (1/3)(2, -1; -1, 2); x = (1, 1)[[sup:T]]; |A[[sup:2]] - I| = 0",
+        "steps": [
+          "|A| = (2)(2) - (1)(1) = 3。[1M]",
+          "A[[sup:-1]] = [[f:1¦3]][[mat:2 & -1 ;; -1 & 2]]。[1M]",
+          "[[b:x]] = A[[sup:-1]][[b:b]] = [[f:1¦3]][[mat:2 & -1 ;; -1 & 2]][[mat:3 ;; 3]] = [[f:1¦3]][[mat:6 - 3 ;; -3 + 6]] = [[mat:1 ;; 1]]。[1M]",
+          "A[[sup:2]] = [[mat:2· 2 + 1· 1 & 2· 1 + 1· 2 ;; 1· 2 + 2· 1 & 1· 1 + 2· 2]] = [[mat:5 & 4 ;; 4 & 5]]，故 A[[sup:2]] - I = [[mat:4 & 4 ;; 4 & 4]]。[1M]",
+          "|A[[sup:2]] - I| = (4)(4) - (4)(4) = 16 - 16 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:2 & 1 ;; 1 & 2]] and [[b:b]] = [[mat:3 ;; 3]]. (a) Find A[[sup:-1]]. (b) Solve A[[b:x]] = [[b:b]]. (c) Find |A[[sup:2]] - I|.",
+        "options": null,
+        "answer": "A[[sup:-1]] = (1/3)(2, -1; -1, 2); x = (1, 1)[[sup:T]]; |A[[sup:2]] - I| = 0",
+        "steps": [
+          "|A| = (2)(2) - (1)(1) = 3. [1M]",
+          "A[[sup:-1]] = [[f:1¦3]][[mat:2 & -1 ;; -1 & 2]]. [1M]",
+          "[[b:x]] = A[[sup:-1]][[b:b]] = [[f:1¦3]][[mat:2 & -1 ;; -1 & 2]][[mat:3 ;; 3]] = [[f:1¦3]][[mat:3 ;; 3]] = [[mat:1 ;; 1]]. [1M]",
+          "A[[sup:2]] = [[mat:5 & 4 ;; 4 & 5]], so A[[sup:2]] - I = [[mat:4 & 4 ;; 4 & 4]]. [1M]",
+          "|A[[sup:2]] - I| = (4)(4) - (4)(4) = 16 - 16 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "M2MAT-INT-15",
+      "unit_code": "M2_08_MATRICES_DET",
+      "track": "M2",
+      "pool_type": "integrated",
+      "subtopic": "M2MAT-T2-02",
+      "tags": [
+        "M2MAT-T2-02",
+        "M2MAT-T3-01"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 A = [[mat:a & b ;; c & d]]，其中 |A| = k 且 k ≠ 0。(a) 以 a, b, c, d, k 寫出 A[[sup:-1]]。(b) 證明 |2A[[sup:-1]]| = [[f:4¦k]]。",
+        "options": null,
+        "answer": "A[[sup:-1]] = (1/k)(d, -b; -c, a); |2A[[sup:-1]]| = 4/k",
+        "steps": [
+          "因 |A| = k ≠ 0，A[[sup:-1]] = [[f:1¦k]][[mat:d & -b ;; -c & a]]。[1M]",
+          "2A[[sup:-1]] = 2· A[[sup:-1]] = [[f:2¦k]][[mat:d & -b ;; -c & a]]。[1M]",
+          "對二階矩陣有 |λ M| = λ[[sup:2]]|M|，故 |2A[[sup:-1]]| = 2[[sup:2]]|A[[sup:-1]]| = 4|A[[sup:-1]]|。[1M]",
+          "由性質 |A[[sup:-1]]| = [[f:1¦|A|]] = [[f:1¦k]]。[1M]",
+          "|2A[[sup:-1]]| = 4· [[f:1¦k]] = [[f:4¦k]]，得證。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let A = [[mat:a & b ;; c & d]], where |A| = k and k ≠ 0. (a) Express A[[sup:-1]] in terms of a, b, c, d, k. (b) Prove that |2A[[sup:-1]]| = [[f:4¦k]].",
+        "options": null,
+        "answer": "A[[sup:-1]] = (1/k)(d, -b; -c, a); |2A[[sup:-1]]| = 4/k",
+        "steps": [
+          "Since |A| = k ≠ 0, A[[sup:-1]] = [[f:1¦k]][[mat:d & -b ;; -c & a]]. [1M]",
+          "2A[[sup:-1]] = 2· A[[sup:-1]] = [[f:2¦k]][[mat:d & -b ;; -c & a]]. [1M]",
+          "For a 2× 2 matrix, |λ M| = λ[[sup:2]]|M|, so |2A[[sup:-1]]| = 2[[sup:2]]|A[[sup:-1]]| = 4|A[[sup:-1]]|. [1M]",
+          "By the property |A[[sup:-1]]| = [[f:1¦|A|]] = [[f:1¦k]]. [1M]",
+          "|2A[[sup:-1]]| = 4· [[f:1¦k]] = [[f:4¦k]], as required. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    }
+  ]
+}

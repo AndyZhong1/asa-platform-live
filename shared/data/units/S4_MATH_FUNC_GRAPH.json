@@ -1,0 +1,3949 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T02:33:55+08:00",
+  "unit_code": "S4_MATH_FUNC_GRAPH",
+  "track": "Core",
+  "domain_zh": "數與代數",
+  "domain_en": "Number and Algebra",
+  "title_zh": "函數及其圖像",
+  "title_en": "Functions and Graphs",
+  "grade_range": [
+    "S4",
+    "S5"
+  ],
+  "status": "ready",
+  "question_count": 78,
+  "stats": {
+    "question_count": 78,
+    "cmi_count": 78,
+    "emi_count": 78,
+    "bilingual_count": 78,
+    "mc_count": 31,
+    "short_count": 30,
+    "long_count": 13,
+    "structured_count": 4,
+    "steps_cmi_count": 78,
+    "steps_emi_count": 78,
+    "trap_cmi_count": 31,
+    "trap_emi_count": 0,
+    "difficulty_counts": {
+      "basic": 27,
+      "challenge": 3,
+      "integrated": 14,
+      "standard": 34
+    }
+  },
+  "questions": [
+    {
+      "id": "FN1.1-1",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.1",
+      "tags": [
+        "FN1.1"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = 3x - 5，求 f(4) 的值。",
+        "options": {
+          "A": "7",
+          "B": "17",
+          "C": "-7",
+          "D": "12"
+        },
+        "answer": "A",
+        "steps": [
+          "代入 x = 4：f(4) = 3(4) - 5。[1M]",
+          "計算得 f(4) = 12 - 5 = 7，故選 A。[1A]"
+        ],
+        "common_trap": "B：錯把 3 × 4 + 5 計為 17，忽略了減號；C：把整體符號取反，得 -7；D：只算 3 × 4 = 12 而漏減 5",
+        "distractor_notes": {
+          "B": "錯把 3 × 4 + 5 計為 17，忽略了減號",
+          "C": "把整體符號取反，得 -7",
+          "D": "只算 3 × 4 = 12 而漏減 5"
+        }
+      },
+      "emi": {
+        "stem": "Given f(x) = 3x - 5, find the value of f(4).",
+        "options": {
+          "A": "7",
+          "B": "17",
+          "C": "-7",
+          "D": "12"
+        },
+        "answer": "A",
+        "steps": [
+          "Substitute x = 4: f(4) = 3(4) - 5. [1M]",
+          "Hence f(4) = 12 - 5 = 7, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.1-2",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.1",
+      "tags": [
+        "FN1.1"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = x[[sup:2]] + 2x，求 f(-3) 的值。",
+        "options": {
+          "A": "15",
+          "B": "-3",
+          "C": "9",
+          "D": "3"
+        },
+        "answer": "D",
+        "steps": [
+          "代入 x = -3：f(-3) = (-3)[[sup:2]] + 2(-3)。[1M]",
+          "計算得 f(-3) = 9 - 6 = 3，故選 D。[1A]"
+        ],
+        "common_trap": "A：把 2(-3) 誤算為 +6，得 9 + 6 = 15；B：錯寫 (-3)[[sup:2]] = -9，得 -9 + 6 = -3；C：只取 (-3)[[sup:2]] = 9 而漏加 2(-3) 一項",
+        "distractor_notes": {
+          "A": "把 2(-3) 誤算為 +6，得 9 + 6 = 15",
+          "B": "錯寫 (-3)[[sup:2]] = -9，得 -9 + 6 = -3",
+          "C": "只取 (-3)[[sup:2]] = 9 而漏加 2(-3) 一項"
+        }
+      },
+      "emi": {
+        "stem": "Given f(x) = x[[sup:2]] + 2x, find the value of f(-3).",
+        "options": {
+          "A": "15",
+          "B": "-3",
+          "C": "9",
+          "D": "3"
+        },
+        "answer": "D",
+        "steps": [
+          "Substitute x = -3: f(-3) = (-3)[[sup:2]] + 2(-3). [1M]",
+          "Hence f(-3) = 9 - 6 = 3, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.1-3",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.1",
+      "tags": [
+        "FN1.1"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = 2x[[sup:2]] - x + 1。若 ＄f(a) = 11＄，求 a 的所有可能值。",
+        "options": null,
+        "answer": "a = -2 or a = 5/2",
+        "steps": [
+          "由 ＄f(a) = 11＄ 列方程：2a[[sup:2]] - a + 1 = 11，即 2a[[sup:2]] - a - 10 = 0。[1M]",
+          "因式分解：(2a - 5)(a + 2) = 0。[1M]",
+          "故 a = [[f:5¦2]] 或 a = -2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = 2x[[sup:2]] - x + 1. If ＄f(a) = 11, find all possible values ofa.",
+        "options": null,
+        "answer": "a = -2 or a = 5/2",
+        "steps": [
+          "From ＄f(a) = 11:2a[[sup:2]] - a + 1 = 11, i.e.2a[[sup:2]] - a - 10 = 0. [1M]",
+          "Factorise: (2a - 5)(a + 2) = 0. [1M]",
+          "Hence a = [[f:5¦2]] or a = -2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.1-4",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.1",
+      "tags": [
+        "FN1.1"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = x[[sup:2]] - 3x，求 f(2x - 1) 化簡後的結果。",
+        "options": {
+          "A": "4x[[sup:2]] - 4x + 4",
+          "B": "4x[[sup:2]] - 10x + 4",
+          "C": "4x[[sup:2]] - 10x - 2",
+          "D": "4x[[sup:2]] + 10x + 4"
+        },
+        "answer": "B",
+        "steps": [
+          "代入得 f(2x - 1) = (2x - 1)[[sup:2]] - 3(2x - 1)。[1M]",
+          "展開並合併同類項：4x[[sup:2]] - 4x + 1 - 6x + 3 = 4x[[sup:2]] - 10x + 4，故選 B。[1A]"
+        ],
+        "common_trap": "A：展開 -3(2x - 1) 時漏乘 -3 · 2x，只算 -3 · (-1) = 3；C：常數項計算出錯，誤把 1 + 3 算成 -2；D：一次項符號取反，把 -10x 寫成 +10x",
+        "distractor_notes": {
+          "A": "展開 -3(2x - 1) 時漏乘 -3 · 2x，只算 -3 · (-1) = 3",
+          "C": "常數項計算出錯，誤把 1 + 3 算成 -2",
+          "D": "一次項符號取反，把 -10x 寫成 +10x"
+        }
+      },
+      "emi": {
+        "stem": "Given f(x) = x[[sup:2]] - 3x, find the simplified form of f(2x - 1).",
+        "options": {
+          "A": "4x[[sup:2]] - 4x + 4",
+          "B": "4x[[sup:2]] - 10x + 4",
+          "C": "4x[[sup:2]] - 10x - 2",
+          "D": "4x[[sup:2]] + 10x + 4"
+        },
+        "answer": "B",
+        "steps": [
+          "Substitute: f(2x - 1) = (2x - 1)[[sup:2]] - 3(2x - 1). [1M]",
+          "Expand and combine: 4x[[sup:2]] - 4x + 1 - 6x + 3 = 4x[[sup:2]] - 10x + 4, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.1-5",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.1",
+      "tags": [
+        "FN1.1"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = 2x - 1，化簡 f(x + 2) - f(x) 並寫出最簡結果。",
+        "options": null,
+        "answer": "f(x + 2) - f(x) = 4",
+        "steps": [
+          "求 f(x + 2) = 2(x + 2) - 1 = 2x + 3。[1M]",
+          "寫出 f(x) = 2x - 1。[1M]",
+          "相減得 f(x + 2) - f(x) = (2x + 3) - (2x - 1) = 2x + 3 - 2x + 1。[1M]",
+          "故 f(x + 2) - f(x) = 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = 2x - 1, simplify f(x + 2) - f(x) and state the result in simplest form.",
+        "options": null,
+        "answer": "f(x + 2) - f(x) = 4",
+        "steps": [
+          "Find f(x + 2) = 2(x + 2) - 1 = 2x + 3. [1M]",
+          "Write f(x) = 2x - 1. [1M]",
+          "Subtract: f(x + 2) - f(x) = (2x + 3) - (2x - 1) = 2x + 3 - 2x + 1. [1M]",
+          "Hence f(x + 2) - f(x) = 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.1-6",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.1",
+      "tags": [
+        "FN1.1"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 f(x) = x[[sup:2]] - 2x + 3，求 f(2x + 1) 並化簡至最簡形式。",
+        "options": null,
+        "answer": "f(2x + 1) = 4x[[sup:2]] + 2",
+        "steps": [
+          "代入得 f(2x + 1) = (2x + 1)[[sup:2]] - 2(2x + 1) + 3。[1M]",
+          "展開 (2x + 1)[[sup:2]] = 4x[[sup:2]] + 4x + 1。[1M]",
+          "合併各項：4x[[sup:2]] + 4x + 1 - 4x - 2 + 3 = 4x[[sup:2]] + (4x - 4x) + (1 - 2 + 3)。[1M]",
+          "故 f(2x + 1) = 4x[[sup:2]] + 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given f(x) = x[[sup:2]] - 2x + 3, find f(2x + 1) and simplify to its simplest form.",
+        "options": null,
+        "answer": "f(2x + 1) = 4x[[sup:2]] + 2",
+        "steps": [
+          "Substitute: f(2x + 1) = (2x + 1)[[sup:2]] - 2(2x + 1) + 3. [1M]",
+          "Expand (2x + 1)[[sup:2]] = 4x[[sup:2]] + 4x + 1. [1M]",
+          "Combine: 4x[[sup:2]] + 4x + 1 - 4x - 2 + 3 = 4x[[sup:2]] + (4x - 4x) + (1 - 2 + 3). [1M]",
+          "Hence f(2x + 1) = 4x[[sup:2]] + 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.1-7",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.1",
+      "tags": [
+        "FN1.1"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知函數 f(x) = x[[sup:2]] + 4x - 5。\n(a) 求 f(1) 的值。\n(b) 由此因式分解 f(x)，並解方程 f(x) = 0。",
+        "options": null,
+        "answer": "(a) f(1) = 0; (b) f(x) = (x - 1)(x + 5), x = 1 or x = -5",
+        "steps": [
+          "(a) 代入 x = 1：f(1) = 1[[sup:2]] + 4(1) - 5 = 1 + 4 - 5 = 0。[1M]",
+          "故 f(1) = 0。[1A]",
+          "(b) 因 f(1) = 0，故 (x - 1) 為 f(x) 的一個因式。[1M]",
+          "以長除或配方法得 f(x) = (x - 1)(x + 5)。[1M]",
+          "解 f(x) = 0：(x - 1)(x + 5) = 0。[1A]",
+          "故 x = 1 或 x = -5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given the function f(x) = x[[sup:2]] + 4x - 5.\n(a) Find the value of f(1).\n(b) Hence factorise f(x) and solve the equation f(x) = 0.",
+        "options": null,
+        "answer": "(a) f(1) = 0; (b) f(x) = (x - 1)(x + 5), x = 1 or x = -5",
+        "steps": [
+          "(a) Substitute x = 1: f(1) = 1[[sup:2]] + 4(1) - 5 = 1 + 4 - 5 = 0. [1M]",
+          "Hence f(1) = 0. [1A]",
+          "(b) Since f(1) = 0, (x - 1) is a factor of f(x). [1M]",
+          "By long division, f(x) = (x - 1)(x + 5). [1M]",
+          "Solve f(x) = 0: (x - 1)(x + 5) = 0. [1A]",
+          "Hence x = 1 or x = -5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.2-1",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.2",
+      "tags": [
+        "FN1.2"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "函數 f(x) = [[f:1¦x - 4]] 的定義域為何？",
+        "options": {
+          "A": "x ≠ 4",
+          "B": "x ≠ 0",
+          "C": "x ≠ -4",
+          "D": "所有實數"
+        },
+        "answer": "A",
+        "steps": [
+          "分母 x - 4 不得為零，故 x ≠ 4。[1M]",
+          "因此定義域為 x ≠ 4，選 A。[1A]"
+        ],
+        "common_trap": "B：誤令分子為零；C：符號寫反；D：忽略分母限制",
+        "distractor_notes": {
+          "B": "誤令分子為零",
+          "C": "符號寫反",
+          "D": "忽略分母限制"
+        }
+      },
+      "emi": {
+        "stem": "What is the domain of the function f(x) = [[f:1¦x - 4]]?",
+        "options": {
+          "A": "x ≠ 4",
+          "B": "x ≠ 0",
+          "C": "x ≠ -4",
+          "D": "All real numbers"
+        },
+        "answer": "A",
+        "steps": [
+          "The denominator x - 4 must not be zero, so x ≠ 4. [1M]",
+          "Hence the domain is x ≠ 4, and A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.2-2",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.2",
+      "tags": [
+        "FN1.2"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "函數 g(x) = [[r:3x + 9]] 的定義域為何？",
+        "options": {
+          "A": "x ≥ 3",
+          "B": "x ≥ 0",
+          "C": "x ≥ -3",
+          "D": "x > -3"
+        },
+        "answer": "C",
+        "steps": [
+          "根號內需非負：3x + 9 ≥ 0。[1M]",
+          "解得 x ≥ -3，選 C。[1A]"
+        ],
+        "common_trap": "A：誤以 9 ÷ 3 = 3 為下界；B：誤判常數項為零；D：誤用嚴格不等式，遺漏等號",
+        "distractor_notes": {
+          "A": "誤以 9 ÷ 3 = 3 為下界",
+          "B": "誤判常數項為零",
+          "D": "誤用嚴格不等式，遺漏等號"
+        }
+      },
+      "emi": {
+        "stem": "What is the domain of the function g(x) = [[r:3x + 9]]?",
+        "options": {
+          "A": "x ≥ 3",
+          "B": "x ≥ 0",
+          "C": "x ≥ -3",
+          "D": "x > -3"
+        },
+        "answer": "C",
+        "steps": [
+          "The expression under the square root must be non-negative: 3x + 9 ≥ 0. [1M]",
+          "Solving gives x ≥ -3, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.2-3",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.2",
+      "tags": [
+        "FN1.2"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "函數 f(x) = [[r:4 - x]] + 3 的值域為何？",
+        "options": {
+          "A": "y ≥ 3",
+          "B": "y ≥ 0",
+          "C": "y ≥ 4",
+          "D": "所有實數"
+        },
+        "answer": "A",
+        "steps": [
+          "在定義域內，根號 [[r:4 - x]] ≥ 0 恆成立。[1M]",
+          "故 f(x) = [[r:4 - x]] + 3 ≥ 0 + 3 = 3，即值域為 y ≥ 3，選 A。[1A]"
+        ],
+        "common_trap": "B：誤以根號下界 0 為值域下界，遺漏常數項；C：誤以根號內常數 4 為值域下界；D：忽略根號非負的限制",
+        "distractor_notes": {
+          "B": "誤以根號下界 0 為值域下界，遺漏常數項",
+          "C": "誤以根號內常數 4 為值域下界",
+          "D": "忽略根號非負的限制"
+        }
+      },
+      "emi": {
+        "stem": "What is the range of the function f(x) = [[r:4 - x]] + 3?",
+        "options": {
+          "A": "y ≥ 3",
+          "B": "y ≥ 0",
+          "C": "y ≥ 4",
+          "D": "All real numbers"
+        },
+        "answer": "A",
+        "steps": [
+          "Within the domain, the square root satisfies [[r:4 - x]] ≥ 0. [1M]",
+          "Hence f(x) = [[r:4 - x]] + 3 ≥ 0 + 3 = 3, so the range is y ≥ 3, and A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.2-4",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.2",
+      "tags": [
+        "FN1.2"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求函數 f(x) = [[r:5 - x]] + [[f:1¦x - 2]] 的定義域。",
+        "options": null,
+        "answer": "x <= 5 and x != 2",
+        "steps": [
+          "根號內非負：5 - x ≥ 0，得 x ≤ 5。[1M]",
+          "分母非零：x - 2 ≠ 0，得 x ≠ 2。[1M]",
+          "綜合得定義域為 x ≤ 5 且 x ≠ 2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the domain of the function f(x) = [[r:5 - x]] + [[f:1¦x - 2]].",
+        "options": null,
+        "answer": "x <= 5 and x != 2",
+        "steps": [
+          "The expression under the square root must be non-negative: 5 - x ≥ 0, giving x ≤ 5. [1M]",
+          "The denominator must be non-zero: x - 2 ≠ 0, giving x ≠ 2. [1M]",
+          "Combining, the domain is x ≤ 5 and x ≠ 2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "FN1.2-5",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.2",
+      "tags": [
+        "FN1.2"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮關係 x[[sup:2]] + y[[sup:2]] = 16。判斷它是否表示一個函數，並求 x 可取的範圍。",
+        "options": null,
+        "answer": "Not a function; -4 <= x <= 4",
+        "steps": [
+          "取 x = 0，得 y[[sup:2]] = 16，即 y = 4 或 y = -4，同一個 x 對應兩個 y 值。[1M]",
+          "由垂直線檢驗，鉛垂線 x = 0 與圖像交於兩點，故此關係不是函數。[1M]",
+          "要求 y 為實數，需 16 - x[[sup:2]] ≥ 0，即 x[[sup:2]] ≤ 16。[1M]",
+          "故 -4 ≤ x ≤ 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the relation x[[sup:2]] + y[[sup:2]] = 16. Determine whether it represents a function, and find the range of possible values of x.",
+        "options": null,
+        "answer": "Not a function; -4 <= x <= 4",
+        "steps": [
+          "For x = 0, we have y[[sup:2]] = 16, i.e. y = 4 or y = -4, so one x-value corresponds to two y-values. [1M]",
+          "By the vertical line test, the line x = 0 meets the graph at two points, so this relation is not a function. [1M]",
+          "For y to be real, 16 - x[[sup:2]] ≥ 0, i.e. x[[sup:2]] ≤ 16. [1M]",
+          "Hence -4 ≤ x ≤ 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "FN1.2-6",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.2",
+      "tags": [
+        "FN1.2"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "求函數 f(x) = [[r:x[[sup:2]] - 9]] 的定義域，並以不等式表示。",
+        "options": null,
+        "answer": "x <= -3 or x >= 3",
+        "steps": [
+          "根號內非負：x[[sup:2]] - 9 ≥ 0，即 (x - 3)(x + 3) ≥ 0。[1M]",
+          "臨界值為 x = 3 及 x = -3，以數線分區測試。[1M]",
+          "當 x ≤ -3 或 x ≥ 3 時乘積非負。[1M]",
+          "故定義域為 x ≤ -3 或 x ≥ 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Find the domain of the function f(x) = [[r:x[[sup:2]] - 9]], expressing the answer as an inequality.",
+        "options": null,
+        "answer": "x <= -3 or x >= 3",
+        "steps": [
+          "The expression under the square root must be non-negative: x[[sup:2]] - 9 ≥ 0, i.e. (x - 3)(x + 3) ≥ 0. [1M]",
+          "The critical values are x = 3 and x = -3; test the regions on a number line. [1M]",
+          "The product is non-negative when x ≤ -3 or x ≥ 3. [1M]",
+          "Hence the domain is x ≤ -3 or x ≥ 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.2-7",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.2",
+      "tags": [
+        "FN1.2"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:[[r:x + 4]]¦x - 1]]。\n(a) 求 f(x) 的定義域。\n(b) 判斷關係 y[[sup:2]] = 2x 是否表示一個函數，並解釋原因。",
+        "options": null,
+        "answer": "(a) x >= -4 and x != 1; (b) Not a function",
+        "steps": [
+          "(a) 根號內非負：x + 4 ≥ 0，得 x ≥ -4。[1M]",
+          "分母非零：x - 1 ≠ 0，得 x ≠ 1。[1M]",
+          "綜合得定義域為 x ≥ -4 且 x ≠ 1。[1A]",
+          "(b) 取 x = 2，則 y[[sup:2]] = 4，得 y = 2 或 y = -2。[1M]",
+          "同一個 x 值對應兩個不同的 y 值，不滿足函數的定義。[1M]",
+          "由垂直線檢驗，鉛垂線 x = 2 與圖像交於兩點，故 y[[sup:2]] = 2x 不是函數。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:[[r:x + 4]]¦x - 1]].\n(a) Find the domain of f(x).\n(b) Determine whether the relation y[[sup:2]] = 2x represents a function, and explain why.",
+        "options": null,
+        "answer": "(a) x >= -4 and x != 1; (b) Not a function",
+        "steps": [
+          "(a) The expression under the square root must be non-negative: x + 4 ≥ 0, giving x ≥ -4. [1M]",
+          "The denominator must be non-zero: x - 1 ≠ 0, giving x ≠ 1. [1M]",
+          "Combining, the domain is x ≥ -4 and x ≠ 1. [1A]",
+          "(b) Taking x = 2, we have y[[sup:2]] = 4, giving y = 2 or y = -2. [1M]",
+          "A single x-value corresponds to two distinct y-values, which violates the definition of a function. [1M]",
+          "By the vertical line test, the line x = 2 meets the graph at two points, so y[[sup:2]] = 2x is not a function. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "FN1.3-1",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.3",
+      "tags": [
+        "FN1.3"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知線性函數 f(x) = ax + b 滿足 f(3) = 11 及 f(7) = 23，求 f(10)。",
+        "options": {
+          "A": "32",
+          "B": "30",
+          "C": "33",
+          "D": "29"
+        },
+        "answer": "A",
+        "steps": [
+          "代入條件得 3a + b = 11 及 7a + b = 23。[1M]",
+          "兩式相減得 4a = 12，故 a = 3、b = 2，f(10) = 3 × 10 + 2 = 32，選 A。[1A]"
+        ],
+        "common_trap": "B：忽略截距 b，僅以斜率乘 10 得 30；C：截距 b 誤取為 3，得 33；D：截距符號錯誤取 b = -1，得 29",
+        "distractor_notes": {
+          "B": "忽略截距 b，僅以斜率乘 10 得 30",
+          "C": "截距 b 誤取為 3，得 33",
+          "D": "截距符號錯誤取 b = -1，得 29"
+        }
+      },
+      "emi": {
+        "stem": "A linear function f(x) = ax + b satisfies f(3) = 11 and f(7) = 23. Find f(10).",
+        "options": {
+          "A": "32",
+          "B": "30",
+          "C": "33",
+          "D": "29"
+        },
+        "answer": "A",
+        "steps": [
+          "Substituting gives 3a + b = 11 and 7a + b = 23. [1M]",
+          "Subtracting yields 4a = 12, so a = 3 and b = 2; f(10) = 3 × 10 + 2 = 32, hence A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.3-2",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.3",
+      "tags": [
+        "FN1.3"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = a - bx。若 f(2) = 9 且 f(5) = 3，則 f(8) 為何？",
+        "options": {
+          "A": "-1",
+          "B": "-3",
+          "C": "3",
+          "D": "-5"
+        },
+        "answer": "B",
+        "steps": [
+          "代入得 a - 2b = 9 及 a - 5b = 3，相減得 3b = 6，故 b = 2、a = 13。[1M]",
+          "因此 f(8) = 13 - 2 × 8 = -3，選 B。[1A]"
+        ],
+        "common_trap": "A：誤代 x = 7 得 -1；C：斜率 b 符號取反得 3；D：誤取 a = 11 得 -5",
+        "distractor_notes": {
+          "A": "誤代 x = 7 得 -1",
+          "C": "斜率 b 符號取反得 3",
+          "D": "誤取 a = 11 得 -5"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = a - bx. If f(2) = 9 and f(5) = 3, what is f(8)?",
+        "options": {
+          "A": "-1",
+          "B": "-3",
+          "C": "3",
+          "D": "-5"
+        },
+        "answer": "B",
+        "steps": [
+          "Substituting gives a - 2b = 9 and a - 5b = 3; subtracting gives 3b = 6, so b = 2 and a = 13. [1M]",
+          "Thus f(8) = 13 - 2 × 8 = -3, hence B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.3-3",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.3",
+      "tags": [
+        "FN1.3"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知函數 f(x) = ax + b 滿足 f(4) = 7 及 f(10) = 19。求 a、b 的值，並計算 f(13)。",
+        "options": null,
+        "answer": "a = 2, b = -1, f(13) = 25",
+        "steps": [
+          "代入條件得 4a + b = 7 及 10a + b = 19，相減得 6a = 12，故 a = 2。[1M]",
+          "代回得 b = 7 - 4 × 2 = -1。[1M]",
+          "因此 f(13) = 2 × 13 - 1 = 25。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The function f(x) = ax + b satisfies f(4) = 7 and f(10) = 19. Find the values of a and b, and hence evaluate f(13).",
+        "options": null,
+        "answer": "a = 2, b = -1, f(13) = 25",
+        "steps": [
+          "Substituting gives 4a + b = 7 and 10a + b = 19; subtracting gives 6a = 12, so a = 2. [1M]",
+          "Back-substituting gives b = 7 - 4 × 2 = -1. [1M]",
+          "Hence f(13) = 2 × 13 - 1 = 25. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.3-4",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.3",
+      "tags": [
+        "FN1.3"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:a¦x]] + b（x ≠ 0）。已知 f(2) = 7 及 f(4) = 5，求 f(8)。",
+        "options": {
+          "A": "1",
+          "B": "5",
+          "C": "4",
+          "D": "6"
+        },
+        "answer": "C",
+        "steps": [
+          "代入得 [[f:a¦2]] + b = 7 及 [[f:a¦4]] + b = 5，相減得 [[f:a¦4]] = 2，故 a = 8、b = 3。[1M]",
+          "因此 f(8) = [[f:8¦8]] + 3 = 4，選 C。[1A]"
+        ],
+        "common_trap": "A：忽略截距 b，僅算 [[f:a¦8]] = 1；B：誤回傳 f(4) 之值 5；D：誤取 b = 4，得 [[f:8¦8]] + 4 = 6",
+        "distractor_notes": {
+          "A": "忽略截距 b，僅算 [[f:a¦8]] = 1",
+          "B": "誤回傳 f(4) 之值 5",
+          "D": "誤取 b = 4，得 [[f:8¦8]] + 4 = 6"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:a¦x]] + b for x ≠ 0. Given f(2) = 7 and f(4) = 5, find f(8).",
+        "options": {
+          "A": "1",
+          "B": "5",
+          "C": "4",
+          "D": "6"
+        },
+        "answer": "C",
+        "steps": [
+          "Substituting gives [[f:a¦2]] + b = 7 and [[f:a¦4]] + b = 5; subtracting gives [[f:a¦4]] = 2, so a = 8 and b = 3. [1M]",
+          "Thus f(8) = [[f:8¦8]] + 3 = 4, hence C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.3-5",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.3",
+      "tags": [
+        "FN1.3"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知偶函數 f(x) = ax[[sup:2]] + b 滿足 f(2) = 9 及 f(4) = 33。求 a、b 的值，並計算 f(3)。",
+        "options": null,
+        "answer": "a = 2, b = 1, f(3) = 19",
+        "steps": [
+          "代入得 4a + b = 9 及 16a + b = 33。[1M]",
+          "兩式相減得 12a = 24，故 a = 2。[1M]",
+          "代回得 b = 9 - 4 × 2 = 1。[1M]",
+          "因此 f(3) = 2 × 3[[sup:2]] + 1 = 19。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "An even function f(x) = ax[[sup:2]] + b satisfies f(2) = 9 and f(4) = 33. Find the values of a and b, and hence evaluate f(3).",
+        "options": null,
+        "answer": "a = 2, b = 1, f(3) = 19",
+        "steps": [
+          "Substituting gives 4a + b = 9 and 16a + b = 33. [1M]",
+          "Subtracting yields 12a = 24, so a = 2. [1M]",
+          "Back-substituting gives b = 9 - 4 × 2 = 1. [1M]",
+          "Hence f(3) = 2 × 3[[sup:2]] + 1 = 19. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.3-6",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.3",
+      "tags": [
+        "FN1.3"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設線性函數 f(x) = mx + c。已知 f(3) - f(1) = 8 且 f(2) = 9。求 m 與 c 的值，並計算 f(5)。",
+        "options": null,
+        "answer": "m = 4, c = 1, f(5) = 21",
+        "steps": [
+          "由 f(3) - f(1) = (3m + c) - (m + c) = 2m = 8，故 m = 4。[1M]",
+          "代入 f(2) = 9 得 2 × 4 + c = 9。[1M]",
+          "解得 c = 1。[1M]",
+          "因此 f(x) = 4x + 1。[1M]",
+          "故 f(5) = 4 × 5 + 1 = 21。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = mx + c be a linear function. Given that f(3) - f(1) = 8 and f(2) = 9, find the values of m and c, and hence evaluate f(5).",
+        "options": null,
+        "answer": "m = 4, c = 1, f(5) = 21",
+        "steps": [
+          "Since f(3) - f(1) = (3m + c) - (m + c) = 2m = 8, we have m = 4. [1M]",
+          "Substituting into f(2) = 9 gives 2 × 4 + c = 9. [1M]",
+          "Solving gives c = 1. [1M]",
+          "Thus f(x) = 4x + 1. [1M]",
+          "Hence f(5) = 4 × 5 + 1 = 21. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN1.3-7",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN1.3",
+      "tags": [
+        "FN1.3"
+      ],
+      "l3_tab_id": "CPFN-T1",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = [[f:a¦x]] + b（x ≠ 0），且 f(1) = 10、f(5) = 6。\n(a) 求 a 與 b 的值。\n(b) 求 f(-5)。\n(c) 解方程 f(x) = 7。",
+        "options": null,
+        "answer": "(a) a = 5, b = 5; (b) f(-5) = 4; (c) x = 5/2",
+        "steps": [
+          "(a) 代入得 a + b = 10 及 [[f:a¦5]] + b = 6，相減得 [[f:4a¦5]] = 4，故 a = 5。[1M]",
+          "代回得 b = 5。[1A]",
+          "(b) f(-5) = [[f:5¦-5]] + 5 = -1 + 5 = 4。[1M]",
+          "故 f(-5) = 4。[1A]",
+          "(c) 由 [[f:5¦x]] + 5 = 7 得 [[f:5¦x]] = 2。[1M]",
+          "故 x = [[f:5¦2]]。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = [[f:a¦x]] + b for x ≠ 0, with f(1) = 10 and f(5) = 6.\n(a) Find the values of a and b.\n(b) Evaluate f(-5).\n(c) Solve the equation f(x) = 7.",
+        "options": null,
+        "answer": "(a) a = 5, b = 5; (b) f(-5) = 4; (c) x = 5/2",
+        "steps": [
+          "(a) Substituting gives a + b = 10 and [[f:a¦5]] + b = 6; subtracting gives [[f:4a¦5]] = 4, so a = 5. [1M]",
+          "Back-substituting gives b = 5. [1A]",
+          "(b) f(-5) = [[f:5¦-5]] + 5 = -1 + 5 = 4. [1M]",
+          "Hence f(-5) = 4. [1A]",
+          "(c) From [[f:5¦x]] + 5 = 7 we get [[f:5¦x]] = 2. [1M]",
+          "Hence x = [[f:5¦2]]. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.1-1",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.1",
+      "tags": [
+        "FN2.1"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "二次函數 y = ax[[sup:2]] + bx + c 的圖像開口向下，對稱軸為 x = 2，且 y 截距為負。下列何者正確描述 a、b、c 的正負？",
+        "options": {
+          "A": "a < 0，b > 0，c < 0",
+          "B": "a < 0，b < 0，c < 0",
+          "C": "a > 0，b > 0，c < 0",
+          "D": "a < 0，b > 0，c > 0"
+        },
+        "answer": "A",
+        "steps": [
+          "開口向下，故 a < 0。由對稱軸 x = -[[f:b¦2a]] = 2，得 b = -4a；因 a < 0，故 b > 0。y 截距為負，故 c < 0。[1M]",
+          "因此 a < 0、b > 0、c < 0，選 A。[1A]"
+        ],
+        "common_trap": "B：誤判 b 的正負，未考慮 a < 0 時 b = -4a > 0；C：將開口方向判斷錯誤，誤以為開口向上；D：y 截距正負判斷錯誤",
+        "distractor_notes": {
+          "B": "誤判 b 的正負，未考慮 a < 0 時 b = -4a > 0",
+          "C": "將開口方向判斷錯誤，誤以為開口向上",
+          "D": "y 截距正負判斷錯誤"
+        }
+      },
+      "emi": {
+        "stem": "The graph of y = ax[[sup:2]] + bx + c opens downward, its axis of symmetry is x = 2, and its y-intercept is negative. Which correctly describes the signs of a, b, c?",
+        "options": {
+          "A": "a < 0, b > 0, c < 0",
+          "B": "a < 0, b < 0, c < 0",
+          "C": "a > 0, b > 0, c < 0",
+          "D": "a < 0, b > 0, c > 0"
+        },
+        "answer": "A",
+        "steps": [
+          "The parabola opens downward, so a < 0. From the axis of symmetry x = -[[f:b¦2a]] = 2, we get b = -4a; since a < 0, b > 0. The y-intercept is negative, so c < 0. [1M]",
+          "Hence a < 0, b > 0, c < 0, and the answer is A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "FN2.1-2",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.1",
+      "tags": [
+        "FN2.1"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "二次函數 y = ax[[sup:2]] + bx + c 的圖像頂點為 (-3, 1)，y 截距為 (0, 4)。下列何者正確描述 a、b、c 的正負？",
+        "options": {
+          "A": "a < 0，b > 0，c > 0",
+          "B": "a > 0，b < 0，c > 0",
+          "C": "a > 0，b > 0，c > 0",
+          "D": "a > 0，b > 0，c < 0"
+        },
+        "answer": "C",
+        "steps": [
+          "頂點 y 坐標 1 小於 y 截距的 y 坐標 4，故頂點為最低點，a > 0。由對稱軸 x = -[[f:b¦2a]] = -3，得 b = 6a > 0。y 截距 = 4 > 0，故 c > 0。[1M]",
+          "因此 a > 0、b > 0、c > 0，選 C。[1A]"
+        ],
+        "common_trap": "A：誤判開口方向，頂點為最低點而非最高點，a 應為正；B：誤判 b 的正負，由 b = 6a 及 a > 0 得 b > 0；D：y 截距正負判斷錯誤，c = 4 > 0",
+        "distractor_notes": {
+          "A": "誤判開口方向，頂點為最低點而非最高點，a 應為正",
+          "B": "誤判 b 的正負，由 b = 6a 及 a > 0 得 b > 0",
+          "D": "y 截距正負判斷錯誤，c = 4 > 0"
+        }
+      },
+      "emi": {
+        "stem": "The quadratic graph y = ax[[sup:2]] + bx + c has its vertex at (-3, 1) and y-intercept at (0, 4). Which correctly describes the signs of a, b, c?",
+        "options": {
+          "A": "a < 0, b > 0, c > 0",
+          "B": "a > 0, b < 0, c > 0",
+          "C": "a > 0, b > 0, c > 0",
+          "D": "a > 0, b > 0, c < 0"
+        },
+        "answer": "C",
+        "steps": [
+          "The y-coordinate of the vertex (-3, 1) is less than that of the y-intercept (0, 4), so the vertex is a minimum point and a > 0. From x = -[[f:b¦2a]] = -3, we get b = 6a > 0. The y-intercept is 4 > 0, so c > 0. [1M]",
+          "Hence a > 0, b > 0, c > 0, and the answer is C. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "FN2.1-3",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.1",
+      "tags": [
+        "FN2.1"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "二次函數 y = ax[[sup:2]] + bx + c 的圖像開口向上，對稱軸為 x = -1，不與 x 軸相交，且 y 截距為負。下列何者正確描述 a、b、c 及判別式 Δ 的正負？",
+        "options": {
+          "A": "a > 0，b < 0，c < 0，Δ < 0",
+          "B": "a > 0，b > 0，c < 0，Δ < 0",
+          "C": "a > 0，b > 0，c < 0，Δ > 0",
+          "D": "a < 0，b > 0，c < 0，Δ < 0"
+        },
+        "answer": "B",
+        "steps": [
+          "開口向上故 a > 0；由對稱軸 x = -[[f:b¦2a]] = -1 得 b = 2a > 0；y 截距為負故 c < 0；圖像不與 x 軸相交故 Δ < 0。[1M]",
+          "因此 a > 0、b > 0、c < 0、Δ < 0，選 B。[1A]"
+        ],
+        "common_trap": "A：誤判 b 的正負，由 b = 2a 及 a > 0 得 b > 0；C：誤判 Δ 的正負，圖像不與 x 軸相交表示 Δ < 0 而非 Δ > 0；D：誤判開口方向，開口向上故 a > 0",
+        "distractor_notes": {
+          "A": "誤判 b 的正負，由 b = 2a 及 a > 0 得 b > 0",
+          "C": "誤判 Δ 的正負，圖像不與 x 軸相交表示 Δ < 0 而非 Δ > 0",
+          "D": "誤判開口方向，開口向上故 a > 0"
+        }
+      },
+      "emi": {
+        "stem": "The graph of y = ax[[sup:2]] + bx + c opens upward, has axis of symmetry x = -1, does not cut the x-axis, and has a negative y-intercept. Which correctly describes the signs of a, b, c and the discriminant Δ?",
+        "options": {
+          "A": "a > 0, b < 0, c < 0, Δ < 0",
+          "B": "a > 0, b > 0, c < 0, Δ < 0",
+          "C": "a > 0, b > 0, c < 0, Δ > 0",
+          "D": "a < 0, b > 0, c < 0, Δ < 0"
+        },
+        "answer": "B",
+        "steps": [
+          "Opening upward gives a > 0; the axis x = -[[f:b¦2a]] = -1 gives b = 2a > 0; the y-intercept is negative so c < 0; the graph does not cut the x-axis so Δ < 0. [1M]",
+          "Hence a > 0, b > 0, c < 0, Δ < 0, and the answer is B. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "FN2.1-4",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.1",
+      "tags": [
+        "FN2.1"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知二次函數 f(x) = ax[[sup:2]] + bx + c 的圖像開口向下，對稱軸為 x = 3，y 截距為 2，且 a = -1。\n(a) 求 b 的值。\n(b) 求 c 的值。\n(c) 計算判別式 Δ，並判斷圖像與 x 軸的交點數目。",
+        "options": null,
+        "answer": "b = 6, c = 2, Δ = 44 > 0, two x-intercepts",
+        "steps": [
+          "由對稱軸公式 -[[f:b¦2a]] = 3，代入 a = -1 得 -[[f:b¦-2]] = 3，即 b = 6。[1M]",
+          "由 y 截距 = 2，得 c = 2。[1A]",
+          "Δ = b[[sup:2]] - 4ac = 6[[sup:2]] - 4(-1)(2) = 36 + 8 = 44。[1M]",
+          "因 Δ = 44 > 0，圖像與 x 軸交於兩個相異點。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given the quadratic function f(x) = ax[[sup:2]] + bx + c whose graph opens downward, has axis of symmetry x = 3, y-intercept 2, and a = -1.\n(a) Find the value of b.\n(b) Find the value of c.\n(c) Calculate the discriminant Δ and determine the number of x-intercepts.",
+        "options": null,
+        "answer": "b = 6, c = 2, Δ = 44 > 0, two x-intercepts",
+        "steps": [
+          "From the axis of symmetry -[[f:b¦2a]] = 3, substituting a = -1 gives -[[f:b¦-2]] = 3, so b = 6. [1M]",
+          "The y-intercept is 2, so c = 2. [1A]",
+          "Δ = b[[sup:2]] - 4ac = 6[[sup:2]] - 4(-1)(2) = 36 + 8 = 44. [1M]",
+          "Since Δ = 44 > 0, the graph cuts the x-axis at two distinct points. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.1-5",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.1",
+      "tags": [
+        "FN2.1"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "二次函數 f(x) = ax[[sup:2]] + bx + c 的圖像有最高點 (1, 5)，並經過點 (3, -3)。\n(a) 求 a、b、c 的值。\n(b) 由此判斷圖像與 x 軸交點的數目。",
+        "options": null,
+        "answer": "a = -2, b = 4, c = 3; two x-intercepts",
+        "steps": [
+          "設頂點式 f(x) = a(x - 1)[[sup:2]] + 5。[1M]",
+          "代入 (3, -3)：a(3 - 1)[[sup:2]] + 5 = -3，即 4a = -8，解得 a = -2。[1M]",
+          "展開 f(x) = -2(x - 1)[[sup:2]] + 5 = -2x[[sup:2]] + 4x + 3，故 b = 4，c = 3。[1A]",
+          "Δ = 4[[sup:2]] - 4(-2)(3) = 16 + 24 = 40 > 0。[1M]",
+          "因 Δ > 0，圖像與 x 軸有兩個交點。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The graph of the quadratic function f(x) = ax[[sup:2]] + bx + c has a maximum point at (1, 5) and passes through the point (3, -3).\n(a) Find the values of a, b, c.\n(b) Hence determine the number of x-intercepts.",
+        "options": null,
+        "answer": "a = -2, b = 4, c = 3; two x-intercepts",
+        "steps": [
+          "Write in vertex form f(x) = a(x - 1)[[sup:2]] + 5. [1M]",
+          "Substituting (3, -3): a(3 - 1)[[sup:2]] + 5 = -3, so 4a = -8 and a = -2. [1M]",
+          "Expanding f(x) = -2(x - 1)[[sup:2]] + 5 = -2x[[sup:2]] + 4x + 3, hence b = 4, c = 3. [1A]",
+          "Δ = 4[[sup:2]] - 4(-2)(3) = 16 + 24 = 40 > 0. [1M]",
+          "Since Δ > 0, the graph has two x-intercepts. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.1-6",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.1",
+      "tags": [
+        "FN2.1"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "二次函數 y = ax[[sup:2]] + bx + c（a ≠ 0）的圖像開口向下，對稱軸為 x = 1，y 截距為 3，且圖像經過點 (3, 0)。\n(a) 求 a、b、c 的值。\n(b) 求頂點坐標。\n(c) 求 x 截距，並判斷 Δ 的正負。",
+        "options": null,
+        "answer": "a = -1, b = 2, c = 3; vertex (1, 4); x = -1 and x = 3; Δ > 0",
+        "steps": [
+          "由對稱軸 -[[f:b¦2a]] = 1 得 b = -2a；由 y 截距 = 3 得 c = 3。[1M]",
+          "代入 (3, 0) 及 b = -2a：9a + 3(-2a) + 3 = 0，即 3a + 3 = 0，解得 a = -1。[1M]",
+          "故 b = -2(-1) = 2，c = 3。[1A]",
+          "頂點 x 坐標 = 1，f(1) = -1 + 2 + 3 = 4，頂點為 (1, 4)。[1A]",
+          "Δ = 2[[sup:2]] - 4(-1)(3) = 4 + 12 = 16 > 0。[1M]",
+          "解 -x[[sup:2]] + 2x + 3 = 0 即 x[[sup:2]] - 2x - 3 = 0，因式分解得 (x - 3)(x + 1) = 0，故 x = -1 或 x = 3，有兩個相異 x 截距。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The graph of y = ax[[sup:2]] + bx + c (a ≠ 0) opens downward, its axis of symmetry is x = 1, the y-intercept is 3, and the graph passes through the point (3, 0).\n(a) Find the values of a, b, c.\n(b) Find the coordinates of the vertex.\n(c) Find the x-intercepts and determine the sign of Δ.",
+        "options": null,
+        "answer": "a = -1, b = 2, c = 3; vertex (1, 4); x = -1 and x = 3; Δ > 0",
+        "steps": [
+          "From the axis of symmetry -[[f:b¦2a]] = 1 we get b = -2a; the y-intercept is 3 so c = 3. [1M]",
+          "Substituting (3, 0) with b = -2a: 9a + 3(-2a) + 3 = 0, giving 3a + 3 = 0 and a = -1. [1M]",
+          "Hence b = -2(-1) = 2 and c = 3. [1A]",
+          "The x-coordinate of the vertex is 1; f(1) = -1 + 2 + 3 = 4, so the vertex is (1, 4). [1A]",
+          "Δ = 2[[sup:2]] - 4(-1)(3) = 4 + 12 = 16 > 0. [1M]",
+          "Solving -x[[sup:2]] + 2x + 3 = 0 gives x[[sup:2]] - 2x - 3 = 0; factorising gives (x - 3)(x + 1) = 0, so x = -1 or x = 3, yielding two distinct x-intercepts. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.1-7",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.1",
+      "tags": [
+        "FN2.1"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮二次函數 f(x) = -(x - h)[[sup:2]] + k，其中 h > 0 且 k > 0。其圖像的 y 截距為 -3。\n(a) 展開 f(x) 至 ax[[sup:2]] + bx + c 之形式，並判斷 a 與 b 的正負。\n(b) 利用 y 截距，以 h 表示 k。\n(c) 已知 h = 2，求 k、a、b、c 的值，並判斷 Δ 的正負。",
+        "options": null,
+        "answer": "(a) a = -1 < 0, b = 2h > 0; (b) k = h² - 3; (c) k = 1, a = -1, b = 4, c = -3, Δ = 4 > 0",
+        "steps": [
+          "展開 f(x) = -(x - h)[[sup:2]] + k = -x[[sup:2]] + 2hx + (k - h[[sup:2]])，故 a = -1 < 0，b = 2h > 0（因 h > 0）。[1M]",
+          "a 為負，b 為正。[1A]",
+          "y 截距 = f(0) = -(0 - h)[[sup:2]] + k = -h[[sup:2]] + k = -3，故 k = h[[sup:2]] - 3。[1A]",
+          "代入 h = 2：k = 2[[sup:2]] - 3 = 1。[1A]",
+          "此時 a = -1，b = 2(2) = 4，c = k - h[[sup:2]] = 1 - 4 = -3。[1M]",
+          "Δ = 4[[sup:2]] - 4(-1)(-3) = 16 - 12 = 4 > 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the quadratic function f(x) = -(x - h)[[sup:2]] + k where h > 0 and k > 0. The y-intercept of its graph is -3.\n(a) Expand f(x) into the form ax[[sup:2]] + bx + c and determine the signs of a and b.\n(b) Using the y-intercept, express k in terms of h.\n(c) Given h = 2, find the values of k, a, b, c and determine the sign of Δ.",
+        "options": null,
+        "answer": "(a) a = -1 < 0, b = 2h > 0; (b) k = h² - 3; (c) k = 1, a = -1, b = 4, c = -3, Δ = 4 > 0",
+        "steps": [
+          "Expanding f(x) = -(x - h)[[sup:2]] + k = -x[[sup:2]] + 2hx + (k - h[[sup:2]]), so a = -1 < 0 and b = 2h > 0 (since h > 0). [1M]",
+          "The sign of a is negative and the sign of b is positive. [1A]",
+          "The y-intercept is f(0) = -(0 - h)[[sup:2]] + k = -h[[sup:2]] + k = -3, so k = h[[sup:2]] - 3. [1A]",
+          "Substituting h = 2: k = 2[[sup:2]] - 3 = 1. [1A]",
+          "Now a = -1, b = 2(2) = 4, c = k - h[[sup:2]] = 1 - 4 = -3. [1M]",
+          "Δ = 4[[sup:2]] - 4(-1)(-3) = 16 - 12 = 4 > 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.2-1",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.2",
+      "tags": [
+        "FN2.2"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某函數 f(x) 在 x = 0 處有垂直漸近線，且通過點 (1, 0)。該函數屬於哪一函數族？",
+        "options": {
+          "A": "對數函數",
+          "B": "指數函數",
+          "C": "二次函數",
+          "D": "線性函數"
+        },
+        "answer": "A",
+        "steps": [
+          "垂直漸近線 x = 0 配合 x 截距 (1, 0) 是對數函數 y = log x 的典型特徵。[1M]",
+          "故該函數屬於對數函數族，選 A。[1A]"
+        ],
+        "common_trap": "B：指數函數 y = a[[sup:x]] 沒有垂直漸近線，僅有水平漸近線；C：二次函數圖像為拋物線，不存在漸近線；D：線性函數圖像為直線，不存在漸近線",
+        "distractor_notes": {
+          "B": "指數函數 y = a[[sup:x]] 沒有垂直漸近線，僅有水平漸近線",
+          "C": "二次函數圖像為拋物線，不存在漸近線",
+          "D": "線性函數圖像為直線，不存在漸近線"
+        }
+      },
+      "emi": {
+        "stem": "A function f(x) has a vertical asymptote at x = 0 and passes through the point (1, 0). Which function family does it belong to?",
+        "options": {
+          "A": "Logarithmic function",
+          "B": "Exponential function",
+          "C": "Quadratic function",
+          "D": "Linear function"
+        },
+        "answer": "A",
+        "steps": [
+          "A vertical asymptote at x = 0 together with the x-intercept (1, 0) are characteristic features of the logarithmic function y = log x. [1M]",
+          "Therefore the function belongs to the logarithmic family, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "FN2.2-2",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.2",
+      "tags": [
+        "FN2.2"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "下列哪個函數的圖像關於 y 軸對稱？",
+        "options": {
+          "A": "y = x[[sup:3]]",
+          "B": "y = x[[sup:2]] - 4",
+          "C": "y = 2[[sup:x]]",
+          "D": "y = log x"
+        },
+        "answer": "B",
+        "steps": [
+          "關於 y 軸對稱即滿足 f(-x) = f(x)。對於 y = x[[sup:2]] - 4，(-x)[[sup:2]] - 4 = x[[sup:2]] - 4，條件成立。[1M]",
+          "故 y = x[[sup:2]] - 4 關於 y 軸對稱，選 B。[1A]"
+        ],
+        "common_trap": "A：y = x[[sup:3]] 為奇函數，圖像關於原點對稱而非 y 軸；C：y = 2[[sup:x]] 既非偶函數亦非奇函數；D：y = log x 只在 x > 0 有定義，不具對稱性",
+        "distractor_notes": {
+          "A": "y = x[[sup:3]] 為奇函數，圖像關於原點對稱而非 y 軸",
+          "C": "y = 2[[sup:x]] 既非偶函數亦非奇函數",
+          "D": "y = log x 只在 x > 0 有定義，不具對稱性"
+        }
+      },
+      "emi": {
+        "stem": "Which of the following functions has a graph symmetric about the y-axis?",
+        "options": {
+          "A": "y = x[[sup:3]]",
+          "B": "y = x[[sup:2]] - 4",
+          "C": "y = 2[[sup:x]]",
+          "D": "y = log x"
+        },
+        "answer": "B",
+        "steps": [
+          "Symmetry about the y-axis requires f(-x) = f(x). For y = x[[sup:2]] - 4, we have (-x)[[sup:2]] - 4 = x[[sup:2]] - 4, so the condition holds. [1M]",
+          "Hence y = x[[sup:2]] - 4 is symmetric about the y-axis, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.2-3",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.2",
+      "tags": [
+        "FN2.2"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知二次函數 f(x) = x[[sup:2]] - 2x - 3。(a) 求其頂點坐標。(b) 寫出其對稱軸方程。",
+        "options": null,
+        "answer": "(a) Vertex (1, -4); (b) x = 1",
+        "steps": [
+          "配方法：f(x) = (x - 1)[[sup:2]] - 4。[1M]",
+          "(a) 頂點坐標為 (1, -4)。[1A]",
+          "(b) 對稱軸方程為 x = 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given the quadratic function f(x) = x[[sup:2]] - 2x - 3. (a) Find the coordinates of its vertex. (b) Write down the equation of its axis of symmetry.",
+        "options": null,
+        "answer": "(a) Vertex (1, -4); (b) x = 1",
+        "steps": [
+          "Completing the square: f(x) = (x - 1)[[sup:2]] - 4. [1M]",
+          "(a) The vertex is (1, -4). [1A]",
+          "(b) The axis of symmetry is x = 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.2-4",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.2",
+      "tags": [
+        "FN2.2"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "指數函數 y = a[[sup:x]]（其中 a > 1）的圖像必經過哪一點，且其水平漸近線為何？",
+        "options": {
+          "A": "經過 (1, 0)，漸近線 y = 0",
+          "B": "經過 (0, 0)，漸近線 x = 0",
+          "C": "經過 (0, 1)，漸近線 x = 0",
+          "D": "經過 (0, 1)，漸近線 y = 0"
+        },
+        "answer": "D",
+        "steps": [
+          "當 x = 0 時 y = a[[sup:0]] = 1，故圖像必經過 (0, 1)。[1M]",
+          "當 x → -∞ 時 a[[sup:x]] → 0，水平漸近線為 y = 0，故選 D。[1A]"
+        ],
+        "common_trap": "A：(1, 0) 並非指數函數的必經點；a[[sup:x]] 恆為正，不經過 y = 0；B：(0, 0) 錯誤，且漸近線方向應為水平而非垂直；C：經過點正確，但漸近線應為水平 y = 0 而非垂直 x = 0",
+        "distractor_notes": {
+          "A": "(1, 0) 並非指數函數的必經點；a[[sup:x]] 恆為正，不經過 y = 0",
+          "B": "(0, 0) 錯誤，且漸近線方向應為水平而非垂直",
+          "C": "經過點正確，但漸近線應為水平 y = 0 而非垂直 x = 0"
+        }
+      },
+      "emi": {
+        "stem": "The graph of the exponential function y = a[[sup:x]] (where a > 1) must pass through which point, and what is its horizontal asymptote?",
+        "options": {
+          "A": "Passes through (1, 0), asymptote y = 0",
+          "B": "Passes through (0, 0), asymptote x = 0",
+          "C": "Passes through (0, 1), asymptote x = 0",
+          "D": "Passes through (0, 1), asymptote y = 0"
+        },
+        "answer": "D",
+        "steps": [
+          "When x = 0, y = a[[sup:0]] = 1, so the graph passes through (0, 1). [1M]",
+          "As x → -∞, a[[sup:x]] → 0, so the horizontal asymptote is y = 0. Hence D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "FN2.2-5",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.2",
+      "tags": [
+        "FN2.2"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "考慮函數 f(x) = log[[sub:2]] x。(a) 寫出 f(x) 的定義域。(b) 寫出其垂直漸近線方程。(c) 求 f(x) 的 x 截距。",
+        "options": null,
+        "answer": "(a) x > 0; (b) x = 0; (c) (1, 0)",
+        "steps": [
+          "(a) 對數函數要求真數為正，故定義域為 x > 0。[1M]",
+          "(b) 當 x → 0[[sup:+]] 時 log[[sub:2]] x → -∞，垂直漸近線為 x = 0。[1M]",
+          "(c) 解 log[[sub:2]] x = 0 得 x = 2[[sup:0]] = 1，x 截距為 (1, 0)。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the function f(x) = log[[sub:2]] x. (a) State the domain of f(x). (b) Write down the equation of its vertical asymptote. (c) Find the x-intercept of f(x).",
+        "options": null,
+        "answer": "(a) x > 0; (b) x = 0; (c) (1, 0)",
+        "steps": [
+          "(a) The logarithmic function requires a positive argument, so the domain is x > 0. [1M]",
+          "(b) As x → 0[[sup:+]], log[[sub:2]] x → -∞, so the vertical asymptote is x = 0. [1M]",
+          "(c) Solving log[[sub:2]] x = 0 gives x = 2[[sup:0]] = 1, so the x-intercept is (1, 0). [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.2-6",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.2",
+      "tags": [
+        "FN2.2"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某二次函數的頂點為 (2, -1)，且其圖像通過點 (0, 3)。以 y = a(x - h)[[sup:2]] + k 的形式表示該函數。",
+        "options": null,
+        "answer": "y = (x - 2)[[sup:2]] - 1",
+        "steps": [
+          "由頂點 (2, -1) 得 y = a(x - 2)[[sup:2]] - 1。[1M]",
+          "代入 (0, 3)：3 = a(0 - 2)[[sup:2]] - 1 = 4a - 1，解得 a = 1。[1M]",
+          "故 y = (x - 2)[[sup:2]] - 1。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A quadratic function has vertex (2, -1) and its graph passes through the point (0, 3). Express the function in the form y = a(x - h)[[sup:2]] + k.",
+        "options": null,
+        "answer": "y = (x - 2)[[sup:2]] - 1",
+        "steps": [
+          "From the vertex (2, -1), we have y = a(x - 2)[[sup:2]] - 1. [1M]",
+          "Substituting (0, 3): 3 = a(0 - 2)[[sup:2]] - 1 = 4a - 1, giving a = 1. [1M]",
+          "Hence y = (x - 2)[[sup:2]] - 1. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.2-7",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.2",
+      "tags": [
+        "FN2.2"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知兩個函數 f(x) = x[[sup:2]] - 4x + 3 及 g(x) = 2[[sup:x]] - 1。(a) 求 f(x) 的頂點及對稱軸方程。(b) 求 f(x) 的 x 截距。(c) 求 g(x) 的 y 截距。(d) 寫出 g(x) 的水平漸近線方程。",
+        "options": null,
+        "answer": "(a) Vertex (2, -1), axis x = 2; (b) x = 1 or x = 3; (c) (0, 0); (d) y = -1",
+        "steps": [
+          "(a) 配方得 f(x) = (x - 2)[[sup:2]] - 1，頂點為 (2, -1)，對稱軸為 x = 2。[1M][1A]",
+          "(b) 解 (x - 1)(x - 3) = 0，x 截距為 x = 1 或 x = 3。[1M][1A]",
+          "(c) g(0) = 2[[sup:0]] - 1 = 0，y 截距為 (0, 0)。[1M]",
+          "(d) 當 x → -∞ 時 2[[sup:x]] → 0，水平漸近線為 y = -1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given two functions f(x) = x[[sup:2]] - 4x + 3 and g(x) = 2[[sup:x]] - 1. (a) Find the vertex and the equation of the axis of symmetry of f(x). (b) Find the x-intercepts of f(x). (c) Find the y-intercept of g(x). (d) State the equation of the horizontal asymptote of g(x).",
+        "options": null,
+        "answer": "(a) Vertex (2, -1), axis x = 2; (b) x = 1 or x = 3; (c) (0, 0); (d) y = -1",
+        "steps": [
+          "(a) Completing the square gives f(x) = (x - 2)[[sup:2]] - 1, so the vertex is (2, -1) and the axis of symmetry is x = 2. [1M][1A]",
+          "(b) Solving (x - 1)(x - 3) = 0, the x-intercepts are x = 1 or x = 3. [1M][1A]",
+          "(c) g(0) = 2[[sup:0]] - 1 = 0, so the y-intercept is (0, 0). [1M]",
+          "(d) As x → -∞, 2[[sup:x]] → 0, so the horizontal asymptote is y = -1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.3-1",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.3",
+      "tags": [
+        "FN2.3"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = 2x + 1（當 x < 0）及 f(x) = x[[sup:2]]（當 x ≥ 0）。求 f(-3)。",
+        "options": {
+          "A": "-5",
+          "B": "9",
+          "C": "-6",
+          "D": "5"
+        },
+        "answer": "A",
+        "steps": [
+          "因 -3 < 0，選用 f(x) = 2x + 1。[1M]",
+          "f(-3) = 2(-3) + 1 = -5，故選 A。[1A]"
+        ],
+        "common_trap": "B：誤用 x[[sup:2]] 分支算得 (-3)[[sup:2]] = 9；C：計算 2(-3) + 1 時誤得 -6；D：把 2(-3) + 1 的符號寫反得 +5",
+        "distractor_notes": {
+          "B": "誤用 x[[sup:2]] 分支算得 (-3)[[sup:2]] = 9",
+          "C": "計算 2(-3) + 1 時誤得 -6",
+          "D": "把 2(-3) + 1 的符號寫反得 +5"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = 2x + 1 when x < 0 and f(x) = x[[sup:2]] when x ≥ 0. Find f(-3).",
+        "options": {
+          "A": "-5",
+          "B": "9",
+          "C": "-6",
+          "D": "5"
+        },
+        "answer": "A",
+        "steps": [
+          "Since -3 < 0, use f(x) = 2x + 1. [1M]",
+          "f(-3) = 2(-3) + 1 = -5, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.3-2",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.3",
+      "tags": [
+        "FN2.3"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 g(x) = x + 5（當 x ≤ 2）及 g(x) = 3x - 1（當 x > 2）。求 g(2)。",
+        "options": {
+          "A": "5",
+          "B": "6",
+          "C": "8",
+          "D": "7"
+        },
+        "answer": "D",
+        "steps": [
+          "因 2 ≤ 2，選用 g(x) = x + 5。[1M]",
+          "g(2) = 2 + 5 = 7，故選 D。[1A]"
+        ],
+        "common_trap": "A：誤用 x > 2 分支，得 3(2) - 1 = 5；B：誤用 3x 而漏減 1，得 3(2) = 6；C：誤算 x + 5 + 1 = 8（多加 1）",
+        "distractor_notes": {
+          "A": "誤用 x > 2 分支，得 3(2) - 1 = 5",
+          "B": "誤用 3x 而漏減 1，得 3(2) = 6",
+          "C": "誤算 x + 5 + 1 = 8（多加 1）"
+        }
+      },
+      "emi": {
+        "stem": "Let g(x) = x + 5 when x ≤ 2 and g(x) = 3x - 1 when x > 2. Find g(2).",
+        "options": {
+          "A": "5",
+          "B": "6",
+          "C": "8",
+          "D": "7"
+        },
+        "answer": "D",
+        "steps": [
+          "Since 2 ≤ 2, use g(x) = x + 5. [1M]",
+          "g(2) = 2 + 5 = 7, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.3-3",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.3",
+      "tags": [
+        "FN2.3"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = |x - 2| + 1。\n(a) 求 f(0) 及 f(5)。\n(b) 寫出 f(x) 圖像的最低點坐標，並說明圖像的形狀。",
+        "options": null,
+        "answer": "(a) f(0) = 3, f(5) = 4；(b) 最低點 (2, 1)，圖像呈 V 形",
+        "steps": [
+          "(a) f(0) = |0 - 2| + 1 = 2 + 1 = 3；f(5) = |5 - 2| + 1 = 3 + 1 = 4。[1M]",
+          "(b) |x - 2| 在 x = 2 時取最小值 0，故 f(x) 在 x = 2 時取最小值 1。[1M]",
+          "最低點為 (2, 1)，圖像呈 V 形。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = |x - 2| + 1.\n(a) Find f(0) and f(5).\n(b) State the coordinates of the lowest point of the graph of f(x) and describe the shape of the graph.",
+        "options": null,
+        "answer": "(a) f(0) = 3, f(5) = 4；(b) 最低點 (2, 1)，圖像呈 V 形",
+        "steps": [
+          "(a) f(0) = |0 - 2| + 1 = 2 + 1 = 3; f(5) = |5 - 2| + 1 = 3 + 1 = 4. [1M]",
+          "(b) |x - 2| attains its minimum 0 at x = 2, so f(x) attains its minimum 1 at x = 2. [1M]",
+          "The lowest point is (2, 1) and the graph is V-shaped. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.3-4",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.3",
+      "tags": [
+        "FN2.3"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:2]]（當 x < 2）及 f(x) = 2x + 1（當 x ≥ 2）。解方程 f(x) = 9。",
+        "options": {
+          "A": "x = 3 或 x = -3",
+          "B": "x = -3 或 x = 4",
+          "C": "x = 4",
+          "D": "x = -3"
+        },
+        "answer": "B",
+        "steps": [
+          "考慮 x < 2：x[[sup:2]] = 9 得 x = 3 或 x = -3；因 x < 2，僅 x = -3 成立。[1M]",
+          "考慮 x ≥ 2：2x + 1 = 9 得 x = 4，且 4 ≥ 2 成立；故 x = -3 或 x = 4，選 B。[1A]"
+        ],
+        "common_trap": "A：未檢驗區間，誤把 x = 3 視為有效；C：漏算 x[[sup:2]] 分支的根 x = -3；D：漏算 2x + 1 分支的根 x = 4",
+        "distractor_notes": {
+          "A": "未檢驗區間，誤把 x = 3 視為有效",
+          "C": "漏算 x[[sup:2]] 分支的根 x = -3",
+          "D": "漏算 2x + 1 分支的根 x = 4"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:2]] when x < 2 and f(x) = 2x + 1 when x ≥ 2. Solve the equation f(x) = 9.",
+        "options": {
+          "A": "x = 3 or x = -3",
+          "B": "x = -3 or x = 4",
+          "C": "x = 4",
+          "D": "x = -3"
+        },
+        "answer": "B",
+        "steps": [
+          "For x < 2: x[[sup:2]] = 9 gives x = 3 or x = -3; since x < 2, only x = -3 is valid. [1M]",
+          "For x ≥ 2: 2x + 1 = 9 gives x = 4, and 4 ≥ 2 holds; hence x = -3 or x = 4, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "FN2.3-5",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.3",
+      "tags": [
+        "FN2.3"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一輛單車的距離—時間圖分三段：0 ≤ t < 2 時斜率為 15；2 ≤ t < 5 時斜率為 0；5 ≤ t ≤ 8 時斜率為 20（t 以小時為單位，距離以公里為單位）。\n(a) 解釋第二段斜率為 0 的物理意義。\n(b) 求 t = 8 時已行駛的總距離。",
+        "options": null,
+        "answer": "(a) 第二段代表單車靜止休息；(b) 90 公里",
+        "steps": [
+          "(a) 距離—時間圖的斜率代表速率；斜率為 0 表示該段時間內單車靜止。[1M]",
+          "故第二段代表單車停滯休息。[1A]",
+          "(b) 第一段距離 15 × 2 = 30 公里；第三段距離 20 × (8 - 5) = 60 公里。[1M]",
+          "總距離 = 30 + 60 = 90 公里。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A distance–time graph of a cyclist has three segments: for 0 ≤ t < 2 the slope is 15; for 2 ≤ t < 5 the slope is 0; for 5 ≤ t ≤ 8 the slope is 20 (t in hours, distance in km).\n(a) Explain the physical meaning of the slope being 0 in the second segment.\n(b) Find the total distance travelled by t = 8.",
+        "options": null,
+        "answer": "(a) 第二段代表單車靜止休息；(b) 90 公里",
+        "steps": [
+          "(a) The slope of a distance–time graph represents speed; a slope of 0 means the cyclist is not moving. [1M]",
+          "Hence the second segment represents a rest period. [1A]",
+          "(b) First segment distance 15 × 2 = 30 km; third segment distance 20 × (8 - 5) = 60 km. [1M]",
+          "Total distance = 30 + 60 = 90 km. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.3-6",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.3",
+      "tags": [
+        "FN2.3"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "某停車場收費 p(t) 元定義如下：當 0 ≤ t < 10 時 p(t) = 50；當 10 ≤ t < 20 時 p(t) = 50 + 8(t - 10)；當 t ≥ 20 時 p(t) = 130 + 12(t - 20)（t 為停泊小時數）。求 p(8)、p(15) 及 p(25)。",
+        "options": null,
+        "answer": "p(8) = 50, p(15) = 90, p(25) = 190",
+        "steps": [
+          "因 0 ≤ 8 < 10，p(8) = 50。[1M]",
+          "因 10 ≤ 15 < 20，p(15) = 50 + 8(15 - 10) = 90。[1M]",
+          "因 25 ≥ 20，p(25) = 130 + 12(25 - 20) = 190，故 p(8) = 50，p(15) = 90，p(25) = 190。[2A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "A car park fee p(t) in dollars is defined by: p(t) = 50 for 0 ≤ t < 10; p(t) = 50 + 8(t - 10) for 10 ≤ t < 20; p(t) = 130 + 12(t - 20) for t ≥ 20, where t is the number of hours parked. Find p(8), p(15) and p(25).",
+        "options": null,
+        "answer": "p(8) = 50, p(15) = 90, p(25) = 190",
+        "steps": [
+          "Since 0 ≤ 8 < 10, p(8) = 50. [1M]",
+          "Since 10 ≤ 15 < 20, p(15) = 50 + 8(15 - 10) = 90. [1M]",
+          "Since 25 ≥ 20, p(25) = 130 + 12(25 - 20) = 190, so p(8) = 50, p(15) = 90, p(25) = 190. [2A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN2.3-7",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN2.3",
+      "tags": [
+        "FN2.3"
+      ],
+      "l3_tab_id": "CPFN-T2",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "一輛貨車與倉庫的距離 d(t)（公里）定義為：當 0 ≤ t ≤ 2 時 d(t) = 30t；當 2 < t < 4 時 d(t) = 60；當 4 ≤ t ≤ 7 時 d(t) = 60 - 20(t - 4)（t 為小時）。\n(a) 求 d(3) 及 d(7)。\n(b) 求第三段（4 ≤ t ≤ 7）圖像段的斜率，並解釋其物理意義。\n(c) 求貨車在 0 ≤ t ≤ 7 期間行駛的總距離。",
+        "options": null,
+        "answer": "(a) d(3) = 60, d(7) = 0；(b) 斜率 = -20，表示以 20 km/h 駛回倉庫；(c) 120 公里",
+        "steps": [
+          "(a) 因 2 < 3 < 4，d(3) = 60；因 4 ≤ 7 ≤ 7，d(7) = 60 - 20(7 - 4) = 0。[1M]",
+          "故 d(3) = 60，d(7) = 0。[1A]",
+          "(b) 第三段斜率 = [[f:0 - 60¦7 - 4]] = -20。[1M]",
+          "斜率為 -20 km/h，表示貨車以時速 20 公里駛回倉庫。[1A]",
+          "(c) 第一段駛出 30 × 2 = 60 公里，第三段駛回 60 公里，第二段靜止。[1M]",
+          "總距離 = 60 + 60 = 120 公里。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The distance d(t) (in km) of a delivery van from the depot is defined by: d(t) = 30t for 0 ≤ t ≤ 2; d(t) = 60 for 2 < t < 4; d(t) = 60 - 20(t - 4) for 4 ≤ t ≤ 7 (t in hours).\n(a) Find d(3) and d(7).\n(b) Find the slope of the graph for the third segment (4 ≤ t ≤ 7) and explain its physical meaning.\n(c) Find the total distance travelled by the van over 0 ≤ t ≤ 7.",
+        "options": null,
+        "answer": "(a) d(3) = 60, d(7) = 0；(b) 斜率 = -20，表示以 20 km/h 駛回倉庫；(c) 120 公里",
+        "steps": [
+          "(a) Since 2 < 3 < 4, d(3) = 60; since 4 ≤ 7 ≤ 7, d(7) = 60 - 20(7 - 4) = 0. [1M]",
+          "Hence d(3) = 60 and d(7) = 0. [1A]",
+          "(b) The slope of the third segment = [[f:0 - 60¦7 - 4]] = -20. [1M]",
+          "The slope is -20 km/h, meaning the van returns to the depot at 20 km/h. [1A]",
+          "(c) First segment outward: 30 × 2 = 60 km; third segment return: 60 km; second segment at rest. [1M]",
+          "Total distance = 60 + 60 = 120 km. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.1-1",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.1",
+      "tags": [
+        "FN3.1"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知拋物線 y = x[[sup:2]] - 2x + 5 的圖像，直線 y = 3 與該圖像的交點數目為何？",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "3"
+        },
+        "answer": "A",
+        "steps": [
+          "配方得 y = (x - 1)[[sup:2]] + 4，最小值為 4。[1M]",
+          "由於 3 < 4，直線 y = 3 在頂點下方，故無交點，答案為 0。[1A]"
+        ],
+        "common_trap": "B：誤判 y = 3 接近最小值而以為相切；C：誤以為任何水平線必與開口向上的拋物線相交於兩點；D：誤把方程 x[[sup:2]] - 2x + 5 = 0 的次數當成交點數",
+        "distractor_notes": {
+          "B": "誤判 y = 3 接近最小值而以為相切",
+          "C": "誤以為任何水平線必與開口向上的拋物線相交於兩點",
+          "D": "誤把方程 x[[sup:2]] - 2x + 5 = 0 的次數當成交點數"
+        }
+      },
+      "emi": {
+        "stem": "The graph of y = x[[sup:2]] - 2x + 5 is drawn. How many intersection points does the line y = 3 have with the graph?",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "3"
+        },
+        "answer": "A",
+        "steps": [
+          "Completing the square gives y = (x - 1)[[sup:2]] + 4 with minimum value 4. [1M]",
+          "Since 3 < 4, the line y = 3 lies below the vertex, so there is no intersection point. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.1-2",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.1",
+      "tags": [
+        "FN3.1"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "拋物線 y = x[[sup:2]] - 6x + 9 的圖像與直線 y = 0 的交點數目為何？",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "3"
+        },
+        "answer": "B",
+        "steps": [
+          "因式分解得 y = (x - 3)[[sup:2]]，頂點為 (3, 0)，最小值為 0。[1M]",
+          "直線 y = 0 恰為切線，故交點數目為 1。[1A]"
+        ],
+        "common_trap": "A：誤判開口向上而以為 y = 0 在圖像下方；C：誤以為二次方程必有兩個相異實根；D：誤把重根算成兩個不同的交點",
+        "distractor_notes": {
+          "A": "誤判開口向上而以為 y = 0 在圖像下方",
+          "C": "誤以為二次方程必有兩個相異實根",
+          "D": "誤把重根算成兩個不同的交點"
+        }
+      },
+      "emi": {
+        "stem": "How many intersection points does the parabola y = x[[sup:2]] - 6x + 9 have with the line y = 0?",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "3"
+        },
+        "answer": "B",
+        "steps": [
+          "Factorising gives y = (x - 3)[[sup:2]], with vertex (3, 0) and minimum value 0. [1M]",
+          "The line y = 0 is tangent to the graph, so there is exactly one intersection point. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.1-3",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.1",
+      "tags": [
+        "FN3.1"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "若圖像 y = -x[[sup:2]] + 2x + 2 與水平線 y = 1 相交，則交點的數目是多少？",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "3"
+        },
+        "answer": "C",
+        "steps": [
+          "配方得 y = -(x - 1)[[sup:2]] + 3，開口向下，最大值為 3。[1M]",
+          "因 1 < 3，水平線 y = 1 位於頂點下方，故交點數目為 2。[1A]"
+        ],
+        "common_trap": "A：誤判開口向下的圖像而以為 y = 1 在圖像上方，無交點；B：誤判 y = 1 為切線，得 1 個交點；D：誤把頂點 y 坐標 3 當成交點數",
+        "distractor_notes": {
+          "A": "誤判開口向下的圖像而以為 y = 1 在圖像上方，無交點",
+          "B": "誤判 y = 1 為切線，得 1 個交點",
+          "D": "誤把頂點 y 坐標 3 當成交點數"
+        }
+      },
+      "emi": {
+        "stem": "If the graph of y = -x[[sup:2]] + 2x + 2 meets the horizontal line y = 1, how many intersection points are there?",
+        "options": {
+          "A": "0",
+          "B": "1",
+          "C": "2",
+          "D": "3"
+        },
+        "answer": "C",
+        "steps": [
+          "Completing the square gives y = -(x - 1)[[sup:2]] + 3, which opens downward with maximum value 3. [1M]",
+          "Since 1 < 3, the line y = 1 lies below the vertex, so there are 2 intersection points. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.1-4",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.1",
+      "tags": [
+        "FN3.1"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知函數 y = x[[sup:2]] - 4x + 3。求 k 值的範圍，使方程 x[[sup:2]] - 4x + 3 = k 有兩個相異實根。",
+        "options": null,
+        "answer": "k > -1",
+        "steps": [
+          "配方得 y = (x - 2)[[sup:2]] - 1，最小值為 -1。[1M]",
+          "要有兩個相異實根，水平線 y = k 必須在頂點上方。[1M]",
+          "故 k > -1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given y = x[[sup:2]] - 4x + 3, find the range of k for which x[[sup:2]] - 4x + 3 = k has two distinct real roots.",
+        "options": null,
+        "answer": "k > -1",
+        "steps": [
+          "Completing the square gives y = (x - 2)[[sup:2]] - 1, with minimum value -1. [1M]",
+          "For two distinct real roots, the line y = k must lie above the vertex. [1M]",
+          "Hence k > -1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.1-5",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.1",
+      "tags": [
+        "FN3.1"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 y = -(x - 1)[[sup:2]] + 4。對於下列各 k 值，求方程 -(x - 1)[[sup:2]] + 4 = k 的實根個數：(a) k = 4；(b) k = 5；(c) k = 0。",
+        "options": null,
+        "answer": "(a) 1; (b) 0; (c) 2",
+        "steps": [
+          "拋物線開口向下，頂點為 (1, 4)，最大值為 4。[1M]",
+          "(a) k = 4 等於最大值，直線 y = 4 相切於頂點，有 1 個實根。[1A]",
+          "(b) k = 5 > 4，水平線在頂點上方，無交點，有 0 個實根。[1A]",
+          "(c) k = 0 < 4，水平線在頂點下方，有 2 個實根。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given y = -(x - 1)[[sup:2]] + 4, determine the number of real roots of -(x - 1)[[sup:2]] + 4 = k for (a) k = 4; (b) k = 5; (c) k = 0.",
+        "options": null,
+        "answer": "(a) 1; (b) 0; (c) 2",
+        "steps": [
+          "The parabola opens downward with vertex (1, 4) and maximum value 4. [1M]",
+          "(a) k = 4 equals the maximum, so the line y = 4 is tangent at the vertex: 1 real root. [1A]",
+          "(b) k = 5 > 4, the line lies above the vertex: 0 real roots. [1A]",
+          "(c) k = 0 < 4, the line lies below the vertex: 2 real roots. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.1-6",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.1",
+      "tags": [
+        "FN3.1"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "拋物線 y = x[[sup:2]] + bx + c 經過點 (1, 2)，其頂點的 x 坐標為 -1，且最小值為 -2。(a) 求 b；(b) 求 c；(c) 求 k 值的範圍，使方程 x[[sup:2]] + bx + c = k 有兩個相異實根。",
+        "options": null,
+        "answer": "(a) b = 2; (b) c = -1; (c) k > -2",
+        "steps": [
+          "(a) 頂點 x 坐標 = -[[f:b¦2]] = -1，故 b = 2。[1M]",
+          "得 b = 2。[1A]",
+          "(b) 代入 (1, 2)：1 + 2 + c = 2，故 c = -1。[1M]",
+          "驗算最小值 = c - [[f:b[[sup:2]]¦4]] = -1 - 1 = -2，與題意相符。[1A]",
+          "(c) 要有兩個相異實根，水平線 y = k 必須在頂點上方，故 k > -2。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The parabola y = x[[sup:2]] + bx + c passes through (1, 2). Its vertex has x-coordinate -1 and the minimum value is -2. (a) Find b; (b) Find c; (c) Find the range of k for which x[[sup:2]] + bx + c = k has two distinct real roots.",
+        "options": null,
+        "answer": "(a) b = 2; (b) c = -1; (c) k > -2",
+        "steps": [
+          "(a) The vertex x-coordinate is -[[f:b¦2]] = -1, so b = 2. [1M]",
+          "Hence b = 2. [1A]",
+          "(b) Substituting (1, 2) gives 1 + 2 + c = 2, so c = -1. [1M]",
+          "Check: the minimum value = c - [[f:b[[sup:2]]¦4]] = -1 - 1 = -2, which is consistent. [1A]",
+          "(c) For two distinct real roots, the line y = k must lie above the vertex, so k > -2. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.1-7",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.1",
+      "tags": [
+        "FN3.1"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知拋物線 y = x[[sup:2]] - 2x - 3，直線 y = k 與該圖像相交。(a) 求頂點坐標；(b) 求 x 截距；(c) 求 k 的值，使方程 x[[sup:2]] - 2x - 3 = k 恰有一個實根；(d) 求 k 值的範圍，使該方程沒有實根。",
+        "options": null,
+        "answer": "(a) (1, -4); (b) x = -1 or x = 3; (c) k = -4; (d) k < -4",
+        "steps": [
+          "(a) 配方得 y = (x - 1)[[sup:2]] - 4，頂點為 (1, -4)。[1M]",
+          "頂點坐標為 (1, -4)。[1A]",
+          "(b) 解 x[[sup:2]] - 2x - 3 = 0，即 (x - 3)(x + 1) = 0，故 x = 3 或 x = -1。[1M]",
+          "x 截距為 x = -1 及 x = 3。[1A]",
+          "(c) 恰有一個實根表示 y = k 為切線，即 k 等於最小值，故 k = -4。[1A]",
+          "(d) 沒有實根表示 y = k 在頂點下方，故 k < -4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The parabola y = x[[sup:2]] - 2x - 3 is drawn and the line y = k intersects the graph. (a) Find the vertex; (b) Find the x-intercepts; (c) Find the value of k for which x[[sup:2]] - 2x - 3 = k has exactly one real root; (d) Find the range of k for which the equation has no real roots.",
+        "options": null,
+        "answer": "(a) (1, -4); (b) x = -1 or x = 3; (c) k = -4; (d) k < -4",
+        "steps": [
+          "(a) Completing the square gives y = (x - 1)[[sup:2]] - 4, so the vertex is (1, -4). [1M]",
+          "The vertex is (1, -4). [1A]",
+          "(b) Solving x[[sup:2]] - 2x - 3 = 0 gives (x - 3)(x + 1) = 0, so x = 3 or x = -1. [1M]",
+          "The x-intercepts are x = -1 and x = 3. [1A]",
+          "(c) Exactly one real root means y = k is tangent to the graph, so k equals the minimum value: k = -4. [1A]",
+          "(d) No real roots means y = k lies below the vertex, so k < -4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.2-1",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.2",
+      "tags": [
+        "FN3.2"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "方程 x[[sup:2]] + 3x - 5 = 0 欲以 y = x[[sup:2]] 的圖像圖解。問必須加畫哪一條直線？",
+        "options": {
+          "A": "y = -3x + 5",
+          "B": "y = 3x + 5",
+          "C": "y = -3x - 5",
+          "D": "y = 3x - 5"
+        },
+        "answer": "A",
+        "steps": [
+          "移項得 x[[sup:2]] = -3x + 5。[1M]",
+          "故需加畫直線 y = -3x + 5，選 A。[1A]"
+        ],
+        "common_trap": "B：移項時 x 項符號錯誤；C：常數項符號錯誤；D：x 項與常數項符號皆錯",
+        "distractor_notes": {
+          "B": "移項時 x 項符號錯誤",
+          "C": "常數項符號錯誤",
+          "D": "x 項與常數項符號皆錯"
+        }
+      },
+      "emi": {
+        "stem": "The equation x[[sup:2]] + 3x - 5 = 0 is to be solved graphically using the graph of y = x[[sup:2]]. Which straight line must be added?",
+        "options": {
+          "A": "y = -3x + 5",
+          "B": "y = 3x + 5",
+          "C": "y = -3x - 5",
+          "D": "y = 3x - 5"
+        },
+        "answer": "A",
+        "steps": [
+          "Rearranging gives x[[sup:2]] = -3x + 5. [1M]",
+          "Hence the required line is y = -3x + 5, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.2-2",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.2",
+      "tags": [
+        "FN3.2"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知 x[[sup:2]] - 2x = 4，而 y = x[[sup:2]] 的圖像已繪畫。問應繪畫哪一條直線以求實根？",
+        "options": {
+          "A": "y = -2x + 4",
+          "B": "y = 2x + 4",
+          "C": "y = 2x - 4",
+          "D": "y = -2x - 4"
+        },
+        "answer": "B",
+        "steps": [
+          "移項得 x[[sup:2]] = 2x + 4。[1M]",
+          "故需加畫直線 y = 2x + 4，選 B。[1A]"
+        ],
+        "common_trap": "A：x 項符號錯誤；C：常數項符號錯誤；D：x 項與常數項符號皆錯",
+        "distractor_notes": {
+          "A": "x 項符號錯誤",
+          "C": "常數項符號錯誤",
+          "D": "x 項與常數項符號皆錯"
+        }
+      },
+      "emi": {
+        "stem": "Given x[[sup:2]] - 2x = 4 and the graph of y = x[[sup:2]] is already plotted. Which line should be drawn to find the roots graphically?",
+        "options": {
+          "A": "y = -2x + 4",
+          "B": "y = 2x + 4",
+          "C": "y = 2x - 4",
+          "D": "y = -2x - 4"
+        },
+        "answer": "B",
+        "steps": [
+          "Rearranging gives x[[sup:2]] = 2x + 4. [1M]",
+          "Hence the required line is y = 2x + 4, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.2-3",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.2",
+      "tags": [
+        "FN3.2"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "對方程 x[[sup:2]] = 5x - 3，已知曲線 y = x[[sup:2]]。試確定需加畫的直線以圖解該方程。",
+        "options": {
+          "A": "y = -5x - 3",
+          "B": "y = 5x + 3",
+          "C": "y = 5x - 3",
+          "D": "y = -5x + 3"
+        },
+        "answer": "C",
+        "steps": [
+          "方程已為 x[[sup:2]] = 5x - 3 的形式。[1M]",
+          "故需加畫直線 y = 5x - 3，選 C。[1A]"
+        ],
+        "common_trap": "A：x 項符號錯誤；B：常數項符號錯誤；D：x 項與常數項符號皆錯",
+        "distractor_notes": {
+          "A": "x 項符號錯誤",
+          "B": "常數項符號錯誤",
+          "D": "x 項與常數項符號皆錯"
+        }
+      },
+      "emi": {
+        "stem": "For the equation x[[sup:2]] = 5x - 3, the curve y = x[[sup:2]] is given. Determine the straight line to be added for a graphical solution.",
+        "options": {
+          "A": "y = -5x - 3",
+          "B": "y = 5x + 3",
+          "C": "y = 5x - 3",
+          "D": "y = -5x + 3"
+        },
+        "answer": "C",
+        "steps": [
+          "The equation is already in the form x[[sup:2]] = 5x - 3. [1M]",
+          "Hence the required line is y = 5x - 3, so C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.2-4",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.2",
+      "tags": [
+        "FN3.2"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知方程 x[[sup:2]] + 4x - 1 = 0，而已繪畫 y = x[[sup:2]] 的圖像。\n(a) 將方程改寫成 x[[sup:2]] = mx + c 的形式。\n(b) 寫出需加畫的直線方程。",
+        "options": null,
+        "answer": "(a) x[[sup:2]] = -4x + 1; (b) y = -4x + 1",
+        "steps": [
+          "移項得 x[[sup:2]] = -4x + 1。[1M]",
+          "(a) 改寫後為 x[[sup:2]] = -4x + 1。",
+          "因 y = x[[sup:2]]，令 y = -4x + 1 即得直線方程。[1M]",
+          "(b) 需加畫 y = -4x + 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given the equation x[[sup:2]] + 4x - 1 = 0 and the graph of y = x[[sup:2]] is drawn.\n(a) Rewrite the equation in the form x[[sup:2]] = mx + c.\n(b) State the straight line that should be added.",
+        "options": null,
+        "answer": "(a) x[[sup:2]] = -4x + 1; (b) y = -4x + 1",
+        "steps": [
+          "Rearranging gives x[[sup:2]] = -4x + 1. [1M]",
+          "(a) The rewritten form is x[[sup:2]] = -4x + 1.",
+          "Since y = x[[sup:2]], setting y = -4x + 1 gives the line. [1M]",
+          "(b) The required line is y = -4x + 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.2-5",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.2",
+      "tags": [
+        "FN3.2"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 3.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知方程 x[[sup:3]] + 2x - 1 = 0，而已繪畫 y = x[[sup:3]] 的圖像。將方程改寫成 x[[sup:3]] = mx + c 的形式，並寫出需加畫的直線方程。",
+        "options": null,
+        "answer": "x[[sup:3]] = -2x + 1; y = -2x + 1",
+        "steps": [
+          "移項得 x[[sup:3]] = -2x + 1。[1M]",
+          "改寫形式為 x[[sup:3]] = -2x + 1。[1A]",
+          "因 y = x[[sup:3]]，令 y = -2x + 1 即得直線方程。[1M]",
+          "需加畫直線 y = -2x + 1。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Given the equation x[[sup:3]] + 2x - 1 = 0 and the graph of y = x[[sup:3]] is drawn. Rewrite the equation in the form x[[sup:3]] = mx + c and state the straight line to be added.",
+        "options": null,
+        "answer": "x[[sup:3]] = -2x + 1; y = -2x + 1",
+        "steps": [
+          "Rearranging gives x[[sup:3]] = -2x + 1. [1M]",
+          "The rewritten form is x[[sup:3]] = -2x + 1. [1A]",
+          "Since y = x[[sup:3]], setting y = -2x + 1 gives the line. [1M]",
+          "The required line is y = -2x + 1. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.2-6",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.2",
+      "tags": [
+        "FN3.2"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已繪畫 y = x[[sup:2]] - 2x 的圖像。若要圖解方程 x[[sup:2]] - 2x - 3 = 0，寫出需加畫的直線方程。",
+        "options": null,
+        "answer": "y = 3",
+        "steps": [
+          "移項得 x[[sup:2]] - 2x = 3。[1M]",
+          "因已繪 y = x[[sup:2]] - 2x，令 y = 3 即得直線。[1M]",
+          "需加畫水平線 y = 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The graph of y = x[[sup:2]] - 2x is drawn. To solve the equation x[[sup:2]] - 2x - 3 = 0 graphically, state the straight line to be added.",
+        "options": null,
+        "answer": "y = 3",
+        "steps": [
+          "Rearranging gives x[[sup:2]] - 2x = 3. [1M]",
+          "Since y = x[[sup:2]] - 2x is drawn, set y = 3. [1M]",
+          "The required horizontal line is y = 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.2-7",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.2",
+      "tags": [
+        "FN3.2"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已繪畫 y = x[[sup:2]] + 2x 的圖像。\n(a) 若要圖解 x[[sup:2]] + 2x - 5 = 0，寫出需加畫的直線方程。\n(b) 若要圖解 x[[sup:2]] + 3x + 2 = 0，寫出需加畫的直線方程。\n(c) 若加畫直線 y = -x + 4，寫出對應的方程。",
+        "options": null,
+        "answer": "(a) y = 5; (b) y = -x - 2; (c) x[[sup:2]] + 3x - 4 = 0",
+        "steps": [
+          "(a) 移項得 x[[sup:2]] + 2x = 5。[1M]",
+          "需加畫直線 y = 5。[1A]",
+          "(b) 移項：x[[sup:2]] + 3x + 2 = 0，即 x[[sup:2]] + 2x = -x - 2。[1M]",
+          "需加畫直線 y = -x - 2。[1A]",
+          "(c) 令 x[[sup:2]] + 2x = -x + 4。[1M]",
+          "移項得對應方程 x[[sup:2]] + 3x - 4 = 0。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The graph of y = x[[sup:2]] + 2x is drawn.\n(a) To solve x[[sup:2]] + 2x - 5 = 0 graphically, state the straight line to be added.\n(b) To solve x[[sup:2]] + 3x + 2 = 0 graphically, state the straight line to be added.\n(c) If the line y = -x + 4 is added, write down the corresponding equation.",
+        "options": null,
+        "answer": "(a) y = 5; (b) y = -x - 2; (c) x[[sup:2]] + 3x - 4 = 0",
+        "steps": [
+          "(a) Rearranging gives x[[sup:2]] + 2x = 5. [1M]",
+          "The required line is y = 5. [1A]",
+          "(b) Rearrange: x[[sup:2]] + 3x + 2 = 0 gives x[[sup:2]] + 2x = -x - 2. [1M]",
+          "The required line is y = -x - 2. [1A]",
+          "(c) Set x[[sup:2]] + 2x = -x + 4. [1M]",
+          "Rearranging gives the equation x[[sup:2]] + 3x - 4 = 0. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.3-1",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.3",
+      "tags": [
+        "FN3.3"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解不等式 x[[sup:2]] - 9 < 0。",
+        "options": {
+          "A": "-3 < x < 3",
+          "B": "x < -3 或 x > 3",
+          "C": "x < 3",
+          "D": "x > -3"
+        },
+        "answer": "A",
+        "steps": [
+          "因式分解：x[[sup:2]] - 9 = (x - 3)(x + 3)。[1M]",
+          "開口向上的拋物線在兩根之間低於 x 軸，故 -3 < x < 3，選 A。[1A]"
+        ],
+        "common_trap": "B：不等號方向取反，誤取兩根之外；C：只取一個邊界，忽略無界區間；D：只取一個邊界，忽略另一側",
+        "distractor_notes": {
+          "B": "不等號方向取反，誤取兩根之外",
+          "C": "只取一個邊界，忽略無界區間",
+          "D": "只取一個邊界，忽略另一側"
+        }
+      },
+      "emi": {
+        "stem": "Solve the inequality x[[sup:2]] - 9 < 0.",
+        "options": {
+          "A": "-3 < x < 3",
+          "B": "x < -3 or x > 3",
+          "C": "x < 3",
+          "D": "x > -3"
+        },
+        "answer": "A",
+        "steps": [
+          "Factorise: x[[sup:2]] - 9 = (x - 3)(x + 3). [1M]",
+          "The upward parabola lies below the x-axis between the roots, so -3 < x < 3; A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.3-2",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.3",
+      "tags": [
+        "FN3.3"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "mc",
+      "difficulty": "basic",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解不等式 x[[sup:2]] - 5x - 6 > 0。",
+        "options": {
+          "A": "-1 < x < 6",
+          "B": "x < -1 或 x > 6",
+          "C": "x < 6",
+          "D": "x > -1"
+        },
+        "answer": "B",
+        "steps": [
+          "因式分解：x[[sup:2]] - 5x - 6 = (x - 6)(x + 1)。[1M]",
+          "開口向上的拋物線在兩根之外高於 x 軸，故 x < -1 或 x > 6，選 B。[1A]"
+        ],
+        "common_trap": "A：不等號方向取反，誤取兩根之間；C：只取單側，忽略另一半無界區間；D：只取單側，忽略另一半無界區間",
+        "distractor_notes": {
+          "A": "不等號方向取反，誤取兩根之間",
+          "C": "只取單側，忽略另一半無界區間",
+          "D": "只取單側，忽略另一半無界區間"
+        }
+      },
+      "emi": {
+        "stem": "Solve the inequality x[[sup:2]] - 5x - 6 > 0.",
+        "options": {
+          "A": "-1 < x < 6",
+          "B": "x < -1 or x > 6",
+          "C": "x < 6",
+          "D": "x > -1"
+        },
+        "answer": "B",
+        "steps": [
+          "Factorise: x[[sup:2]] - 5x - 6 = (x - 6)(x + 1). [1M]",
+          "The upward parabola lies above the x-axis outside the roots, so x < -1 or x > 6; B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.3-3",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.3",
+      "tags": [
+        "FN3.3"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "short",
+      "difficulty": "basic",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "拋物線 y = 16 - x[[sup:2]] 與 x 軸相交於 x = -4 及 x = 4。求滿足 16 - x[[sup:2]] > 0 的 x 值範圍。",
+        "options": null,
+        "answer": "-4 < x < 4",
+        "steps": [
+          "兩交點的橫坐標為 x = -4 及 x = 4。[1M]",
+          "y = 16 - x[[sup:2]] 為開口向下的拋物線，在兩根之間位於 x 軸上方。[1M]",
+          "故 16 - x[[sup:2]] > 0 的解集為 -4 < x < 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The parabola y = 16 - x[[sup:2]] intersects the x-axis at x = -4 and x = 4. Find the range of x for which 16 - x[[sup:2]] > 0.",
+        "options": null,
+        "answer": "-4 < x < 4",
+        "steps": [
+          "The x-coordinates of the intersection points are x = -4 and x = 4. [1M]",
+          "The parabola y = 16 - x[[sup:2]] opens downward and lies above the x-axis between the roots. [1M]",
+          "Hence the solution set of 16 - x[[sup:2]] > 0 is -4 < x < 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.3-4",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.3",
+      "tags": [
+        "FN3.3"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 2,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解不等式 (x + 4)(x - 2) ≥ 0。",
+        "options": {
+          "A": "-4 ≤ x ≤ 2",
+          "B": "x ≤ 2",
+          "C": "x ≤ -4 或 x ≥ 2",
+          "D": "x ≥ -4"
+        },
+        "answer": "C",
+        "steps": [
+          "兩根為 x = -4 及 x = 2，拋物線開口向上。[1M]",
+          "在兩根之外（含端點）函數值非負，故 x ≤ -4 或 x ≥ 2，選 C。[1A]"
+        ],
+        "common_trap": "A：不等號方向取反，誤取兩根之間；B：只取單側邊界，忽略另一半區間；D：只取單側邊界，忽略另一半區間",
+        "distractor_notes": {
+          "A": "不等號方向取反，誤取兩根之間",
+          "B": "只取單側邊界，忽略另一半區間",
+          "D": "只取單側邊界，忽略另一半區間"
+        }
+      },
+      "emi": {
+        "stem": "Solve the inequality (x + 4)(x - 2) ≥ 0.",
+        "options": {
+          "A": "-4 ≤ x ≤ 2",
+          "B": "x ≤ 2",
+          "C": "x ≤ -4 or x ≥ 2",
+          "D": "x ≥ -4"
+        },
+        "answer": "C",
+        "steps": [
+          "The roots are x = -4 and x = 2, and the parabola opens upward. [1M]",
+          "Outside the roots (inclusive), the function is non-negative, so x ≤ -4 or x ≥ 2; C is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.3-5",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.3",
+      "tags": [
+        "FN3.3"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圖像 y = x[[sup:2]] - 3x 與直線 y = x 相交於 x = 0 及 x = 4。求滿足 x[[sup:2]] - 3x > x 的 x 值範圍。",
+        "options": null,
+        "answer": "x < 0 or x > 4",
+        "steps": [
+          "由交點橫坐標 x = 0 及 x = 4，知 x[[sup:2]] - 3x = x，即 x[[sup:2]] - 4x = 0。[1M]",
+          "考慮 y = x[[sup:2]] - 3x - x = x[[sup:2]] - 4x，為開口向上的拋物線。[1M]",
+          "在兩根 x = 0 與 x = 4 之外，拋物線位於直線 y = x 上方。[1M]",
+          "故 x[[sup:2]] - 3x > x 的解集為 x < 0 或 x > 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The graph of y = x[[sup:2]] - 3x and the line y = x intersect at x = 0 and x = 4. Find the range of x for which x[[sup:2]] - 3x > x.",
+        "options": null,
+        "answer": "x < 0 or x > 4",
+        "steps": [
+          "From the intersection x-coordinates x = 0 and x = 4, we have x[[sup:2]] - 3x = x, i.e. x[[sup:2]] - 4x = 0. [1M]",
+          "Consider y = x[[sup:2]] - 3x - x = x[[sup:2]] - 4x, an upward parabola. [1M]",
+          "Outside the roots x = 0 and x = 4, the parabola lies above the line y = x. [1M]",
+          "Hence the solution set of x[[sup:2]] - 3x > x is x < 0 or x > 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.3-6",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.3",
+      "tags": [
+        "FN3.3"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "long",
+      "difficulty": "standard",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "拋物線 y = x[[sup:2]] - 2x - 3 與直線 y = x - 3 相交。\n(a) 求兩圖像交點的橫坐標。\n(b) 利用圖像，解不等式 x[[sup:2]] - 2x - 3 > x - 3。",
+        "options": null,
+        "answer": "(a) x = 0 or x = 3; (b) x < 0 or x > 3",
+        "steps": [
+          "(a) 聯立 x[[sup:2]] - 2x - 3 = x - 3，得 x[[sup:2]] - 3x = 0。[1M]",
+          "因式分解 x(x - 3) = 0，故交點橫坐標為 x = 0 及 x = 3。[1A]",
+          "(b) 考慮 x[[sup:2]] - 2x - 3 - (x - 3) = x[[sup:2]] - 3x，為開口向上的拋物線。[1M]",
+          "在兩根 x = 0 與 x = 3 之外，拋物線位於直線上方。[1M]",
+          "故 x[[sup:2]] - 2x - 3 > x - 3 的解集為 x < 0 或 x > 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The parabola y = x[[sup:2]] - 2x - 3 and the line y = x - 3 intersect.\n(a) Find the x-coordinates of the intersection points.\n(b) Using the graphs, solve the inequality x[[sup:2]] - 2x - 3 > x - 3.",
+        "options": null,
+        "answer": "(a) x = 0 or x = 3; (b) x < 0 or x > 3",
+        "steps": [
+          "(a) Set x[[sup:2]] - 2x - 3 = x - 3, giving x[[sup:2]] - 3x = 0. [1M]",
+          "Factorise x(x - 3) = 0, so the intersection x-coordinates are x = 0 and x = 3. [1A]",
+          "(b) Consider x[[sup:2]] - 2x - 3 - (x - 3) = x[[sup:2]] - 3x, an upward parabola. [1M]",
+          "Outside the roots x = 0 and x = 3, the parabola lies above the line. [1M]",
+          "Hence the solution set of x[[sup:2]] - 2x - 3 > x - 3 is x < 0 or x > 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "FN3.3-7",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "l4_micro",
+      "subtopic": "FN3.3",
+      "tags": [
+        "FN3.3"
+      ],
+      "l3_tab_id": "CPFN-T3",
+      "type": "long",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 6,
+      "grade_hint": null,
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "圖像顯示 y = -x[[sup:2]] + 4x 與直線 y = 3，兩圖像相交於 A 及 B。\n(a) 求 A 及 B 的橫坐標。\n(b) 寫出滿足 -x[[sup:2]] + 4x > 3 的 x 值範圍。\n(c) 寫出滿足 -x[[sup:2]] + 4x ≤ 3 的 x 值範圍。",
+        "options": null,
+        "answer": "(a) x = 1 or x = 3; (b) 1 < x < 3; (c) x <= 1 or x >= 3",
+        "steps": [
+          "(a) 聯立 -x[[sup:2]] + 4x = 3，移項得 x[[sup:2]] - 4x + 3 = 0。[1M]",
+          "因式分解 (x - 1)(x - 3) = 0，故 A、B 的橫坐標為 x = 1 及 x = 3。[1A]",
+          "(b) y = -x[[sup:2]] + 4x 為開口向下的拋物線，在兩根之間高於直線 y = 3。[1M]",
+          "故 -x[[sup:2]] + 4x > 3 的解集為 1 < x < 3。[1A]",
+          "(c) 在兩根之外（含端點），拋物線不高於直線 y = 3。[1M]",
+          "故 -x[[sup:2]] + 4x ≤ 3 的解集為 x ≤ 1 或 x ≥ 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The figure shows the graphs of y = -x[[sup:2]] + 4x and the line y = 3, intersecting at A and B.\n(a) Find the x-coordinates of A and B.\n(b) Write down the range of x for which -x[[sup:2]] + 4x > 3.\n(c) Write down the range of x for which -x[[sup:2]] + 4x ≤ 3.",
+        "options": null,
+        "answer": "(a) x = 1 or x = 3; (b) 1 < x < 3; (c) x <= 1 or x >= 3",
+        "steps": [
+          "(a) Set -x[[sup:2]] + 4x = 3 and rearrange to x[[sup:2]] - 4x + 3 = 0. [1M]",
+          "Factorise (x - 1)(x - 3) = 0, so the x-coordinates of A and B are x = 1 and x = 3. [1A]",
+          "(b) The parabola y = -x[[sup:2]] + 4x opens downward and lies above the line y = 3 between the roots. [1M]",
+          "Hence the solution set of -x[[sup:2]] + 4x > 3 is 1 < x < 3. [1A]",
+          "(c) Outside the roots (inclusive), the parabola is at or below the line y = 3. [1M]",
+          "Hence the solution set of -x[[sup:2]] + 4x ≤ 3 is x ≤ 1 or x ≥ 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPFN-INT-1",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T1",
+      "tags": [
+        "CPFN-T1",
+        "CPFN-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:2]] - 6x + 5。求 f(x) 的最小值。",
+        "options": {
+          "A": "-4",
+          "B": "-5",
+          "C": "-9",
+          "D": "4"
+        },
+        "answer": "A",
+        "steps": [
+          "配方法：f(x) = (x - 3)[[sup:2]] - 9 + 5 = (x - 3)[[sup:2]] - 4。[1M]",
+          "故最小值為 -4，選 A。[1A]"
+        ],
+        "common_trap": "B：誤取常數項取負；C：誤取配方法中間項 -9；D：誤取最大值而非最小值",
+        "distractor_notes": {
+          "B": "誤取常數項取負",
+          "C": "誤取配方法中間項 -9",
+          "D": "誤取最大值而非最小值"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:2]] - 6x + 5. Find the minimum value of f(x).",
+        "options": {
+          "A": "-4",
+          "B": "-5",
+          "C": "-9",
+          "D": "4"
+        },
+        "answer": "A",
+        "steps": [
+          "Completing the square: f(x) = (x - 3)[[sup:2]] - 9 + 5 = (x - 3)[[sup:2]] - 4. [1M]",
+          "Hence the minimum value is -4, so A is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPFN-INT-2",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T1",
+      "tags": [
+        "CPFN-T1",
+        "CPFN-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "解方程 (x - 2)(x + 3) = 14。",
+        "options": {
+          "A": "x = 2 或 x = -3",
+          "B": "x = 5 或 x = -4",
+          "C": "x = -5 或 x = -4",
+          "D": "x = -5 或 x = 4"
+        },
+        "answer": "D",
+        "steps": [
+          "展開並移項：x[[sup:2]] + x - 6 - 14 = 0，即 x[[sup:2]] + x - 20 = 0。[1M]",
+          "因式分解得 (x + 5)(x - 4) = 0，故 x = -5 或 x = 4，選 D。[1A]"
+        ],
+        "common_trap": "A：未將 14 移項，直接令各因式為零；B：因式分解時正負號錯誤；C：其中一根符號寫反",
+        "distractor_notes": {
+          "A": "未將 14 移項，直接令各因式為零",
+          "B": "因式分解時正負號錯誤",
+          "C": "其中一根符號寫反"
+        }
+      },
+      "emi": {
+        "stem": "Solve the equation (x - 2)(x + 3) = 14.",
+        "options": {
+          "A": "x = 2 or x = -3",
+          "B": "x = 5 or x = -4",
+          "C": "x = -5 or x = -4",
+          "D": "x = -5 or x = 4"
+        },
+        "answer": "D",
+        "steps": [
+          "Expand and rearrange: x[[sup:2]] + x - 6 - 14 = 0, i.e. x[[sup:2]] + x - 20 = 0. [1M]",
+          "Factorise to obtain (x + 5)(x - 4) = 0, hence x = -5 or x = 4, so D is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPFN-INT-3",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T2",
+      "tags": [
+        "CPFN-T2",
+        "CPFN-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:2]] + 4x - 5。以配方法求 f(x) 圖像的頂點坐標。",
+        "options": null,
+        "answer": "(-2, -9)",
+        "steps": [
+          "配方法：f(x) = (x[[sup:2]] + 4x + 4) - 4 - 5 = (x + 2)[[sup:2]] - 9。[2M]",
+          "故頂點坐標為 (-2, -9)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:2]] + 4x - 5. Find the coordinates of the vertex of the graph of f(x) by completing the square.",
+        "options": null,
+        "answer": "(-2, -9)",
+        "steps": [
+          "Completing the square: f(x) = (x[[sup:2]] + 4x + 4) - 4 - 5 = (x + 2)[[sup:2]] - 9. [2M]",
+          "Hence the vertex is (-2, -9). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPFN-INT-4",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T1",
+      "tags": [
+        "CPFN-T1",
+        "CPFN-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = 2x[[sup:2]] - 8x + 1。求 f(x) 的最小值及對應的 x 值。",
+        "options": null,
+        "answer": "x = 2, minimum value = -7",
+        "steps": [
+          "提取公因數：f(x) = 2(x[[sup:2]] - 4x) + 1。[1M]",
+          "配方：f(x) = 2(x - 2)[[sup:2]] - 8 + 1 = 2(x - 2)[[sup:2]] - 7。[2M]",
+          "故當 x = 2 時，f(x) 取最小值 -7。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = 2x[[sup:2]] - 8x + 1. Find the minimum value of f(x) and the corresponding value of x.",
+        "options": null,
+        "answer": "x = 2, minimum value = -7",
+        "steps": [
+          "Factor out the leading coefficient: f(x) = 2(x[[sup:2]] - 4x) + 1. [1M]",
+          "Complete the square: f(x) = 2(x - 2)[[sup:2]] - 8 + 1 = 2(x - 2)[[sup:2]] - 7. [2M]",
+          "Hence when x = 2, f(x) attains its minimum value -7. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPFN-INT-5",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T1",
+      "tags": [
+        "CPFN-T1",
+        "CPFN-T2",
+        "CPFN-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "integrated",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = (x - 1)(x + 5)。下列何者正確？\n(I) f(0) = -5\n(II) 圖像的對稱軸為 x = 2\n(III) 圖像與 x 軸交於 x = 1 及 x = -5",
+        "options": {
+          "A": "只有 (I)",
+          "B": "只有 (I) 和 (III)",
+          "C": "只有 (II) 和 (III)",
+          "D": "(I)、(II) 及 (III) 全部正確"
+        },
+        "answer": "B",
+        "steps": [
+          "(I) f(0) = (0 - 1)(0 + 5) = -5，正確。[1M]",
+          "(II) 展開 f(x) = x[[sup:2]] + 4x - 5，對稱軸為 x = -[[f:4¦2]] = -2，非 x = 2，錯誤。[1M]",
+          "(III) 令 f(x) = 0 得 (x - 1)(x + 5) = 0，x = 1 或 x = -5，正確。故只有 (I) 和 (III) 正確，選 B。[1A]"
+        ],
+        "common_trap": "A：誤判 (III) 為錯誤；C：誤判 (II) 為正確且 (I) 為錯誤；D：誤判 (II) 為正確",
+        "distractor_notes": {
+          "A": "誤判 (III) 為錯誤",
+          "C": "誤判 (II) 為正確且 (I) 為錯誤",
+          "D": "誤判 (II) 為正確"
+        }
+      },
+      "emi": {
+        "stem": "Let f(x) = (x - 1)(x + 5). Which of the following are correct?\n(I) f(0) = -5\n(II) The axis of symmetry of the graph is x = 2\n(III) The graph intersects the x-axis at x = 1 and x = -5",
+        "options": {
+          "A": "(I) only",
+          "B": "(I) and (III) only",
+          "C": "(II) and (III) only",
+          "D": "All of (I), (II) and (III)"
+        },
+        "answer": "B",
+        "steps": [
+          "(I) f(0) = (0 - 1)(0 + 5) = -5, correct. [1M]",
+          "(II) Expanding f(x) = x[[sup:2]] + 4x - 5, the axis of symmetry is x = -[[f:4¦2]] = -2, not x = 2, incorrect. [1M]",
+          "(III) Setting f(x) = 0 gives (x - 1)(x + 5) = 0, x = 1 or x = -5, correct. Hence only (I) and (III) are correct, so B is correct. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPFN-INT-6",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T2",
+      "tags": [
+        "CPFN-T2",
+        "CPFN-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 5,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:2]] - 2x - 8。\n(a) 以配方法求 f(x) 圖像的頂點坐標及對稱軸。\n(b) 求滿足 f(x) ≤ 0 的 x 值的範圍。",
+        "options": null,
+        "answer": "(a) vertex (1, -9), axis of symmetry x = 1; (b) -2 <= x <= 4",
+        "steps": [
+          "(a) 配方：f(x) = (x - 1)[[sup:2]] - 1 - 8 = (x - 1)[[sup:2]] - 9。[1M]",
+          "故頂點為 (1, -9)，對稱軸為 x = 1。[1A]",
+          "(b) 因式分解：f(x) = (x - 4)(x + 2)。[1M]",
+          "令 f(x) = 0 得 x = 4 或 x = -2。[1M]",
+          "拋物線開口向上，故 f(x) ≤ 0 時 -2 ≤ x ≤ 4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:2]] - 2x - 8.\n(a) By completing the square, find the vertex and the axis of symmetry of the graph of f(x).\n(b) Find the range of values of x for which f(x) ≤ 0.",
+        "options": null,
+        "answer": "(a) vertex (1, -9), axis of symmetry x = 1; (b) -2 <= x <= 4",
+        "steps": [
+          "(a) Completing the square: f(x) = (x - 1)[[sup:2]] - 1 - 8 = (x - 1)[[sup:2]] - 9. [1M]",
+          "Hence the vertex is (1, -9) and the axis of symmetry is x = 1. [1A]",
+          "(b) Factorise: f(x) = (x - 4)(x + 2). [1M]",
+          "Setting f(x) = 0 gives x = 4 or x = -2. [1M]",
+          "Since the parabola opens upward, f(x) ≤ 0 when -2 ≤ x ≤ 4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPFN-INT-7",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T1",
+      "tags": [
+        "CPFN-T1",
+        "CPFN-T2",
+        "CPFN-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "integrated",
+      "marks": 6,
+      "est_minutes": 7,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:2]] - 4x + 3。\n(a) 求 f(x) 圖像與 x 軸及 y 軸的交點。\n(b) 求 f(x) 圖像的頂點坐標。\n(c) 求滿足 f(x) ≥ 0 的 x 值的範圍。",
+        "options": null,
+        "answer": "(a) x-intercepts: 1 and 3; y-intercept: 3; (b) vertex (2, -1); (c) x <= 1 or x >= 3",
+        "steps": [
+          "(a) 令 f(x) = 0：(x - 1)(x - 3) = 0，x 截距為 1 及 3。[1M]",
+          "y 截距 f(0) = 3。[1A]",
+          "(b) 配方：f(x) = (x - 2)[[sup:2]] - 1。[1M]",
+          "頂點為 (2, -1)。[1A]",
+          "(c) 開口向上，兩根為 1、3。[1M]",
+          "f(x) ≥ 0 當 x ≤ 1 或 x ≥ 3。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:2]] - 4x + 3.\n(a) Find the intercepts of the graph of f(x) with the x-axis and the y-axis.\n(b) Find the coordinates of the vertex of the graph of f(x).\n(c) Find the range of values of x for which f(x) ≥ 0.",
+        "options": null,
+        "answer": "(a) x-intercepts: 1 and 3; y-intercept: 3; (b) vertex (2, -1); (c) x <= 1 or x >= 3",
+        "steps": [
+          "(a) Set f(x) = 0: (x - 1)(x - 3) = 0, the x-intercepts are 1 and 3. [1M]",
+          "The y-intercept is f(0) = 3. [1A]",
+          "(b) Completing the square: f(x) = (x - 2)[[sup:2]] - 1. [1M]",
+          "The vertex is (2, -1). [1A]",
+          "(c) The parabola opens upward with roots 1 and 3. [1M]",
+          "f(x) ≥ 0 when x ≤ 1 or x ≥ 3. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPFN-INT-8",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T1",
+      "tags": [
+        "CPFN-T1",
+        "CPFN-T2",
+        "CPFN-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "challenge",
+      "marks": 8,
+      "est_minutes": 10,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:2]] + (k - 2)x - k + 1，其中 k 為實常數。\n(a) 以 k 表示判別式 Δ。\n(b) 證明對所有實數 k，方程 f(x) = 0 必有實根。\n(c) 若兩根之和為 -4，求 k 的值。\n(d) 承 (c)，求兩根之積。",
+        "options": null,
+        "answer": "(a) Δ = k[[sup:2]]; (b) Δ = k[[sup:2]] >= 0 always; (c) k = 6; (d) product = -5",
+        "steps": [
+          "(a) 判別式 Δ = (k - 2)[[sup:2]] - 4(1)(-k + 1)。[1M]",
+          "= k[[sup:2]] - 4k + 4 + 4k - 4 = k[[sup:2]]。[1M]",
+          "(b) 因 Δ = k[[sup:2]] ≥ 0 對所有實數 k 成立。[1M]",
+          "且 a = 1 ≠ 0，故方程 f(x) = 0 必有實根。[1M]",
+          "(c) 兩根之和 = -[[f:k - 2¦1]] = 2 - k。[1M]",
+          "令 2 - k = -4，得 k = 6。[1A]",
+          "(d) 兩根之積 = [[f:-k + 1¦1]] = 1 - k = 1 - 6 = -5。[1M]",
+          "故兩根之積為 -5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:2]] + (k - 2)x - k + 1, where k is a real constant.\n(a) Express the discriminant Δ in terms of k.\n(b) Show that the equation f(x) = 0 has real roots for all real values of k.\n(c) If the sum of the roots is -4, find the value of k.\n(d) Hence find the product of the roots.",
+        "options": null,
+        "answer": "(a) Δ = k[[sup:2]]; (b) Δ = k[[sup:2]] >= 0 always; (c) k = 6; (d) product = -5",
+        "steps": [
+          "(a) The discriminant is Δ = (k - 2)[[sup:2]] - 4(1)(-k + 1). [1M]",
+          "= k[[sup:2]] - 4k + 4 + 4k - 4 = k[[sup:2]]. [1M]",
+          "(b) Since Δ = k[[sup:2]] ≥ 0 for all real k. [1M]",
+          "and a = 1 ≠ 0, the equation f(x) = 0 always has real roots. [1M]",
+          "(c) The sum of the roots = -[[f:k - 2¦1]] = 2 - k. [1M]",
+          "Setting 2 - k = -4 gives k = 6. [1A]",
+          "(d) The product of the roots = [[f:-k + 1¦1]] = 1 - k = 1 - 6 = -5. [1M]",
+          "Hence the product of the roots is -5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPFN-INT-9",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T1",
+      "tags": [
+        "CPFN-T1",
+        "CPFN-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 4,
+      "est_minutes": 4,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "直線 y = x + 2 與拋物線 y = x[[sup:2]] - 4 相交於兩點。求此兩點的坐標。",
+        "options": null,
+        "answer": "(3, 5) and (-2, 0)",
+        "steps": [
+          "設兩函數相等：x + 2 = x[[sup:2]] - 4。[1M]",
+          "移項整理：x[[sup:2]] - x - 6 = 0。[1M]",
+          "因式分解：(x - 3)(x + 2) = 0，故 x = 3 或 x = -2。[1M]",
+          "代入 y = x + 2 得交點 (3, 5) 及 (-2, 0)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The line y = x + 2 intersects the parabola y = x[[sup:2]] - 4 at two points. Find the coordinates of these two points.",
+        "options": null,
+        "answer": "(3, 5) and (-2, 0)",
+        "steps": [
+          "Set the two functions equal: x + 2 = x[[sup:2]] - 4. [1M]",
+          "Rearrange: x[[sup:2]] - x - 6 = 0. [1M]",
+          "Factorise: (x - 3)(x + 2) = 0, so x = 3 or x = -2. [1M]",
+          "Substitute into y = x + 2 to get the points (3, 5) and (-2, 0). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPFN-INT-10",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T2",
+      "tags": [
+        "CPFN-T2",
+        "CPFN-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "mc",
+      "difficulty": "standard",
+      "marks": 2,
+      "est_minutes": 1.5,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "方程 x[[sup:2]] - 6x + 8 = 0 的兩根之和與兩根之積分別為何？",
+        "options": {
+          "A": "和為 6，積為 8",
+          "B": "和為 -6，積為 8",
+          "C": "和為 6，積為 -8",
+          "D": "和為 -6，積為 -8"
+        },
+        "answer": "A",
+        "steps": [
+          "因式分解：(x - 2)(x - 4) = 0，兩根為 2 及 4。[1M]",
+          "兩根之和 = 2 + 4 = 6，兩根之積 = 2 × 4 = 8，選 A。[1A]"
+        ],
+        "common_trap": "B：兩根之和誤取 b = -6 而非 -b/a = 6；C：兩根之積誤取 -c = -8 而非 c/a = 8；D：同時犯 B 與 C 的符號錯誤",
+        "distractor_notes": {
+          "B": "兩根之和誤取 b = -6 而非 -b/a = 6",
+          "C": "兩根之積誤取 -c = -8 而非 c/a = 8",
+          "D": "同時犯 B 與 C 的符號錯誤"
+        }
+      },
+      "emi": {
+        "stem": "What are the sum and the product of the roots of the equation x[[sup:2]] - 6x + 8 = 0?",
+        "options": {
+          "A": "Sum = 6, product = 8",
+          "B": "Sum = -6, product = 8",
+          "C": "Sum = 6, product = -8",
+          "D": "Sum = -6, product = -8"
+        },
+        "answer": "A",
+        "steps": [
+          "Factorise: (x - 2)(x - 4) = 0, so the roots are 2 and 4. [1M]",
+          "Sum of roots = 2 + 4 = 6, product of roots = 2 × 4 = 8. Answer: A. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPFN-INT-11",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T1",
+      "tags": [
+        "CPFN-T1",
+        "CPFN-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "short",
+      "difficulty": "standard",
+      "marks": 3,
+      "est_minutes": 3,
+      "grade_hint": "S4-T3",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = (x - 1)(x + 3)。求圖像 y = f(x) 的 x 截距及頂點坐標。",
+        "options": null,
+        "answer": "x-intercepts (1,0) and (-3,0); vertex (-1,-4)",
+        "steps": [
+          "令 f(x) = 0：(x - 1)(x + 3) = 0，得 x 截距 (1, 0) 及 (-3, 0)。[1M]",
+          "對稱軸 x = [[f:1 + (-3)¦2]] = -1。[1M]",
+          "f(-1) = (-1 - 1)(-1 + 3) = (-2)(2) = -4，頂點為 (-1, -4)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = (x - 1)(x + 3). Find the x-intercepts and the vertex of the graph y = f(x).",
+        "options": null,
+        "answer": "x-intercepts (1,0) and (-3,0); vertex (-1,-4)",
+        "steps": [
+          "Set f(x) = 0: (x - 1)(x + 3) = 0, giving x-intercepts (1, 0) and (-3, 0). [1M]",
+          "Axis of symmetry: x = [[f:1 + (-3)¦2]] = -1. [1M]",
+          "f(-1) = (-1 - 1)(-1 + 3) = (-2)(2) = -4, so the vertex is (-1, -4). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPFN-INT-12",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T1",
+      "tags": [
+        "CPFN-T1",
+        "CPFN-T2"
+      ],
+      "l3_tab_id": null,
+      "type": "structured",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S4-T2",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設二次函數 f(x) = ax[[sup:2]] + bx + c 的圖像通過 (0, 3)，頂點的 x 坐標為 2，且 f(1) = 6。\n(a) 求 a、b、c 的值。\n(b) 求 f(x) 的最大值及對應的 x 值。",
+        "options": null,
+        "answer": "(a) a=-1, b=4, c=3; (b) max value = 7 at x = 2",
+        "steps": [
+          "由 (0, 3) 得 c = 3；頂點在 x = 2 故 [[f:-b¦2a]] = 2，即 b = -4a。[1M]",
+          "由 f(1) = 6 得 a + b + 3 = 6，即 a + b = 3。[1M]",
+          "代入 b = -4a 得 a - 4a = 3，故 a = -1、b = 4、c = 3。[1M]",
+          "f(x) = -x[[sup:2]] + 4x + 3。[1A]",
+          "最大值在 x = 2：f(2) = -4 + 8 + 3 = 7。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The graph of the quadratic function f(x) = ax[[sup:2]] + bx + c passes through (0, 3), has a vertex with x-coordinate 2, and satisfies f(1) = 6.\n(a) Find the values of a, b, and c.\n(b) Find the maximum value of f(x) and the corresponding value of x.",
+        "options": null,
+        "answer": "(a) a=-1, b=4, c=3; (b) max value = 7 at x = 2",
+        "steps": [
+          "From (0, 3): c = 3; vertex at x = 2 gives [[f:-b¦2a]] = 2, i.e. b = -4a. [1M]",
+          "From f(1) = 6: a + b + 3 = 6, i.e. a + b = 3. [1M]",
+          "Substituting b = -4a: a - 4a = 3, so a = -1, b = 4, c = 3. [1M]",
+          "f(x) = -x[[sup:2]] + 4x + 3. [1A]",
+          "Maximum at x = 2: f(2) = -4 + 8 + 3 = 7. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPFN-INT-13",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T2",
+      "tags": [
+        "CPFN-T2",
+        "CPFN-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "structured",
+      "difficulty": "integrated",
+      "marks": 5,
+      "est_minutes": 6,
+      "grade_hint": "S4-T3",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "已知拋物線 y = x[[sup:2]] - 2x - 8。\n(a) 求 x 截距及 y 截距。\n(b) 求 y < 0 時 x 的範圍。\n(c) 求頂點坐標。",
+        "options": null,
+        "answer": "(a) x-intercepts (4,0),(-2,0); y-intercept (0,-8); (b) -2 < x < 4; (c) vertex (1,-9)",
+        "steps": [
+          "令 y = 0：x[[sup:2]] - 2x - 8 = 0，(x - 4)(x + 2) = 0，x 截距為 (4, 0) 及 (-2, 0)。[1M]",
+          "令 x = 0 得 y 截距 (0, -8)。[1M]",
+          "y < 0 在兩根之間，即 -2 < x < 4。[1M]",
+          "頂點 x = [[f:4 + (-2)¦2]] = 1，y = 1 - 2 - 8 = -9。[1M]",
+          "頂點為 (1, -9)。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Consider the parabola y = x[[sup:2]] - 2x - 8.\n(a) Find the x-intercepts and the y-intercept.\n(b) Find the range of x for which y < 0.\n(c) Find the coordinates of the vertex.",
+        "options": null,
+        "answer": "(a) x-intercepts (4,0),(-2,0); y-intercept (0,-8); (b) -2 < x < 4; (c) vertex (1,-9)",
+        "steps": [
+          "Set y = 0: x[[sup:2]] - 2x - 8 = 0, (x - 4)(x + 2) = 0, so x-intercepts are (4, 0) and (-2, 0). [1M]",
+          "Set x = 0: y-intercept is (0, -8). [1M]",
+          "y < 0 between the roots, i.e. -2 < x < 4. [1M]",
+          "Vertex x = [[f:4 + (-2)¦2]] = 1, y = 1 - 2 - 8 = -9. [1M]",
+          "The vertex is (1, -9). [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    },
+    {
+      "id": "CPFN-INT-14",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T1",
+      "tags": [
+        "CPFN-T1",
+        "CPFN-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "structured",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "設 f(x) = x[[sup:2]] - 4x + 3。\n(a) 將 f(x) 配方為 a(x - h)[[sup:2]] + k 的形式。\n(b) 由此求 f(x) 的最小值及對應的 x 值。\n(c) 將 y = f(x) 的圖像向右平移 3 單位、向上平移 2 單位後得 y = g(x)，求 g(x) 的表達式及其最小值。",
+        "options": null,
+        "answer": "(a) (x-2)[[sup:2]]-1; (b) min = -1 at x = 2; (c) g(x)=(x-5)[[sup:2]]+1, min = 1 at x = 5",
+        "steps": [
+          "配方法：f(x) = x[[sup:2]] - 4x + 3 = (x - 2)[[sup:2]] - 1。[1M]",
+          "故最小值為 -1，對應 x = 2。[1A]",
+          "向右平移 3 單位：以 x - 3 代 x。[1M]",
+          "向上平移 2 單位：g(x) = f(x - 3) + 2。[1M]",
+          "g(x) = (x - 5)[[sup:2]] - 1 + 2 = (x - 5)[[sup:2]] + 1。[1M]",
+          "g(x) 最小值為 1，對應 x = 5。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "Let f(x) = x[[sup:2]] - 4x + 3.\n(a) Express f(x) in the form a(x - h)[[sup:2]] + k.\n(b) Hence find the minimum value of f(x) and the corresponding value of x.\n(c) The graph of y = f(x) is translated 3 units right and 2 units up to obtain y = g(x). Find the expression of g(x) and its minimum value.",
+        "options": null,
+        "answer": "(a) (x-2)[[sup:2]]-1; (b) min = -1 at x = 2; (c) g(x)=(x-5)[[sup:2]]+1, min = 1 at x = 5",
+        "steps": [
+          "Completing the square: f(x) = x[[sup:2]] - 4x + 3 = (x - 2)[[sup:2]] - 1. [1M]",
+          "Hence the minimum value is -1 at x = 2. [1A]",
+          "Translation right by 3: replace x with x - 3. [1M]",
+          "Translation up by 2: g(x) = f(x - 3) + 2. [1M]",
+          "g(x) = (x - 5)[[sup:2]] - 1 + 2 = (x - 5)[[sup:2]] + 1. [1M]",
+          "The minimum value of g(x) is 1 at x = 5. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": false
+    },
+    {
+      "id": "CPFN-INT-15",
+      "unit_code": "S4_MATH_FUNC_GRAPH",
+      "track": "Core",
+      "pool_type": "integrated",
+      "subtopic": "CPFN-T2",
+      "tags": [
+        "CPFN-T2",
+        "CPFN-T3"
+      ],
+      "l3_tab_id": null,
+      "type": "structured",
+      "difficulty": "challenge",
+      "marks": 6,
+      "est_minutes": 8,
+      "grade_hint": "S5-T1",
+      "available_moi": [
+        "CMI",
+        "EMI"
+      ],
+      "cmi": {
+        "stem": "二次函數 y = ax[[sup:2]] + bx + c 的圖像通過 (0, -3)、(1, -4) 及 (3, 0)。\n(a) 求 a、b、c 的值。\n(b) 若方程 ax[[sup:2]] + bx + c = k 有等根（重根），求 k 的值。",
+        "options": null,
+        "answer": "(a) a=1, b=-2, c=-3; (b) k = -4",
+        "steps": [
+          "由 (0, -3) 得 c = -3。[1M]",
+          "由 (1, -4) 得 a + b - 3 = -4，即 a + b = -1。[1M]",
+          "由 (3, 0) 得 9a + 3b - 3 = 0，即 3a + b = 1。[1M]",
+          "兩式相減得 2a = 2，故 a = 1、b = -2、c = -3。[1A]",
+          "x[[sup:2]] - 2x - 3 = k 即 x[[sup:2]] - 2x - (3 + k) = 0。[1M]",
+          "判別式 = 4 + 4(3 + k) = 16 + 4k = 0，故 k = -4。[1A]"
+        ],
+        "common_trap": null
+      },
+      "emi": {
+        "stem": "The graph of the quadratic function y = ax[[sup:2]] + bx + c passes through (0, -3), (1, -4), and (3, 0).\n(a) Find the values of a, b, and c.\n(b) If the equation ax[[sup:2]] + bx + c = k has equal roots (a double root), find the value of k.",
+        "options": null,
+        "answer": "(a) a=1, b=-2, c=-3; (b) k = -4",
+        "steps": [
+          "From (0, -3): c = -3. [1M]",
+          "From (1, -4): a + b - 3 = -4, i.e. a + b = -1. [1M]",
+          "From (3, 0): 9a + 3b - 3 = 0, i.e. 3a + b = 1. [1M]",
+          "Subtracting: 2a = 2, so a = 1, b = -2, c = -3. [1A]",
+          "x[[sup:2]] - 2x - 3 = k becomes x[[sup:2]] - 2x - (3 + k) = 0. [1M]",
+          "Discriminant = 4 + 4(3 + k) = 16 + 4k = 0, so k = -4. [1A]"
+        ],
+        "common_trap": null
+      },
+      "sympy_verified": true
+    }
+  ]
+}
