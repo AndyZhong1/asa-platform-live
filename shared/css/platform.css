@@ -1038,6 +1038,17 @@ code.pf-code {
   min-width: 100%;
 }
 
+@media (min-width: 768px) and (max-width: 1024px) {
+  .pf-tabs-wrap {
+    overflow-x: visible;
+  }
+
+  .pf-tabs {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}
+
 .pf-tab {
   min-height: var(--asa-touch-min);
   display: inline-flex;

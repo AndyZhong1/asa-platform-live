@@ -50,18 +50,24 @@ svg {
 
 /* Skip link */
 .asa-skip-link {
-  position: absolute;
-  left: -9999px;
-  top: 8px;
-  z-index: var(--asa-z-toast);
+  position: fixed;
+  left: 12px;
+  top: -100px;
+  z-index: calc(var(--asa-z-toast) + 10);
+  min-height: var(--asa-touch-min);
+  display: inline-flex;
+  align-items: center;
   background: var(--asa-accent);
   color: var(--asa-on-accent);
-  padding: 10px 16px;
+  padding: 0 16px;
   border-radius: var(--asa-radius-sm);
   font-weight: var(--asa-weight-semibold);
+  box-shadow: var(--asa-shadow-md);
 }
 
-.asa-skip-link:focus {
+.asa-skip-link:focus,
+.asa-skip-link:focus-visible {
+  top: 12px;
   left: 12px;
 }
 
