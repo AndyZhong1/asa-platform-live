@@ -38,6 +38,7 @@
       code: 'ASA-T-2601',
       initials: { 'zh-Hant': '陳', 'zh-Hans': '陈', en: 'MC' },
       name: { 'zh-Hant': '陳老師', 'zh-Hans': '陈老师', en: 'Mr. Chan' },
+      avatar: 'shared/assets/tutor-chan.png',
       tracks: ['Core', 'M1'],
       moi: ['CMI', 'EMI'],
       spoken: {
@@ -56,6 +57,7 @@
       code: 'ASA-T-2602',
       initials: { 'zh-Hant': '李', 'zh-Hans': '李', en: 'ML' },
       name: { 'zh-Hant': '李老師', 'zh-Hans': '李老师', en: 'Mr. Li' },
+      avatar: 'shared/assets/tutor-li.png',
       tracks: ['M1', 'M2'],
       moi: ['EMI'],
       spoken: {
@@ -74,6 +76,7 @@
       code: 'ASA-T-2603',
       initials: { 'zh-Hant': '何', 'zh-Hans': '何', en: 'Ho' },
       name: { 'zh-Hant': 'Miss Ho', 'zh-Hans': 'Miss Ho', en: 'Miss Ho' },
+      avatar: 'shared/assets/tutor-ho.png',
       tracks: ['Core', 'M2'],
       moi: ['CMI', 'EMI'],
       spoken: {
@@ -113,20 +116,24 @@
       theme_dialog_aria: '主題預覽',
       theme_group_aria: '主題切換',
       theme_heading: '預覽主題',
-      theme_default: '星軌觀測所',
+      theme_default: '翡翠星辰 · 日光琉璃',
       theme_botanical: '松墨書院',
       theme_aqua: '海霧青紙',
       appearance_group_aria: '深淺外觀',
-      appearance_light: '淺色',
-      appearance_dark: '深色觀測儀',
-      btn_enter_platform: '進入平台',
+      appearance_light: '日光琉璃',
+      appearance_dark: '午夜暗夜琉璃',
+      mode_toggle_aria: '切換深淺外觀',
+      mode_to_dark: '暗夜',
+      mode_to_light: '日光',
+      verify_stamp_label: '官方核驗',
+      btn_enter_platform: '登入平台',
       btn_book_trial: '預約試堂',
       menu_open_aria: '開啟選單',
       menu_close_aria: '關閉選單',
-      hero_kicker_text: '香港中學數理精品奪星學院 · S1–S6 數學 / M1 / M2',
+      hero_kicker_text: 'S1–S6 數學 · M1 · M2',
       hero_title: '看清每一步得分邏輯，\n穩步走向 5**',
       hero_lead: '零黑箱交付：每堂 12 小時內提交弱點報告、必交評分詳解 MS、當日 10 題以內精練，並按「學生 × 科目」每 5 堂出具週期總結。介面語言與中數／英數教材完全獨立。',
-      hero_cta_primary: '免費預約試堂',
+      hero_cta_primary: '預約試堂',
       hero_cta_platform: '進入內部平台',
       hero_cta_bank: '瀏覽真實題庫',
       hero_modes: '授課形態：線上 1 對 1 / 遠程小班 / 上門私補',
@@ -306,20 +313,24 @@
       theme_dialog_aria: '主题预览',
       theme_group_aria: '主题切换',
       theme_heading: '预览主题',
-      theme_default: '星轨观测所',
+      theme_default: '翡翠星辰 · 日光琉璃',
       theme_botanical: '松墨书院',
       theme_aqua: '海雾青纸',
       appearance_group_aria: '深浅外观',
-      appearance_light: '浅色',
-      appearance_dark: '深色观测仪',
-      btn_enter_platform: '进入平台',
+      appearance_light: '日光琉璃',
+      appearance_dark: '午夜暗夜琉璃',
+      mode_toggle_aria: '切换深浅外观',
+      mode_to_dark: '暗夜',
+      mode_to_light: '日光',
+      verify_stamp_label: '官方核验',
+      btn_enter_platform: '登入平台',
       btn_book_trial: '预约试堂',
       menu_open_aria: '开启菜单',
       menu_close_aria: '关闭菜单',
-      hero_kicker_text: '香港中学数理精品夺星学院 · S1–S6 数学 / M1 / M2',
+      hero_kicker_text: 'S1–S6 数学 · M1 · M2',
       hero_title: '看清每一步得分逻辑，\n稳步走向 5**',
       hero_lead: '零黑箱交付：每堂 12 小时内提交弱点报告、必交评分详解 MS、当日 10 题以内精练，并按“学生 × 科目”每 5 堂出具周期总结。界面语言与中数／英数教材完全独立。',
-      hero_cta_primary: '免费预约试堂',
+      hero_cta_primary: '预约试堂',
       hero_cta_platform: '进入内部平台',
       hero_cta_bank: '浏览真实题库',
       hero_modes: '授课形态：线上 1 对 1 / 远程小班 / 上门私补',
@@ -499,20 +510,24 @@
       theme_dialog_aria: 'Theme preview',
       theme_group_aria: 'Theme switcher',
       theme_heading: 'Preview Theme',
-      theme_default: 'Star Observatory',
+      theme_default: 'Emerald Daylight',
       theme_botanical: 'Pine Ink Paper',
       theme_aqua: 'Harbour Mist',
       appearance_group_aria: 'Appearance mode',
-      appearance_light: 'Light',
-      appearance_dark: 'Dark Mode',
-      btn_enter_platform: 'Open Platform',
+      appearance_light: 'Daylight Glass',
+      appearance_dark: 'Midnight Jade',
+      mode_toggle_aria: 'Toggle appearance mode',
+      mode_to_dark: 'Midnight',
+      mode_to_light: 'Daylight',
+      verify_stamp_label: 'VERIFIED',
+      btn_enter_platform: 'Sign In',
       btn_book_trial: 'Book Trial',
       menu_open_aria: 'Open menu',
       menu_close_aria: 'Close menu',
-      hero_kicker_text: 'Hong Kong Secondary Maths Academy · S1–S6 Maths / M1 / M2',
+      hero_kicker_text: 'S1–S6 Maths · M1 · M2',
       hero_title: 'See Every Mark Clearly. Build Toward 5**.',
       hero_lead: 'Zero black-box delivery: every lesson includes a 12-hour weakness report, mandatory marking scheme (MS), a targeted pack capped at 10 questions, and a 5-lesson cycle summary per subject. Interface language is independent from CMI/EMI curriculum medium.',
-      hero_cta_primary: 'Book Free Trial',
+      hero_cta_primary: 'Book Trial',
       hero_cta_platform: 'Enter Platform',
       hero_cta_bank: 'Browse Real Bank',
       hero_modes: 'Delivery formats: Online 1-on-1 / Online Small Group / Home-Visit Private Tutoring',
@@ -876,7 +891,7 @@
     loopTab: 'report',
     modalMode: 'trial_booking',
     modalPlanNote: '',
-    coverage: { units: 34, questions: 2864 }
+    coverage: { units: 40, questions: 3410 }
   };
 
   var hubInstance = null;
@@ -1019,7 +1034,6 @@
     if (toastTimer) clearTimeout(toastTimer);
     toastTimer = setTimeout(function () {
       el.classList.remove('is-visible');
-      el.textContent = '';
     }, 2600);
   }
 
@@ -1095,6 +1109,29 @@
     });
   }
 
+  var LOOP_PINS = {
+    report: {
+      'zh-Hant': ['12h SLA 倒數', '1–5 掌握度量表', '中英雙軌備註'],
+      'zh-Hans': ['12h SLA 倒数', '1–5 掌握度量表', '中英双轨备注'],
+      en: ['12h SLA Countdown', '1–5 Mastery Scale', 'Bilingual Notes']
+    },
+    ms: {
+      'zh-Hant': ['[1M] 方法分', '[1A] 答案分', 'Common Trap 易錯剖析'],
+      'zh-Hans': ['[1M] 方法分', '[1A] 答案分', 'Common Trap 易错剖析'],
+      en: ['[1M] Method Mark', '[1A] Answer Mark', 'Common Trap Notes']
+    },
+    pack: {
+      'zh-Hant': ['10 題硬鎖上限', '當堂重點鞏固', '弱點定點修復'],
+      'zh-Hans': ['10 题硬锁上限', '当堂重点巩固', '弱点定点修复'],
+      en: ['10-Question Hard Cap', 'Consolidation Slots', 'Weak-Spot Repair']
+    },
+    cycle: {
+      'zh-Hant': ['5 堂獨立節點', '第 5 堂總結', 'Core / M1 / M2 獨立'],
+      'zh-Hans': ['5 堂独立节点', '第 5 堂总结', 'Core / M1 / M2 独立'],
+      en: ['5-Lesson Nodes', 'Lesson 5 Summary', 'Core / M1 / M2 Independent']
+    }
+  };
+
   function renderLoopPanel() {
     var pack = (LOOP_CONTENT[state.loopTab] || LOOP_CONTENT.report)[state.uiLang] ||
                (LOOP_CONTENT[state.loopTab] || LOOP_CONTENT.report)['zh-Hant'];
@@ -1117,13 +1154,14 @@
           '<span class="asa-preview-tag">' + escapeHtml(pack.badge) + '</span>' +
         '</div>';
 
+      var bodyHtml = '';
       if (state.loopTab === 'report') {
-        stageEl.innerHTML = head +
-          '<div class="asa-sla-bar-card">' +
+        bodyHtml =
+          '<div class="asa-sla-bar-card" data-pin-item="1">' +
             '<div class="asa-sla-row"><span>' + escapeHtml(pack.slaLabel) + '</span><span class="asa-num">12:00:00 · ' + escapeHtml(pack.slaState) + '</span></div>' +
             '<div class="asa-sla-track"><div class="asa-sla-fill" style="width:100%"></div></div>' +
           '</div>' +
-          '<div class="asa-mock-rows">' +
+          '<div class="asa-mock-rows" data-pin-item="2">' +
             pack.rows.map(function (r) {
               return '<div class="asa-mock-row">' +
                 '<span>' + escapeHtml(r.name) + '</span>' +
@@ -1131,47 +1169,69 @@
                 '<span class="asa-num">' + (r.pct / 20) + '/5</span>' +
               '</div>';
             }).join('') +
-          '</div>';
+          '</div>' +
+          '<p class="asa-loop-foot-note" data-pin-item="3" style="margin:14px 0 0;font-size:var(--asa-text-xs);color:var(--asa-ink-3)">' + escapeHtml(pack.bullets[1] || '') + '</p>';
       } else if (state.loopTab === 'ms') {
-        stageEl.innerHTML = head +
-          '<div class="asa-ms-sample">' +
+        bodyHtml =
+          '<div class="asa-ms-sample" data-pin-item="1">' +
             pack.steps.map(function (s) {
               return '<div class="asa-ms-step"><span>' + escapeHtml(s.text) + '</span><span class="asa-mark-badge">[' + escapeHtml(s.mark) + ']</span></div>';
             }).join('') +
           '</div>' +
-          '<div class="asa-trap-sample">' + escapeHtml(pack.trap) + '</div>';
+          '<div class="asa-trap-sample" data-pin-item="2">' + escapeHtml(pack.trap) + '</div>' +
+          '<p class="asa-loop-foot-note" data-pin-item="3" style="margin:14px 0 0;font-size:var(--asa-text-xs);color:var(--asa-ink-3)">' + escapeHtml(pack.bullets[1] || '') + '</p>';
       } else if (state.loopTab === 'pack') {
         var cells = '';
         for (var i = 1; i <= 10; i++) {
           var cls = i <= 5 ? 'asa-slot-review' : 'asa-slot-repair';
           cells += '<div class="asa-slot-cell asa-num ' + cls + '">' + i + '</div>';
         }
-        stageEl.innerHTML = head +
-          '<div class="asa-pack-slots" aria-hidden="true">' + cells + '</div>' +
-          '<div class="asa-sla-bar-card">' +
+        bodyHtml =
+          '<div class="asa-pack-slots" data-pin-item="1" aria-hidden="true">' + cells + '</div>' +
+          '<div class="asa-sla-bar-card" data-pin-item="2">' +
             '<div class="asa-sla-row"><span>' + escapeHtml(pack.reviewLbl) + '</span><span class="asa-num">5 / 10</span></div>' +
             '<div class="asa-sla-track"><div class="asa-sla-fill asa-sla-fill-optic" style="width:50%"></div></div>' +
           '</div>' +
-          '<div class="asa-sla-bar-card">' +
+          '<div class="asa-sla-bar-card" data-pin-item="3">' +
             '<div class="asa-sla-row"><span>' + escapeHtml(pack.repairLbl) + '</span><span class="asa-num">5 / 10</span></div>' +
             '<div class="asa-sla-track"><div class="asa-sla-fill asa-sla-fill-warn" style="width:50%"></div></div>' +
           '</div>';
       } else {
-        stageEl.innerHTML = head +
-          '<div class="asa-cycle-track">' +
+        bodyHtml =
+          '<div class="asa-cycle-track" data-pin-item="1">' +
             pack.nodeLbls.map(function (lbl, idx) {
-              return '<div class="asa-cycle-node ' + (idx === 4 ? 'is-summary' : '') + '">' + escapeHtml(lbl) + '</div>';
+              return '<div class="asa-cycle-node ' + (idx === 4 ? 'is-summary' : '') + '" data-pin-item="2">' + escapeHtml(lbl) + '</div>';
             }).join('') +
           '</div>' +
           '<div class="asa-sla-bar-card">' +
             '<div class="asa-sla-row"><span>Core · M1 · M2</span><span class="asa-num">1 → 5</span></div>' +
             '<div class="asa-sla-track"><div class="asa-sla-fill asa-sla-fill-optic" style="width:100%"></div></div>' +
           '</div>' +
-          '<p style="margin:0;font-size:var(--asa-text-xs);color:var(--asa-ink-2)">' + escapeHtml(pack.foot) + '</p>';
+          '<p class="asa-loop-foot-note" data-pin-item="3" style="margin:14px 0 0;font-size:var(--asa-text-xs);color:var(--asa-ink-2)">' + escapeHtml(pack.foot) + '</p>';
       }
+
+      var pinLabels = (LOOP_PINS[state.loopTab] || LOOP_PINS.report)[state.uiLang] ||
+                      (LOOP_PINS[state.loopTab] || LOOP_PINS.report)['zh-Hant'];
+      var pinsHtml = pinLabels.map(function (label, idx) {
+        var posCls = 'asa-loop-pin-pin' + (idx + 1);
+        return '<button type="button" class="asa-loop-pin ' + posCls + ' asa-glass-regular asa-pressable" data-glass-interactive data-parallax-depth="0.16" data-pin-target="' + (idx + 1) + '" aria-label="' + escapeHtml(label) + '">' +
+          '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-7.27-7-12a7 7 0 0 1 14 0c0 4.73-7 12-7 12z"/><circle cx="12" cy="9" r="2.6"/></svg>' +
+          '<span>' + escapeHtml(label) + '</span>' +
+        '</button>';
+      }).join('');
+
+      stageEl.innerHTML =
+        '<div class="asa-loop-paper-bg" aria-hidden="true">' +
+          '<img src="shared/assets/loop-paper-art.png" alt="" loading="lazy" width="1152" height="864">' +
+        '</div>' +
+        '<div class="asa-loop-paper-sheet">' + head + bodyHtml + '</div>' +
+        pinsHtml;
     }
 
     positionLoopSlider();
+    if (window.ASAMotion && typeof window.ASAMotion.refreshTabs === 'function') {
+      try { window.ASAMotion.refreshTabs(); } catch (_) {}
+    }
   }
 
   function positionLoopSlider() {
@@ -1183,24 +1243,6 @@
     slider.style.transform = 'translate3d(' + activeTab.offsetLeft + 'px, ' + activeTab.offsetTop + 'px, 0)';
   }
 
-  function tutorEmblemSvg(initials, idx) {
-    var id = 'asa-emblem-' + idx;
-    return '' +
-      '<svg class="asa-tutor-emblem" viewBox="0 0 64 64" width="58" height="58" aria-hidden="true">' +
-        '<defs>' +
-          '<linearGradient id="' + id + '" x1="0%" y1="0%" x2="100%" y2="100%">' +
-            '<stop offset="0%" stop-color="#1A3E70"/>' +
-            '<stop offset="100%" stop-color="#0B1930"/>' +
-          '</linearGradient>' +
-        '</defs>' +
-        '<circle cx="32" cy="32" r="29" fill="none" stroke="#D4A843" stroke-width="1.3" stroke-dasharray="6 4 2 4" class="' + (idx % 2 === 0 ? 'asa-orbit-slow' : 'asa-orbit-rev') + '"/>' +
-        '<circle cx="32" cy="32" r="23" fill="url(#' + id + ')"/>' +
-        '<circle cx="32" cy="32" r="20" fill="none" stroke="rgba(232,198,106,0.35)" stroke-width="1"/>' +
-        '<path d="M32 6l1.2 3.2L36.4 10.4l-3.2 1.2L32 14.8l-1.2-3.2-3.2-1.2 3.2-1.2z" fill="#E8C66A" opacity="0.88"/>' +
-        '<text x="32" y="38" text-anchor="middle" fill="#F5F8FC" font-size="16" font-weight="700" font-family="var(--asa-font-display)">' + escapeHtml(initials) + '</text>' +
-      '</svg>';
-  }
-
   function renderTutors() {
     var grid = document.getElementById('asa-tutors-grid');
     if (!grid) return;
@@ -1209,9 +1251,9 @@
 
     grid.innerHTML = TUTORS.map(function (tu, idx) {
       var name = tu.name[state.uiLang] || tu.name['zh-Hant'];
-      var initials = tu.initials[state.uiLang] || tu.initials['zh-Hant'];
       var principle = tu.principle[state.uiLang] || tu.principle['zh-Hant'];
       var spoken = tu.spoken[state.uiLang] || tu.spoken['zh-Hant'];
+      var avatar = tu.avatar || '';
       var trackTags = tu.tracks.map(function (tr) {
         var cls = tr === 'Core' ? 'asa-tag-core' : (tr === 'M1' ? 'asa-tag-m1' : 'asa-tag-m2');
         return '<span class="asa-track-tag ' + cls + '">' + escapeHtml(trackLabel(tr)) + '</span>';
@@ -1223,25 +1265,31 @@
         ? '<span class="asa-track-tag asa-tag-ok">' + shieldSvg + '<span>' + escapeHtml(t('scrc_yes')) + '</span></span>'
         : '<span class="asa-track-tag asa-tag-optic">' + onlineSvg + '<span>' + escapeHtml(t('scrc_no')) + '</span></span>';
 
-      return '<article class="asa-tutor-card" data-tutor-card>' +
-        '<div class="asa-tutor-top">' +
-          tutorEmblemSvg(initials, idx) +
+      return '<article class="asa-tutor-card asa-glass-regular" data-tutor-card data-glass-interactive data-tutor-card-code="' + escapeHtml(tu.code) + '">' +
+        '<div class="asa-tutor-portrait-wrap">' +
+          (avatar
+            ? '<img class="asa-tutor-portrait" src="' + escapeHtml(avatar) + '" alt="' + escapeHtml(name) + '" loading="lazy" width="800" height="800">'
+            : '') +
           '<button type="button" class="asa-tutor-id-btn asa-pressable" data-tutor-code="' + escapeHtml(tu.code) + '" aria-label="' + escapeHtml(t('verify_click_aria') + tu.code) + '">' +
             '<span class="asa-live-dot asa-status-dot-live" aria-hidden="true"></span>' +
             '<span>' + escapeHtml(tu.code) + '</span>' +
           '</button>' +
+          '<div class="asa-tutor-stamp-slot" data-stamp-slot></div>' +
         '</div>' +
-        '<h3 class="asa-tutor-name">' + escapeHtml(name) + '</h3>' +
-        '<div class="asa-tutor-chips">' + trackTags + moiTags + '</div>' +
-        '<p class="asa-tutor-principle">' + escapeHtml(principle) + '</p>' +
-        '<div class="asa-tutor-foot">' +
-          '<span>' + escapeHtml(t('spoken_label') + spoken) + '</span>' +
-          scrcPill +
+        '<div class="asa-tutor-body">' +
+          '<h3 class="asa-tutor-name">' + escapeHtml(name) + '</h3>' +
+          '<div class="asa-tutor-chips">' + trackTags + moiTags + '</div>' +
+          '<p class="asa-tutor-principle">' + escapeHtml(principle) + '</p>' +
+          '<div class="asa-tutor-foot">' +
+            '<span>' + escapeHtml(t('spoken_label') + spoken) + '</span>' +
+            scrcPill +
+          '</div>' +
         '</div>' +
       '</article>';
     }).join('');
 
-    bindTutorTilt();
+    // motion-engine.js binds [data-glass-interactive] via event delegation,
+    // so the legacy bindTutorTilt() is intentionally NOT called here.
   }
 
   function runTutorVerification(rawCode) {
@@ -1300,6 +1348,12 @@
           '<span>' + escapeHtml(t('verify_seal_top')) + '</span>' +
           '<span>' + escapeHtml(t('verify_seal_bot')) + '</span>' +
         '</div>';
+
+      // Trigger holographic emerald sweep + bounce stamp on the matching tutor card
+      var matchingCard = document.querySelector('[data-tutor-card-code="' + hit.code + '"]');
+      if (matchingCard && window.ASAMotion && typeof window.ASAMotion.triggerStamp === 'function') {
+        try { window.ASAMotion.triggerStamp(matchingCard, { code: hit.code, label: t('verify_stamp_label') }); } catch (_) {}
+      }
     }, delay);
   }
 
@@ -1327,6 +1381,17 @@
       btn.classList.toggle('is-active', active);
       btn.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
+
+    // Sync #asa-mode-toggle pill button (light <-> dark)
+    var modeToggle = document.getElementById('asa-mode-toggle');
+    if (modeToggle) {
+      var isDark = state.appearance === 'dark';
+      modeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      var labelEl = modeToggle.querySelector('.asa-mode-label');
+      if (labelEl) {
+        labelEl.textContent = t(isDark ? 'mode_to_light' : 'mode_to_dark');
+      }
+    }
   }
 
   function applyUiText() {
@@ -1580,48 +1645,27 @@
   }
 
   /* ── Pointer Effects (Fine pointer only) ── */
-  function bindTutorTilt() {
-    if (!window.matchMedia || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-    document.querySelectorAll('[data-tutor-card]').forEach(function (card) {
-      if (card.dataset.tiltBound === '1') return;
-      card.dataset.tiltBound = '1';
-      card.addEventListener('pointermove', function (ev) {
-        var rect = card.getBoundingClientRect();
-        var px = (ev.clientX - rect.left) / rect.width;
-        var py = (ev.clientY - rect.top) / rect.height;
-        var tiltY = (px - 0.5) * 8;
-        var tiltX = (0.5 - py) * 8;
-        card.style.setProperty('--asa-pointer-x', (px * 100).toFixed(1) + '%');
-        card.style.setProperty('--asa-pointer-y', (py * 100).toFixed(1) + '%');
-        card.style.setProperty('--asa-tilt-x', tiltX.toFixed(2) + 'deg');
-        card.style.setProperty('--asa-tilt-y', tiltY.toFixed(2) + 'deg');
-      });
-      card.addEventListener('pointerleave', function () {
-        card.style.setProperty('--asa-tilt-x', '0deg');
-        card.style.setProperty('--asa-tilt-y', '0deg');
-      });
-    });
-  }
+  // bindTutorTilt() is intentionally removed — motion-engine.js binds
+  // [data-glass-interactive] via event delegation and sets --mx / --my /
+  // --rx / --ry on every glass card including tutor cards.
 
   function bindHeroParallax() {
     if (!window.matchMedia || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var hero = document.getElementById('hero');
-    var layer = document.getElementById('hero-orbit-layer');
-    if (!hero || !layer) return;
+    var canvas = hero ? hero.querySelector('[data-hero-canvas]') : null;
+    if (!hero || !canvas) return;
 
     hero.addEventListener('pointermove', function (ev) {
       var rect = hero.getBoundingClientRect();
       var dx = ((ev.clientX - rect.left) / rect.width - 0.5) * -12;
       var dy = ((ev.clientY - rect.top) / rect.height - 0.5) * -12;
-      layer.style.setProperty('--asa-parallax-x', Math.max(-6, Math.min(6, dx)).toFixed(1) + 'px');
-      layer.style.setProperty('--asa-parallax-y', Math.max(-6, Math.min(6, dy)).toFixed(1) + 'px');
+      canvas.style.setProperty('--asa-parallax-x', Math.max(-6, Math.min(6, dx)).toFixed(1) + 'px');
+      canvas.style.setProperty('--asa-parallax-y', Math.max(-6, Math.min(6, dy)).toFixed(1) + 'px');
     });
     hero.addEventListener('pointerleave', function () {
-      layer.style.setProperty('--asa-parallax-x', '0px');
-      layer.style.setProperty('--asa-parallax-y', '0px');
+      canvas.style.setProperty('--asa-parallax-x', '0px');
+      canvas.style.setProperty('--asa-parallax-y', '0px');
     });
   }
 
@@ -1694,8 +1738,9 @@
       return;
     }
     indicator.style.opacity = '1';
-    indicator.style.width = Math.max(20, active.offsetWidth - 22) + 'px';
-    indicator.style.transform = 'translate3d(' + (active.offsetLeft + 11) + 'px, 0, 0)';
+    indicator.style.width = active.offsetWidth + 'px';
+    indicator.style.height = active.offsetHeight + 'px';
+    indicator.style.transform = 'translate3d(' + active.offsetLeft + 'px, ' + active.offsetTop + 'px, 0)';
   }
 
   function initScrollSpy() {
@@ -1800,6 +1845,14 @@
           themePop.hidden = true;
           themeBtn.setAttribute('aria-expanded', 'false');
         }
+      });
+    }
+
+    // One-click Day/Night mode toggle pill button
+    var modeToggle = document.getElementById('asa-mode-toggle');
+    if (modeToggle) {
+      modeToggle.addEventListener('click', function () {
+        setAppearance(state.appearance === 'dark' ? 'light' : 'dark');
       });
     }
 
@@ -1930,6 +1983,21 @@
         var ok = document.getElementById(pfx + '-lead-success');
         if (f) { f.reset(); f.hidden = false; }
         if (ok) ok.hidden = true;
+        return;
+      }
+
+      var loopPin = ev.target.closest('.asa-loop-pin[data-pin-target]');
+      if (loopPin) {
+        var targetId = loopPin.getAttribute('data-pin-target');
+        var stage = document.getElementById('asa-loop-stage');
+        if (stage) {
+          stage.querySelectorAll('[data-pin-item]').forEach(function (el) {
+            el.classList.toggle('is-highlighted', el.getAttribute('data-pin-item') === targetId);
+          });
+        }
+        document.querySelectorAll('.asa-loop-pin').forEach(function (p) {
+          p.classList.toggle('is-active', p === loopPin);
+        });
         return;
       }
     });

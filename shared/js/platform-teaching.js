@@ -670,7 +670,7 @@
 
     hostEl.innerHTML = `<div class="pt-root">
       <div class="pt-kpi-grid" aria-label="報告繳交核心指標">
-        <div class="pt-kpi">
+        <div class="pt-kpi" data-glass-interactive>
           <div class="pt-kpi-top">
             <span class="pt-kpi-label">逾期未交</span>
             <span class="pt-badge ${overdueCount > 0 ? "pt-badge-danger" : "pt-badge-ok"}">${ico(overdueCount > 0 ? "warn" : "check", "pt-ico-sm")}&gt;${dueHours}h</span>
@@ -678,7 +678,7 @@
           <div class="pt-kpi-val${overdueCount > 0 ? " is-danger" : " is-ok"}">${overdueCount}</div>
           <div class="pt-kpi-hint">置頂優先跟進</div>
         </div>
-        <div class="pt-kpi">
+        <div class="pt-kpi" data-glass-interactive>
           <div class="pt-kpi-top">
             <span class="pt-kpi-label">${dueHours}h 內待交</span>
             <span class="pt-badge ${pendingCount > 0 ? "pt-badge-warn" : "pt-badge-ok"}">${ico("clock", "pt-ico-sm")}倒數中</span>
@@ -686,7 +686,7 @@
           <div class="pt-kpi-val${pendingCount > 0 ? " is-warn" : ""}">${pendingCount}</div>
           <div class="pt-kpi-hint">時限內尚未逾期</div>
         </div>
-        <div class="pt-kpi">
+        <div class="pt-kpi" data-glass-interactive>
           <div class="pt-kpi-top">
             <span class="pt-kpi-label">已提交</span>
             <span class="pt-badge pt-badge-info">${ico("file", "pt-ico-sm")}已附 MS</span>
@@ -694,7 +694,7 @@
           <div class="pt-kpi-val is-info">${submittedCount}</div>
           <div class="pt-kpi-hint pt-num">準時 ${onTimeCount} · 補交 ${lateCount}</div>
         </div>
-        <div class="pt-kpi">
+        <div class="pt-kpi" data-glass-interactive>
           <div class="pt-kpi-top">
             <span class="pt-kpi-label">準時率 %</span>
             <span class="pt-badge ${onTimeRate >= 80 ? "pt-badge-ok" : "pt-badge-warn"}">${ico("shield", "pt-ico-sm")}SLA</span>
@@ -1283,7 +1283,7 @@
    * ------------------------------------------------------------------ */
   function renderMasteryListHtml(topics) {
     const list = Array.isArray(topics) ? topics : [];
-    if (!list.length) return `<div class="pt-empty">暫無課題評分。</div>`;
+    if (!list.length) return `<div class="pt-empty"><img class="pt-empty-art" src="../shared/assets/platform-empty-state.png" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.style.display='none'">暫無課題評分。</div>`;
     return `<div class="pt-mastery-list">
       ${list.map((tp) => {
         const m = masteryMeta(tp.score);
@@ -1596,7 +1596,7 @@
             </div>
           </div>
         </article>`;
-      }).join("") : `<div class="pt-empty">暫無弱點報告紀錄。</div>`;
+      }).join("") : `<div class="pt-empty"><img class="pt-empty-art" src="../shared/assets/platform-empty-state.png" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.style.display='none'">暫無弱點報告紀錄。</div>`;
     } else if (activeTab === "materials") {
       tabBody = `<div class="pt-root">
         <div class="pt-notice">
@@ -1769,7 +1769,7 @@
     return `<div class="pt-root">
       ${summaryHeaderHtml}
 
-      <div class="pt-tabs" role="tablist" aria-label="學生檔案頁籤">
+      <div class="pt-tabs" role="tablist" aria-label="學生檔案頁籤" data-glass-interactive>
         ${tabs.map(([key, label, count]) => `
           <button type="button" role="tab" class="pt-tab${activeTab === key ? " is-active" : ""}" data-action="pt-profile-tab" data-mode="${mode}" data-tab="${key}" aria-selected="${activeTab === key}">
             <span>${esc(label)}</span>

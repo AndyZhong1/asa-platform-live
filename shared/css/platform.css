@@ -30,10 +30,33 @@ body.pf-body {
   line-height: var(--asa-leading-dense);
   color: var(--asa-ink);
   background-color: var(--asa-bg);
-  background-image: var(--asa-bg-grid-pattern);
-  background-size: var(--asa-bg-grid-size);
+  background-image: none;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+}
+
+/* 流動呼吸極光 + 數理幾何畫布：穿透明玻璃清晰透出底層光影 */
+.asa-aurora-bg {
+  position: fixed;
+  inset: -14%;
+  z-index: -2;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.asa-hero-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.72;
+}
+
+#app {
+  position: relative;
+  z-index: 1;
 }
 
 [hidden] {
@@ -127,16 +150,17 @@ code.pf-code {
 
 /* ==========================================================================
    2. 統一磨砂頂欄（64px，滾動顯細線）
-   ========================================================================== */
+    ========================================================================== */
 .pf-topbar {
   position: sticky;
   top: 0;
   z-index: var(--asa-z-nav);
   min-height: var(--asa-nav-height);
-  background: var(--asa-surface-nav);
-  backdrop-filter: blur(var(--asa-blur-nav));
-  -webkit-backdrop-filter: blur(var(--asa-blur-nav));
-  border-bottom: 1px solid var(--asa-border-subtle);
+  background: var(--glass-regular-bg);
+  backdrop-filter: var(--glass-regular-blur);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  border-bottom: 1px solid var(--glass-regular-border);
+  box-shadow: var(--glass-regular-shadow);
   transition:
     border-color var(--asa-dur-fast) var(--asa-ease-standard),
     box-shadow var(--asa-dur-fast) var(--asa-ease-standard),
@@ -144,8 +168,11 @@ code.pf-code {
 }
 
 .pf-topbar.is-scrolled {
-  border-bottom-color: var(--asa-border);
-  box-shadow: var(--asa-shadow-nav-scrolled);
+  background: var(--glass-elevated-bg);
+  backdrop-filter: var(--glass-elevated-blur);
+  -webkit-backdrop-filter: var(--glass-elevated-blur);
+  border-bottom-color: var(--glass-elevated-border);
+  box-shadow: var(--glass-elevated-shadow);
 }
 
 .pf-topbar-inner {
@@ -227,10 +254,12 @@ code.pf-code {
   width: 248px;
   max-width: calc(100vw - 24px);
   padding: 14px;
-  background: var(--asa-surface-elevated);
-  border: 1px solid var(--asa-border);
+  background: var(--glass-regular-bg);
+  backdrop-filter: var(--glass-regular-blur);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  border: 1px solid var(--glass-regular-border);
   border-radius: var(--asa-radius-md);
-  box-shadow: var(--asa-shadow-lg);
+  box-shadow: var(--glass-regular-shadow);
 }
 
 .pf-popover-heading {
@@ -285,7 +314,7 @@ code.pf-code {
 }
 
 .pf-swatch-a {
-  background: linear-gradient(135deg, #0B1930 55%, #D4A843 55%);
+  background: linear-gradient(135deg, #0C3B31 55%, #C89B3C 55%);
 }
 
 .pf-swatch-b {
@@ -330,14 +359,19 @@ code.pf-code {
   display: inline-flex;
   align-items: center;
   padding: 0;
+  position: relative;
   overflow: hidden;
-  border: 1px solid var(--asa-border-control);
+  border: 1px solid var(--glass-subtle-border);
   border-radius: var(--asa-radius-pill);
-  background: var(--asa-surface);
+  background: var(--glass-subtle-bg);
+  backdrop-filter: var(--glass-subtle-blur);
+  -webkit-backdrop-filter: var(--glass-subtle-blur);
   min-height: var(--asa-touch-min);
 }
 
 .pf-role-switch button {
+  position: relative;
+  z-index: 1;
   min-height: var(--asa-touch-min);
   padding: 0 13px;
   border: 0;
@@ -348,11 +382,12 @@ code.pf-code {
   font-weight: var(--asa-weight-semibold);
   cursor: pointer;
   white-space: nowrap;
+  transition: color var(--asa-dur-fast) var(--asa-ease-standard);
 }
 
 .pf-role-switch button.is-active {
-  background: var(--asa-brand);
-  color: var(--asa-on-brand);
+  background: transparent;
+  color: var(--glass-thumb-fg);
 }
 
 .pf-quick-select {
@@ -496,6 +531,60 @@ code.pf-code {
   background: var(--asa-surface-alt);
   border-color: var(--asa-brand);
   color: var(--asa-brand);
+}
+
+/* 日光/暗夜琉璃一鍵切換按鈕 */
+#pf-mode-toggle.pf-mode-toggle {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 14px;
+  gap: 6px;
+  border-radius: var(--asa-radius-pill);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--glass-regular-border);
+  background: var(--glass-subtle-bg);
+  color: var(--asa-ink);
+  font-size: var(--asa-text-xs);
+  font-weight: var(--asa-weight-semibold);
+  cursor: pointer;
+  transition:
+    background-color var(--asa-dur-fast) var(--asa-ease-standard),
+    border-color var(--asa-dur-fast) var(--asa-ease-standard),
+    color var(--asa-dur-fast) var(--asa-ease-standard),
+    box-shadow var(--asa-dur-fast) var(--asa-ease-out-expo),
+    transform var(--asa-dur-micro) var(--asa-ease-out-expo);
+}
+
+#pf-mode-toggle.pf-mode-toggle:hover {
+  background: var(--glass-hover-bg-color);
+  border-color: var(--glass-hover-border);
+  color: var(--asa-brand);
+  box-shadow: 0 0 22px -4px rgba(20, 148, 118, 0.36);
+}
+
+#pf-mode-toggle.pf-mode-toggle:active {
+  transform: scale(0.97);
+}
+
+.pf-mode-label {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+[data-theme="midnight-jade"] #pf-mode-toggle.pf-mode-toggle,
+[data-appearance="dark"] #pf-mode-toggle.pf-mode-toggle {
+  background: var(--glass-subtle-bg);
+  color: var(--asa-ink-on-dark);
+  border-color: var(--glass-regular-border);
+}
+
+[data-theme="midnight-jade"] #pf-mode-toggle.pf-mode-toggle:hover,
+[data-appearance="dark"] #pf-mode-toggle.pf-mode-toggle:hover {
+  color: var(--asa-gold-bright);
+  border-color: var(--glass-hover-border);
+  box-shadow: 0 0 22px -4px rgba(227, 188, 99, 0.38);
 }
 
 /* ==========================================================================
@@ -714,12 +803,57 @@ code.pf-code {
 }
 
 .pf-login-card {
-  background: var(--asa-surface);
-  border: 1px solid var(--asa-border);
-  border-radius: var(--asa-radius-lg);
-  box-shadow: var(--asa-shadow-md);
+  background: var(--glass-elevated-bg);
+  backdrop-filter: var(--glass-elevated-blur);
+  -webkit-backdrop-filter: var(--glass-elevated-blur);
+  border: 1px solid var(--glass-elevated-border);
+  border-radius: 24px;
+  box-shadow: var(--glass-elevated-shadow);
   overflow: hidden;
   min-width: 0;
+  position: relative;
+}
+
+.pf-login-card::after,
+.pf-demo-panel::after,
+.pf-stat-card::after,
+.pf-demo-acc::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(
+    240px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(255, 255, 255, 0.55) 0%,
+    rgba(255, 255, 255, 0.18) 38%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity var(--asa-dur-fast) var(--asa-ease-standard);
+}
+
+.pf-login-card.is-hovered::after,
+.pf-demo-panel.is-hovered::after,
+.pf-stat-card.is-hovered::after,
+.pf-demo-acc.is-hovered::after {
+  opacity: 1;
+}
+
+[data-theme="midnight-jade"] .pf-login-card::after,
+[data-theme="midnight-jade"] .pf-demo-panel::after,
+[data-theme="midnight-jade"] .pf-stat-card::after,
+[data-theme="midnight-jade"] .pf-demo-acc::after,
+[data-appearance="dark"] .pf-login-card::after,
+[data-appearance="dark"] .pf-demo-panel::after,
+[data-appearance="dark"] .pf-stat-card::after,
+[data-appearance="dark"] .pf-demo-acc::after {
+  background: radial-gradient(
+    240px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(227, 188, 99, 0.38) 0%,
+    rgba(108, 232, 208, 0.18) 42%,
+    transparent 72%
+  );
 }
 
 .pf-login-banner {
@@ -729,6 +863,54 @@ code.pf-code {
   position: relative;
   overflow: hidden;
   border-bottom: 1px solid var(--asa-border-on-dark);
+}
+
+/* Nano Banana 定制登入視覺藝術框 */
+.pf-login-art-frame {
+  position: relative;
+  width: 100%;
+  height: clamp(120px, 22vw, 180px);
+  margin: 0 0 14px;
+  border-radius: var(--asa-radius-md);
+  overflow: hidden;
+  border: 1px solid var(--asa-border-on-dark);
+  box-shadow: 0 12px 30px -14px rgba(6, 32, 26, 0.55);
+}
+
+.pf-login-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: filter var(--asa-dur-base) var(--asa-ease-out-expo);
+}
+
+[data-theme="midnight-jade"] .pf-login-art,
+[data-appearance="dark"] .pf-login-art {
+  filter: brightness(0.88) contrast(1.06);
+}
+
+.pf-login-art-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(6, 32, 26, 0.10) 0%,
+    rgba(6, 32, 26, 0.32) 70%,
+    rgba(6, 32, 26, 0.55) 100%
+  );
+  pointer-events: none;
+}
+
+[data-theme="midnight-jade"] .pf-login-art-frame::after,
+[data-appearance="dark"] .pf-login-art-frame::after {
+  background: linear-gradient(
+    180deg,
+    rgba(4, 19, 16, 0.30) 0%,
+    rgba(4, 19, 16, 0.50) 70%,
+    rgba(4, 19, 16, 0.70) 100%
+  );
 }
 
 .pf-login-banner::after {
@@ -765,36 +947,52 @@ code.pf-code {
 
 /* 4 類身份標籤頁 */
 .pf-role-tabs {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 6px;
   margin-bottom: 14px;
+  padding: 4px;
+  border-radius: var(--asa-radius-md);
+  background: var(--glass-subtle-bg);
+  backdrop-filter: var(--glass-subtle-blur);
+  -webkit-backdrop-filter: var(--glass-subtle-blur);
+  border: 1px solid var(--glass-subtle-border);
 }
 
 .pf-role-tab {
+  position: relative;
+  z-index: 1;
   min-height: var(--asa-touch-min);
   padding: 6px 8px;
-  border: 1px solid var(--asa-border);
+  border: 1px solid transparent;
   border-radius: var(--asa-radius-sm);
-  background: var(--asa-bg-paper);
+  background: transparent;
   color: var(--asa-ink-2);
   font-size: var(--asa-text-xs);
   font-weight: var(--asa-weight-semibold);
   cursor: pointer;
   text-align: center;
   line-height: 1.25;
-  transition: all var(--asa-dur-fast) var(--asa-ease-standard);
+  transition: color var(--asa-dur-fast) var(--asa-ease-standard);
 }
 
 .pf-role-tab:hover {
-  border-color: var(--asa-brand);
   color: var(--asa-brand);
 }
 
 .pf-role-tab.is-active {
+  background: transparent;
+  color: var(--glass-thumb-fg);
+  border-color: transparent;
+  box-shadow: none;
+}
+
+/* 當液態指示器存在時，標籤文字保持清晰；無指示器時保留實心 fallback */
+.pf-role-tabs:not(:has(.asa-liquid-thumb)) .pf-role-tab.is-active,
+.pf-tabs:not(:has(.asa-liquid-thumb)) .pf-tab.is-active {
   background: var(--asa-brand);
   color: var(--asa-on-brand);
-  border-color: var(--asa-brand);
   box-shadow: var(--asa-shadow-btn-brand);
 }
 
@@ -920,11 +1118,14 @@ code.pf-code {
 
 /* 右側 11 個示範帳號快切面板 */
 .pf-demo-panel {
-  background: var(--asa-surface);
-  border: 1px solid var(--asa-border);
+  position: relative;
+  background: var(--glass-regular-bg);
+  backdrop-filter: var(--glass-regular-blur);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  border: 1px solid var(--glass-regular-border);
   border-radius: var(--asa-radius-lg);
   padding: 22px;
-  box-shadow: var(--asa-shadow-sm);
+  box-shadow: var(--glass-regular-shadow);
   min-width: 0;
 }
 
@@ -944,6 +1145,7 @@ code.pf-code {
 }
 
 .pf-demo-acc {
+  position: relative;
   min-height: 62px;
   width: 100%;
   display: flex;
@@ -951,26 +1153,35 @@ code.pf-code {
   justify-content: center;
   gap: 4px;
   padding: 9px 11px;
-  border: 1px solid var(--asa-border);
+  border: 1px solid var(--glass-subtle-border);
   border-radius: var(--asa-radius-sm);
-  background: var(--asa-bg-paper);
+  background: var(--glass-subtle-bg);
+  backdrop-filter: var(--glass-subtle-blur);
+  -webkit-backdrop-filter: var(--glass-subtle-blur);
   color: var(--asa-ink);
   text-align: left;
   cursor: pointer;
+  overflow: hidden;
   transition:
-    border-color var(--asa-dur-fast),
-    background-color var(--asa-dur-fast),
-    box-shadow var(--asa-dur-fast);
+    border-color var(--asa-dur-fast) var(--asa-ease-standard),
+    background-color var(--asa-dur-fast) var(--asa-ease-standard),
+    box-shadow var(--asa-dur-fast) var(--asa-ease-out-expo),
+    transform var(--asa-dur-micro) var(--asa-ease-out-expo);
 }
 
 .pf-demo-acc:hover {
-  border-color: var(--asa-brand);
-  background: var(--asa-brand-softer);
+  border-color: var(--glass-hover-border);
+  background: var(--glass-hover-bg-color);
+  box-shadow:
+    0 0 0 1.5px rgba(255, 255, 255, 0.85),
+    0 0 22px -4px rgba(20, 148, 118, 0.42),
+    0 14px 30px -12px rgba(12, 59, 49, 0.24);
+  transform: translateY(-2px);
 }
 
 .pf-demo-acc.is-highlighted {
   border-color: var(--asa-brand);
-  background: var(--asa-brand-soft);
+  background: var(--glass-hover-bg-color);
   box-shadow: 0 0 0 1px var(--asa-brand);
 }
 
@@ -1023,17 +1234,22 @@ code.pf-code {
    ========================================================================== */
 .pf-tabs-wrap {
   margin-bottom: 18px;
-  border-bottom: 1px solid var(--asa-border);
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: thin;
 }
 
 .pf-tabs {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 6px;
-  padding-bottom: 10px;
+  padding: 6px;
+  border-radius: var(--asa-radius-md);
+  background: var(--glass-subtle-bg);
+  backdrop-filter: var(--glass-subtle-blur);
+  -webkit-backdrop-filter: var(--glass-subtle-blur);
+  border: 1px solid var(--glass-subtle-border);
   width: max-content;
   min-width: 100%;
 }
@@ -1049,7 +1265,16 @@ code.pf-code {
   }
 }
 
+@media (max-width: 767px) {
+  .pf-tabs {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+}
+
 .pf-tab {
+  position: relative;
+  z-index: 1;
   min-height: var(--asa-touch-min);
   display: inline-flex;
   align-items: center;
@@ -1063,18 +1288,17 @@ code.pf-code {
   font-weight: var(--asa-weight-semibold);
   cursor: pointer;
   white-space: nowrap;
-  transition: all var(--asa-dur-fast) var(--asa-ease-standard);
+  transition: color var(--asa-dur-fast) var(--asa-ease-standard);
 }
 
 .pf-tab:hover {
-  background: var(--asa-surface-alt);
   color: var(--asa-brand);
 }
 
 .pf-tab.is-active {
-  background: var(--asa-brand);
-  color: var(--asa-on-brand);
-  box-shadow: var(--asa-shadow-btn-brand);
+  background: transparent;
+  color: var(--glass-thumb-fg);
+  box-shadow: none;
 }
 
 .pf-tab-count {
@@ -1106,15 +1330,43 @@ code.pf-code {
 }
 
 .pf-stat-card {
-  background: var(--asa-surface);
-  border: 1px solid var(--asa-border);
+  position: relative;
+  overflow: hidden;
+  background: var(--glass-regular-bg);
+  backdrop-filter: var(--glass-regular-blur);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  border: 1px solid var(--glass-regular-border);
   border-radius: var(--asa-radius-md);
   padding: 15px 16px;
-  box-shadow: var(--asa-shadow-xs);
+  box-shadow: var(--glass-regular-shadow);
   min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 4px;
+  transition:
+    border-color var(--asa-dur-fast) var(--asa-ease-standard),
+    box-shadow var(--asa-dur-fast) var(--asa-ease-out-expo),
+    background-color var(--asa-dur-fast) var(--asa-ease-standard),
+    transform var(--asa-dur-micro) var(--asa-ease-out-expo);
+}
+
+.pf-stat-card:hover {
+  border-color: var(--glass-hover-border);
+  background: var(--glass-hover-bg-color);
+  box-shadow:
+    0 0 0 1.5px rgba(255, 255, 255, 0.92),
+    0 0 28px -4px rgba(20, 148, 118, 0.40),
+    0 22px 46px -16px rgba(12, 59, 49, 0.30);
+  transform: translateY(-3px);
+}
+
+[data-theme="midnight-jade"] .pf-stat-card:hover,
+[data-appearance="dark"] .pf-stat-card:hover {
+  border-color: var(--glass-hover-border);
+  box-shadow:
+    0 0 0 1.5px rgba(227, 188, 99, 0.55),
+    0 0 28px -4px rgba(227, 188, 99, 0.36),
+    0 22px 46px -16px rgba(4, 19, 16, 0.55);
 }
 
 .pf-stat-top {
@@ -1164,6 +1416,7 @@ code.pf-code {
 
 /* 官網實時同步條 */
 .pf-sync-strip {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1171,9 +1424,11 @@ code.pf-code {
   flex-wrap: wrap;
   padding: 14px 18px;
   border-radius: var(--asa-radius-md);
-  border: 1px solid var(--asa-border);
-  background: var(--asa-surface);
-  box-shadow: var(--asa-shadow-xs);
+  border: 1px solid var(--glass-regular-border);
+  background: var(--glass-regular-bg);
+  backdrop-filter: var(--glass-regular-blur);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  box-shadow: var(--glass-regular-shadow);
   margin-bottom: 16px;
 }
 
@@ -1214,12 +1469,20 @@ code.pf-code {
    8. 篩選工具列與表格容器
    ========================================================================== */
 .pf-toolbar {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
   flex-wrap: wrap;
   margin-bottom: 14px;
+  padding: 10px 12px;
+  border-radius: var(--asa-radius-md);
+  border: 1px solid var(--glass-regular-border);
+  background: var(--glass-regular-bg);
+  backdrop-filter: var(--glass-regular-blur);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  box-shadow: var(--glass-regular-shadow);
 }
 
 .pf-toolbar-group {
@@ -1232,27 +1495,36 @@ code.pf-code {
 }
 
 .pf-pill-group {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 6px;
   flex-wrap: wrap;
+  padding: 4px;
+  border-radius: var(--asa-radius-pill);
+  background: var(--glass-subtle-bg);
+  backdrop-filter: var(--glass-subtle-blur);
+  -webkit-backdrop-filter: var(--glass-subtle-blur);
+  border: 1px solid var(--glass-subtle-border);
 }
 
 .pf-pill-btn {
+  position: relative;
+  z-index: 1;
   min-height: var(--asa-touch-min);
   padding: 0 13px;
-  border: 1px solid var(--asa-border);
+  border: 1px solid transparent;
   border-radius: var(--asa-radius-pill);
-  background: var(--asa-bg-paper);
+  background: transparent;
   color: var(--asa-ink-2);
   font-size: var(--asa-text-xs);
   font-weight: var(--asa-weight-semibold);
   cursor: pointer;
   white-space: nowrap;
+  transition: color var(--asa-dur-fast) var(--asa-ease-standard);
 }
 
 .pf-pill-btn:hover {
-  border-color: var(--asa-brand);
   color: var(--asa-brand);
 }
 
@@ -1326,6 +1598,7 @@ code.pf-code {
   border-collapse: collapse;
   font-size: var(--asa-text-sm);
   min-width: 860px;
+  background: var(--asa-surface);
 }
 
 .pf-table th,
@@ -1345,7 +1618,14 @@ code.pf-code {
 }
 
 .pf-table tbody tr:hover {
-  background: var(--asa-brand-softer);
+  background: rgba(20, 122, 99, 0.06);
+  box-shadow: inset 2px 0 0 var(--asa-brand);
+}
+
+[data-theme="midnight-jade"] .pf-table tbody tr:hover,
+[data-appearance="dark"] .pf-table tbody tr:hover {
+  background: rgba(78, 206, 173, 0.10);
+  box-shadow: inset 2px 0 0 var(--asa-gold-bright);
 }
 
 .pf-table tbody tr:last-child td {
@@ -1524,6 +1804,27 @@ code.pf-code {
   background: var(--asa-bg-paper);
 }
 
+.pf-empty-art {
+  display: block;
+  width: 152px;
+  height: 152px;
+  object-fit: contain;
+  border-radius: 20px;
+  margin: 0 auto 14px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 12px 28px -12px rgba(12, 59, 49, 0.22);
+}
+
+.pf-empty:has(.pf-empty-art) > svg.pf-ico-lg {
+  display: none;
+}
+
+[data-theme="midnight-jade"] .pf-empty-art,
+[data-appearance="dark"] .pf-empty-art {
+  border-color: rgba(227, 188, 99, 0.28);
+  box-shadow: 0 0 22px -6px rgba(227, 188, 99, 0.32);
+}
+
 .pf-empty h4 {
   margin: 10px 0 6px;
   font-family: var(--asa-font-display);
@@ -1628,21 +1929,33 @@ code.pf-code {
 }
 
 .pf-modal-card {
+  position: relative;
   width: 100%;
   max-width: 660px;
   max-height: min(90vh, 860px);
   overflow-y: auto;
-  background: var(--asa-surface);
+  background: var(--glass-elevated-bg);
+  backdrop-filter: var(--glass-elevated-blur);
+  -webkit-backdrop-filter: var(--glass-elevated-blur);
   color: var(--asa-ink);
-  border: 1px solid var(--asa-border);
+  border: 1px solid var(--glass-elevated-border);
   border-radius: var(--asa-radius-lg);
-  box-shadow: var(--asa-shadow-lg);
+  box-shadow: var(--glass-elevated-shadow);
   padding: 20px 22px 22px;
   animation: asa-popover-in var(--asa-dur-fast) var(--asa-ease-out-expo);
 }
 
 .pf-modal-card.is-narrow {
   max-width: 480px;
+}
+
+/* 內容層：表單與表格密集可讀區採不透明實心紙面（>= 4.5:1 對比度） */
+.pf-modal-body {
+  background: var(--asa-surface);
+  border: 1px solid var(--asa-border-subtle);
+  border-radius: var(--asa-radius-md);
+  padding: 14px 16px;
+  color: var(--asa-ink);
 }
 
 .pf-modal-head {
@@ -1683,35 +1996,58 @@ code.pf-code {
   max-width: min(92vw, 480px);
   padding: 10px 18px;
   border-radius: var(--asa-radius-pill);
-  background: var(--asa-brand-900);
-  color: #F5F8FC;
-  border: 1px solid var(--asa-border-on-dark);
-  box-shadow: var(--asa-shadow-lg);
+  background: var(--glass-elevated-bg);
+  backdrop-filter: var(--glass-elevated-blur);
+  -webkit-backdrop-filter: var(--glass-elevated-blur);
+  color: var(--asa-ink);
+  border: 1px solid var(--glass-elevated-border);
+  box-shadow: var(--glass-elevated-shadow);
   font-size: var(--asa-text-sm);
   font-weight: var(--asa-weight-medium);
   text-align: center;
   pointer-events: none;
+  visibility: hidden;
   opacity: 0;
   transition:
+    visibility 0s linear var(--asa-dur-fast),
     opacity var(--asa-dur-fast) var(--asa-ease-standard),
     transform var(--asa-dur-fast) var(--asa-ease-out-expo);
 }
 
 .pf-toast.on {
+  visibility: visible;
   opacity: 1;
   transform: translate3d(-50%, 0, 0);
+  transition:
+    visibility 0s linear 0s,
+    opacity var(--asa-dur-fast) var(--asa-ease-standard),
+    transform var(--asa-dur-fast) var(--asa-ease-out-expo);
 }
 
 .pf-toast.is-error {
-  background: var(--asa-danger);
+  background: #9A2222;
   border-color: rgba(255, 255, 255, 0.28);
   color: #FFFFFF;
 }
 
 .pf-toast.is-ok {
-  background: var(--asa-ok);
+  background: #0F6146;
   border-color: rgba(255, 255, 255, 0.28);
   color: #FFFFFF;
+}
+
+[data-theme="midnight-jade"] .pf-toast.is-ok,
+[data-appearance="dark"] .pf-toast.is-ok {
+  background: #0D4B37;
+  border-color: rgba(115, 226, 185, 0.45);
+  color: #ECF5F2;
+}
+
+[data-theme="midnight-jade"] .pf-toast.is-error,
+[data-appearance="dark"] .pf-toast.is-error {
+  background: #7A1D22;
+  border-color: rgba(249, 162, 162, 0.42);
+  color: #FFF5F5;
 }
 
 /* ==========================================================================
@@ -1829,23 +2165,74 @@ code.pf-code {
 
   .pf-btn,
   .pf-tab,
+  .pf-role-tab,
+  .pf-pill-btn,
   .pf-modal-card,
-  .pf-toast {
+  .pf-toast,
+  .pf-stat-card,
+  .pf-demo-acc,
+  .pf-login-card,
+  .pf-demo-panel {
     animation: none !important;
     transition-duration: 80ms !important;
+    transform: none !important;
+  }
+
+  .pf-stat-card:hover,
+  .pf-demo-acc:hover {
     transform: none !important;
   }
 }
 
 @media (prefers-reduced-transparency: reduce) {
   .pf-topbar,
-  .pf-modal-backdrop {
+  .pf-login-card,
+  .pf-demo-panel,
+  .pf-demo-acc,
+  .pf-stat-card,
+  .pf-sync-strip,
+  .pf-toolbar,
+  .pf-pill-group,
+  .pf-tabs,
+  .pf-role-tabs,
+  .pf-role-switch,
+  .pf-theme-popover,
+  .pf-modal-card,
+  .pf-modal-backdrop,
+  .pf-toast {
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
 
-  .pf-topbar {
+  .pf-topbar,
+  .pf-theme-popover {
     background: var(--asa-surface-nav-solid);
+  }
+
+  .pf-login-card,
+  .pf-demo-panel,
+  .pf-stat-card,
+  .pf-sync-strip,
+  .pf-toolbar,
+  .pf-modal-card,
+  .pf-toast {
+    background: var(--asa-surface);
+  }
+
+  .pf-tabs,
+  .pf-role-tabs,
+  .pf-role-switch,
+  .pf-pill-group {
+    background: var(--asa-surface-alt);
+  }
+
+  .pf-demo-acc {
+    background: var(--asa-bg-paper);
+  }
+
+  .asa-aurora-bg,
+  .asa-hero-canvas {
+    display: none;
   }
 }
 
@@ -1865,6 +2252,8 @@ code.pf-code {
     color: #000000 !important;
   }
 
+  .asa-aurora-bg,
+  .asa-hero-canvas,
   .pf-topbar,
   .pf-tabs-wrap,
   .pf-toolbar,

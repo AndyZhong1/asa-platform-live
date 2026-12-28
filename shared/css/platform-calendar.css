@@ -327,12 +327,14 @@
   border-color: var(--asa-track-m2);
 }
 
-/* ── 1. 四維實時篩選列 ── */
+/* ── 1. 四維實時篩選列（功能層 · 真 Liquid Glass regular） ── */
 .asa-cal-filter {
-  background: var(--asa-surface);
-  border: 1px solid var(--asa-border);
+  background: var(--glass-regular-bg);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  backdrop-filter: var(--glass-regular-blur);
+  border: 1px solid var(--glass-regular-border);
   border-radius: var(--asa-radius-md);
-  box-shadow: var(--asa-shadow-xs);
+  box-shadow: var(--glass-regular-shadow);
   padding: var(--asa-space-4);
   display: flex;
   flex-direction: column;
@@ -408,6 +410,13 @@
   align-items: center;
   gap: var(--asa-space-2);
   flex-wrap: wrap;
+  padding: 4px 6px;
+  border-radius: var(--asa-radius-pill);
+  background: var(--glass-subtle-bg);
+  -webkit-backdrop-filter: var(--glass-subtle-blur);
+  backdrop-filter: var(--glass-subtle-blur);
+  border: 1px solid var(--glass-subtle-border);
+  box-shadow: var(--glass-subtle-shadow);
 }
 
 .asa-cal-month__title {
@@ -507,7 +516,8 @@
   transition:
     background-color var(--asa-dur-fast) var(--asa-ease-standard),
     border-color var(--asa-dur-fast) var(--asa-ease-standard),
-    box-shadow var(--asa-dur-fast) var(--asa-ease-out-expo);
+    box-shadow var(--asa-dur-fast) var(--asa-ease-out-expo),
+    transform var(--asa-dur-fast) var(--asa-ease-out-expo);
 }
 
 .asa-cal-day--outside {
@@ -528,14 +538,33 @@
 
 @media (hover: hover) and (pointer: fine) {
   .asa-cal-day:hover {
-    border-color: var(--asa-border-control);
-    background: var(--asa-surface-alt);
+    border-color: var(--asa-brand);
+    background: var(--asa-surface);
+    box-shadow: 0 0 0 2px rgba(20, 122, 99, 0.35), var(--asa-shadow-md);
+    transform: translate3d(0, -1px, 0);
   }
 
   .asa-cal-day--selected:hover {
     border-color: var(--asa-brand);
     background: var(--asa-brand-soft);
   }
+
+  /* 課堂卡（桌面時間軸 block + 手機垂直卡片）同款翡翠焦點環 */
+  .asa-cal-tl-block:hover,
+  .asa-cal-tl-mcard:hover {
+    border-color: var(--asa-brand);
+    box-shadow: 0 0 0 2px rgba(20, 122, 99, 0.35), var(--asa-shadow-md);
+    transform: translate3d(0, -1px, 0);
+  }
+}
+
+[data-theme="midnight-jade"] .asa-cal-day:hover,
+[data-appearance="dark"] .asa-cal-day:hover,
+[data-theme="midnight-jade"] .asa-cal-tl-block:hover,
+[data-appearance="dark"] .asa-cal-tl-block:hover,
+[data-theme="midnight-jade"] .asa-cal-tl-mcard:hover,
+[data-appearance="dark"] .asa-cal-tl-mcard:hover {
+  box-shadow: 0 0 0 2px rgba(78, 206, 173, 0.38), var(--asa-shadow-md);
 }
 
 .asa-cal-day__top {
@@ -776,7 +805,8 @@
   min-width: 0;
   transition:
     box-shadow var(--asa-dur-fast) var(--asa-ease-out-expo),
-    border-color var(--asa-dur-fast) var(--asa-ease-standard);
+    border-color var(--asa-dur-fast) var(--asa-ease-standard),
+    transform var(--asa-dur-fast) var(--asa-ease-out-expo);
 }
 
 .asa-cal-tl-block--core {
@@ -865,6 +895,10 @@
   border: 1px solid var(--asa-border);
   background: var(--asa-surface);
   box-shadow: var(--asa-shadow-xs);
+  transition:
+    box-shadow var(--asa-dur-fast) var(--asa-ease-out-expo),
+    border-color var(--asa-dur-fast) var(--asa-ease-standard),
+    transform var(--asa-dur-fast) var(--asa-ease-out-expo);
 }
 
 .asa-cal-tl-mcard__rail {
@@ -931,6 +965,21 @@
   font-size: var(--asa-text-sm);
   color: var(--asa-ink-2);
   max-width: 34ch;
+}
+
+/* Nano Banana 定制空狀態插畫（淺/暗夜雙態清透光暈） */
+.asa-cal-empty-art {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 16px;
+  margin-bottom: 10px;
+  box-shadow: var(--asa-shadow-sm);
+}
+
+[data-theme="midnight-jade"] .asa-cal-empty-art,
+[data-appearance="dark"] .asa-cal-empty-art {
+  box-shadow: 0 0 0 1px rgba(78, 206, 173, 0.22), var(--asa-shadow-sm);
 }
 
 /* ── 3. Prefill 引導條 & Alert ── */
@@ -1273,8 +1322,11 @@
   min-height: var(--asa-touch-min);
   padding: 0 12px;
   border-radius: var(--asa-radius-pill);
-  border: 1px solid var(--asa-slot-free-border);
-  background: var(--asa-slot-free-bg);
+  border: 1px solid var(--glass-subtle-border);
+  background: var(--glass-subtle-bg);
+  -webkit-backdrop-filter: var(--glass-subtle-blur);
+  backdrop-filter: var(--glass-subtle-blur);
+  box-shadow: var(--glass-subtle-shadow);
   color: var(--asa-ok);
   font-family: var(--asa-font-sans);
   font-size: var(--asa-text-sm);
@@ -1284,6 +1336,7 @@
   transition:
     background-color var(--asa-dur-fast) var(--asa-ease-standard),
     border-color var(--asa-dur-fast) var(--asa-ease-standard),
+    box-shadow var(--asa-dur-fast) var(--asa-ease-out-expo),
     transform var(--asa-dur-micro) var(--asa-ease-out-expo);
 }
 
@@ -1291,6 +1344,9 @@
   background: var(--asa-brand);
   border-color: var(--asa-brand);
   color: var(--asa-on-brand);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: var(--asa-shadow-btn-brand);
 }
 
 .asa-cal-chip__dur {
@@ -1301,7 +1357,12 @@
 @media (hover: hover) and (pointer: fine) {
   .asa-cal-chip:hover {
     border-color: var(--asa-brand);
+    box-shadow: 0 0 0 2px var(--asa-brand-soft), var(--glass-subtle-shadow);
     transform: translate3d(0, -1px, 0);
+  }
+
+  .asa-cal-chip--active:hover {
+    box-shadow: 0 0 0 2px var(--asa-brand-soft), var(--asa-shadow-btn-brand);
   }
 
   .asa-cal-slot:not(.asa-cal-slot--busy):hover {
@@ -1517,8 +1578,13 @@
   justify-content: space-between;
   gap: var(--asa-space-3);
   margin-bottom: var(--asa-space-4);
-  padding-bottom: var(--asa-space-3);
-  border-bottom: 1px solid var(--asa-border);
+  padding: var(--asa-space-3) var(--asa-space-4);
+  border: 1px solid var(--glass-regular-border);
+  border-radius: var(--asa-radius-md);
+  background: var(--glass-regular-bg);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  backdrop-filter: var(--glass-regular-blur);
+  box-shadow: var(--glass-regular-shadow);
 }
 
 .asa-cal-modal__title {
@@ -1542,8 +1608,13 @@
   gap: var(--asa-space-2);
   flex-wrap: wrap;
   margin-top: var(--asa-space-4);
-  padding-top: var(--asa-space-3);
-  border-top: 1px solid var(--asa-border);
+  padding: var(--asa-space-3) var(--asa-space-4);
+  border: 1px solid var(--glass-regular-border);
+  border-radius: var(--asa-radius-md);
+  background: var(--glass-regular-bg);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  backdrop-filter: var(--glass-regular-blur);
+  box-shadow: var(--glass-regular-shadow);
 }
 
 .asa-cal-delete-box {
@@ -1710,17 +1781,70 @@
   }
 }
 
+/* ── 9. 內容層高對比實心保障（Apple HIG 雙層紀律：內容層嚴禁玻璃模糊） ── */
+.asa-cal-card,
+.asa-cal-grid,
+.asa-cal-day,
+.asa-cal-timeline-card,
+.asa-cal-tl-viewport,
+.asa-cal-tl-canvas,
+.asa-cal-tl-block,
+.asa-cal-tl-mcard,
+.asa-cal-avail,
+.asa-cal-modal,
+.asa-cal-form-grid,
+.asa-cal-checks {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* ── 10. 無障礙降級：減少動態 / 降低透明度 / 舊瀏覽器玻璃降級 ── */
 @media (prefers-reduced-motion: reduce) {
   .asa-cal-btn,
   .asa-cal-day,
   .asa-cal-slot,
   .asa-cal-chip,
   .asa-cal-tl-block,
+  .asa-cal-tl-mcard,
   .asa-cal-modal,
   .asa-cal-input,
   .asa-cal-select {
     animation: none !important;
     transition-duration: 80ms !important;
     transform: none !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .asa-cal-filter,
+  .asa-cal-month__nav,
+  .asa-cal-chip,
+  .asa-cal-modal__head,
+  .asa-cal-modal__foot {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background: var(--glass-fallback-bg) !important;
+    border-color: var(--glass-fallback-border) !important;
+  }
+
+  .asa-cal-chip--active {
+    background: var(--asa-brand) !important;
+    border-color: var(--asa-brand) !important;
+  }
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .asa-cal-filter,
+  .asa-cal-month__nav,
+  .asa-cal-chip,
+  .asa-cal-modal__head,
+  .asa-cal-modal__foot {
+    background: var(--glass-fallback-bg);
+    border-color: var(--glass-fallback-border);
+  }
+
+  .asa-cal-chip--active {
+    background: var(--asa-brand);
+    border-color: var(--asa-brand);
   }
 }

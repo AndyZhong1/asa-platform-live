@@ -220,6 +220,8 @@
       back: '<path d="M15 18l-6-6 6-6"/>',
       book: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 19a2.5 2.5 0 0 1 2.5-2.5H20"/>',
       sun: '<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M3 12h2M19 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>',
+      moon: '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
+      palette: '<circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="14.6" r="1.2" fill="currentColor" stroke="none"/>',
       key: '<circle cx="8" cy="12" r="3.5"/><path d="M11.5 12H21M18 12v3M21 12v2.5"/>',
       logout: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/>',
       check: '<path d="M5 12.5l4.5 4.5L19 7"/>',
@@ -245,13 +247,13 @@
   const BRAND_SVG = `<svg class="pf-brand-mark" viewBox="0 0 160 160" width="34" height="34" aria-hidden="true">
     <defs>
       <linearGradient id="pf-logo-gold" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#E8C66A"/>
-        <stop offset="55%" stop-color="#D4A843"/>
-        <stop offset="100%" stop-color="#B88928"/>
+        <stop offset="0%" stop-color="#E3BC63"/>
+        <stop offset="55%" stop-color="#C89B3C"/>
+        <stop offset="100%" stop-color="#A87F24"/>
       </linearGradient>
       <linearGradient id="pf-logo-lens" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#1A3E70"/>
-        <stop offset="100%" stop-color="#0B1930"/>
+        <stop offset="0%" stop-color="#147A63"/>
+        <stop offset="100%" stop-color="#0C3B31"/>
       </linearGradient>
     </defs>
     <g transform="translate(80,80)">
@@ -599,6 +601,8 @@
   let activeModalCloseCb = null;
   let coreInitialized = false;
   let slotRenderQueued = false;
+  let appHoverRaf = null;
+  let appHoverLast = null;
 
   const S = {
     userId: null,
@@ -803,6 +807,7 @@
 
   function syncThemeControlsDOM() {
     const prefs = readPrefs();
+    const isDark = prefs.appearance === "dark";
     document.querySelectorAll("[data-theme-opt]").forEach((btn) => {
       const active = btn.getAttribute("data-theme-opt") === prefs.theme;
       btn.classList.toggle("is-active", active);
@@ -813,6 +818,18 @@
       btn.classList.toggle("is-active", active);
       btn.setAttribute("aria-pressed", active ? "true" : "false");
     });
+    const modeToggle = document.getElementById("pf-mode-toggle");
+    if (modeToggle) {
+      modeToggle.setAttribute("aria-pressed", isDark ? "true" : "false");
+      modeToggle.setAttribute("aria-label", isDark ? "切換日光琉璃主題" : "切換暗夜琉璃主題");
+      const label = modeToggle.querySelector(".pf-mode-label");
+      if (label) label.textContent = isDark ? "暗夜" : "日光";
+      const existingIco = modeToggle.querySelector("svg");
+      if (existingIco) {
+        const nextIco = svgIcon(isDark ? "sun" : "moon", "pf-ico-lg");
+        existingIco.outerHTML = nextIco;
+      }
+    }
   }
 
   /* ------------------------------------------------------------------
@@ -983,6 +1000,7 @@
   function renderTopbar() {
     const u = currentUser();
     const prefs = readPrefs();
+    const isDark = prefs.appearance === "dark";
     const scrolled = window.scrollY > 8 ? " is-scrolled" : "";
     const quickOpts = DB.users.map((x) => {
       const roleShortMap = { admin: "管", ta: "TA", teacher: "導", student: "學" };
@@ -991,7 +1009,7 @@
       return `<option value="${escapeHtml(x.id)}"${S.userId === x.id ? " selected" : ""}>${escapeHtml(x.name)} · ${escapeHtml(roleStr)}${tag}</option>`;
     }).join("");
 
-    return `<header id="pf-topbar" class="pf-topbar${scrolled}">
+    return `<header id="pf-topbar" class="pf-topbar asa-glass-regular${scrolled}">
       <div class="pf-topbar-inner">
         <button type="button" class="pf-brand" data-action="brand-home" aria-label="知星數理內部平台">
           ${BRAND_SVG}
@@ -1005,15 +1023,17 @@
           <a class="pf-btn pf-btn-outline pf-btn-compact" href="../index.html">${svgIcon("back")}返回官網</a>
           <a class="pf-btn pf-btn-ghost pf-btn-compact" href="../index.html#bank">${svgIcon("book")}官網真題庫</a>
 
+          <button type="button" id="pf-mode-toggle" class="pf-icon-btn pf-mode-toggle" data-action="toggle-mode" aria-pressed="${isDark ? "true" : "false"}" aria-label="${isDark ? "切換日光琉璃主題" : "切換暗夜琉璃主題"}">${svgIcon(isDark ? "sun" : "moon", "pf-ico-lg")}<span class="pf-mode-label">${isDark ? "暗夜" : "日光"}</span></button>
+
           <div class="pf-theme-wrap">
             <button type="button" id="pf-theme-btn" class="pf-icon-btn" data-action="toggle-theme-popover" aria-expanded="${themePopoverOpen ? "true" : "false"}" aria-controls="pf-theme-popover" aria-label="切換主題與深淺外觀">
-              ${svgIcon("sun", "pf-ico-lg")}
+              ${svgIcon("palette", "pf-ico-lg")}
             </button>
             <div id="pf-theme-popover" class="pf-theme-popover asa-popover-anim" role="dialog" aria-label="主題設定"${themePopoverOpen ? "" : " hidden"}>
               <div class="pf-popover-heading">切換主題（與官網同步）</div>
               <div class="pf-theme-options">
                 <button type="button" class="pf-theme-opt${prefs.theme === "default" ? " is-active" : ""}" data-theme-opt="default" aria-pressed="${prefs.theme === "default"}">
-                  <span class="pf-swatch pf-swatch-a" aria-hidden="true"></span><span>星軌觀測所</span>
+                  <span class="pf-swatch pf-swatch-a" aria-hidden="true"></span><span>翡翠星辰</span>
                 </button>
                 <button type="button" class="pf-theme-opt${prefs.theme === "botanical-paper" ? " is-active" : ""}" data-theme-opt="botanical-paper" aria-pressed="${prefs.theme === "botanical-paper"}">
                   <span class="pf-swatch pf-swatch-b" aria-hidden="true"></span><span>松墨書院</span>
@@ -1024,8 +1044,8 @@
               </div>
               <div class="pf-popover-divider"></div>
               <div class="pf-appearance-row" role="group" aria-label="深淺外觀">
-                <button type="button" class="pf-appearance-btn${prefs.appearance === "light" ? " is-active" : ""}" data-appearance-opt="light" aria-pressed="${prefs.appearance === "light"}">淺色</button>
-                <button type="button" class="pf-appearance-btn${prefs.appearance === "dark" ? " is-active" : ""}" data-appearance-opt="dark" aria-pressed="${prefs.appearance === "dark"}">深色觀測儀</button>
+                <button type="button" class="pf-appearance-btn${prefs.appearance === "light" ? " is-active" : ""}" data-appearance-opt="light" aria-pressed="${prefs.appearance === "light"}">日光琉璃</button>
+                <button type="button" class="pf-appearance-btn${prefs.appearance === "dark" ? " is-active" : ""}" data-appearance-opt="dark" aria-pressed="${prefs.appearance === "dark"}">午夜暗夜琉璃</button>
               </div>
             </div>
           </div>
@@ -1034,7 +1054,7 @@
 
           ${u ? `
             ${u.roles.includes("admin") && u.roles.includes("teacher") ? `
-              <div class="pf-role-switch" role="group" aria-label="一人多角視圖切換">
+              <div class="pf-role-switch" data-liquid-tabs role="group" aria-label="一人多角視圖切換">
                 <button type="button" class="${S.activeView === "admin" ? "is-active" : ""}" data-action="switch-dual-view" data-view="admin" aria-pressed="${S.activeView === "admin"}">管理員視圖</button>
                 <button type="button" class="${S.activeView === "teacher" ? "is-active" : ""}" data-action="switch-dual-view" data-view="teacher" aria-pressed="${S.activeView === "teacher"}">導師視圖</button>
               </div>` : ""}
@@ -1072,7 +1092,7 @@
         (S.loginRole === "student" && u.roles.includes("student"));
       const inactive = u.status !== "active";
       const codeStr = u.tutorCode ? `${u.code} / ${u.tutorCode}` : u.code;
-      return `<button type="button" class="pf-demo-acc${matched ? " is-highlighted" : ""}${inactive ? " is-inactive" : ""}" data-action="quick-login" data-uid="${escapeHtml(u.id)}">
+      return `<button type="button" class="pf-demo-acc${matched ? " is-highlighted" : ""}${inactive ? " is-inactive" : ""}" data-glass-interactive data-action="quick-login" data-uid="${escapeHtml(u.id)}">
         <div class="pf-demo-acc-top">
           <span class="pf-demo-acc-name">${escapeHtml(u.name)}</span>
           ${inactive ? `<span class="pf-badge pf-badge-danger">${u.status === "archived_365" ? "已註銷" : "已停用"}</span>` : (matched ? `<span class="pf-badge pf-badge-ok">匹配角色</span>` : "")}
@@ -1087,14 +1107,17 @@
 
     return `<main id="pf-main" class="pf-login-shell">
       <div class="pf-login-hero">
-        <section class="pf-login-card" aria-labelledby="pf-login-heading">
+        <section class="pf-login-card asa-glass-elevated" data-glass-interactive aria-labelledby="pf-login-heading">
           <div class="pf-login-banner" data-surface="dark">
+            <div class="pf-login-art-frame" aria-hidden="true">
+              <img class="pf-login-art" src="../shared/assets/platform-login-art.png" alt="知星數理翡翠琉璃工作台視覺" loading="eager">
+            </div>
             <span class="pf-badge pf-badge-gold">${svgIcon("shield")}統一安全登入 · SHA-256 雜湊校驗</span>
             <h1 id="pf-login-heading">知星數理內部平台</h1>
             <p>整合帳號生命週期、官網 CRM 實時留資、排課防撞校驗、課後 12 小時報告監察與 70/30 分成台帳。</p>
           </div>
           <div class="pf-login-body">
-            <div class="pf-role-tabs" role="tablist" aria-label="選擇登入身份">${roleTabHtml}</div>
+            <div class="pf-role-tabs" data-liquid-tabs role="tablist" aria-label="選擇登入身份">${roleTabHtml}</div>
             <div class="pf-role-desc" id="pf-role-desc">
               ${svgIcon("info")}
               <span>${escapeHtml(meta.desc)}</span>
@@ -1142,7 +1165,7 @@
           </div>
         </section>
 
-        <section class="pf-demo-panel" aria-labelledby="pf-demo-heading">
+        <section class="pf-demo-panel asa-glass-regular" data-glass-interactive aria-labelledby="pf-demo-heading">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
             <span class="pf-badge pf-badge-gold">${svgIcon("users")}示範數據 · ${DB.users.length} 個帳號</span>
             <span class="pf-badge pf-badge-optic">免密碼一鍵直登</span>
@@ -1411,7 +1434,7 @@
     const overdueCount = DB.lessons.filter((l) => l.overdue && l.status === "completed").length;
 
     const navHtml = `<div class="pf-tabs-wrap">
-      <nav class="pf-tabs" aria-label="平台模組導航">
+      <nav class="pf-tabs" data-liquid-tabs aria-label="平台模組導航">
         ${tabs.map(([key, label]) => {
           let badge = "";
           if (key === "crm" && newLeadCount > 0) badge = `<span class="pf-tab-count">${newLeadCount}</span>`;
@@ -1465,42 +1488,42 @@
 
     return `
       <div class="pf-stats-grid" aria-label="核心動態指標">
-        <div class="pf-stat-card">
+        <div class="pf-stat-card" data-glass-interactive>
           <div class="pf-stat-top"><span class="pf-stat-label">官網真實留資數</span><span class="pf-badge pf-badge-ok">實時同步</span></div>
           <div class="pf-stat-val">${leads.length}</div>
           <div class="pf-stat-hint">新諮詢 ${newLeads} 條</div>
         </div>
-        <div class="pf-stat-card">
+        <div class="pf-stat-card" data-glass-interactive>
           <div class="pf-stat-top"><span class="pf-stat-label">官網弱點書籤數</span><span class="pf-badge pf-badge-ok">實時同步</span></div>
           <div class="pf-stat-val">${weakCount}</div>
           <div class="pf-stat-hint">源自題庫標記弱點</div>
         </div>
-        <div class="pf-stat-card">
+        <div class="pf-stat-card" data-glass-interactive>
           <div class="pf-stat-top"><span class="pf-stat-label">官網組卷籃題數</span><span class="pf-badge pf-badge-ok">實時同步</span></div>
           <div class="pf-stat-val">${basketCount} / ${maxBasket}</div>
           <div class="pf-stat-hint">精練卷硬上限 ${maxBasket} 題</div>
         </div>
-        <div class="pf-stat-card">
+        <div class="pf-stat-card" data-glass-interactive>
           <div class="pf-stat-top"><span class="pf-stat-label">在讀學生數</span><span class="pf-badge pf-badge-neutral">ASA-S-</span></div>
           <div class="pf-stat-val">${activeStudents.length}</div>
           <div class="pf-stat-hint">僅統計活躍學生帳號</div>
         </div>
-        <div class="pf-stat-card">
+        <div class="pf-stat-card" data-glass-interactive>
           <div class="pf-stat-top"><span class="pf-stat-label">在職導師數</span><span class="pf-badge pf-badge-gold">ASA-T-</span></div>
           <div class="pf-stat-val">${activeTeachers.length}</div>
           <div class="pf-stat-hint">SCRC 已核驗 ${scrcVerified} 人</div>
         </div>
-        <div class="pf-stat-card">
+        <div class="pf-stat-card" data-glass-interactive>
           <div class="pf-stat-top"><span class="pf-stat-label">逾期未交報告</span><span class="pf-badge ${overdueCount ? "pf-badge-danger" : "pf-badge-ok"}">&gt;${DUE_HOURS}h</span></div>
           <div class="pf-stat-val${overdueCount ? " is-danger" : " is-ok"}">${overdueCount}</div>
           <div class="pf-stat-hint">暫緩計入 70% 分成結算</div>
         </div>
-        <div class="pf-stat-card">
+        <div class="pf-stat-card" data-glass-interactive>
           <div class="pf-stat-top"><span class="pf-stat-label">待出題報告數</span><span class="pf-badge ${pendingPapers ? "pf-badge-warn" : "pf-badge-ok"}">出題隊列</span></div>
           <div class="pf-stat-val${pendingPapers ? " is-warn" : ""}">${pendingPapers}</div>
           <div class="pf-stat-hint">待 TA 產出 ≤10 題精練</div>
         </div>
-        <div class="pf-stat-card">
+        <div class="pf-stat-card" data-glass-interactive>
           <div class="pf-stat-top"><span class="pf-stat-label">已停用 / 註銷帳號</span><span class="pf-badge pf-badge-neutral">編號保留</span></div>
           <div class="pf-stat-val">${inactiveAccounts}</div>
           <div class="pf-stat-hint">365 天自動註銷不回收</div>
@@ -2158,6 +2181,7 @@
     let contentHtml = "";
     if (!leads.length) {
       contentHtml = `<div class="pf-empty">
+        <img class="pf-empty-art" src="../shared/assets/platform-empty-state.png" alt="暫無試堂線索琉璃幾何插畫" width="160" height="160">
         ${svgIcon("users", "pf-ico-lg")}
         <h4>目前暫無試堂線索</h4>
         <p>本頁實時讀取共享儲存鍵 <span class="pf-mono">${escapeHtml(SHARED_LEADS_KEY)}</span>。絕不填入假線索充數；請前往官網提交真實預約，或手動新增內部線索。</p>
@@ -3125,6 +3149,9 @@
     syncThemeControlsDOM();
     mountCalendarIfVisible();
     hydrateW4Slots();
+    if (window.ASAMotion && typeof window.ASAMotion.refreshTabs === "function") {
+      window.ASAMotion.refreshTabs();
+    }
   }
 
   function handleGlobalClick(e) {
@@ -3173,6 +3200,23 @@
       const pop = document.getElementById("pf-theme-popover");
       if (pop) pop.hidden = !themePopoverOpen;
       trigger.setAttribute("aria-expanded", themePopoverOpen ? "true" : "false");
+      return;
+    }
+    if (action === "toggle-mode") {
+      const prefs = readPrefs();
+      const isDark = prefs.appearance === "dark";
+      const nextAppearance = isDark ? "light" : "dark";
+      if (window.ASAStore && typeof window.ASAStore.setPrefs === "function") {
+        window.ASAStore.setPrefs({ appearance: nextAppearance });
+      } else {
+        const cur = document.documentElement.getAttribute("data-appearance") || "light";
+        const next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-appearance", next);
+        if (next === "dark") {
+          document.documentElement.setAttribute("data-theme", "midnight-jade");
+        }
+      }
+      syncThemeControlsDOM();
       return;
     }
     if (action === "brand-home") {
@@ -3597,6 +3641,79 @@
   /* ------------------------------------------------------------------
    * 22. 啟動初始化
    * ------------------------------------------------------------------ */
+  const HOVER_CARD_SELECTOR = ".pf-stat-card, .pf-demo-acc, .pf-login-card, .pf-demo-panel";
+  const MAX_APP_TILT_DEG = 3.5;
+
+  function finePointerHoverEnabled() {
+    if (!window.matchMedia) return false;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
+    return window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  }
+
+  function applyAppHoverVars(card, mxPct, myPct) {
+    const rx = (0.5 - myPct / 100) * 2 * MAX_APP_TILT_DEG;
+    const ry = (mxPct / 100 - 0.5) * 2 * MAX_APP_TILT_DEG;
+    card.style.setProperty("--mx", mxPct.toFixed(1) + "%");
+    card.style.setProperty("--my", myPct.toFixed(1) + "%");
+    card.style.setProperty("--rx", rx.toFixed(2) + "deg");
+    card.style.setProperty("--ry", ry.toFixed(2) + "deg");
+    card.classList.add("is-hovered");
+  }
+
+  function resetAppHoverVars(card) {
+    if (!card) return;
+    card.style.setProperty("--mx", "50%");
+    card.style.setProperty("--my", "50%");
+    card.style.setProperty("--rx", "0deg");
+    card.style.setProperty("--ry", "0deg");
+    card.classList.remove("is-hovered");
+  }
+
+  function processAppHoverPoint() {
+    appHoverRaf = null;
+    if (!appHoverLast) return;
+    const { clientX, clientY } = appHoverLast;
+    const card = document.elementFromPoint(clientX, clientY);
+    const target = card && card.closest
+      ? card.closest(HOVER_CARD_SELECTOR)
+      : null;
+    document.querySelectorAll(HOVER_CARD_SELECTOR + ".is-hovered").forEach((el) => {
+      if (el !== target) resetAppHoverVars(el);
+    });
+    if (target) {
+      const rect = target.getBoundingClientRect();
+      if (rect.width && rect.height) {
+        const nx = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+        const ny = Math.max(0, Math.min(1, (clientY - rect.top) / rect.height));
+        applyAppHoverVars(target, nx * 100, ny * 100);
+      }
+    }
+  }
+
+  function bindAppHoverTracking() {
+    if (!finePointerHoverEnabled()) return;
+    const root = document.getElementById("app");
+    if (!root || root.dataset.appHoverBound === "1") return;
+    root.dataset.appHoverBound = "1";
+
+    root.addEventListener("pointermove", (e) => {
+      if (e.pointerType === "touch") return;
+      appHoverLast = { clientX: e.clientX, clientY: e.clientY };
+      if (!appHoverRaf) {
+        appHoverRaf = window.requestAnimationFrame(processAppHoverPoint);
+      }
+    }, { passive: true });
+
+    root.addEventListener("pointerleave", () => {
+      appHoverLast = null;
+      if (appHoverRaf) {
+        window.cancelAnimationFrame(appHoverRaf);
+        appHoverRaf = null;
+      }
+      document.querySelectorAll(HOVER_CARD_SELECTOR + ".is-hovered").forEach(resetAppHoverVars);
+    }, { passive: true });
+  }
+
   function init() {
     coreInitialized = true;
     applyPrefs();
@@ -3627,6 +3744,7 @@
     }
     bindStoreSync();
     render();
+    bindAppHoverTracking();
     scheduleTableSync();
   }
 

@@ -1,133 +1,133 @@
 /*!
- * ASA 知星數理（AstraSight Academy）Design System Tokens v1.0.0
+ * ASA 知星數理（AstraSight Academy）Design System Tokens v2.0.0
  * ---------------------------------------------------------------------------
- * 純原生 CSS Design Tokens · 零構建依賴 · 零外部 CDN 阻斷
- * 預設視覺方向：Direction A — 星軌觀測所 × 港式精準卷面（Star-Track Observatory）
- * 備選一鍵切換：
- *   - <html data-theme="botanical-paper">  → Direction B：松墨書院 × 和紙印藝
- *   - <html data-theme="aqua-prism">       → Direction C：海霧青紙 × 活字工坊
- *   - <html data-appearance="dark">        → 深色觀測儀模式（Dark Observatory）
+ * Apple Liquid Glass 光學材質系統 · 純原生 CSS · 零構建依賴 · 零外部 CDN
  *
- * 與 shared/js/math-render.js（ASA-Math v1）100% 變量對齊：
- *   --asa-font-math, --asa-font-mono,
- *   --asa-math-badge-border, --asa-math-badge-bg, --asa-math-badge-fg,
- *   --asa-border, --asa-surface-alt
+ * 雙主題架構：
+ *   - 預設主題（:root）            ：「翡翠星辰 · 日光琉璃」Emerald Starlight · Daylight Glass
+ *   - 暗夜主題（midnight-jade）     ：「午夜翡翠 · 暗夜琉璃」Midnight Jade · Dark Glass
+ *     同時兼容 [data-appearance="dark"] 作為暗夜主題別名。
+ *   - 兼容別名：botanical-paper / aqua-prism 安全映射至翠玉體系，零斷裂。
  *
- * 無障礙底線：正文對比度 >= 4.5:1，互動 UI 邊框/焦點環 >= 3:1，最小觸控 44px。
- * 詳見：docs/DESIGN_SYSTEM.md
+ * 100% 保留 v1.0 全部 212 個 --asa-* 變量名，確保未換裝頁面與
+ * shared/js/math-render.js（ASA-Math v1）無縫對齊。
+ *
+ * 無障礙底線：正文對比度 >= 4.5:1（暗夜 >= 5.5:1），互動邊框/焦點環 >= 3:1，
+ * 最小觸控 44px，.asa-reveal 默認 100% 可見（零白屏鐵律）。
+ * 藝術指導基準：docs/V2_ART_DIRECTION.md
  */
 
 /* ==========================================================================
-   1. 基礎品牌原語與預設色盤（Direction A：Star-Track Observatory · Light）
+   1. 預設主題：翡翠星辰 · 日光琉璃（Emerald Starlight · Daylight Glass）
    ========================================================================== */
 :root {
   color-scheme: light;
 
-  /* --- 1.1 命名核心色盤（Core Named Palette · 6 主角色） --- */
-  /* 星穹深靛（承接 01_star_sight_icon.svg 鏡片深藍） */
-  --asa-brand-950: #071224;
-  --asa-brand-900: #0B1930;   /* 深色錨點：Hero 星軌舞台、收尾橫幅 */
-  --asa-brand-800: #102A4E;   /* 主品牌色：標題、主要按鈕、選中導航 */
-  --asa-brand-700: #1A3E70;   /* 主品牌懸停 */
-  --asa-brand-600: #28568F;
-  --asa-brand-soft: #E6EEF8;
-  --asa-brand-softer: #F1F5FB;
+  /* --- 1.1 命名核心色盤（徹底汰除舊藏藍與鏽橙） --- */
+  /* 深翠錨點 Deep Emerald */
+  --asa-brand-950: #06201A;
+  --asa-brand-900: #082C24;
+  --asa-brand-800: #0C3B31;   /* 主品牌色：標題、主力 CTA、選中滑塊 (12.46:1 vs #fff) */
+  --asa-brand-700: #115A49;   /* 主品牌懸停 */
+  --asa-brand-600: #147A63;   /* 亮翡翠強調 (5.26:1 vs #fff) */
+  --asa-brand-soft: #DFF2EB;
+  --asa-brand-softer: #EFF8F5;
   --asa-brand: var(--asa-brand-800);
   --asa-brand-hover: var(--asa-brand-700);
   --asa-on-brand: #FFFFFF;
 
-  /* 觀測青藍（次級分析色軸：連結、課題選中、M2 軌道） */
-  --asa-optic-700: #11515E;
-  --asa-optic-600: #17566B;
-  --asa-optic-500: #1E6D82;
-  --asa-optic-soft: #E4F2F5;
+  /* 玉青光學色 Optic Jade-Teal */
+  --asa-optic-700: #0E5666;
+  --asa-optic-600: #146677;
+  --asa-optic-500: #1D7E91;
+  --asa-optic-soft: #E0F2F5;
   --asa-optic: var(--asa-optic-600);
 
-  /* 星芒黃銅金（專屬裝飾與認證識別，非正文小字色） */
-  --asa-gold-bright: #E8C66A; /* 深底高光星芒 / 焦點環 */
-  --asa-gold: #D4A843;        /* 標誌金環 / 刻度線 */
-  --asa-gold-mid: #B88928;    /* 漸層暗金 */
-  --asa-gold-text: #85600E;   /* 淺底可讀黃銅文字 >= 5.3:1 */
-  --asa-gold-ink: #7A560B;    /* 金柔底文字 >= 6.0:1 */
-  --asa-gold-soft: #FBF4DF;
+  /* 暖香檳金 Champagne Gold（克制用於認證章、折射微光與星軌節點） */
+  --asa-gold-bright: #E3BC63; /* 暗底高光 / 折射邊 */
+  --asa-gold: #C89B3C;        /* 裝飾金環 / 星軌點 */
+  --asa-gold-mid: #A87F24;    /* 漸層暗金 */
+  --asa-gold-text: #78560D;   /* 淺底可讀金字 (6.70:1 vs #fff) */
+  --asa-gold-ink: #6A4B0A;    /* 金柔底文字 */
+  --asa-gold-soft: #FBF3DF;
   --asa-gold-border: rgba(184, 137, 40, 0.42);
 
-  /* 日晷暖橙（單一高對比主行動點：預約試堂 / 生成試卷 / 核驗編號） */
-  --asa-accent: #C2410C;
-  --asa-accent-hover: #9A3412;
-  --asa-accent-active: #7C2D12;
-  --asa-accent-text: #B83D0B; /* 淺底文字強調 >= 5.66:1 */
-  --asa-accent-ink: #9A3412;  /* 柔底標籤文字 >= 6.62:1 */
-  --asa-accent-soft: #FFF1EB;
+  /* 主行動色（已全面改用深翠，汰除刺眼鏽橙） */
+  --asa-accent: #0C3B31;
+  --asa-accent-hover: #147A63;
+  --asa-accent-active: #082C24;
+  --asa-accent-text: #0E6350; /* 淺底文字強調 >= 6.8:1 */
+  --asa-accent-ink: #0C3B31;  /* 柔底標籤文字 >= 10.6:1 */
+  --asa-accent-soft: #E3F3ED;
   --asa-on-accent: #FFFFFF;
 
-  /* 紙面中性色階層（透氣冷白卷紙感，避免死白與模板暖米） */
-  --asa-bg: #F5F7FA;          /* 頁面主畫布 */
-  --asa-bg-paper: #EEF2F7;    /* 次層卷紙／區段底 */
-  --asa-surface: #FFFFFF;     /* 主內容卡片 */
-  --asa-surface-alt: #EAEFF6; /* 次級底面（對齊 math-render.js） */
-  --asa-surface-elevated: #FFFFFF;
-  --asa-surface-hero: #0B1930;
-  --asa-surface-hero-grad: radial-gradient(120% 140% at 12% 0%, #17345E 0%, #0E2242 46%, #071224 100%);
-  --asa-surface-nav: rgba(245, 247, 250, 0.86); /* 與畫布同源，杜絕灰條割裂 */
-  --asa-surface-nav-solid: #F5F7FA;
-  --asa-surface-scrim: rgba(7, 18, 36, 0.48);
+  /* 冰川薄荷中性畫布與內容紙面 */
+  --asa-bg: #EAF6F2;
+  --asa-bg-paper: #E2F2EC;
+  --asa-surface: #FFFFFF;
+  --asa-surface-alt: #E6F2EE;
+  --asa-surface-elevated: #F8FCFA;
+  /* Hero 視覺由 .asa-aurora-bg 接管；保留深翠漸層給未換裝的 v1 頁面暗底文字安全兜底 */
+  --asa-surface-hero: transparent;
+  --asa-surface-hero-grad: radial-gradient(120% 140% at 12% 0%, #146350 0%, #0B3A30 48%, #06201A 100%);
+  --asa-surface-nav: rgba(240, 250, 246, 0.62);
+  --asa-surface-nav-solid: #EDF7F3;
+  --asa-surface-scrim: rgba(6, 32, 26, 0.44);
 
-  /* 墨色階層（偏冷深靛墨，對比度均 >= 5.2:1） */
-  --asa-ink: #0F1E33;          /* 主文字：15.61:1 on bg, 16.75:1 on white */
-  --asa-ink-2: #3F4F66;        /* 次要正文：7.76:1 on bg, 8.33:1 on white */
-  --asa-ink-3: #56667D;        /* 輔助說明：5.45:1 on bg, 5.85:1 on white */
-  --asa-ink-disabled: #64748B; /* 禁用文字：>= 4.23:1 on bg-paper */
-  --asa-ink-on-dark: #F5F8FC;  /* 深底主文字：16.48:1 on #0B1930 */
-  --asa-ink-on-dark-muted: #B6C5DC; /* 深底次文字：10.04:1 on #0B1930 */
+  /* 深翠墨色階層（於鮮明極光 + 透明玻璃上仍達 >= 5.2:1 對比度） */
+  --asa-ink: #0A241E;
+  --asa-ink-2: #1E433B;
+  --asa-ink-3: #365951;
+  --asa-ink-disabled: #557069;
+  --asa-ink-on-dark: #ECF5F2;
+  --asa-ink-on-dark-muted: #B6D0C8;
 
-  /* 邊框階層（裝飾細線 vs 互動控件邊框分離） */
-  --asa-border-subtle: #E3E8F0;  /* 純裝飾分隔線 */
-  --asa-border: #D4DCE8;         /* 卡片/表格細線（對齊 math-render.js） */
-  --asa-border-strong: #6F8098;  /* 輸入框/可互動控件邊框：3.75:1 on bg */
-  --asa-border-control: #74859C; /* 卡片內控件邊框：3.77:1 on white */
-  --asa-border-on-dark: rgba(232, 198, 106, 0.28);
+  /* 邊框階層 */
+  --asa-border-subtle: rgba(12, 59, 49, 0.10);
+  --asa-border: rgba(12, 59, 49, 0.16);
+  --asa-border-strong: #4F7268;
+  --asa-border-control: #5B7B73;
+  --asa-border-on-dark: rgba(227, 188, 99, 0.30);
 
-  /* --- 1.2 語意功能色（狀態均須同時配圖標或文字，嚴禁僅靠顏色表意） --- */
-  --asa-ok: #145E3D;
-  --asa-ok-soft: #E6F5EE;
-  --asa-ok-border: #8FCBB0;
+  /* --- 1.2 語意功能色（須同時配圖標或文字） --- */
+  --asa-ok: #0F6146;
+  --asa-ok-soft: #E3F5EE;
+  --asa-ok-border: #76BEA1;
 
-  --asa-warn: #8C4D08;
-  --asa-warn-soft: #FEF3DC;
-  --asa-warn-border: #E5BA69;
+  --asa-warn: #825008;
+  --asa-warn-soft: #FDF2DA;
+  --asa-warn-border: #DCBA6A;
 
-  --asa-danger: #991B1B;
-  --asa-danger-soft: #FEECEC;
-  --asa-danger-border: #E59898;
+  --asa-danger: #9A2222;
+  --asa-danger-soft: #FCEAEA;
+  --asa-danger-border: #DF9595;
 
-  --asa-info: #1E4079;
-  --asa-info-soft: #E8F0FC;
-  --asa-info-border: #9CB8E4;
+  --asa-info: #145368;
+  --asa-info-soft: #E2F2F7;
+  --asa-info-border: #87BFD0;
 
-  /* --- 1.3 數學渲染對齊變量（與 shared/js/math-render.js 100% 吻合） --- */
-  --asa-math-badge-bg: var(--asa-surface-alt);
-  --asa-math-badge-fg: var(--asa-brand);
-  --asa-math-badge-border: #647996; /* 4.45:1 vs white，徹底消除預設靛紫殘留 */
+  /* --- 1.3 數學渲染對齊變量（shared/js/math-render.js） --- */
+  --asa-math-badge-bg: #E6F2EE;
+  --asa-math-badge-fg: #0C3B31;
+  --asa-math-badge-border: #55786E;
 
   /* --- 1.4 軌道 / 難度 / 排課 / 報告 SLA 語意色 --- */
-  --asa-track-core: #102A4E;
-  --asa-track-core-soft: #E6EEF8;
-  --asa-track-m1: #8C4D08;
-  --asa-track-m1-soft: #FEF3DC;
-  --asa-track-m2: #11515E;
-  --asa-track-m2-soft: #E1F2F5;
+  --asa-track-core: #0C3B31;
+  --asa-track-core-soft: #E0F2EC;
+  --asa-track-m1: #78560D;
+  --asa-track-m1-soft: #FBF3DF;
+  --asa-track-m2: #0E5666;
+  --asa-track-m2-soft: #DFEFF3;
 
-  --asa-diff-basic: #145E3D;
-  --asa-diff-basic-soft: #E6F5EE;
-  --asa-diff-standard: #1E4079;
-  --asa-diff-standard-soft: #E8F0FC;
-  --asa-diff-integrated: #8C4D08;
-  --asa-diff-integrated-soft: #FEF3DC;
-  --asa-diff-challenge: #991B1B;
-  --asa-diff-challenge-soft: #FEECEC;
+  --asa-diff-basic: #0F6146;
+  --asa-diff-basic-soft: #E3F5EE;
+  --asa-diff-standard: #145368;
+  --asa-diff-standard-soft: #E2F2F7;
+  --asa-diff-integrated: #825008;
+  --asa-diff-integrated-soft: #FDF2DA;
+  --asa-diff-challenge: #9A2222;
+  --asa-diff-challenge-soft: #FCEAEA;
 
-  /* 12h 報告倒數色階 */
   --asa-sla-ok: var(--asa-ok);
   --asa-sla-ok-soft: var(--asa-ok-soft);
   --asa-sla-warn: var(--asa-warn);
@@ -135,122 +135,200 @@
   --asa-sla-overdue: var(--asa-danger);
   --asa-sla-overdue-soft: var(--asa-danger-soft);
 
-  /* 雙空檔條（09:00–22:00） */
-  --asa-slot-free-bg: #E6F5EE;
-  --asa-slot-free-border: #6FB392;
-  --asa-slot-busy-bg: #DCE3ED;
-  --asa-slot-busy-border: #8A99AE;
-  --asa-slot-blocked-bg: #FEECEC;
-  --asa-slot-blocked-border: #D97E7E;
+  --asa-slot-free-bg: #E2F4EC;
+  --asa-slot-free-border: #69B294;
+  --asa-slot-busy-bg: #E3ECE9;
+  --asa-slot-busy-border: #7F968F;
+  --asa-slot-blocked-bg: #FCEAEA;
+  --asa-slot-blocked-border: #D98080;
   --asa-slot-selected-bg: var(--asa-brand);
 
-  /* 70/30 財務隔離安全態（TA 視角完全隱藏金額與結算數字） */
   --asa-finance-hidden-bg: repeating-linear-gradient(
     -45deg,
-    #EEF2F7,
-    #EEF2F7 8px,
-    #E4EAF2 8px,
-    #E4EAF2 16px
+    #EAF4F0,
+    #EAF4F0 8px,
+    #DCEAE5 8px,
+    #DCEAE5 16px
   );
-  --asa-finance-hidden-border: #B8C4D4;
+  --asa-finance-hidden-border: #9EB5AE;
   --asa-role-ta: var(--asa-optic-700);
   --asa-role-ta-soft: var(--asa-optic-soft);
 
-  /* --- 1.5 導師星軌認證卡 & Coming Soon 預告態專屬變量 --- */
+  /* --- 1.5 真 Apple Liquid Glass 三層光學材質 Tokens（高通透折射版） --- */
+  /* 註：background-color 採低透明度 rgba，配合輕盈漸層高光，讓背後極光與曲線清晰透出 */
+  --glass-subtle-bg-color: rgba(255, 255, 255, 0.16);
+  --glass-subtle-bg-image: linear-gradient(142deg, rgba(255, 255, 255, 0.15) 0%, rgba(232, 248, 243, 0.05) 100%);
+  --glass-subtle-bg: var(--glass-subtle-bg-image), var(--glass-subtle-bg-color);
+  --glass-subtle-blur: blur(20px) saturate(185%);
+  --glass-subtle-border: rgba(255, 255, 255, 0.75);
+  --glass-subtle-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.90),
+    inset 0 -1px 1px rgba(12, 59, 49, 0.08),
+    0 2px 8px -2px rgba(12, 59, 49, 0.07),
+    0 16px 36px -16px rgba(12, 59, 49, 0.18);
+
+  --glass-regular-bg-color: rgba(255, 255, 255, 0.25);
+  --glass-regular-bg-image: linear-gradient(148deg, rgba(255, 255, 255, 0.25) 0%, rgba(238, 250, 246, 0.12) 100%);
+  --glass-regular-bg: var(--glass-regular-bg-image), var(--glass-regular-bg-color);
+  --glass-regular-blur: blur(24px) saturate(195%);
+  --glass-regular-border: rgba(255, 255, 255, 0.88);
+  --glass-regular-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.96),
+    inset 0 -1px 1px rgba(12, 59, 49, 0.10),
+    0 4px 14px -4px rgba(12, 59, 49, 0.10),
+    0 24px 52px -20px rgba(12, 59, 49, 0.24);
+
+  --glass-elevated-bg-color: rgba(255, 255, 255, 0.36);
+  --glass-elevated-bg-image: linear-gradient(154deg, rgba(255, 255, 255, 0.34) 0%, rgba(243, 252, 249, 0.20) 100%);
+  --glass-elevated-bg: var(--glass-elevated-bg-image), var(--glass-elevated-bg-color);
+  --glass-elevated-blur: blur(28px) saturate(210%);
+  --glass-elevated-border: rgba(255, 255, 255, 0.96);
+  --glass-elevated-shadow:
+    inset 0 2px 1.5px rgba(255, 255, 255, 1),
+    inset 0 -1.5px 1px rgba(12, 59, 49, 0.11),
+    0 8px 22px -6px rgba(12, 59, 49, 0.13),
+    0 34px 72px -24px rgba(12, 59, 49, 0.28);
+
+  /* Hover 交互發亮狀態（透明流光上調 + 折射邊升亮 + 環境光暈） */
+  --glass-hover-bg-color: rgba(255, 255, 255, 0.32);
+  --glass-hover-bg-image: linear-gradient(132deg, rgba(255, 255, 255, 0.46) 0%, rgba(164, 238, 216, 0.22) 48%, rgba(248, 224, 158, 0.26) 100%);
+  --glass-hover-border: rgba(255, 255, 255, 1);
+  --glass-hover-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 1),
+    inset 0 -1.5px 2px rgba(20, 148, 118, 0.20),
+    0 0 0 1.5px rgba(255, 255, 255, 0.98),
+    0 0 38px -2px rgba(38, 198, 160, 0.38),
+    0 32px 68px -18px rgba(12, 59, 49, 0.34);
+
+  /* 指標追蹤鏡面高光層與邊緣折射色散 */
+  --glass-specular: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(255, 250, 232, 0.56) 22%,
+    rgba(132, 232, 206, 0.32) 44%,
+    rgba(227, 188, 99, 0.20) 62%,
+    transparent 78%
+  );
+  --glass-rim-light: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 0%),
+    rgba(255, 255, 255, 0.95) 0%,
+    rgba(218, 174, 72, 0.38) 38%,
+    rgba(20, 148, 118, 0.26) 64%,
+    transparent 82%
+  );
+
+  --glass-thumb-bg: linear-gradient(145deg, #115A49 0%, #0C3B31 100%);
+  --glass-thumb-fg: #FFFFFF;
+  --glass-thumb-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    0 8px 20px -8px rgba(12, 59, 49, 0.56);
+
+  --glass-fallback-bg: #F3FAF7;
+  --glass-fallback-border: #AECAC1;
+
+  /* 局部動態追蹤變量（同時保留 v1 --asa-pointer-* / --asa-tilt-*） */
+  --mx: 50%;
+  --my: 50%;
+  --rx: 0deg;
+  --ry: 0deg;
   --asa-pointer-x: 50%;
   --asa-pointer-y: 50%;
   --asa-tilt-x: 0deg;
   --asa-tilt-y: 0deg;
+  --asa-parallax-x: 0px;
+  --asa-parallax-y: 0px;
+  --asa-reveal-delay: 0ms;
   --asa-foil-angle: 118deg;
-  --asa-foil-sheen: rgba(232, 198, 106, 0.22);
-  --asa-foil-cyan: rgba(23, 86, 107, 0.14);
-  --asa-spotlight-color: rgba(23, 86, 107, 0.08);
-  --asa-spotlight-on-dark: rgba(232, 198, 106, 0.14);
-  --asa-seal-bg: #FBF4DF;
-  --asa-seal-ink: #7A560B;
-  --asa-seal-ring: #B88928;
-  --asa-coming-bg: rgba(255, 255, 255, 0.78);
-  --asa-coming-border: rgba(184, 137, 40, 0.48);
-  --asa-horizon-stroke: rgba(16, 42, 78, 0.16);
-  --asa-blueprint-grid: rgba(16, 42, 78, 0.055);
+  --asa-foil-sheen: rgba(227, 188, 99, 0.28);
+  --asa-foil-cyan: rgba(20, 148, 118, 0.18);
+  --asa-spotlight-color: rgba(20, 148, 118, 0.10);
+  --asa-spotlight-on-dark: rgba(227, 188, 99, 0.16);
+  --asa-seal-bg: #FBF3DF;
+  --asa-seal-ink: #78560D;
+  --asa-seal-ring: #C89B3C;
+  --asa-coming-bg: rgba(255, 255, 255, 0.64);
+  --asa-coming-border: rgba(200, 155, 60, 0.52);
+  --asa-horizon-stroke: rgba(12, 59, 49, 0.16);
+  --asa-blueprint-grid: rgba(12, 59, 49, 0.055);
 
   /* --- 1.6 紙質與天文網格紋理 --- */
   --asa-bg-grid-pattern:
-    linear-gradient(to right, rgba(16, 42, 78, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(16, 42, 78, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, rgba(12, 59, 49, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(12, 59, 49, 0.045) 1px, transparent 1px);
   --asa-bg-grid-size: 24px 24px;
-  --asa-bg-dot-pattern: radial-gradient(circle at 1px 1px, rgba(16, 42, 78, 0.14) 1px, transparent 1.5px);
+  --asa-bg-dot-pattern: radial-gradient(circle at 1px 1px, rgba(12, 59, 49, 0.14) 1px, transparent 1.5px);
   --asa-bg-dot-size: 20px 20px;
   --asa-bg-ruled-pattern: repeating-linear-gradient(
     to bottom,
     transparent 0,
     transparent 27px,
-    rgba(16, 42, 78, 0.06) 28px
+    rgba(12, 59, 49, 0.06) 28px
   );
 
-  /* --- 1.7 色相化陰影與內高光（學習 KongPaper 負擴散通透投影） --- */
-  --asa-highlight-inset: inset 0 1px 0 rgba(255, 255, 255, 0.9);
-  --asa-shadow-xs: 0 1px 2px rgba(11, 25, 48, 0.05);
+  /* --- 1.7 負擴散翡翠環境陰影 --- */
+  --asa-highlight-inset: inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  --asa-shadow-xs: 0 1px 2px rgba(12, 59, 49, 0.05);
   --asa-shadow-sm:
-    0 1px 3px rgba(11, 25, 48, 0.06),
-    0 6px 16px -8px rgba(11, 25, 48, 0.12);
+    0 1px 3px rgba(12, 59, 49, 0.06),
+    0 8px 18px -8px rgba(12, 59, 49, 0.14);
   --asa-shadow-md:
     var(--asa-highlight-inset),
-    0 2px 6px rgba(11, 25, 48, 0.06),
-    0 16px 34px -16px rgba(11, 25, 48, 0.22);
+    0 2px 8px rgba(12, 59, 49, 0.07),
+    0 18px 38px -16px rgba(12, 59, 49, 0.22);
   --asa-shadow-lg:
     var(--asa-highlight-inset),
-    0 4px 10px rgba(11, 25, 48, 0.07),
-    0 26px 56px -20px rgba(11, 25, 48, 0.28);
+    0 6px 14px rgba(12, 59, 49, 0.08),
+    0 28px 60px -20px rgba(12, 59, 49, 0.28);
   --asa-shadow-btn-accent:
-    inset 0 1px 0 rgba(255, 255, 255, 0.24),
-    0 10px 24px -10px rgba(154, 52, 18, 0.56);
+    inset 0 1px 0 rgba(255, 255, 255, 0.26),
+    0 10px 24px -10px rgba(12, 59, 49, 0.50);
   --asa-shadow-btn-accent-hover:
-    inset 0 1px 0 rgba(255, 255, 255, 0.30),
-    0 14px 28px -10px rgba(154, 52, 18, 0.66);
+    inset 0 1px 0 rgba(255, 255, 255, 0.34),
+    0 16px 32px -10px rgba(20, 122, 99, 0.56);
   --asa-shadow-btn-brand:
-    inset 0 1px 0 rgba(255, 255, 255, 0.16),
-    0 10px 22px -12px rgba(11, 25, 48, 0.50);
-  --asa-shadow-drawer: -12px 0 40px -10px rgba(7, 18, 36, 0.22);
-  --asa-shadow-nav-scrolled: 0 6px 20px -14px rgba(11, 25, 48, 0.22);
+    inset 0 1px 0 rgba(255, 255, 255, 0.20),
+    0 10px 22px -12px rgba(12, 59, 49, 0.48);
+  --asa-shadow-drawer: -14px 0 44px -10px rgba(6, 32, 26, 0.24);
+  --asa-shadow-nav-scrolled:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.96),
+    0 10px 30px -14px rgba(12, 59, 49, 0.28);
 
-  /* --- 1.8 字體棧（純靜態零 CDN，優雅系統回退；可選自托管 .woff2） --- */
+  /* --- 1.8 字體棧（純靜態零 CDN） --- */
   --asa-font-display: "Chiron Hei HK", "Source Han Sans HK", "PingFang HK", "Noto Sans TC", "Hiragino Sans GB", "Microsoft JhengHei", system-ui, sans-serif;
   --asa-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang HK", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", system-ui, sans-serif;
   --asa-font-serif: "Noto Serif TC", "Source Han Serif HK", "Songti TC", "PMingLiU", "STSong", Georgia, serif;
   --asa-font-math: "Cambria Math", "STIX Two Math", "Latin Modern Math", "Times New Roman", Georgia, serif;
   --asa-font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, "Cascadia Mono", Consolas, monospace;
 
-  /* 流體字號刻度（遵循最小可讀字號與清晰階層） */
-  --asa-text-hero: clamp(2.15rem, 1.35rem + 3vw, 3.5rem);       /* 34.4px – 56px */
-  --asa-text-h1: clamp(1.85rem, 1.3rem + 2vw, 2.75rem);         /* 29.6px – 44px */
-  --asa-text-h2: clamp(1.5rem, 1.15rem + 1.3vw, 2.15rem);       /* 24px – 34.4px */
-  --asa-text-h3: clamp(1.18rem, 1.05rem + 0.45vw, 1.4rem);      /* 18.9px – 22.4px */
-  --asa-text-lead: clamp(1rem, 0.94rem + 0.28vw, 1.125rem);     /* 16px – 18px */
-  --asa-text-body: 1rem;                                         /* 16px 官網正文 */
-  --asa-text-dense: 0.875rem;                                    /* 14px 平台表格/密集區 */
-  --asa-text-sm: 0.8125rem;                                      /* 13px 次級標籤/元數據 */
-  --asa-text-xs: 0.75rem;                                        /* 12px 最小常規徽章 */
-  --asa-text-kpi: clamp(1.45rem, 1.15rem + 0.9vw, 2rem);        /* 23.2px – 32px */
+  /* 流體字號刻度 */
+  --asa-text-hero: clamp(2.25rem, 1.35rem + 3.2vw, 3.65rem);
+  --asa-text-h1: clamp(1.9rem, 1.3rem + 2.1vw, 2.85rem);
+  --asa-text-h2: clamp(1.55rem, 1.15rem + 1.4vw, 2.25rem);
+  --asa-text-h3: clamp(1.15rem, 1.05rem + 0.4vw, 1.38rem);
+  --asa-text-lead: clamp(1rem, 0.94rem + 0.3vw, 1.15rem);
+  --asa-text-body: 1rem;
+  --asa-text-dense: 0.875rem;
+  --asa-text-sm: 0.8125rem;
+  --asa-text-xs: 0.75rem;
+  --asa-text-kpi: clamp(1.5rem, 1.15rem + 1vw, 2.15rem);
 
-  /* 字重與行高（避免 Ultralight/Thin/Light 小字） */
   --asa-weight-regular: 400;
   --asa-weight-medium: 500;
   --asa-weight-semibold: 600;
   --asa-weight-bold: 700;
   --asa-weight-heavy: 800;
 
-  --asa-leading-tight: 1.16;
-  --asa-leading-heading: 1.28;
+  --asa-leading-tight: 1.15;
+  --asa-leading-heading: 1.24;
   --asa-leading-body: 1.65;
   --asa-leading-dense: 1.48;
   --asa-tracking-tight: -0.02em;
   --asa-tracking-normal: 0;
   --asa-tracking-wide: 0.04em;
-  --asa-tracking-brand: 0.14em; /* 僅用於品牌標誌副標 ACADEMY */
+  --asa-tracking-brand: 0.14em;
   --asa-measure: 66ch;
 
-  /* --- 1.9 間距刻度（4px 基礎格點） --- */
+  /* --- 1.9 間距與佈局刻度 --- */
   --asa-space-1: 4px;
   --asa-space-2: 8px;
   --asa-space-3: 12px;
@@ -264,25 +342,21 @@
   --asa-space-20: 80px;
   --asa-space-24: 96px;
 
-  /* 容器與斷點參考：
-     desktop >= 1200px (基準 1440x900)
-     tablet  768px – 1199px (基準 820x1180)
-     mobile  < 768px (基準 390x844) */
-  --asa-container-web: 1200px;
+  --asa-container-web: 1220px;
   --asa-container-platform: 1360px;
   --asa-container-narrow: 760px;
   --asa-nav-height: 64px;
   --asa-bottom-bar-height: 64px;
   --asa-drawer-width: min(520px, 100vw);
   --asa-gutter: clamp(16px, 3vw, 28px);
-  --asa-section-py: clamp(48px, 6.5vw, 92px);
+  --asa-section-py: clamp(56px, 7vw, 104px);
 
-  /* --- 1.10 圓角階層（依視覺層級遞進，拒絕萬物同圓角） --- */
+  /* --- 1.10 遞進圓角階層 --- */
   --asa-radius-xs: 6px;
   --asa-radius-sm: 10px;
   --asa-radius-md: 14px;
-  --asa-radius-lg: 20px;
-  --asa-radius-xl: 28px;
+  --asa-radius-lg: 22px;
+  --asa-radius-xl: 32px;
   --asa-radius-pill: 999px;
 
   /* --- 1.11 Z-Index 層級秩序 --- */
@@ -299,28 +373,41 @@
   /* --- 1.12 觸控、焦點與毛玻璃 --- */
   --asa-touch-min: 44px;
   --asa-touch-gap: 8px;
-  --asa-blur-nav: 14px;
-  --asa-blur-sheet: 18px;
+  --asa-blur-nav: 22px;
+  --asa-blur-sheet: 28px;
   --asa-focus-ring-width: 2px;
   --asa-focus-ring-offset: 2px;
-  --asa-focus-ring-color: var(--asa-accent);       /* 4.83:1 on bg, 5.18:1 on white */
+  --asa-focus-ring-color: #147A63;
   --asa-focus-ring-inner: #FFFFFF;
-  --asa-focus-ring-on-dark: var(--asa-gold-bright); /* 10.63:1 on #0B1930 */
+  --asa-focus-ring-on-dark: #E3BC63;
 
-  /* --- 1.13 動效系統（命名緩動曲線 + 時長刻度） --- */
+  /* --- 1.13 命名動效曲線與時長刻度 --- */
   --asa-ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
   --asa-ease-in-out: cubic-bezier(0.46, 0.03, 0.52, 0.96);
-  --asa-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --asa-ease-spring-soft: cubic-bezier(0.32, 1.18, 0.56, 1);
+  --asa-ease-spring-stamp: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --asa-ease-spring: var(--asa-ease-spring-stamp);
+  --asa-ease-press: cubic-bezier(0.2, 0, 0, 1);
   --asa-ease-exit: cubic-bezier(0.4, 0, 1, 1);
   --asa-ease-standard: cubic-bezier(0.2, 0, 0, 1);
 
   --asa-dur-micro: 120ms;
   --asa-dur-fast: 180ms;
   --asa-dur-base: 260ms;
-  --asa-dur-reveal: 460ms;
+  --asa-dur-reveal: 440ms;
   --asa-dur-hero: 720ms;
-  --asa-dur-ambient: 64s;
-  --asa-dur-scan: 360ms;
+  --asa-dur-ambient: 26s;
+  --asa-dur-scan: 420ms;
+  --asa-dur-stamp: 500ms;
+
+  /* --- 1.14 極光底色與進度絲線 --- */
+  --asa-aurora-base: linear-gradient(145deg, #EBF8F4 0%, #D9F1EA 38%, #F2F7F1 74%, #E3F4EE 100%);
+  --asa-aurora-orb-1: rgba(20, 148, 118, 0.30);
+  --asa-aurora-orb-2: rgba(92, 214, 186, 0.42);
+  --asa-aurora-orb-3: rgba(218, 174, 72, 0.28);
+  --asa-aurora-orb-4: rgba(48, 168, 152, 0.26);
+  --asa-aurora-orb-5: rgba(255, 250, 232, 0.62);
+  --asa-progress-grad: linear-gradient(90deg, #147A63 0%, #2CB593 52%, #C89B3C 100%);
 }
 
 /* 語系微調（UI 語言切換不影響 CMI/EMI 數學內容字體） */
@@ -337,252 +424,697 @@
 }
 
 /* ==========================================================================
-   2. 備選主題 A-Dark：深色觀測儀模式（Dark Observatory）
-      啟用方式：<html data-appearance="dark">
+   2. 第二主題：午夜翡翠 · 暗夜琉璃（Midnight Jade · Dark Glass）
+      啟用：<html data-theme="midnight-jade">（兼容別名 [data-appearance="dark"]）
    ========================================================================== */
+[data-theme="midnight-jade"],
 [data-appearance="dark"] {
   color-scheme: dark;
 
-  --asa-bg: #091426;
-  --asa-bg-paper: #0D1B32;
-  --asa-surface: #10203A;
-  --asa-surface-alt: #162B4B;
-  --asa-surface-elevated: #182F52;
-  --asa-surface-hero: #071224;
-  --asa-surface-hero-grad: radial-gradient(120% 140% at 15% 0%, #15315A 0%, #0A1A33 52%, #050D1A 100%);
-  --asa-surface-nav: rgba(9, 20, 38, 0.86);
-  --asa-surface-nav-solid: #091426;
-  --asa-surface-scrim: rgba(3, 8, 18, 0.68);
+  --asa-brand-950: #030F0C;
+  --asa-brand-900: #051612;
+  --asa-brand-800: #4ECEAD;
+  --asa-brand-700: #6BDABC;
+  --asa-brand-600: #3AB897;
+  --asa-brand-soft: rgba(78, 206, 173, 0.14);
+  --asa-brand-softer: rgba(78, 206, 173, 0.08);
+  --asa-brand: #4ECEAD;
+  --asa-brand-hover: #6BDABC;
+  --asa-on-brand: #051612;
 
-  --asa-brand: #EBC96E;
-  --asa-brand-hover: #F3D98C;
-  --asa-brand-soft: rgba(235, 201, 110, 0.14);
-  --asa-brand-softer: rgba(235, 201, 110, 0.08);
-  --asa-on-brand: #0B1930;
+  --asa-optic-700: #6DD1E4;
+  --asa-optic-600: #83D2E6;
+  --asa-optic-500: #9BE0F0;
+  --asa-optic-soft: rgba(131, 210, 230, 0.14);
+  --asa-optic: #83D2E6;
 
-  --asa-optic: #67C5D9;
-  --asa-optic-soft: rgba(103, 197, 217, 0.14);
+  --asa-gold-bright: #EED086;
+  --asa-gold: #E3BC63;
+  --asa-gold-mid: #C89B3C;
+  --asa-gold-text: #E3BC63;
+  --asa-gold-ink: #F3D992;
+  --asa-gold-soft: rgba(227, 188, 99, 0.15);
+  --asa-gold-border: rgba(227, 188, 99, 0.40);
 
-  --asa-gold-text: #EBC96E;
-  --asa-gold-ink: #F3D98C;
-  --asa-gold-soft: rgba(235, 201, 110, 0.14);
-  --asa-gold-border: rgba(235, 201, 110, 0.36);
+  --asa-accent: #E3BC63;
+  --asa-accent-hover: #EED086;
+  --asa-accent-active: #C89B3C;
+  --asa-accent-text: #E3BC63;
+  --asa-accent-ink: #F3D992;
+  --asa-accent-soft: rgba(227, 188, 99, 0.16);
+  --asa-on-accent: #071E19;
 
-  --asa-accent: #C2410C;
-  --asa-accent-hover: #D84F16;
-  --asa-accent-active: #9A3412;
-  --asa-accent-text: #F59E56;
-  --asa-accent-ink: #F9B882;
-  --asa-accent-soft: rgba(194, 65, 12, 0.18);
-  --asa-on-accent: #FFFFFF;
+  --asa-bg: #051612;
+  --asa-bg-paper: #081F1A;
+  --asa-surface: #0C2B24;
+  --asa-surface-alt: #11352C;
+  --asa-surface-elevated: #143F35;
+  --asa-surface-hero: transparent;
+  --asa-surface-hero-grad: radial-gradient(120% 140% at 15% 0%, #144A3D 0%, #092620 52%, #041310 100%);
+  --asa-surface-nav: rgba(8, 32, 27, 0.56);
+  --asa-surface-nav-solid: #0C2B24;
+  --asa-surface-scrim: rgba(2, 11, 9, 0.72);
 
-  --asa-ink: #EDF2F9;          /* 16.38:1 on bg, 14.48:1 on surface */
-  --asa-ink-2: #B4C3D9;        /* 10.31:1 on bg, 9.11:1 on surface */
-  --asa-ink-3: #94A7C2;        /* 6.64:1 on surface */
-  --asa-ink-disabled: #768AA6;
+  /* 玉白墨色階層（>= 5.7:1） */
+  --asa-ink: #ECF5F2;
+  --asa-ink-2: #B6D0C8;
+  --asa-ink-3: #8FB0A5;
+  --asa-ink-disabled: #6F9186;
+  --asa-ink-on-dark: #ECF5F2;
+  --asa-ink-on-dark-muted: #B6D0C8;
 
-  --asa-border-subtle: rgba(148, 167, 194, 0.16);
-  --asa-border: rgba(148, 167, 194, 0.24);
-  --asa-border-strong: #5E7494;  /* 3.41:1 on #10203A */
-  --asa-border-control: #6880A3;
+  --asa-border-subtle: rgba(227, 188, 99, 0.14);
+  --asa-border: rgba(227, 188, 99, 0.24);
+  --asa-border-strong: #5A8277;
+  --asa-border-control: #5A8277;
+  --asa-border-on-dark: rgba(227, 188, 99, 0.36);
 
-  --asa-ok: #7CE0B0;
-  --asa-ok-soft: #0F2E24;
-  --asa-ok-border: rgba(124, 224, 176, 0.38);
+  --asa-ok: #73E2B9;
+  --asa-ok-soft: #0C2D23;
+  --asa-ok-border: rgba(115, 226, 185, 0.40);
 
-  --asa-warn: #F7C978;
-  --asa-warn-soft: #33240C;
-  --asa-warn-border: rgba(247, 201, 120, 0.38);
+  --asa-warn: #F4CA76;
+  --asa-warn-soft: #2F220C;
+  --asa-warn-border: rgba(244, 202, 118, 0.40);
 
-  --asa-danger: #FCA5A5;
-  --asa-danger-soft: #3A1519;
-  --asa-danger-border: rgba(252, 165, 165, 0.38);
+  --asa-danger: #F9A2A2;
+  --asa-danger-soft: #351618;
+  --asa-danger-border: rgba(249, 162, 162, 0.40);
 
-  --asa-info: #9CC2F7;
-  --asa-info-soft: #132A4E;
-  --asa-info-border: rgba(156, 194, 247, 0.38);
+  --asa-info: #83D2E6;
+  --asa-info-soft: #0D2A34;
+  --asa-info-border: rgba(131, 210, 230, 0.40);
 
-  --asa-math-badge-bg: #162B4B;
-  --asa-math-badge-fg: #EBC96E;
-  --asa-math-badge-border: rgba(235, 201, 110, 0.44);
+  --asa-math-badge-bg: #11352C;
+  --asa-math-badge-fg: #E3BC63;
+  --asa-math-badge-border: #C89B3C;
 
-  --asa-track-core: #A9C7F5;
-  --asa-track-core-soft: #132A4E;
-  --asa-track-m1: #F7C978;
-  --asa-track-m1-soft: #33240C;
-  --asa-track-m2: #6ED1E3;
-  --asa-track-m2-soft: #0E2F38;
+  --asa-track-core: #7CE3C4;
+  --asa-track-core-soft: rgba(78, 206, 173, 0.16);
+  --asa-track-m1: #F0CC7A;
+  --asa-track-m1-soft: #2F220C;
+  --asa-track-m2: #7DD4E6;
+  --asa-track-m2-soft: #0D2A34;
 
-  --asa-slot-free-bg: rgba(20, 94, 61, 0.34);
-  --asa-slot-free-border: #5AC997;
-  --asa-slot-busy-bg: rgba(148, 167, 194, 0.16);
-  --asa-slot-busy-border: #5E7494;
-  --asa-slot-blocked-bg: rgba(153, 27, 27, 0.32);
-  --asa-slot-blocked-border: #E57F7F;
-  --asa-slot-selected-bg: #EBC96E;
+  --asa-slot-free-bg: rgba(20, 122, 99, 0.34);
+  --asa-slot-free-border: #4ECEAD;
+  --asa-slot-busy-bg: rgba(143, 176, 165, 0.16);
+  --asa-slot-busy-border: #5A8277;
+  --asa-slot-blocked-bg: rgba(154, 34, 34, 0.32);
+  --asa-slot-blocked-border: #E58282;
+  --asa-slot-selected-bg: #E3BC63;
 
   --asa-finance-hidden-bg: repeating-linear-gradient(
     -45deg,
-    #10203A,
-    #10203A 8px,
-    #162B4B 8px,
-    #162B4B 16px
+    #0C2B24,
+    #0C2B24 8px,
+    #11352C 8px,
+    #11352C 16px
   );
-  --asa-finance-hidden-border: #40577A;
+  --asa-finance-hidden-border: #3E6359;
 
-  --asa-coming-bg: rgba(16, 32, 58, 0.84);
-  --asa-spotlight-color: rgba(235, 201, 110, 0.08);
+  /* 暗夜煙燻透明水晶三層玻璃 */
+  --glass-subtle-bg-color: rgba(14, 52, 43, 0.32);
+  --glass-subtle-bg-image: linear-gradient(142deg, rgba(46, 211, 181, 0.08) 0%, rgba(7, 29, 24, 0.12) 100%);
+  --glass-subtle-bg: var(--glass-subtle-bg-image), var(--glass-subtle-bg-color);
+  --glass-subtle-blur: blur(20px) saturate(185%);
+  --glass-subtle-border: rgba(227, 188, 99, 0.24);
+  --glass-subtle-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -1px 1px rgba(2, 12, 10, 0.42),
+    0 14px 32px -14px rgba(1, 10, 8, 0.62);
+
+  --glass-regular-bg-color: rgba(14, 52, 43, 0.44);
+  --glass-regular-bg-image: linear-gradient(148deg, rgba(64, 214, 184, 0.11) 0%, rgba(6, 26, 21, 0.18) 100%);
+  --glass-regular-bg: var(--glass-regular-bg-image), var(--glass-regular-bg-color);
+  --glass-regular-blur: blur(24px) saturate(195%);
+  --glass-regular-border: rgba(227, 188, 99, 0.32);
+  --glass-regular-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.18),
+    inset 0 -1px 1px rgba(2, 12, 10, 0.50),
+    0 4px 14px rgba(1, 10, 8, 0.42),
+    0 26px 56px -20px rgba(1, 10, 8, 0.72);
+
+  --glass-elevated-bg-color: rgba(16, 58, 48, 0.58);
+  --glass-elevated-bg-image: linear-gradient(154deg, rgba(227, 188, 99, 0.10) 0%, rgba(46, 211, 181, 0.08) 45%, rgba(6, 26, 21, 0.22) 100%);
+  --glass-elevated-bg: var(--glass-elevated-bg-image), var(--glass-elevated-bg-color);
+  --glass-elevated-blur: blur(28px) saturate(210%);
+  --glass-elevated-border: rgba(227, 188, 99, 0.44);
+  --glass-elevated-shadow:
+    inset 0 1.5px 0 rgba(255, 250, 232, 0.22),
+    inset 0 -1.5px 1px rgba(2, 12, 10, 0.56),
+    0 8px 20px rgba(1, 10, 8, 0.48),
+    0 36px 76px -24px rgba(1, 10, 8, 0.84);
+
+  --glass-hover-bg-color: rgba(19, 68, 56, 0.54);
+  --glass-hover-bg-image: linear-gradient(135deg, rgba(227, 188, 99, 0.16) 0%, rgba(46, 211, 181, 0.14) 55%, rgba(9, 36, 30, 0.20) 100%);
+  --glass-hover-border: rgba(238, 208, 134, 0.72);
+  --glass-hover-shadow:
+    inset 0 1.5px 0 rgba(255, 248, 224, 0.34),
+    inset 0 -1px 1px rgba(46, 211, 181, 0.24),
+    0 0 0 1px rgba(227, 188, 99, 0.38),
+    0 0 32px -4px rgba(46, 211, 181, 0.32),
+    0 30px 66px -18px rgba(1, 10, 8, 0.88);
+
+  --glass-specular: radial-gradient(
+    300px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(255, 238, 192, 0.36) 0%,
+    rgba(46, 211, 181, 0.22) 34%,
+    rgba(212, 168, 67, 0.14) 58%,
+    transparent 76%
+  );
+  --glass-rim-light: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 0%),
+    rgba(243, 217, 146, 0.78) 0%,
+    rgba(46, 211, 181, 0.44) 44%,
+    transparent 80%
+  );
+
+  --glass-thumb-bg: linear-gradient(145deg, #EED086 0%, #D4A843 100%);
+  --glass-thumb-fg: #06201A;
+  --glass-thumb-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.48),
+    0 8px 22px -8px rgba(212, 168, 67, 0.56);
+
+  --glass-fallback-bg: #0C2B24;
+  --glass-fallback-border: #3E6359;
+
+  --asa-foil-sheen: rgba(227, 188, 99, 0.30);
+  --asa-foil-cyan: rgba(78, 206, 173, 0.22);
+  --asa-spotlight-color: rgba(227, 188, 99, 0.12);
+  --asa-seal-bg: rgba(227, 188, 99, 0.16);
+  --asa-seal-ink: #F3D992;
+  --asa-seal-ring: #E3BC63;
+  --asa-coming-bg: rgba(12, 43, 36, 0.78);
+  --asa-horizon-stroke: rgba(227, 188, 99, 0.22);
+  --asa-blueprint-grid: rgba(78, 206, 173, 0.08);
+
   --asa-bg-grid-pattern:
-    linear-gradient(to right, rgba(235, 201, 110, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(235, 201, 110, 0.05) 1px, transparent 1px);
-  --asa-bg-dot-pattern: radial-gradient(circle at 1px 1px, rgba(180, 195, 217, 0.16) 1px, transparent 1.5px);
+    linear-gradient(to right, rgba(227, 188, 99, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(227, 188, 99, 0.05) 1px, transparent 1px);
+  --asa-bg-dot-pattern: radial-gradient(circle at 1px 1px, rgba(182, 208, 200, 0.16) 1px, transparent 1.5px);
 
-  --asa-highlight-inset: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --asa-highlight-inset: inset 0 1px 0 rgba(255, 255, 255, 0.10);
   --asa-shadow-md:
     var(--asa-highlight-inset),
-    0 12px 30px -12px rgba(2, 6, 14, 0.65);
+    0 14px 34px -12px rgba(1, 10, 8, 0.72);
   --asa-shadow-lg:
     var(--asa-highlight-inset),
-    0 24px 56px -16px rgba(2, 6, 14, 0.78);
+    0 26px 60px -16px rgba(1, 10, 8, 0.84);
+  --asa-shadow-nav-scrolled:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 14px 36px -14px rgba(1, 10, 8, 0.82);
 
-  --asa-focus-ring-color: var(--asa-gold-bright);
-  --asa-focus-ring-inner: #091426;
+  --asa-focus-ring-color: #E3BC63;
+  --asa-focus-ring-inner: #051612;
+
+  /* 暗夜深邃墨翠極光（肉眼清晰透亮） */
+  --asa-aurora-base: linear-gradient(150deg, #061E18 0%, #051612 52%, #08231D 100%);
+  --asa-aurora-orb-1: rgba(20, 155, 123, 0.44);
+  --asa-aurora-orb-2: rgba(46, 211, 181, 0.28);
+  --asa-aurora-orb-3: rgba(212, 168, 67, 0.26);
+  --asa-aurora-orb-4: rgba(16, 118, 94, 0.38);
+  --asa-aurora-orb-5: rgba(58, 184, 151, 0.18);
+  --asa-progress-grad: linear-gradient(90deg, #4ECEAD 0%, #7CE3C4 50%, #E3BC63 100%);
 }
 
 /* ==========================================================================
-   3. 備選主題 B：松墨書院 × 和紙印藝（Pine-Ink Scholar）
-      啟用方式：<html data-theme="botanical-paper">
+   3. 舊主題安全兼容別名（保持翠玉光學一體化，淘汰舊藏藍與鏽橙）
    ========================================================================== */
 [data-theme="botanical-paper"] {
-  --asa-brand-950: #071F1B;
-  --asa-brand-900: #0A2C26;
+  --asa-brand-950: #06201A;
+  --asa-brand-900: #082C24;
   --asa-brand-800: #0E3B33;
   --asa-brand-700: #17594D;
-  --asa-brand-soft: #E7F0EC;
-  --asa-brand-softer: #F2F7F5;
-
-  --asa-optic-700: #1D4E5F;
-  --asa-optic-600: #226072;
-  --asa-optic-soft: #E6F2F4;
-
-  --asa-gold-text: #7E590B;
-  --asa-gold-ink: #75530A;
-  --asa-gold-soft: #FBF3DD;
-
-  --asa-accent: #A3570C;       /* 5.35:1 with #FFFFFF */
-  --asa-accent-hover: #834407; /* 7.51:1 with #FFFFFF */
-  --asa-accent-active: #683605;
-  --asa-accent-text: #944D09;
-  --asa-accent-ink: #834407;
-  --asa-accent-soft: #FBF1E3;
-
-  --asa-bg: #FAF7F1;
-  --asa-bg-paper: #F2ECE0;
-  --asa-surface: #FFFFFF;
-  --asa-surface-alt: #EFE9DC;
-  --asa-surface-hero: #0A2C26;
-  --asa-surface-hero-grad: radial-gradient(120% 140% at 10% 0%, #17594D 0%, #0E3B33 50%, #071F1B 100%);
-  --asa-surface-nav: rgba(250, 247, 241, 0.88);
-  --asa-surface-nav-solid: #FAF7F1;
-
-  --asa-ink: #13241F;
-  --asa-ink-2: #42554F;
-  --asa-ink-3: #566962;
-
-  --asa-border-subtle: #EAE3D5;
-  --asa-border: #DDD4C2;
-  --asa-border-strong: #72827A;
-  --asa-border-control: #72827A;
-
-  --asa-math-badge-bg: #EBF1EE;
-  --asa-math-badge-fg: #0E3B33;
-  --asa-math-badge-border: #5E7D73;
-
-  --asa-track-core: #0E3B33;
-  --asa-track-core-soft: #E7F0EC;
-
-  --asa-bg-grid-pattern:
-    linear-gradient(to right, rgba(14, 59, 51, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(14, 59, 51, 0.045) 1px, transparent 1px);
-  --asa-bg-dot-pattern: radial-gradient(circle at 1px 1px, rgba(14, 59, 51, 0.14) 1px, transparent 1.5px);
-
-  --asa-shadow-btn-accent:
-    inset 0 1px 0 rgba(255, 255, 255, 0.24),
-    0 10px 24px -10px rgba(131, 68, 7, 0.56);
-  --asa-shadow-btn-brand:
-    inset 0 1px 0 rgba(255, 255, 255, 0.16),
-    0 10px 22px -12px rgba(14, 59, 51, 0.48);
-  --asa-shadow-md:
-    var(--asa-highlight-inset),
-    0 2px 6px rgba(14, 59, 51, 0.06),
-    0 16px 34px -16px rgba(14, 59, 51, 0.20);
+  --asa-brand-soft: #E5F0EC;
+  --asa-brand-softer: #F1F7F5;
+  --asa-accent: #0E3B33;
+  --asa-accent-hover: #17594D;
+  --asa-accent-soft: #E5F0EC;
+  --asa-bg: #F3F6F1;
+  --asa-bg-paper: #E9EFE6;
+  --asa-surface-nav: rgba(243, 246, 241, 0.72);
+  --asa-surface-nav-solid: #F3F6F1;
+  --asa-ink: #10251F;
+  --asa-ink-2: #2E4B43;
+  --asa-ink-3: #45625A;
 }
 
-/* ==========================================================================
-   4. 備選主題 C：海霧青紙 × 活字工坊（Harbour-Mist Lab）
-      啟用方式：<html data-theme="aqua-prism">
-   ========================================================================== */
 [data-theme="aqua-prism"] {
-  --asa-brand-950: #032225;
-  --asa-brand-900: #052D31;
-  --asa-brand-800: #063B40;   /* 12.30:1 with #FFFFFF */
-  --asa-brand-700: #10555C;
-  --asa-brand-soft: #E1F1F1;
-  --asa-brand-softer: #EEF7F7;
-
-  --asa-optic-700: #0E6075;
-  --asa-optic-600: #166F85;
-  --asa-optic-soft: #E0F4F8;
-
-  --asa-gold-text: #7A560B;
-  --asa-gold-ink: #7A560B;
-  --asa-gold-soft: #FCF5E1;
-
-  --asa-accent: #C2410C;
-  --asa-accent-hover: #9A3412;
-  --asa-accent-soft: #FFF1EB;
-
-  --asa-bg: #F0F7F7;
-  --asa-bg-paper: #E3F0F0;
-  --asa-surface: #FFFFFF;
-  --asa-surface-alt: #E6F1F2;
-  --asa-surface-hero: #052D31;
-  --asa-surface-hero-grad: radial-gradient(120% 140% at 10% 0%, #146269 0%, #063B40 52%, #032225 100%);
-  --asa-surface-nav: rgba(240, 247, 247, 0.88);
-  --asa-surface-nav-solid: #F0F7F7;
-
-  --asa-ink: #0C2B2E;
-  --asa-ink-2: #32585D;
-  --asa-ink-3: #466D72;
-
-  --asa-border-subtle: #DAE8E8;
-  --asa-border: #C5DBDB;
-  --asa-border-strong: #567B80;
-  --asa-border-control: #567B80;
-
-  --asa-math-badge-bg: #E3F1F2;
-  --asa-math-badge-fg: #063B40;
-  --asa-math-badge-border: #4F7C82;
-
-  --asa-track-core: #063B40;
-  --asa-track-core-soft: #E1F1F1;
-
-  --asa-bg-grid-pattern:
-    linear-gradient(to right, rgba(6, 59, 64, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(6, 59, 64, 0.045) 1px, transparent 1px);
-  --asa-bg-dot-pattern: radial-gradient(circle at 1px 1px, rgba(22, 111, 133, 0.16) 1px, transparent 1.5px);
-
-  --asa-shadow-btn-brand:
-    inset 0 1px 0 rgba(255, 255, 255, 0.16),
-    0 10px 22px -12px rgba(6, 59, 64, 0.48);
-  --asa-shadow-md:
-    var(--asa-highlight-inset),
-    0 2px 6px rgba(6, 59, 64, 0.06),
-    0 16px 34px -16px rgba(6, 59, 64, 0.22);
+  --asa-brand-950: #032022;
+  --asa-brand-900: #062E30;
+  --asa-brand-800: #083E40;
+  --asa-brand-700: #105A5D;
+  --asa-brand-soft: #E0F2F2;
+  --asa-brand-softer: #EEF8F8;
+  --asa-accent: #083E40;
+  --asa-accent-hover: #105A5D;
+  --asa-accent-soft: #E0F2F2;
+  --asa-bg: #E9F6F6;
+  --asa-bg-paper: #DCEDED;
+  --asa-surface-nav: rgba(233, 246, 246, 0.72);
+  --asa-surface-nav-solid: #E9F6F6;
+  --asa-ink: #0A282A;
+  --asa-ink-2: #264D50;
+  --asa-ink-3: #3D6568;
 }
 
 /* ==========================================================================
-   5. 排版實用類與等寬數字規範
+   4. 流動呼吸極光背景 .asa-aurora-bg（純 CSS + GPU transform 合成層）
+   ========================================================================== */
+.asa-aurora-bg {
+  position: fixed;
+  inset: -14%;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  background-image:
+    radial-gradient(46% 42% at 18% 18%, var(--asa-aurora-orb-1) 0%, transparent 66%),
+    radial-gradient(44% 40% at 80% 14%, var(--asa-aurora-orb-2) 0%, transparent 64%),
+    radial-gradient(40% 38% at 74% 78%, var(--asa-aurora-orb-3) 0%, transparent 66%),
+    radial-gradient(48% 42% at 22% 80%, var(--asa-aurora-orb-4) 0%, transparent 68%),
+    radial-gradient(36% 36% at 52% 42%, var(--asa-aurora-orb-5) 0%, transparent 64%),
+    var(--asa-aurora-base);
+  transform: translate3d(0, 0, 0);
+  animation: asa-aurora-drift var(--asa-dur-ambient) ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.asa-aurora-bg::before,
+.asa-aurora-bg::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.asa-aurora-bg::before {
+  width: 58vw;
+  height: 58vw;
+  max-width: 820px;
+  max-height: 820px;
+  top: 8%;
+  left: 2%;
+  background: radial-gradient(circle, var(--asa-aurora-orb-1) 0%, var(--asa-aurora-orb-2) 38%, transparent 72%);
+  transform: translate3d(0, 0, 0);
+  animation: asa-aurora-orb-a 22s ease-in-out infinite alternate;
+}
+
+.asa-aurora-bg::after {
+  width: 52vw;
+  height: 52vw;
+  max-width: 740px;
+  max-height: 740px;
+  bottom: 4%;
+  right: 4%;
+  background: radial-gradient(circle, var(--asa-aurora-orb-3) 0%, var(--asa-aurora-orb-4) 44%, transparent 72%);
+  transform: translate3d(0, 0, 0);
+  animation: asa-aurora-orb-b 26s ease-in-out infinite alternate;
+}
+
+@keyframes asa-aurora-drift {
+  0%   { transform: translate3d(0%, 0%, 0) scale(1); }
+  50%  { transform: translate3d(-2.4%, 1.8%, 0) scale(1.035); }
+  100% { transform: translate3d(2.0%, -1.6%, 0) scale(1.02); }
+}
+
+@keyframes asa-aurora-orb-a {
+  0%   { transform: translate3d(-4%, -2%, 0) scale(1); }
+  100% { transform: translate3d(14%, 10%, 0) scale(1.12); }
+}
+
+@keyframes asa-aurora-orb-b {
+  0%   { transform: translate3d(4%, 3%, 0) scale(1.04); }
+  100% { transform: translate3d(-12%, -10%, 0) scale(0.95); }
+}
+
+/* ==========================================================================
+   5. 真 Apple Liquid Glass 材質類與驚豔 Hover / 鏡面光斑交互層
+   ========================================================================== */
+.asa-glass,
+.asa-glass-subtle,
+.asa-glass-regular,
+.asa-glass-elevated,
+.asa-glass-btn,
+.asa-glass-pill {
+  position: relative;
+  overflow: hidden;
+  -webkit-backdrop-filter: var(--glass-active-blur, var(--glass-regular-blur));
+  backdrop-filter: var(--glass-active-blur, var(--glass-regular-blur));
+  background-color: var(--glass-active-bg-color, var(--glass-regular-bg-color));
+  background-image: var(--glass-active-bg-image, var(--glass-regular-bg-image));
+  border: 1px solid var(--glass-active-border, var(--glass-regular-border));
+  box-shadow: var(--glass-active-shadow, var(--glass-regular-shadow));
+  transition:
+    transform var(--asa-dur-base) var(--asa-ease-out-expo),
+    box-shadow var(--asa-dur-base) var(--asa-ease-out-expo),
+    background-color var(--asa-dur-base) var(--asa-ease-out-expo),
+    border-color var(--asa-dur-fast) var(--asa-ease-standard);
+}
+
+.asa-glass-subtle {
+  --glass-active-bg-color: var(--glass-subtle-bg-color);
+  --glass-active-bg-image: var(--glass-subtle-bg-image);
+  --glass-active-blur: var(--glass-subtle-blur);
+  --glass-active-border: var(--glass-subtle-border);
+  --glass-active-shadow: var(--glass-subtle-shadow);
+}
+
+.asa-glass,
+.asa-glass-regular {
+  --glass-active-bg-color: var(--glass-regular-bg-color);
+  --glass-active-bg-image: var(--glass-regular-bg-image);
+  --glass-active-blur: var(--glass-regular-blur);
+  --glass-active-border: var(--glass-regular-border);
+  --glass-active-shadow: var(--glass-regular-shadow);
+}
+
+.asa-glass-elevated {
+  --glass-active-bg-color: var(--glass-elevated-bg-color);
+  --glass-active-bg-image: var(--glass-elevated-bg-image);
+  --glass-active-blur: var(--glass-elevated-blur);
+  --glass-active-border: var(--glass-elevated-border);
+  --glass-active-shadow: var(--glass-elevated-shadow);
+}
+
+.asa-glass-pill {
+  --glass-active-bg-color: var(--glass-subtle-bg-color);
+  --glass-active-bg-image: var(--glass-subtle-bg-image);
+  --glass-active-blur: var(--glass-subtle-blur);
+  --glass-active-border: var(--glass-subtle-border);
+  --glass-active-shadow: var(--glass-subtle-shadow);
+  border-radius: var(--asa-radius-pill);
+}
+
+.asa-glass-btn {
+  --glass-active-bg-color: var(--glass-regular-bg-color);
+  --glass-active-bg-image: var(--glass-regular-bg-image);
+  --glass-active-blur: var(--glass-regular-blur);
+  --glass-active-border: var(--glass-regular-border);
+  --glass-active-shadow: var(--glass-regular-shadow);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--asa-touch-min);
+  padding: 0 22px;
+  border-radius: var(--asa-radius-pill);
+  color: var(--asa-ink);
+  font-weight: var(--asa-weight-semibold);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* 邊緣折射高光層 (::before) 與滑鼠鏡面光斑層 (::after) */
+.asa-glass::before,
+.asa-glass-subtle::before,
+.asa-glass-regular::before,
+.asa-glass-elevated::before,
+.asa-glass-btn::before,
+.asa-glass-pill::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.2px;
+  pointer-events: none;
+  z-index: 1;
+  background: var(--glass-rim-light);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  opacity: 0.42;
+  transition: opacity var(--asa-dur-base) var(--asa-ease-out-expo);
+}
+
+.asa-glass::after,
+.asa-glass-subtle::after,
+.asa-glass-regular::after,
+.asa-glass-elevated::after,
+.asa-glass-btn::after,
+.asa-glass-pill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 1;
+  background: var(--glass-specular);
+  opacity: 0;
+  transition: opacity var(--asa-dur-base) var(--asa-ease-out-expo);
+}
+
+/* 確保玻璃容器子內容浮於光斑與邊緣反射層之上 */
+.asa-glass > *,
+.asa-glass-subtle > *,
+.asa-glass-regular > *,
+.asa-glass-elevated > *,
+.asa-glass-btn > *,
+.asa-glass-pill > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* 驚豔 Hover + .is-hovered 雙態回饋（滑鼠放上瞬間透明流光、微抬升、3D 微傾與邊緣亮起） */
+.asa-glass:hover,
+.asa-glass.is-hovered,
+.asa-glass-subtle:hover,
+.asa-glass-subtle.is-hovered,
+.asa-glass-regular:hover,
+.asa-glass-regular.is-hovered,
+.asa-glass-elevated:hover,
+.asa-glass-elevated.is-hovered,
+.asa-glass-btn:hover,
+.asa-glass-btn.is-hovered,
+.asa-glass-pill:hover,
+.asa-glass-pill.is-hovered {
+  background-color: var(--glass-hover-bg-color);
+  background-image: var(--glass-hover-bg-image);
+  border-color: var(--glass-hover-border);
+  box-shadow: var(--glass-hover-shadow);
+  transform: perspective(920px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translate3d(0, -5px, 0);
+}
+
+.asa-glass:hover::before,
+.asa-glass.is-hovered::before,
+.asa-glass-subtle:hover::before,
+.asa-glass-subtle.is-hovered::before,
+.asa-glass-regular:hover::before,
+.asa-glass-regular.is-hovered::before,
+.asa-glass-elevated:hover::before,
+.asa-glass-elevated.is-hovered::before,
+.asa-glass-btn:hover::before,
+.asa-glass-btn.is-hovered::before,
+.asa-glass-pill:hover::before,
+.asa-glass-pill.is-hovered::before {
+  opacity: 1;
+}
+
+.asa-glass:hover::after,
+.asa-glass.is-hovered::after,
+.asa-glass-subtle:hover::after,
+.asa-glass-subtle.is-hovered::after,
+.asa-glass-regular:hover::after,
+.asa-glass-regular.is-hovered::after,
+.asa-glass-elevated:hover::after,
+.asa-glass-elevated.is-hovered::after,
+.asa-glass-btn:hover::after,
+.asa-glass-btn.is-hovered::after,
+.asa-glass-pill:hover::after,
+.asa-glass-pill.is-hovered::after {
+  opacity: 1;
+}
+
+.asa-glass-btn:active,
+.asa-glass-pill:active,
+[data-glass-interactive]:active {
+  transform: perspective(920px) scale(0.985) translate3d(0, -1px, 0);
+  transition-duration: var(--asa-dur-micro);
+}
+
+/* 液態玻璃浮動導航與滾動進度絲線 */
+.asa-nav-pill {
+  position: sticky;
+  top: 12px;
+  z-index: var(--asa-z-nav);
+  border-radius: var(--asa-radius-pill);
+  -webkit-backdrop-filter: var(--glass-subtle-blur);
+  backdrop-filter: var(--glass-subtle-blur);
+  background-color: var(--glass-subtle-bg-color);
+  background-image: var(--glass-subtle-bg-image);
+  border: 1px solid var(--glass-subtle-border);
+  box-shadow: var(--glass-subtle-shadow);
+  overflow: hidden;
+  transition:
+    background-color var(--asa-dur-base) var(--asa-ease-out-expo),
+    border-color var(--asa-dur-base) var(--asa-ease-out-expo),
+    box-shadow var(--asa-dur-base) var(--asa-ease-out-expo);
+}
+
+.asa-nav-pill.is-scrolled {
+  -webkit-backdrop-filter: var(--glass-elevated-blur);
+  backdrop-filter: var(--glass-elevated-blur);
+  background-color: var(--glass-regular-bg-color);
+  background-image: var(--glass-regular-bg-image);
+  border-color: var(--glass-regular-border);
+  box-shadow: var(--asa-shadow-nav-scrolled);
+}
+
+.asa-scroll-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  pointer-events: none;
+  background: var(--asa-progress-grad);
+  transform-origin: left center;
+  transform: scaleX(var(--scroll-progress, 0));
+  will-change: transform;
+}
+
+/* 液態玻璃滑動 Tab 托盤（禁止玻璃套娃：選中指示器為實心膠囊） */
+.asa-liquid-tabs {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px;
+  border-radius: var(--asa-radius-pill);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  backdrop-filter: var(--glass-regular-blur);
+  background-color: var(--glass-subtle-bg-color);
+  background-image: var(--glass-subtle-bg-image);
+  border: 1px solid var(--glass-regular-border);
+  box-shadow: var(--glass-subtle-shadow);
+  isolation: isolate;
+}
+
+.asa-liquid-thumb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-radius: var(--asa-radius-pill);
+  background: var(--glass-thumb-bg);
+  box-shadow: var(--glass-thumb-shadow);
+  pointer-events: none;
+  z-index: 0;
+  transform: translate3d(0, 0, 0);
+  transition:
+    transform 300ms var(--asa-ease-spring-soft),
+    width 300ms var(--asa-ease-spring-soft),
+    height 300ms var(--asa-ease-spring-soft),
+    opacity var(--asa-dur-fast) var(--asa-ease-standard);
+  will-change: transform, width;
+}
+
+.asa-liquid-tab {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 16px;
+  border: 0;
+  background: transparent;
+  color: var(--asa-ink-2);
+  font-family: inherit;
+  font-size: var(--asa-text-dense);
+  font-weight: var(--asa-weight-semibold);
+  border-radius: var(--asa-radius-pill);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color var(--asa-dur-fast) var(--asa-ease-standard);
+}
+
+.asa-liquid-tab:hover {
+  color: var(--asa-ink);
+}
+
+.asa-liquid-tab.is-active,
+.asa-liquid-tab[aria-selected="true"] {
+  color: var(--glass-thumb-fg);
+}
+
+/* 全息翡翠掃光與蓋章動效 */
+.asa-holo-sweep {
+  position: absolute;
+  inset: -12% -40%;
+  pointer-events: none;
+  z-index: 6;
+  background: linear-gradient(
+    115deg,
+    transparent 24%,
+    rgba(78, 206, 173, 0.36) 44%,
+    rgba(255, 248, 214, 0.56) 50%,
+    rgba(227, 188, 99, 0.42) 56%,
+    transparent 74%
+  );
+  transform: translate3d(-100%, 0, 0);
+  animation: asa-scan-sweep var(--asa-dur-scan) var(--asa-ease-out-expo) forwards;
+}
+
+.asa-holo-stamp {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 7;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--asa-radius-pill);
+  background: var(--asa-seal-bg);
+  color: var(--asa-seal-ink);
+  border: 1.5px solid var(--asa-seal-ring);
+  font-family: var(--asa-font-mono);
+  font-size: 12px;
+  font-weight: var(--asa-weight-bold);
+  letter-spacing: 0.04em;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    0 10px 22px -8px rgba(12, 59, 49, 0.38);
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(1.55) rotate(-14deg);
+}
+
+.asa-holo-stamp.is-visible {
+  animation: asa-stamp-lock var(--asa-dur-stamp) var(--asa-ease-spring-stamp) forwards;
+}
+
+.asa-tilt-stage {
+  position: relative;
+  perspective: 1200px;
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .asa-glass,
+  .asa-glass-subtle,
+  .asa-glass-regular,
+  .asa-glass-elevated,
+  .asa-glass-btn,
+  .asa-glass-pill,
+  .asa-nav-pill,
+  .asa-liquid-tabs {
+    background-color: var(--glass-fallback-bg);
+    background-image: none;
+    border-color: var(--glass-fallback-border);
+  }
+}
+
+/* ==========================================================================
+   6. 排版實用類與等寬數字規範
    ========================================================================== */
 .asa-num,
 .asa-kpi-value,
@@ -603,7 +1135,6 @@
   border: 0;
 }
 
-/* 鍵盤高對比雙環焦點規範（所有互動元素共用，嚴禁 outline: none） */
 .asa-focusable:focus-visible,
 a:focus-visible,
 button:focus-visible,
@@ -625,8 +1156,7 @@ textarea:focus-visible,
 }
 
 /* ==========================================================================
-   6. 安全零空白滾動進場原語（規避 KongPaper whileInView opacity:0 白屏）
-   原則：默認 100% 可見！僅在 JS 掛載 .js-motion-ready 並標記 pending 時才做位移淡入
+   7. 安全零白屏滾動進場原語（默認 100% 可見）
    ========================================================================== */
 .asa-reveal {
   opacity: 1;
@@ -635,7 +1165,7 @@ textarea:focus-visible,
 
 .js-motion-ready .asa-reveal[data-reveal-state="pending"] {
   opacity: 0.01;
-  transform: translate3d(0, 18px, 0);
+  transform: translate3d(0, 16px, 0);
 }
 
 .js-motion-ready .asa-reveal[data-reveal-state="visible"],
@@ -649,7 +1179,7 @@ textarea:focus-visible,
 }
 
 /* ==========================================================================
-   7. 命名 Keyframes 動效原語
+   8. 命名 Keyframes 與既有動效類（100% 向後兼容）
    ========================================================================== */
 @keyframes asa-orbit-spin {
   from { transform: rotate(0deg); }
@@ -684,10 +1214,10 @@ textarea:focus-visible,
 }
 
 @keyframes asa-scan-sweep {
-  0% { transform: translateX(-100%); opacity: 0; }
-  20% { opacity: 0.9; }
-  80% { opacity: 0.9; }
-  100% { transform: translateX(100%); opacity: 0; }
+  0% { transform: translate3d(-100%, 0, 0); opacity: 0; }
+  20% { opacity: 0.95; }
+  80% { opacity: 0.95; }
+  100% { transform: translate3d(100%, 0, 0); opacity: 0; }
 }
 
 @keyframes asa-drawer-in-right {
@@ -705,14 +1235,13 @@ textarea:focus-visible,
   to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
 }
 
-/* 可複用動效類 */
 .asa-orbit-slow {
-  animation: asa-orbit-spin var(--asa-dur-ambient) linear infinite;
+  animation: asa-orbit-spin 64s linear infinite;
   transform-origin: center;
 }
 
 .asa-orbit-rev {
-  animation: asa-orbit-spin-rev calc(var(--asa-dur-ambient) * 1.45) linear infinite;
+  animation: asa-orbit-spin-rev 92s linear infinite;
   transform-origin: center;
 }
 
@@ -733,11 +1262,11 @@ textarea:focus-visible,
 }
 
 .asa-chip-selected-anim {
-  animation: asa-chip-pop var(--asa-dur-base) var(--asa-ease-spring);
+  animation: asa-chip-pop var(--asa-dur-base) var(--asa-ease-spring-stamp);
 }
 
 .asa-stamp-anim {
-  animation: asa-stamp-lock 420ms var(--asa-ease-spring) forwards;
+  animation: asa-stamp-lock 480ms var(--asa-ease-spring-stamp) forwards;
 }
 
 .asa-scan-line {
@@ -756,7 +1285,6 @@ textarea:focus-visible,
   animation: asa-popover-in var(--asa-dur-fast) var(--asa-ease-out-expo);
 }
 
-/* 導師星軌認證卡：Pointer 追蹤微傾與啞光箔光（僅限非觸控精準指針設備） */
 .asa-tutor-card {
   position: relative;
   overflow: hidden;
@@ -775,7 +1303,7 @@ textarea:focus-visible,
   opacity: 0;
   background:
     radial-gradient(
-      260px circle at var(--asa-pointer-x) var(--asa-pointer-y),
+      260px circle at var(--mx, var(--asa-pointer-x)) var(--my, var(--asa-pointer-y)),
       var(--asa-foil-sheen) 0%,
       var(--asa-foil-cyan) 42%,
       transparent 72%
@@ -783,7 +1311,6 @@ textarea:focus-visible,
   transition: opacity var(--asa-dur-base) var(--asa-ease-out-expo);
 }
 
-/* 柔和滑鼠光斑（僅限非觸控 hover 設備） */
 .asa-spotlight {
   position: relative;
   overflow: hidden;
@@ -796,7 +1323,7 @@ textarea:focus-visible,
   pointer-events: none;
   opacity: 0;
   background: radial-gradient(
-    360px circle at var(--asa-pointer-x) var(--asa-pointer-y),
+    360px circle at var(--mx, var(--asa-pointer-x)) var(--my, var(--asa-pointer-y)),
     var(--asa-spotlight-color) 0%,
     transparent 68%
   );
@@ -805,7 +1332,7 @@ textarea:focus-visible,
 
 .asa-spotlight[data-surface="dark"]::before {
   background: radial-gradient(
-    420px circle at var(--asa-pointer-x) var(--asa-pointer-y),
+    420px circle at var(--mx, var(--asa-pointer-x)) var(--my, var(--asa-pointer-y)),
     var(--asa-spotlight-on-dark) 0%,
     transparent 66%
   );
@@ -813,7 +1340,7 @@ textarea:focus-visible,
 
 @media (hover: hover) and (pointer: fine) {
   .asa-tutor-card:hover {
-    transform: perspective(920px) rotateX(var(--asa-tilt-x)) rotateY(var(--asa-tilt-y)) translate3d(0, -3px, 0);
+    transform: perspective(920px) rotateX(var(--rx, var(--asa-tilt-x))) rotateY(var(--ry, var(--asa-tilt-y))) translate3d(0, -4px, 0);
     box-shadow: var(--asa-shadow-lg);
     border-color: var(--asa-gold-border);
   }
@@ -828,7 +1355,6 @@ textarea:focus-visible,
   }
 }
 
-/* 觸控與點擊統一微回彈回饋 */
 .asa-pressable {
   transition:
     transform var(--asa-dur-micro) var(--asa-ease-out-expo),
@@ -842,10 +1368,9 @@ textarea:focus-visible,
   transform: scale(0.985);
 }
 
-/* 導航底線滑動指示器與頁籤共用滑塊基底變數 */
 .asa-nav-indicator {
   height: 2px;
-  background: var(--asa-accent);
+  background: var(--asa-brand-600);
   border-radius: var(--asa-radius-pill);
   transition:
     transform var(--asa-dur-base) var(--asa-ease-out-expo),
@@ -861,7 +1386,6 @@ textarea:focus-visible,
     width var(--asa-dur-base) var(--asa-ease-out-expo);
 }
 
-/* TA 財務隔離安全遮罩規約（視覺層兜底，業務層須同時不輸出金額 DOM） */
 .asa-finance-masked {
   background: var(--asa-finance-hidden-bg);
   border: 1px dashed var(--asa-finance-hidden-border);
@@ -871,7 +1395,7 @@ textarea:focus-visible,
 }
 
 /* ==========================================================================
-   8. 數學排版協調覆蓋（強化 shared/js/math-render.js 與整體質感融合）
+   9. 數學排版協調覆蓋（100% 對齊 shared/js/math-render.js）
    ========================================================================== */
 .asa-math {
   font-family: var(--asa-font-math);
@@ -893,7 +1417,7 @@ textarea:focus-visible,
 }
 
 /* ==========================================================================
-   9. 無障礙降級：減少動態 / 降低透明度 / 增強對比 / 純黑白印刷
+   10. 無障礙降級：減少動態 / 降低透明度 / 增強對比 / 純黑白印刷
    ========================================================================== */
 @media (prefers-reduced-motion: reduce) {
   :root {
@@ -903,6 +1427,7 @@ textarea:focus-visible,
     --asa-dur-reveal: 0ms;
     --asa-dur-hero: 0ms;
     --asa-dur-scan: 0ms;
+    --asa-dur-stamp: 0ms;
   }
 
   .js-motion-ready .asa-reveal[data-reveal-state="pending"],
@@ -912,6 +1437,9 @@ textarea:focus-visible,
     transition: none !important;
   }
 
+  .asa-aurora-bg,
+  .asa-aurora-bg::before,
+  .asa-aurora-bg::after,
   .asa-orbit-slow,
   .asa-orbit-rev,
   .asa-status-dot-live,
@@ -919,12 +1447,26 @@ textarea:focus-visible,
   .asa-chip-selected-anim,
   .asa-stamp-anim,
   .asa-scan-line,
+  .asa-holo-sweep,
   .asa-drawer-anim,
   .asa-sheet-anim,
   .asa-popover-anim {
     animation: none !important;
   }
 
+  .asa-holo-stamp.is-visible {
+    animation: none !important;
+    opacity: 1;
+    transform: rotate(-3deg);
+  }
+
+  .asa-glass,
+  .asa-glass-subtle,
+  .asa-glass-regular,
+  .asa-glass-elevated,
+  .asa-glass-btn,
+  .asa-glass-pill,
+  .asa-liquid-thumb,
   .asa-tutor-card,
   .asa-tutor-card::after,
   .asa-spotlight::before,
@@ -935,23 +1477,47 @@ textarea:focus-visible,
     transition-property: opacity, background-color, border-color, color !important;
     transform: none !important;
   }
-
-  .asa-tutor-card:hover {
-    transform: none !important;
-  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  :root {
+  :root,
+  [data-theme="midnight-jade"],
+  [data-appearance="dark"] {
     --asa-surface-nav: var(--asa-surface-nav-solid);
     --asa-coming-bg: var(--asa-surface);
     --asa-blur-nav: 0px;
     --asa-blur-sheet: 0px;
+    --glass-subtle-bg-color: var(--glass-fallback-bg);
+    --glass-regular-bg-color: var(--glass-fallback-bg);
+    --glass-elevated-bg-color: var(--glass-fallback-bg);
+    --glass-subtle-bg-image: none;
+    --glass-regular-bg-image: none;
+    --glass-elevated-bg-image: none;
+    --glass-subtle-blur: none;
+    --glass-regular-blur: none;
+    --glass-elevated-blur: none;
+    --glass-subtle-border: var(--glass-fallback-border);
+    --glass-regular-border: var(--glass-fallback-border);
+    --glass-elevated-border: var(--glass-fallback-border);
+  }
+
+  .asa-glass,
+  .asa-glass-subtle,
+  .asa-glass-regular,
+  .asa-glass-elevated,
+  .asa-glass-btn,
+  .asa-glass-pill,
+  .asa-nav-pill,
+  .asa-liquid-tabs {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
   }
 }
 
 @media (prefers-contrast: more) {
-  :root {
+  :root,
+  [data-theme="midnight-jade"],
+  [data-appearance="dark"] {
     --asa-border: var(--asa-border-strong);
     --asa-border-subtle: var(--asa-border-strong);
     --asa-ink-2: var(--asa-ink);
@@ -983,15 +1549,32 @@ textarea:focus-visible,
     --asa-shadow-lg: none;
   }
 
-  .asa-orbit-slow,
-  .asa-orbit-rev,
-  .asa-status-dot-live,
-  .asa-skeleton {
-    animation: none !important;
+  .asa-aurora-bg,
+  .asa-scroll-progress,
+  .asa-holo-sweep,
+  .asa-tutor-card::after,
+  .asa-spotlight::before,
+  .asa-glass::before,
+  .asa-glass::after,
+  .asa-glass-subtle::before,
+  .asa-glass-subtle::after,
+  .asa-glass-regular::before,
+  .asa-glass-regular::after,
+  .asa-glass-elevated::before,
+  .asa-glass-elevated::after {
+    display: none !important;
   }
 
-  .asa-tutor-card::after,
-  .asa-spotlight::before {
-    display: none !important;
+  .asa-glass,
+  .asa-glass-subtle,
+  .asa-glass-regular,
+  .asa-glass-elevated,
+  .asa-nav-pill,
+  .asa-liquid-tabs {
+    background: #FFFFFF !important;
+    border-color: #000000 !important;
+    box-shadow: none !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
   }
 }

@@ -1135,7 +1135,7 @@
       let bodyHtml = '';
       if (!dayLessons.length) {
         bodyHtml = `<div class="asa-cal-empty">
-          <div class="asa-cal-empty__icon">${ICONS.calendar}</div>
+          <img class="asa-cal-empty-art" src="../shared/assets/platform-empty-state.png" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.style.display='none'">
           <p class="asa-cal-empty__title">${escapeHtml(state.selectedDate)} 暫無符合篩選的課堂</p>
           <p class="asa-cal-empty__desc">可點擊下方按鈕直接於此日排課，系統將自動比對導師與學生雙空檔並執行四重硬防線校驗。</p>
           <button type="button" class="asa-cal-btn asa-cal-btn--primary" data-action="jump-scheduler">${ICONS.plus}<span>在此日排課</span></button>
@@ -1304,6 +1304,7 @@
 
       if (!filtered.length) {
         wrap.innerHTML = `<div class="asa-cal-empty" style="border:none;border-radius:0;min-height:140px">
+          <img class="asa-cal-empty-art" src="../shared/assets/platform-empty-state.png" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.style.display='none'">
           <p class="asa-cal-empty__title">目前篩選條件下沒有課堂紀錄</p>
           <p class="asa-cal-empty__desc">可調整上方 4 維篩選器或清空搜尋關鍵字。</p>
         </div>`;

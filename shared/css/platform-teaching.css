@@ -15,6 +15,13 @@
   max-width: min(940px, 100%);
 }
 
+.pt-modal-wide {
+  background: var(--asa-surface);
+  border: 1px solid var(--asa-border-subtle);
+  border-radius: var(--asa-radius-md);
+  padding: 14px 16px;
+}
+
 /* ==========================================================================
    1. 共用排版、卡片、圖標與焦點環
    ========================================================================== */
@@ -383,14 +390,61 @@
 }
 
 .pt-kpi {
-  background: var(--asa-surface);
-  border: 1px solid var(--asa-border);
+  position: relative;
+  overflow: hidden;
+  background: var(--glass-regular-bg);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  backdrop-filter: var(--glass-regular-blur);
+  border: 1px solid var(--glass-regular-border);
   border-radius: var(--asa-radius-md);
+  box-shadow: var(--glass-regular-shadow);
   padding: var(--asa-space-4);
   display: flex;
   flex-direction: column;
   gap: 6px;
   min-width: 0;
+  transition:
+    transform var(--asa-dur-base) var(--asa-ease-out-expo),
+    box-shadow var(--asa-dur-base) var(--asa-ease-out-expo),
+    border-color var(--asa-dur-fast) var(--asa-ease-standard);
+}
+
+/* 指標追蹤鏡面高光層（配合 data-glass-interactive --mx / --my） */
+.pt-kpi::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 1;
+  background: var(--glass-specular);
+  opacity: 0;
+  transition: opacity var(--asa-dur-base) var(--asa-ease-out-expo);
+}
+
+.pt-kpi > * {
+  position: relative;
+  z-index: 2;
+}
+
+.pt-kpi:hover::after,
+.pt-kpi.is-hovered::after {
+  opacity: 1;
+}
+
+/* Hover 微抬升 + 翡翠邊緣光暈（淺 / 暗夜雙態） */
+.pt-kpi:hover,
+.pt-kpi.is-hovered {
+  transform: perspective(920px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translate3d(0, -2px, 0);
+  border-color: var(--asa-brand);
+  box-shadow: 0 0 0 2px var(--asa-brand-soft), var(--glass-regular-shadow);
+}
+
+[data-theme="midnight-jade"] .pt-kpi:hover,
+[data-appearance="dark"] .pt-kpi:hover,
+[data-theme="midnight-jade"] .pt-kpi.is-hovered,
+[data-appearance="dark"] .pt-kpi.is-hovered {
+  box-shadow: 0 0 0 2px rgba(78, 206, 173, 0.30), var(--glass-regular-shadow);
 }
 
 .pt-kpi-top {
@@ -441,8 +495,13 @@
   flex-direction: column;
   gap: var(--asa-space-3);
   margin-bottom: var(--asa-space-4);
-  padding-bottom: var(--asa-space-4);
-  border-bottom: 1px solid var(--asa-border-subtle);
+  padding: var(--asa-space-3) var(--asa-space-4);
+  border: 1px solid var(--glass-regular-border);
+  border-radius: var(--asa-radius-md);
+  background: var(--glass-regular-bg);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  backdrop-filter: var(--glass-regular-blur);
+  box-shadow: var(--glass-regular-shadow);
 }
 
 .pt-pill-row {
@@ -631,7 +690,18 @@
   border-bottom: 0;
 }
 
-.pt-table tbody tr.is-highlighted td {
+/* 行懸停翡翠薄霧染色（淺 5% / 暗夜 9%；置於 .is-highlighted 前使其保持金柔優先） */
+.pt-table tbody tr:hover td {
+  background: rgba(20, 122, 99, 0.05);
+}
+
+[data-theme="midnight-jade"] .pt-table tbody tr:hover td,
+[data-appearance="dark"] .pt-table tbody tr:hover td {
+  background: rgba(78, 206, 173, 0.09);
+}
+
+.pt-table tbody tr.is-highlighted td,
+.pt-table tbody tr.is-highlighted:hover td {
   background: var(--asa-gold-soft);
 }
 
@@ -1157,8 +1227,19 @@
   -webkit-overflow-scrolling: touch;
   padding: 4px;
   border-radius: var(--asa-radius-md);
-  border: 1px solid var(--asa-border);
-  background: var(--asa-bg-paper);
+  border: 1px solid var(--glass-regular-border);
+  background: var(--glass-regular-bg);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  backdrop-filter: var(--glass-regular-blur);
+  box-shadow: var(--glass-regular-shadow);
+  transition:
+    border-color var(--asa-dur-fast) var(--asa-ease-standard),
+    box-shadow var(--asa-dur-base) var(--asa-ease-out-expo);
+}
+
+.pt-tabs:hover,
+.pt-tabs.is-hovered {
+  border-color: var(--glass-hover-border);
 }
 
 .pt-tab {
@@ -1383,6 +1464,13 @@
   align-items: center;
   gap: var(--asa-space-2);
   flex-wrap: wrap;
+  padding: 10px 12px;
+  border-radius: var(--asa-radius-md);
+  border: 1px solid var(--glass-subtle-border);
+  background: var(--glass-subtle-bg);
+  -webkit-backdrop-filter: var(--glass-subtle-blur);
+  backdrop-filter: var(--glass-subtle-blur);
+  box-shadow: var(--glass-subtle-shadow);
 }
 
 .pt-share-bar .pt-input {
@@ -1546,5 +1634,78 @@
 
   .pt-modal-foot .pt-btn {
     flex: 1 1 auto;
+  }
+}
+
+/* ==========================================================================
+   9. Nano Banana 定制空狀態插畫（淺 / 暗夜雙態清透光暈）
+   ========================================================================== */
+.pt-empty-art {
+  display: block;
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 16px;
+  margin: 0 auto 10px;
+  box-shadow: var(--asa-shadow-sm);
+}
+
+[data-theme="midnight-jade"] .pt-empty-art,
+[data-appearance="dark"] .pt-empty-art {
+  box-shadow: 0 0 0 1px rgba(78, 206, 173, 0.22), var(--asa-shadow-sm);
+}
+
+/* ==========================================================================
+   10. 內容層高對比實心保障（Apple HIG 雙層紀律：內容層嚴禁玻璃模糊）
+   ========================================================================== */
+.pt-card,
+.pt-table-wrap,
+.pt-table,
+.pt-form,
+.pt-report-card,
+.pt-parent-hero,
+.pt-practice-q-row,
+.pt-topic-edit-row,
+.pt-q-edit-row,
+.pt-mastery-item,
+.pt-acc-box,
+.pt-profile-summary {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* ==========================================================================
+   11. 無障礙降級：減少動態 / 降低透明度 / 舊瀏覽器玻璃降級
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  .pt-kpi,
+  .pt-kpi::after,
+  .pt-tabs {
+    animation: none !important;
+    transition-duration: 80ms !important;
+    transition-property: opacity, background-color, border-color, color !important;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .pt-kpi,
+  .pt-toolbar,
+  .pt-tabs,
+  .pt-share-bar {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background: var(--glass-fallback-bg) !important;
+    border-color: var(--glass-fallback-border) !important;
+  }
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .pt-kpi,
+  .pt-toolbar,
+  .pt-tabs,
+  .pt-share-bar {
+    background: var(--glass-fallback-bg);
+    border-color: var(--glass-fallback-border);
   }
 }

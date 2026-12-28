@@ -556,7 +556,7 @@
           <span class="po-badge po-badge-gold">每份硬鎖 ≤${HARD_CAP_QS} 題 · CMI / EMI</span>
         </div>
         ${!canWrite ? `<div class="po-notice po-notice-warn" style="margin-bottom:12px">${ico("lock")}<span>目前為唯讀預覽模式；如需複製、下載或標記完成狀態，請切換至 TA 身分操作。</span></div>` : ""}
-        <div class="po-tab-strip" role="tablist" aria-label="預覽格式">
+        <div class="po-tab-strip" role="tablist" aria-label="預覽格式" data-glass-interactive>
           <button type="button" class="po-seg-btn${previewTab === "txt" ? " is-active" : ""}" role="tab" aria-selected="${previewTab === "txt" ? "true" : "false"}" data-po-action="pack-tab" data-tab="txt">.txt 純文字預覽</button>
           <button type="button" class="po-seg-btn${previewTab === "json" ? " is-active" : ""}" role="tab" aria-selected="${previewTab === "json" ? "true" : "false"}" data-po-action="pack-tab" data-tab="json">.json 結構化預覽</button>
         </div>
@@ -816,10 +816,10 @@
     }).join("") : `<tr><td colspan="7" class="po-empty">目前暫無課後報告紀錄。</td></tr>`;
 
     el.innerHTML = `<div class="po-shell po-papers-shell">
-      ${!canWrite ? `<div class="po-notice po-notice-warn">${ico("lock")}<span>目前為唯讀檢視模式：可預覽每日出題包並瀏覽 2,864 道真實題庫；如需執行導出或標記狀態，請切換至 TA 身分操作。</span></div>` : ""}
+      ${!canWrite ? `<div class="po-notice po-notice-warn">${ico("lock")}<span>目前為唯讀檢視模式：可預覽每日出題包並瀏覽 3,410 道真實題庫；如需執行導出或標記狀態，請切換至 TA 身分操作。</span></div>` : ""}
 
       <div class="po-kpi-grid">
-        <div class="po-kpi-card is-warn">
+        <div class="po-kpi-card is-warn" data-glass-interactive>
           <div class="po-kpi-top">
             <span class="po-kpi-label">待出課後練習</span>
             <span class="po-kpi-ico">${ico("clock")}</span>
@@ -827,7 +827,7 @@
           <div class="po-kpi-val is-warn" id="po-kpi-pending">${pendingPractice}</div>
           <div class="po-kpi-hint">隊列 A 待處理項目</div>
         </div>
-        <div class="po-kpi-card is-ok">
+        <div class="po-kpi-card is-ok" data-glass-interactive>
           <div class="po-kpi-top">
             <span class="po-kpi-label">已產出練習</span>
             <span class="po-kpi-ico">${ico("check")}</span>
@@ -835,7 +835,7 @@
           <div class="po-kpi-val is-ok" id="po-kpi-sent">${sentPractice}</div>
           <div class="po-kpi-hint">已完成交付覆核</div>
         </div>
-        <div class="po-kpi-card is-accent">
+        <div class="po-kpi-card is-accent" data-glass-interactive>
           <div class="po-kpi-top">
             <span class="po-kpi-label">滿 5 堂待總結</span>
             <span class="po-kpi-ico">${ico("layers")}</span>
@@ -843,7 +843,7 @@
           <div class="po-kpi-val" id="po-kpi-cycle">${readyPending}</div>
           <div class="po-kpi-hint">按學生 × 科目獨立計算</div>
         </div>
-        <div class="po-kpi-card is-optic">
+        <div class="po-kpi-card is-optic" data-glass-interactive>
           <div class="po-kpi-top">
             <span class="po-kpi-label">官網組卷籃 / 弱點</span>
             <span class="po-kpi-ico">${ico("basket")}</span>
@@ -924,7 +924,7 @@
       <section class="po-card">
         <div class="po-card-head">
           <div class="po-card-head-main">
-            <h2 class="po-card-title">${ico("compass")} 真實題庫與精練組卷（2,864 雙語真題）</h2>
+            <h2 class="po-card-title">${ico("compass")} 真實題庫與精練組卷（3,410 雙語真題）</h2>
             <p class="po-card-desc">直連共享題庫 <span class="po-mono">shared/data/</span>，支援雙語切換、難度篩選與 ≤${HARD_CAP_QS} 題組卷抽屜。</p>
           </div>
           <button type="button" class="po-btn po-btn-compact" id="po-qh-toggle" data-po-action="toggle-qh" aria-expanded="${hubExpanded ? "true" : "false"}">
@@ -1379,7 +1379,7 @@
 
     el.innerHTML = `<div class="po-shell">
       <div class="po-kpi-grid">
-        <div class="po-kpi-card">
+        <div class="po-kpi-card" data-glass-interactive>
           <div class="po-kpi-top">
             <span class="po-kpi-label">總流水（已達標）</span>
             <span class="po-kpi-ico">${ico("banknote")}</span>
@@ -1387,7 +1387,7 @@
           <div class="po-kpi-val">HK$${totalFee.toLocaleString()}</div>
           <div class="po-kpi-hint">共 ${eligible.length} 堂 · 已附報告與 MS</div>
         </div>
-        <div class="po-kpi-card is-optic">
+        <div class="po-kpi-card is-optic" data-glass-interactive>
           <div class="po-kpi-top">
             <span class="po-kpi-label">導師應付（70%）</span>
             <span class="po-kpi-ico">${ico("chart")}</span>
@@ -1395,7 +1395,7 @@
           <div class="po-kpi-val">HK$${totalTutor.toLocaleString()}</div>
           <div class="po-kpi-hint">共 ${eligible.length} 堂 · 按實收分成比例計</div>
         </div>
-        <div class="po-kpi-card is-ok">
+        <div class="po-kpi-card is-ok" data-glass-interactive>
           <div class="po-kpi-top">
             <span class="po-kpi-label">平台留存（30%）</span>
             <span class="po-kpi-ico">${ico("shield")}</span>
@@ -1403,7 +1403,7 @@
           <div class="po-kpi-val is-ok">HK$${totalPlatform.toLocaleString()}</div>
           <div class="po-kpi-hint">共 ${eligible.length} 堂 · 教研與營運留存</div>
         </div>
-        <div class="po-kpi-card is-warn">
+        <div class="po-kpi-card is-warn" data-glass-interactive>
           <div class="po-kpi-top">
             <span class="po-kpi-label">暫緩入帳（逾期/未交報告）</span>
             <span class="po-kpi-ico">${ico("warn")}</span>

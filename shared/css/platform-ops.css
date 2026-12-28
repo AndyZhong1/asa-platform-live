@@ -363,12 +363,18 @@
   flex-direction: column;
   gap: 6px;
   padding: var(--asa-space-4);
-  background: var(--asa-surface);
-  border: 1px solid var(--asa-border);
+  background: var(--glass-regular-bg);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  backdrop-filter: var(--glass-regular-blur);
+  border: 1px solid var(--glass-regular-border);
   border-radius: var(--asa-radius-md);
-  box-shadow: var(--asa-shadow-xs);
+  box-shadow: var(--glass-regular-shadow);
   min-width: 0;
   overflow: hidden;
+  transition:
+    transform var(--asa-dur-base) var(--asa-ease-out-expo),
+    box-shadow var(--asa-dur-base) var(--asa-ease-out-expo),
+    border-color var(--asa-dur-fast) var(--asa-ease-standard);
 }
 
 .po-kpi-card::before {
@@ -378,7 +384,46 @@
   top: 0;
   bottom: 0;
   width: 3px;
+  z-index: 2;
   background: var(--asa-brand);
+}
+
+/* 指標追蹤鏡面高光層（配合 data-glass-interactive --mx / --my） */
+.po-kpi-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 1;
+  background: var(--glass-specular);
+  opacity: 0;
+  transition: opacity var(--asa-dur-base) var(--asa-ease-out-expo);
+}
+
+.po-kpi-card > * {
+  position: relative;
+  z-index: 2;
+}
+
+.po-kpi-card:hover::after,
+.po-kpi-card.is-hovered::after {
+  opacity: 1;
+}
+
+/* Hover 微抬升 + 翡翠輝光環（淺 / 暗夜雙態） */
+.po-kpi-card:hover,
+.po-kpi-card.is-hovered {
+  transform: perspective(920px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translate3d(0, -2px, 0);
+  border-color: var(--asa-brand);
+  box-shadow: 0 0 0 2px var(--asa-brand-soft), var(--glass-regular-shadow);
+}
+
+[data-theme="midnight-jade"] .po-kpi-card:hover,
+[data-appearance="dark"] .po-kpi-card:hover,
+[data-theme="midnight-jade"] .po-kpi-card.is-hovered,
+[data-appearance="dark"] .po-kpi-card.is-hovered {
+  box-shadow: 0 0 0 2px rgba(78, 206, 173, 0.30), var(--glass-regular-shadow);
 }
 
 .po-kpi-card.is-accent::before {
@@ -503,12 +548,14 @@
   justify-content: space-between;
   gap: var(--asa-space-3) var(--asa-space-4);
   padding: var(--asa-space-4) var(--asa-space-5);
-  background-color: var(--asa-surface);
-  background-image: var(--asa-bg-grid-pattern);
-  background-size: var(--asa-bg-grid-size);
-  border: 1px solid var(--asa-border);
+  background-color: var(--glass-regular-bg-color);
+  background-image: var(--asa-bg-grid-pattern), var(--glass-regular-bg-image);
+  background-size: var(--asa-bg-grid-size), auto;
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  backdrop-filter: var(--glass-regular-blur);
+  border: 1px solid var(--glass-regular-border);
   border-radius: var(--asa-radius-md);
-  box-shadow: var(--asa-shadow-sm);
+  box-shadow: var(--glass-regular-shadow);
 }
 
 .po-pack-info {
@@ -549,14 +596,50 @@
 
 /* 預覽 Modal */
 .po-tab-strip {
+  position: relative;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   gap: 4px;
   padding: 4px;
   margin-bottom: var(--asa-space-3);
   border-radius: var(--asa-radius-sm);
-  border: 1px solid var(--asa-border);
-  background: var(--asa-bg-paper);
+  border: 1px solid var(--glass-subtle-border);
+  background: var(--glass-subtle-bg);
+  -webkit-backdrop-filter: var(--glass-subtle-blur);
+  backdrop-filter: var(--glass-subtle-blur);
+  box-shadow: var(--glass-subtle-shadow);
+  transition:
+    border-color var(--asa-dur-fast) var(--asa-ease-standard),
+    box-shadow var(--asa-dur-base) var(--asa-ease-out-expo);
+}
+
+/* 指標追蹤鏡面高光層（配合 data-glass-interactive --mx / --my） */
+.po-tab-strip::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 1;
+  background: var(--glass-specular);
+  opacity: 0;
+  transition: opacity var(--asa-dur-base) var(--asa-ease-out-expo);
+}
+
+.po-tab-strip > * {
+  position: relative;
+  z-index: 2;
+}
+
+.po-tab-strip:hover::after,
+.po-tab-strip.is-hovered::after {
+  opacity: 1;
+}
+
+.po-tab-strip:hover,
+.po-tab-strip.is-hovered {
+  border-color: var(--glass-hover-border);
 }
 
 .po-seg-btn {
@@ -737,6 +820,13 @@
   align-items: flex-end;
   gap: var(--asa-space-3);
   margin-bottom: var(--asa-space-4);
+  padding: var(--asa-space-3) var(--asa-space-4);
+  border: 1px solid var(--glass-regular-border);
+  border-radius: var(--asa-radius-md);
+  background: var(--glass-regular-bg);
+  -webkit-backdrop-filter: var(--glass-regular-blur);
+  backdrop-filter: var(--glass-regular-blur);
+  box-shadow: var(--glass-regular-shadow);
 }
 
 .po-field {
@@ -1124,8 +1214,13 @@
 .po-ai-card:hover {
   border-color: var(--asa-brand);
   background: var(--asa-brand-softer);
-  box-shadow: var(--asa-shadow-md);
+  box-shadow: 0 0 0 2px var(--asa-brand-soft), var(--asa-shadow-md);
   transform: translate3d(0, -2px, 0);
+}
+
+[data-theme="midnight-jade"] .po-ai-card:hover,
+[data-appearance="dark"] .po-ai-card:hover {
+  box-shadow: 0 0 0 2px rgba(78, 206, 173, 0.30), var(--asa-shadow-md);
 }
 
 .po-ai-card:focus-visible {
@@ -1283,12 +1378,63 @@
   }
 }
 
+/* --------------------------------------------------------------------------
+   10. 內容層高對比實心保障（Apple HIG 雙層紀律：內容層嚴禁玻璃模糊）
+   -------------------------------------------------------------------------- */
+.po-card,
+.po-table-wrap,
+.po-table,
+.po-pack-pre,
+.po-progress-cell,
+.po-cycle-cell,
+.po-topic-item,
+.po-modal-summary-box {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* --------------------------------------------------------------------------
+   11. 無障礙降級：減少動態 / 降低透明度 / 舊瀏覽器玻璃降級
+   -------------------------------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
   .po-btn,
   .po-seg-btn,
   .po-pill-btn,
   .po-ai-card,
-  .po-progress-fill {
+  .po-progress-fill,
+  .po-kpi-card,
+  .po-kpi-card::after,
+  .po-tab-strip,
+  .po-tab-strip::after {
     transition: none;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .po-kpi-card,
+  .po-filter-bar,
+  .po-tab-strip,
+  .po-pack-bar {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background-color: var(--glass-fallback-bg) !important;
+    background-image: none !important;
+    border-color: var(--glass-fallback-border) !important;
+  }
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .po-kpi-card,
+  .po-filter-bar,
+  .po-tab-strip,
+  .po-pack-bar {
+    background-color: var(--glass-fallback-bg);
+    border-color: var(--glass-fallback-border);
+  }
+
+  .po-pack-bar {
+    background-image: var(--asa-bg-grid-pattern);
+    background-size: var(--asa-bg-grid-size);
   }
 }
